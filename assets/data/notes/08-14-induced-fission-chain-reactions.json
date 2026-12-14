@@ -1,0 +1,125 @@
+{
+  "id": "08-14-induced-fission-chain-reactions",
+  "title": "08.14 · Induced Fission and Chain Reactions",
+  "subtitle": "Thermal neutrons, multiplication factor and energy release.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.7",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-one-neutron-can-trigger-an-energetic-split",
+      "title": "1. One neutron can trigger an energetic split",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fissile nucleus such as uranium-235 can absorb a low-energy neutron and form an excited compound nucleus. The excited system can divide into two smaller daughter nuclei and emit several neutrons and gamma radiation. A common illustrative channel yields barium-141 and krypton-92 together with three neutrons; many product combinations are possible."
+        },
+        {
+          "type": "equation",
+          "latex": "{}^{235}_{92}\\mathrm U+{}^{1}_{0}\\mathrm n\\rightarrow{}^{141}_{56}\\mathrm{Ba}+{}^{92}_{36}\\mathrm{Kr}+3{}^{1}_{0}\\mathrm n+Q",
+          "label": "Example balanced fission channel"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-40-fission-event.svg",
+          "caption": "The emitted neutrons can start new fission events.",
+          "alt": "One absorption creates two fragments and more neutrons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Not a guaranteed split",
+          "text": "The fragments and number of prompt neutrons vary between fission events. The written Ba/Kr reaction is one example."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-chain-reaction-is-a-branching-process",
+      "title": "2. A chain reaction is a branching process",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If some emitted neutrons survive without escaping or being absorbed non-productively, they can cause additional fissions. A controlled chain reaction keeps the effective multiplication factor approximately one: on average, each generation causes one succeeding generation. Below one the reaction declines; above one the rate grows. The behaviour depends on fuel enrichment, geometry, neutron absorption, leakage and moderation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-41-fission-chain.svg",
+          "caption": "Not all emitted neutrons cause fission; losses decide whether the chain grows.",
+          "alt": "A branching chain needs retained neutrons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Multiplication factor, k_eff",
+            "Behaviour"
+          ],
+          "rows": [
+            [
+              "Less than 1",
+              "Subcritical: successive generations shrink"
+            ],
+            [
+              "Equal to 1",
+              "Critical: steady chain reaction"
+            ],
+            [
+              "Greater than 1",
+              "Supercritical: successive generations grow"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Critical mass is context-dependent",
+          "text": "It is not one universal number for an isotope. Geometry, purity, reflection and moderation alter neutron leakage and the conditions for criticality."
+        }
+      ]
+    },
+    {
+      "id": "section-03-energy-distribution-in-fission",
+      "title": "3. Energy distribution in fission",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The fission fragments emerge with large kinetic energies. Collisions transfer this energy to the reactor fuel and surrounding material, producing thermal energy. Prompt neutrons and gamma rays also carry energy. Some delayed energy comes from radioactive fission products and remains a heat source after the reactor is shut down."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-42-fission-energy-flow.svg",
+          "caption": "Fragment kinetic energy becomes heat; decay heat continues after fission is stopped.",
+          "alt": "Where the ~200 MeV per fission goes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Fission power estimate",
+          "problem": "A reactor produces 600 MW of thermal power. If each fission releases about 200 MeV, estimate fissions per second.",
+          "steps": [
+            {
+              "title": "Convert energy",
+              "detail": "\\(200\\,\\mathrm{MeV}=200\\times10^6\\times1.602\\times10^{-19}\\approx3.20\\times10^{-11}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Divide power by energy",
+              "detail": "\\(6.00\\times10^8/(3.20\\times10^{-11})\\approx1.87\\times10^{19}\\)."
+            }
+          ],
+          "answer": "\\(1.9\\times10^{19}\\) fissions per second",
+          "meaning": "Use thermal power, not electricity output, unless efficiency is specified."
+        }
+      ]
+    }
+  ]
+}

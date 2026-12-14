@@ -1,0 +1,129 @@
+{
+  "id": "08-07-half-life-graphs",
+  "title": "08.7 · Half-Life and Decay Graphs",
+  "subtitle": "Read exponential curves, extract λ from logarithmic gradients.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.3",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-half-life-is-a-fraction-not-a-fixed-number",
+      "title": "1. Half-life is a fraction, not a fixed number of atoms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Half-life T₁/₂ is the time for the *expected* activity or the number of undecayed nuclei to fall to half its initial value. After two half-lives one-quarter remain; after three, one-eighth; and so on. The number that decays during successive half-lives becomes smaller because the population is shrinking."
+        },
+        {
+          "type": "equation",
+          "latex": "T_{1/2}=\\frac{\\ln 2}{\\lambda},\\qquad \\frac{N}{N_0}=\\left(\\frac12\\right)^{t/T_{1/2}}",
+          "label": "Exactly equivalent to exponential decay"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-19-half-life-steps.svg",
+          "caption": "Successive half-life levels appear at equal horizontal intervals.",
+          "alt": "Half, quarter, eighth: always the same time gap",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find remaining fraction",
+          "problem": "An isotope has a half-life of 6.0 h. What percentage of nuclei remain after 18 h?",
+          "steps": [
+            {
+              "title": "Count half-lives",
+              "detail": "\\(18/6=3\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\((1/2)^3=1/8=0.125\\)."
+            }
+          ],
+          "answer": "12.5% remain",
+          "meaning": "Half-life calculations are multiplicative, never linear subtraction."
+        }
+      ]
+    },
+    {
+      "id": "section-02-extract-half-life-from-a-graph",
+      "title": "2. Extract half-life from a graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On an activity–time graph, choose a background-corrected activity, locate half that value, and read the elapsed time between them. Repeat for other ranges to check consistency. The upper part of a noisy curve can give a better visual estimate, but always include uncertainty in reading the axes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-20-half-life-curve.svg",
+          "caption": "Find the time from 80 to 40 and independently from 40 to 20.",
+          "alt": "Two horizontal reads reveal the half-life",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Background-correct first; otherwise the curve appears to level off above zero.",
+            "Use the same units for all times before finding λ.",
+            "A constant half-life does not mean every nucleus survives exactly that long."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Graph-reading tip",
+          "text": "With a truly exponential decay, the time from 80 to 40 is the same as the time from 40 to 20 even though the vertical drops differ."
+        }
+      ]
+    },
+    {
+      "id": "section-03-use-a-semi-log-plot-to-find",
+      "title": "3. Use a semi-log plot to find λ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Taking natural logs makes the decay equation linear: \\(\\ln A=\\ln A_0-\\lambda t\\). A graph of \\(\\ln A\\) against t should have gradient −λ for background-corrected activity. A simple semi-log method provides a stronger test than estimating one half-life from a noisy curve."
+        },
+        {
+          "type": "equation",
+          "latex": "\\ln\\!\\left(\\frac{A}{A_0}\\right)=-\\lambda t",
+          "label": "Gradient of ln A against t is −λ"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-21-half-life-loggraph.svg",
+          "caption": "The graph gradient gives the negative decay constant.",
+          "alt": "Straighten an exponential with logarithms",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Use a log-graph gradient",
+          "problem": "A graph of ln A against time in days has gradient \\(-0.231\\,\\mathrm{day^{-1}}\\). Determine the half-life.",
+          "steps": [
+            {
+              "title": "Find λ",
+              "detail": "\\(\\lambda=0.231\\,\\mathrm{day^{-1}}\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(T_{1/2}=0.693/0.231=3.00\\,\\mathrm{days}\\)."
+            }
+          ],
+          "answer": "3.00 days",
+          "meaning": "The decay constant and half-life must use compatible time units."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "06-11-specific-heat-latent-heat",
+  "title": "06.11 · Specific Heat, Latent Heat and Heating Experiments",
+  "subtitle": "Calculate temperature changes, plateaux and continuous-flow power.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.2.1",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-specific-heat-capacity-raising-temperature",
+      "title": "1. Specific heat capacity: raising temperature",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Specific heat capacity c is the energy required to raise the temperature of 1 kg of a material by 1 K without a change of state. Energy transferred is proportional to mass and temperature change when c is approximately constant in the measured interval."
+        },
+        {
+          "type": "equation",
+          "latex": "Q=mc\\Delta\\theta",
+          "label": "c has units J kg⁻¹ K⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-31.svg",
+          "caption": "More mass or a larger temperature rise needs more energy at the same specific heat capacity.",
+          "alt": "Energy for a temperature rise",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Electrical heating",
+          "problem": "A 0.50 kg metal block absorbs 9.0 kJ and warms by 45 K. Determine c, neglecting losses.",
+          "steps": [
+            {
+              "title": "Rearrange",
+              "detail": "\\(c=Q/(m\\Delta\\theta)\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(c=9000/(0.50\\times45)\\)."
+            }
+          ],
+          "answer": "\\(400\\,\\mathrm{J\\,kg^{-1}\\,K^{-1}}\\)",
+          "meaning": "A temperature increase of 45 °C equals an increase of 45 K."
+        }
+      ]
+    },
+    {
+      "id": "section-02-specific-latent-heat-changing-phase",
+      "title": "2. Specific latent heat: changing phase",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Specific latent heat l is the energy needed per kilogram to change state at constant temperature. For melting use the specific latent heat of fusion; for boiling use vaporisation. When an exam gives a heating curve, calculate each sloping and flat section separately, then add the energies."
+        },
+        {
+          "type": "equation",
+          "latex": "Q=ml",
+          "label": "l in J kg⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-32.svg",
+          "caption": "Heating curve divides into temperature-rise and phase-change parts.",
+          "alt": "Why a plateau still absorbs energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Boiling water",
+          "problem": "How much energy vaporises 0.080 kg of water already at its boiling point, if l_v = 2.26 MJ kg⁻¹?",
+          "steps": [
+            {
+              "title": "Convert",
+              "detail": "\\(l_v=2.26\\times10^6\\,\\mathrm{J\\,kg^{-1}}\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(Q=ml=0.080\\times2.26\\times10^6\\)."
+            }
+          ],
+          "answer": "\\(1.81\\times10^5\\,\\mathrm J\\)",
+          "meaning": "Do not include Q = mcΔT if the sample is already at the phase-change temperature."
+        }
+      ]
+    },
+    {
+      "id": "section-03-electrical-heating-and-continuous-flow",
+      "title": "3. Electrical heating and continuous flow",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electrical heater transfers energy at rate P = IV, so ideal energy input in a time t is Pt. A continuous flow arrangement can measure specific heat capacity by recording flow rate and temperature difference after reaching steady conditions. If heat losses are comparable in two trials at different flow rates or power settings, differences can help reduce the loss contribution."
+        },
+        {
+          "type": "equation",
+          "latex": "P\\approx\\dot m c\\Delta\\theta\\quad\\text{(ideal continuous flow)}",
+          "label": "Mass flow rate in kg s⁻¹; allow for losses in real experiments"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-33.svg",
+          "caption": "Energy per second in = mass per second × c × temperature rise, ideally.",
+          "alt": "Follow energy through a flowing liquid",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Continuous-flow value",
+          "problem": "Water flows at 0.025 kg s⁻¹ through a heater of power 630 W. Ignoring losses, calculate its temperature increase with c = 4200 J kg⁻¹ K⁻¹.",
+          "steps": [
+            {
+              "title": "Use power balance",
+              "detail": "\\(P=\\dot m c\\Delta\\theta\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(\\Delta\\theta=630/(0.025\\times4200)=6.0\\,\\mathrm K\\)."
+            }
+          ],
+          "answer": "\\(6.0\\,\\mathrm K\\)",
+          "meaning": "Mass flow rate, not total mass, belongs in the continuous-flow relation."
+        },
+        {
+          "type": "callout",
+          "title": "Uncertainty",
+          "text": "Heat loss to surroundings usually makes electrical energy input exceed the measured increase in sample internal energy. Insulate and account for heater/container heat capacity."
+        }
+      ]
+    }
+  ]
+}

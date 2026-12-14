@@ -1,0 +1,105 @@
+{
+  "id": "13-18-modulo-counters",
+  "title": "13.18 · Modulo Counters and Reset Logic",
+  "subtitle": "Turn a standard counter into a particular repeating sequence.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.5.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-reset-logic-makes-a-modulo-n-counter",
+      "title": "1. Reset logic makes a modulo-n counter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A modulo-n counter repeats after n different states. One method starts with a basic binary counter and uses logic gates to recognise a chosen binary output pattern that drives its reset pin. For example, to count 0 through 5, decode binary 110 (decimal six) and reset at that state, making a modulo-6 cycle."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-53-modulo-six.svg",
+          "caption": "A three-bit counter can be turned into a modulo-6 counter.",
+          "alt": "Decode six and reset before it becomes a stable displayed count",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Modulo-n counter",
+          "text": "A counter whose repeating sequence contains exactly n states."
+        },
+        {
+          "type": "callout",
+          "title": "Subtle timing issue",
+          "text": "In a ripple counter, decode and reset propagation delays can cause brief transient output states; an idealised exam timing diagram may ignore these unless otherwise specified."
+        }
+      ]
+    },
+    {
+      "id": "section-02-design-the-reset-decoder",
+      "title": "2. Design the reset decoder",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For three output bits \\(Q_2,Q_1,Q_0\\), the binary number 110 means \\(Q_2=1,Q_1=1,Q_0=0\\). A corresponding decode expression is \\(Q_2Q_1\\overline{Q_0}\\). Whether that signal drives reset directly depends on whether the module uses active-high or active-low reset. Do not connect a high signal to an active-low reset input without appropriate inversion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-54-modulo-reset-gates.svg",
+          "caption": "The reset input requires the correct active polarity.",
+          "alt": "A decoder recognises one specific output word",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "R=Q_2Q_1\\overline{Q_0}",
+          "label": "Active-high decode of binary 110"
+        },
+        {
+          "type": "example",
+          "title": "Choosing counter size",
+          "problem": "Find the minimum number of binary output bits needed for a modulo-10 counter.",
+          "steps": [
+            {
+              "title": "Find the next power of two",
+              "detail": "\\(2^3=8<10\\), but \\(2^4=16\\ge10\\)."
+            }
+          ],
+          "answer": "4\\text{ bits}",
+          "meaning": "A four-bit counter can represent at least ten distinct states."
+        }
+      ]
+    },
+    {
+      "id": "section-03-time-diagrams-for-the-output-sequence",
+      "title": "3. Time diagrams for the output sequence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Counting pulses allows frequency division and timed control operations. A modulo-6 output completes one full repeating sequence for every six input clock pulses; therefore the cycle-repeat frequency is \\(f_{clock}/6\\) under normal operation. An individual output bit may not by itself be a symmetric square wave with that frequency."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-55-modulo-timing.svg",
+          "caption": "Read repeated state sequences separately from individual output waveforms.",
+          "alt": "Six clock edges make one complete counting cycle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "f_{sequence}=\\frac{f_{clock}}{n}",
+          "label": "Repetition frequency of a modulo-n sequence"
+        }
+      ]
+    }
+  ]
+}

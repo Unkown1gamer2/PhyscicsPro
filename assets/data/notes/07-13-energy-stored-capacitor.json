@@ -1,0 +1,104 @@
+{
+  "id": "07-13-energy-stored-capacitor",
+  "title": "07.13 · Energy Stored by a Capacitor",
+  "subtitle": "Understand the area method and the vital factor of one half.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.4.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-every-extra-coulomb-costs-more-work",
+      "title": "1. Every extra coulomb costs more work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a capacitor is charged from zero, its potential difference rises with charge because \\(V=Q/C\\). Moving a small further charge requires energy \\(dW=V\\,dQ\\). For an ideal capacitor, charge Q is proportional to potential difference V. AQA expects the energy to be recognised as the triangular area under a charge-against-potential-difference (Q-versus-V) graph. The area under a V-versus-Q graph is also numerically equal to this energy for a linear capacitor."
+        },
+        {
+          "type": "equation",
+          "latex": "W=\\frac12QV=\\frac{Q^2}{2C}=\\frac12CV^2",
+          "label": "Electrical energy stored in an ideal capacitor"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-37-capacitor-energy-graph.svg",
+          "caption": "Area under the charge-against-potential-difference line is ½ × Q × V.",
+          "alt": "The triangle under a Q-against-V graph is stored energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Graph orientation",
+          "text": "For the ideal linear capacitor, both Q–V and V–Q plots form triangles of numerical area ½QV. Label the axes correctly and use the form specified in the question."
+        }
+      ]
+    },
+    {
+      "id": "section-02-choose-the-expression-from-the-fixed-quanti",
+      "title": "2. Choose the expression from the fixed quantity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the charge is known, \\(W=Q^2/(2C)\\) is convenient. If the voltage is known, \\(W=\\tfrac12CV^2\\) is usually simplest. The three forms are mathematically equivalent because \\(Q=CV\\). A factor of one half is essential for a capacitor charged from zero."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-38-capacitor-energy-forms.svg",
+          "caption": "Choose the formula from the quantities supplied.",
+          "alt": "Three expressions for one energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Energy in a charged capacitor",
+          "problem": "A 470 μF capacitor is charged to 12 V. Calculate the stored energy.",
+          "steps": [
+            {
+              "title": "Convert capacitance",
+              "detail": "\\(C=470\\times10^{-6}\\,\\mathrm F\\)."
+            },
+            {
+              "title": "Use voltage form",
+              "detail": "\\(W=\\tfrac12CV^2=0.5\\times470\\times10^{-6}\\times12^2\\)."
+            }
+          ],
+          "answer": "\\(W=0.0338\\,\\mathrm J\\)",
+          "meaning": "Energy scales with the square of voltage."
+        }
+      ]
+    },
+    {
+      "id": "section-03-energy-during-dielectric-changes",
+      "title": "3. Energy during dielectric changes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The energy response to inserting a dielectric depends on whether a capacitor remains connected to a source. At fixed charge, \\(W=Q^2/(2C)\\), so raising capacitance reduces stored field energy. At fixed voltage, \\(W=\\tfrac12CV^2\\), so stored energy increases; the battery supplies additional charge and energy. These are different physical processes, not contradictory outcomes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-39-capacitor-fixed-q-v.svg",
+          "caption": "Disconnected: Q fixed, energy decreases. Battery-connected: V fixed, energy increases.",
+          "alt": "The same dielectric can give opposite energy trends",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Remember",
+          "text": "Always say what remains constant before calculating a capacitor energy change."
+        }
+      ]
+    }
+  ]
+}

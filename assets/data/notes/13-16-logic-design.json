@@ -1,0 +1,108 @@
+{
+  "id": "13-16-logic-design",
+  "title": "13.16 · Designing Combinational Logic Circuits",
+  "subtitle": "Build correct circuits from truth tables and real conditions.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.5.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-design-a-circuit-from-its-truth-table",
+      "title": "1. Design a circuit from its truth table",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "First decide which rows make output 1. For each such row, form a term that ANDs together the required inputs or their inverses. OR the terms to produce a sum-of-products expression. A gate diagram then follows directly: inverters where needed, AND gates for each row condition and an OR stage to combine them."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-47-logic-design-flow.svg",
+          "caption": "A repeatable method prevents missing a truth-table combination.",
+          "alt": "From requirements to a Boolean expression to gates",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Synthesis from three rows",
+          "problem": "A two-input circuit outputs 1 for (A,B) = (0,1), (1,0), (1,1). Write a sum-of-products expression.",
+          "steps": [
+            {
+              "title": "Write active-row terms",
+              "detail": "\\(\\overline A B\\), \\(A\\overline B\\), \\(AB\\)."
+            },
+            {
+              "title": "OR them",
+              "detail": "\\(Y=\\overline AB+A\\overline B+AB\\)."
+            },
+            {
+              "title": "Recognise equivalent rule",
+              "detail": "\\(Y=A+B\\), the OR function."
+            }
+          ],
+          "answer": "Y=A+B",
+          "meaning": "A valid unsimplified expression is often acceptable before minimisation."
+        }
+      ]
+    },
+    {
+      "id": "section-02-test-a-combined-gate-diagram",
+      "title": "2. Test a combined gate diagram",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Work from the inputs one gate at a time and create intermediate columns. This avoids the common error of applying a NOT operation to just one input when the inversion bubble is on the output of an entire gate. Use De Morgan’s rules if they simplify a NAND or NOR network."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-48-logic-intermediates.svg",
+          "caption": "Intermediate signals make multi-gate evaluation systematic.",
+          "alt": "One extra table column can prevent a logic mistake",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\overline{A\\cdot B}=\\overline A+\\overline B",
+          "label": "De Morgan’s law (AND inverted)"
+        },
+        {
+          "type": "equation",
+          "latex": "\\overline{A+B}=\\overline A\\cdot\\overline B",
+          "label": "De Morgan’s law (OR inverted)"
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-practical-controller-example",
+      "title": "3. A practical controller example",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Suppose a machine should enable its output only when a safety cover is closed and either the start button or remote-start input is high. The logic is \\(Y=C\\cdot(S+R)\\). This is a two-stage OR-then-AND circuit, and its truth table includes eight input combinations."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-49-logic-safety.svg",
+          "caption": "A safety interlock is applied after combining the available start signals.",
+          "alt": "The safety condition gates both ways to start",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam method",
+          "text": "Always test every input combination against the stated physical rule, especially the cases with multiple high inputs."
+        }
+      ]
+    }
+  ]
+}

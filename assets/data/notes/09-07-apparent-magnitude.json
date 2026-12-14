@@ -1,0 +1,125 @@
+{
+  "id": "09-07-apparent-magnitude",
+  "title": "09.7 · Apparent Magnitude and Brightness",
+  "subtitle": "Understand the reversed logarithmic Hipparcos magnitude scale.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.1",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-backwards-number-scale",
+      "title": "1. A backwards number scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Apparent magnitude m describes how bright an astronomical object looks from Earth. A smaller number means greater apparent brightness: a star of magnitude 1 looks brighter than a star of magnitude 6. The scale reflects human historical brightness classes and was formalised logarithmically. In the Hipparcos scheme, a difference of five magnitudes corresponds to a factor of 100 in measured intensity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-19-magnitude-ladder.svg",
+          "caption": "A magnitude 1 source is approximately 100 times as bright as magnitude 6.",
+          "alt": "Lower number = brighter star",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Apparent magnitude",
+          "text": "A logarithmic measure of observed brightness, dependent on the source luminosity and distance."
+        },
+        {
+          "type": "callout",
+          "title": "Reverse thinking",
+          "text": "On a brightness staircase the numbers go DOWN as the stars get brighter. Negative magnitudes are possible and indicate very bright objects."
+        }
+      ]
+    },
+    {
+      "id": "section-02-convert-intensity-ratios-into-magnitude-diffe",
+      "title": "2. Convert intensity ratios into magnitude differences",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each increase of one magnitude reduces observed intensity by a factor of \\(100^{1/5}\u0007pprox2.512\\). If source 1 has a lower apparent magnitude, it is the brighter one. A magnitude difference is logarithmic; never subtract brightness percentages as though the magnitude scale were linear. With the same spectral passband, relate measured intensities using the magnitude equation."
+        },
+        {
+          "type": "equation",
+          "latex": "m_2-m_1=-2.5\\log_{10}\\left(\\frac{I_2}{I_1}\\right)",
+          "label": "Magnitude difference in terms of observed intensity"
+        },
+        {
+          "type": "paragraph",
+          "text": "The five-magnitude factor can be reconstructed without memorising a long table. Because \\(10^{0.4\times5}=100\\), two steps correspond to about \\(10^{0.8}=6.31\\) in intensity and one step gives \\(10^{0.4}=2.512\\). A more-negative magnitude always indicates a brighter source on the same photometric scale. Remember to compare fluxes measured in the same filter or wavelength band; different filters can make stars rank differently."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-20-magnitude-flux.svg",
+          "caption": "A geometric intensity ladder illustrates the counter-intuitive numerical direction.",
+          "alt": "Five steps of magnitude = 100-fold flux",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare apparent brightness",
+          "problem": "Star A has m = 2 and star B has m = 5. How much brighter does A appear?",
+          "steps": [
+            {
+              "title": "Magnitude difference",
+              "detail": "\\(m_B-m_A=3\\)."
+            },
+            {
+              "title": "Intensity ratio",
+              "detail": "\\(I_A/I_B=10^{0.4\\times3}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(I_A/I_B\\approx15.8\\)."
+            }
+          ],
+          "answer": "\\(\\text{Star A appears about }15.8\\text{ times brighter.}\\)",
+          "meaning": "Three magnitude steps are three multiplicative brightness factors, not 3 units of energy."
+        }
+      ]
+    },
+    {
+      "id": "section-03-brightness-is-not-an-intrinsic-stellar-proper",
+      "title": "3. Brightness is not an intrinsic stellar property",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A bright-looking star is not necessarily powerful. It might simply be nearby. Observed brightness decreases with distance even if a star’s total emitted power stays unchanged. Apparent magnitude is therefore a measure of how the star appears from the observer, whereas absolute magnitude is standardised to a particular distance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-21-apparent-brightness-distance.svg",
+          "caption": "Two stars can appear equally bright despite having very different luminosities.",
+          "alt": "Near and faint versus far and powerful",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Apparent magnitude changes with distance.",
+            "Luminosity measures power emitted by a source in watts.",
+            "Absolute magnitude allows fairer comparisons of stars at different distances."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "Magnitude is a numerical brightness scale; it is not a physical unit of energy or power."
+        }
+      ]
+    }
+  ]
+}

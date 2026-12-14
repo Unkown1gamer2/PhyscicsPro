@@ -1,0 +1,244 @@
+{
+  "id": "03-03-superposition-stationary",
+  "title": "03.3 · Superposition and Stationary Waves",
+  "subtitle": "From two travelling waves to fixed nodes, harmonics and stationary-wave calculations.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.1.3",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-how-two-waves-add",
+      "title": "1. How two waves add",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Principle of superposition",
+          "text": "Where two or more waves overlap, the resulting displacement at any point is the algebraic sum of the individual displacements at that point."
+        },
+        {
+          "type": "paragraph",
+          "text": "If two pulses overlap with displacements +3 mm and −2 mm at a point, the resultant is +1 mm at that instant. Superposition does not mean the waves permanently change into new waves; in a linear medium the original waves continue after they cross."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-12-superposition.svg",
+          "caption": "Add the displacements point by point, including the signs.",
+          "alt": "Two input displacement profiles and their resultant at matching horizontal positions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "y_{\\mathrm{resultant}}=y_1+y_2",
+          "label": "At each position and instant"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two positive displacements add (constructive superposition); positive and negative displacements can partially or fully cancel (destructive superposition). These words describe the *result* at a location, not the independent waves vanishing forever."
+        }
+      ]
+    },
+    {
+      "id": "section-02-build-a-stationary-wave-with-two-travellin",
+      "title": "2. Build a stationary wave with two travelling waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A stationary wave pattern forms when two progressive waves of the same frequency, travelling in opposite directions, superpose. For the usual stable textbook pattern, they have equal amplitude. Reflection at a fixed end of a string provides a second, oppositely travelling wave."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-13-standing-snapshots.svg",
+          "caption": "Four snapshots demonstrate points that never move (nodes) and points that oscillate most (antinodes).",
+          "alt": "Four temporal snapshots of a standing wave bounded by fixed ends",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "A convenient mathematical model for a string is \\(y=2A\\sin(kx)\\cos(\\omega t)\\). This is not needed as a memorised AQA formula, but it shows why some positions always have zero displacement: where \\(\\sin(kx)=0\\), the amplitude is zero for every time."
+        },
+        {
+          "type": "definition",
+          "term": "Node",
+          "text": "A position that remains at zero displacement in the ideal stationary-wave pattern."
+        },
+        {
+          "type": "definition",
+          "term": "Antinode",
+          "text": "A position at which oscillation amplitude is maximum."
+        },
+        {
+          "type": "callout",
+          "title": "Graphical explanation",
+          "text": "When asked how a stationary wave is made, sketch successive profiles of the two counter-propagating waves and add ordinates at each x to obtain resultants. Show fixed nodes."
+        }
+      ]
+    },
+    {
+      "id": "section-03-distances-and-phase-on-stationary-waves",
+      "title": "3. Distances and phase on stationary waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adjacent nodes and adjacent antinodes are separated by half a wavelength. A node and nearest antinode are a quarter of a wavelength apart. Between consecutive nodes, all particles oscillate in phase. In neighbouring loops, particles oscillate in antiphase."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-14-node-spacing.svg",
+          "caption": "Read λ/2 between nodes and λ/4 between a node and adjacent antinode.",
+          "alt": "Standing wave with fixed endpoints labelled nodes, antinodes and spacings",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "d_{\\text{node-to-node}}=\\frac{\\lambda}{2}\\qquad d_{\\text{node-to-antinode}}=\\frac{\\lambda}{4}",
+          "label": "Stationary-wave spatial pattern"
+        },
+        {
+          "type": "paragraph",
+          "text": "The average energy transport of an ideal stationary wave is zero. Energy moves back and forth locally as the pattern oscillates, but unlike a progressive wave it does not carry a net energy flux along the medium. The amplitude is not uniform: it is zero at nodes and maximum at antinodes."
+        },
+        {
+          "type": "callout",
+          "title": "Compare with progressive waves",
+          "text": "A progressive wave normally has the same amplitude along a lossless uniform medium and carries energy; a stationary wave has fixed nodes, position-dependent amplitude and no net energy transfer along the pattern."
+        }
+      ]
+    },
+    {
+      "id": "section-04-harmonics-on-a-string-fixed-at-both-ends",
+      "title": "4. Harmonics on a string fixed at both ends",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both fixed ends must be nodes. Only an integer number of half-wavelengths can fit in the vibrating string length L. For the first harmonic there is one loop; for the second there are two; for the third there are three. AQA describes these using harmonic numbers."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-15-string-harmonics.svg",
+          "caption": "An n-loop string holds n half-wavelengths between two fixed nodes.",
+          "alt": "First, second, third and fourth harmonics on a fixed string",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "L=\\frac{n\\lambda_n}{2}\\quad\\Rightarrow\\quad\\lambda_n=\\frac{2L}{n}",
+          "label": "Fixed–fixed string, n = 1, 2, 3, …"
+        },
+        {
+          "type": "equation",
+          "latex": "f_n=\\frac{nv}{2L}\\quad\\text{so}\\quad f_n=nf_1",
+          "label": "Frequencies of harmonics for fixed T and μ"
+        },
+        {
+          "type": "equation",
+          "latex": "v=\\sqrt{\\frac{T}{\\mu}}\\quad\\Rightarrow\\quad f_1=\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}",
+          "label": "Stretched string: tension T in N; mass per unit length μ in kg m⁻¹"
+        },
+        {
+          "type": "callout",
+          "title": "Notation warning",
+          "text": "The symbol T above is *tension*, whereas earlier T represented wave period. Always read the context."
+        }
+      ]
+    },
+    {
+      "id": "section-05-calculations-for-a-stretched-string",
+      "title": "5. Calculations for a stretched string",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Find the first harmonic",
+          "problem": "A uniform string is 0.80 m long, has tension 64 N, and mass per unit length \\(4.0\\times10^{-3}\\,\\mathrm{kg\\,m^{-1}}\\). Find its first-harmonic frequency.",
+          "steps": [
+            {
+              "title": "1. Wave speed",
+              "detail": "\\(v=\\sqrt{64/(4.0\\times10^{-3})}=126.5\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. First-harmonic wavelength",
+              "detail": "\\(\\lambda_1=2L=1.60\\,\\mathrm m\\)."
+            },
+            {
+              "title": "3. Frequency",
+              "detail": "\\(f_1=v/\\lambda_1=126.5/1.60=79.1\\,\\mathrm{Hz}\\)."
+            }
+          ],
+          "answer": "\\(f_1\\approx79\\,\\mathrm{Hz}\\)",
+          "meaning": "The third harmonic would be about 237 Hz if T, μ and L are unchanged."
+        },
+        {
+          "type": "example",
+          "title": "Identify harmonic number",
+          "problem": "A string 1.5 m long vibrates with five loops. Find its wavelength and harmonic number.",
+          "steps": [
+            {
+              "title": "1. Count half-wavelengths",
+              "detail": "Each loop fits half a wavelength, so n = 5."
+            },
+            {
+              "title": "2. Use geometry",
+              "detail": "\\(\\lambda=2L/n=3.0/5=0.60\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "Fifth harmonic; \\(\\lambda=0.60\\,\\mathrm m\\).",
+          "meaning": "Do not confuse five antinodes with five whole wavelengths."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Doubling tension multiplies f by √2, not by 2.",
+            "Doubling L halves f at fixed T and μ.",
+            "Quadrupling μ halves f at fixed T and L."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-16-frequency-scaling.svg",
+          "caption": "The frequency scales as √T, 1/L and 1/√μ.",
+          "alt": "Three proportionality cards with comparative arrows",
+          "width": 1000,
+          "height": 550
+        }
+      ]
+    },
+    {
+      "id": "section-06-stationary-waves-in-microwaves-and-sound",
+      "title": "6. Stationary waves in microwaves and sound",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When microwaves reflect from a conducting surface, incident and reflected waves can form a stationary field pattern. A detector moved along the line measures successive maxima and minima; neighbouring maxima are usually separated by λ/2. Their positions can be used to estimate wavelength."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sound in a tube can also form standing waves. A resonating air column has displacement nodes and antinodes depending on its open/closed ends. The spacing of successive equivalent resonance lengths in a simple tube is λ/2. A microphone or probe may detect *pressure* maxima at displacement nodes: specify what the detector measures."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-17-microwave-standing.svg",
+          "caption": "A moving detector finds alternate field-intensity maxima and minima a half wavelength apart.",
+          "alt": "Microwave source, metal reflector and scanning detector with standing wave strength",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "Do not claim a sound-pressure antinode is automatically a displacement antinode. Pressure and displacement standing-wave patterns differ."
+        }
+      ]
+    }
+  ]
+}

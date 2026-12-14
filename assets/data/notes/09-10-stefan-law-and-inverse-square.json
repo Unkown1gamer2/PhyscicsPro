@@ -1,0 +1,142 @@
+{
+  "id": "09-10-stefan-law-and-inverse-square",
+  "title": "09.10 · Stefan’s Law, Stellar Luminosity and Flux",
+  "subtitle": "Separate energy emitted by a star from energy received at Earth.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.3",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-stefan-s-law-turns-temperature-into-power",
+      "title": "1. Stefan’s law turns temperature into power",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A black-body surface emits power per unit area \\(\\sigma T^4\\), where \\(\\sigma\\) is the Stefan–Boltzmann constant. A spherical star of radius R has surface area \\(4\\pi R^2\\); its estimated luminosity is therefore \\(4\\pi R^2\\sigma T^4\\). Increasing temperature by a factor of two makes the emitted power per square metre sixteen times larger."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-28-stefan-radius-temperature.svg",
+          "caption": "Two stars with equal temperature but different radii have different luminosities.",
+          "alt": "Power depends on both size and temperature",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P=\\sigma AT^4=4\\pi R^2\\sigma T^4",
+          "label": "Stefan–Boltzmann law for an ideal spherical star"
+        },
+        {
+          "type": "callout",
+          "title": "Conditions",
+          "text": "T is absolute temperature. A is emitting surface area, NOT the telescope aperture. The simple model assumes a black-body spherical surface."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-inverse-square-journey-to-earth",
+      "title": "2. The inverse-square journey to Earth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A star radiates energy into larger and larger spherical surfaces as light travels away. If emission is approximately isotropic and absorption is negligible, the energy crossing each sphere per second is the same power P; the energy per second per square metre is smaller by the sphere’s area. Observed flux is therefore inversely proportional to distance squared."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stefan’s law and the inverse-square law answer two different questions. Stefan’s law predicts luminosity from the physical emitting surface; inverse-square spreading predicts the flux at a detector. Combining them can help estimate a stellar radius if temperature, distance and observed flux are independently known. Real photospheres are not perfect black bodies, so stellar effective temperature is defined through the total radiant power per unit surface area and the Stefan–Boltzmann law."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-29-inverse-square-shells.svg",
+          "caption": "Double the distance and the same outgoing power is spread over four times the area.",
+          "alt": "Same photons, larger sphere",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "F=\\frac{P}{4\\pi d^2}",
+          "label": "Received radiant flux for an isotropic source"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Power P: watts.",
+            "Radiant flux F: watts per square metre.",
+            "Distance d: metres for SI evaluation."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Two different areas",
+          "text": "\\(4\\pi R^2\\) is the STAR surface area in Stefan’s law; \\(4\\pi d^2\\) is the large sphere through Earth in the inverse-square law."
+        }
+      ]
+    },
+    {
+      "id": "section-03-combine-both-equations-carefully",
+      "title": "3. Combine both equations carefully",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Comparing stars is easiest through ratios. If the stars have the same radius, luminosity scales as the fourth power of temperature. If they have the same temperature, luminosity scales with the square of radius. Their apparent brightness can be unrelated to this ranking because distance enters separately."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-30-luminosity-ratio.svg",
+          "caption": "Use the fourth-power temperature effect without confusing it with the square-law distance effect.",
+          "alt": "Twice as hot means sixteen times the surface power",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare two stars",
+          "problem": "Star B has twice the radius and 1.5 times the effective temperature of star A. Compare their luminosities.",
+          "steps": [
+            {
+              "title": "Form the ratio",
+              "detail": "\\(P_B/P_A=(R_B/R_A)^2(T_B/T_A)^4\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(P_B/P_A=2^2\\times1.5^4\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(4\\times5.0625=20.25\\)."
+            }
+          ],
+          "answer": "\\(P_B\\approx20.3P_A\\)",
+          "meaning": "Radius and temperature act independently in this black-body estimate."
+        },
+        {
+          "type": "example",
+          "title": "Estimate received solar flux",
+          "problem": "Estimate the Sun’s irradiance at Earth using P = 3.8 × 10²⁶ W and d = 1.50 × 10¹¹ m.",
+          "steps": [
+            {
+              "title": "Use inverse square",
+              "detail": "\\(F=P/(4\\pi d^2)\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(F=3.8\\times10^{26}/(4\\pi(1.50\\times10^{11})^2)\\)."
+            }
+          ],
+          "answer": "\\(F\\approx1.34\\times10^3\\,\\mathrm{W\\,m^{-2}}\\)",
+          "meaning": "This ideal top-of-atmosphere estimate excludes atmospheric absorption and assumes isotropic output."
+        }
+      ]
+    }
+  ]
+}

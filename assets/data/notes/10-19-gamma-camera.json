@@ -1,0 +1,108 @@
+{
+  "id": "10-19-gamma-camera",
+  "title": "10.19 · Gamma Camera and Photomultiplier Tube",
+  "subtitle": "Collimation, scintillation, electron multiplication and image formation.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.3",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-collimation-gives-the-gamma-ray-a-direction",
+      "title": "1. Collimation gives the gamma ray a direction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A gamma camera uses a dense collimator, often lead with many parallel holes, that passes gamma photons travelling in suitable directions while absorbing many others. Behind it, a scintillation crystal emits a flash of light when it absorbs an incoming gamma photon. The flash is detected by photomultiplier tubes, and processing electronics use the positions and strengths of the responses to estimate where the photon arrived."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-55-gamma-camera-layers.svg",
+          "caption": "Collimator → scintillator → photomultiplier tubes → electronic image.",
+          "alt": "A detector cannot infer direction without a collimator",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Collimator",
+          "text": "An absorber containing shaped openings that limits accepted photon directions."
+        }
+      ]
+    },
+    {
+      "id": "section-02-photomultiplier-tube-one-photon-makes-a-large",
+      "title": "2. Photomultiplier tube: one photon makes a large signal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At the photocathode, incident light frees electrons by the photoelectric effect. They are accelerated towards a dynode held at a higher potential and release several secondary electrons on impact. Repeating this multiplication through a succession of dynodes produces a much larger electron pulse collected at the anode. A photomultiplier does not create the original gamma signal; it amplifies the scintillator light response."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-56-gamma-PMT.svg",
+          "caption": "Each dynode releases several secondary electrons, producing large gain.",
+          "alt": "Electron multiplication is a cascade",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Photomultiplier gain",
+          "problem": "A PMT has 8 dynode stages and each stage emits 4 electrons for every incoming electron. Estimate the gain.",
+          "steps": [
+            {
+              "title": "Multiplication",
+              "detail": "\\(G=4^8\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(G=65\\,536\\)."
+            }
+          ],
+          "answer": "G\\approx6.55\\times10^4",
+          "meaning": "Successive small multiplications produce a large overall signal."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-functional-image-rather-than-a-photograph",
+      "title": "3. A functional image rather than a photograph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many recorded gamma-photon positions are collected to make an image of the tracer’s spatial distribution. High counts improve statistical reliability but take time; a collimator improves directional information while rejecting many photons. This gives an unavoidable sensitivity–resolution trade-off. Cameras can detect activity from an organ, but a high count does not necessarily imply that the organ is anatomically large."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-57-gamma-resolution-tradeoff.svg",
+          "caption": "Collimation improves localisation at the cost of sensitivity.",
+          "alt": "Sharper direction selection admits fewer photons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Collimator: selects photon directions.",
+            "Scintillation crystal: converts gamma energy to light.",
+            "PMTs: amplify the light response.",
+            "Electronics: estimate impact position and form the picture."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "PET contrast",
+          "text": "A conventional gamma camera uses collimation. PET instead identifies coincident annihilation photon pairs in detector rings."
+        }
+      ]
+    }
+  ]
+}

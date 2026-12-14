@@ -1,0 +1,134 @@
+{
+  "id": "11-15-second-law-heat-engines",
+  "title": "11.15 · Second Law and Heat Engines",
+  "subtitle": "Why engines reject heat, Carnot limits and combined heat and power.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.5",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-first-law-is-not-enough-to-build-a-heat-engi",
+      "title": "1. The first law is not enough to build a heat engine",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The first law only states that energy is conserved. It does not say that every possible energy transformation will occur. A cyclic heat engine cannot convert all the heat it receives into work while interacting with just one reservoir: it must absorb energy from a hotter source and reject some energy to a colder sink. This is a statement of the second law of thermodynamics. In a complete cycle, the working substance returns to its starting state, so \\(\\Delta U=0\\) over the cycle."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-43-second-law-engine.svg",
+          "caption": "Heat enters from a high-temperature source; some leaves to a cold sink and the rest can become work.",
+          "alt": "A source, a working engine and a sink",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "W=Q_{\\mathrm H}-Q_{\\mathrm C}\\qquad\\eta=\\frac{W}{Q_{\\mathrm H}}",
+          "label": "Energy balance and thermal efficiency for a cyclic engine"
+        },
+        {
+          "type": "definition",
+          "term": "Heat sink",
+          "text": "A colder reservoir that receives rejected energy \\(Q_C\\) from the heat engine. It is required for cyclic operation."
+        }
+      ]
+    },
+    {
+      "id": "section-02-how-hot-and-cold-set-an-upper-limit",
+      "title": "2. How hot and cold set an upper limit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Even an ideal reversible heat engine cannot exceed \\(\\eta_{\\max}=1-T_C/T_H\\) when operating between source and sink at absolute temperatures \\(T_H,T_C\\). Temperatures must be in kelvin. Real engines do worse because of friction, finite-temperature heat transfer, pumping, heat leakage and non-ideal combustion. Increasing hot-source temperature or decreasing sink temperature raises this theoretical maximum, within engineering safety limits."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-44-second-law-temperature-limit.svg",
+          "caption": "The ideal maximum efficiency increases as the source-to-sink temperature gap grows.",
+          "alt": "The colder sink sets a hard limit",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\eta_{\\max}=\\frac{T_{\\mathrm H}-T_{\\mathrm C}}{T_{\\mathrm H}}=1-\\frac{T_{\\mathrm C}}{T_{\\mathrm H}}",
+          "label": "Maximum reversible-engine efficiency (kelvin)"
+        },
+        {
+          "type": "example",
+          "title": "Carnot efficiency limit",
+          "problem": "An engine operates between 600 K and 300 K. Find the maximum theoretical efficiency.",
+          "steps": [
+            {
+              "title": "Use absolute temperatures",
+              "detail": "\\(T_H=600\\,\\mathrm K,\\;T_C=300\\,\\mathrm K\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(\\eta_{\\max}=1-300/600=0.50\\)."
+            }
+          ],
+          "answer": "50\\%",
+          "meaning": "This is an upper bound, not a prediction of the real engine’s efficiency."
+        },
+        {
+          "type": "example",
+          "title": "Heat rejected by a real engine",
+          "problem": "An engine receives 1200 J from its source and delivers 360 J of work per cycle. Determine heat rejected and efficiency.",
+          "steps": [
+            {
+              "title": "Heat rejected",
+              "detail": "\\(Q_C=Q_H-W=1200-360=840\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Efficiency",
+              "detail": "\\(\\eta=360/1200=0.30\\)."
+            }
+          ],
+          "answer": "Q_C=840\\,\\mathrm J,\\quad\\eta=30\\%",
+          "meaning": "Heat rejected is required by cyclic operation and typically increased by real losses."
+        }
+      ]
+    },
+    {
+      "id": "section-03-practical-systems-reuse-the-rejected-energy",
+      "title": "3. Practical systems reuse the rejected energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ordinary power station rejects a large proportion of heat into cooling water or air. Combined heat and power (CHP) systems use some rejected heat to warm buildings or provide useful process heating. This increases the fraction of the fuel’s energy put to practical use, although it does not mean the engine itself converts more heat into mechanical work or violates the second law."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-45-second-law-chp.svg",
+          "caption": "CHP captures some otherwise wasted heat for a second purpose.",
+          "alt": "Rejected heat is still useful energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Important distinction",
+          "text": "Engine thermal efficiency is work divided by heat supplied. Total energy utilisation in CHP may include useful heat as well as work, so these are not interchangeable efficiencies."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hot source + cold sink → cyclic heat engine can deliver work.",
+            "Ideal reversible maximum depends on kelvin temperatures.",
+            "Real machines are always below the maximum theoretical efficiency."
+          ]
+        }
+      ]
+    }
+  ]
+}

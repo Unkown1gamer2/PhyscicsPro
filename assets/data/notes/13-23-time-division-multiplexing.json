@@ -1,0 +1,108 @@
+{
+  "id": "13-23-time-division-multiplexing",
+  "title": "13.23 · Time-Division Multiplexing",
+  "subtitle": "Share one high-speed link using repeating time slots.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.6.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-many-users-can-share-one-channel-in-time",
+      "title": "1. Many users can share one channel in time",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Time-division multiplexing (TDM) assigns each input stream a repeating time slot. A multiplexer interleaves the slots and sends them through a common communication channel. A synchronised demultiplexer at the receiver assigns each slot back to the correct output stream. The data from one user need not occupy the entire channel continuously."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-68-tdm-slots.svg",
+          "caption": "A frame contains consecutive time slots assigned to different users.",
+          "alt": "Think of one shared road with scheduled turns",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Time-division multiplexing",
+          "text": "Sharing a transmission channel by allocating distinct recurring time slots to separate signals."
+        },
+        {
+          "type": "callout",
+          "title": "Not frequency division",
+          "text": "TDM shares the time axis. Frequency-division multiplexing gives users different carrier frequencies simultaneously."
+        }
+      ]
+    },
+    {
+      "id": "section-02-frames-synchronisation-and-overhead",
+      "title": "2. Frames, synchronisation and overhead",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a basic TDM scheme, every frame includes at least one slot for each participating channel. The receiver must know the frame boundaries to recover the streams correctly. Real systems often add framing and control bits, reducing the share of the raw line bit rate available for useful user information."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-69-tdm-transmit.svg",
+          "caption": "Synchronised slot extraction reconstructs each source stream.",
+          "alt": "Interleaving is reversed by a matching de-multiplexer",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "R_{line}\\ge\\sum_i R_i",
+          "label": "Useful aggregate rate without counting additional overhead"
+        },
+        {
+          "type": "example",
+          "title": "Share a digital link",
+          "problem": "Four users each require 64 kbit/s. Estimate the minimum aggregate useful bit rate excluding framing overhead.",
+          "steps": [
+            {
+              "title": "Add rates",
+              "detail": "\\(R=4\\times64=256\\,\\mathrm{kbit\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "256\\,\\mathrm{kbit\\,s^{-1}}",
+          "meaning": "The physical line normally needs some extra capacity for framing or control."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-tdm-is-an-engineering-compromise",
+      "title": "3. Why TDM is an engineering compromise",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "TDM makes a single high-speed path serve many slower channels efficiently, but it depends on careful clocking and buffering. If a frame takes too long, interactive traffic can experience delay. Some systems assign fixed slots even when a user is silent, while statistical multiplexing allocates capacity dynamically."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-70-tdm-timeline.svg",
+          "caption": "The receiver follows a schedule rather than guessing the sender.",
+          "alt": "Each coloured slot repeats with every frame",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Advantages: one shared link, organised access, predictable fixed-slot scheduling.",
+            "Limitations: synchronisation overhead, buffering and possible idle slots.",
+            "AQA asks for the basic principle; detailed network protocols are not required."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="Three checkpoints before your final answer">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Three checkpoints before your final answer</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Units, sign/direction and whether the model assumptions hold.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<rect x="75" y="255" width="255" height="78" rx="12" fill="#eff6ff" stroke="#bfdbfe"/><text x="89" y="285" fill="#123b6a" font-size="19" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">1. Units</text><text x="89" y="312" fill="#64748b" font-size="15" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">K, Pa, m³, rad</text><rect x="375" y="255" width="255" height="78" rx="12" fill="#eff6ff" stroke="#bfdbfe"/><text x="389" y="285" fill="#123b6a" font-size="19" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">2. Direction</text><text x="389" y="312" fill="#64748b" font-size="15" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">signs and vectors</text><rect x="675" y="255" width="255" height="78" rx="12" fill="#eff6ff" stroke="#bfdbfe"/><text x="689" y="285" fill="#123b6a" font-size="19" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">3. Assumptions</text><text x="689" y="312" fill="#64748b" font-size="15" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">fixed variables, ideal</text>
+</svg>

@@ -1,0 +1,124 @@
+{
+  "id": "13-21-transmission-media",
+  "title": "13.21 · Transmission Media and Radio Propagation",
+  "subtitle": "Wire, fibre, free space, ground waves and ionospheric paths.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.6.2",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-match-the-message-to-a-physical-medium",
+      "title": "1. Match the message to a physical medium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Metal wire carries time-varying electrical signals; optical fibre guides modulated light; free-space radio/microwave links carry electromagnetic waves without a wire. When selecting a medium, compare data rate, installation and equipment cost, attenuation, electromagnetic interference, ease of interception, and how the environment affects the route."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-62-medium-compare.svg",
+          "caption": "Cable, optical fibre and radio links make different trade-offs.",
+          "alt": "Three roads for the same message",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Medium",
+            "Strength",
+            "Typical limitation"
+          ],
+          "rows": [
+            [
+              "Metal cable",
+              "Simple electrical interfaces; established infrastructure",
+              "Interference and attenuation over distance"
+            ],
+            [
+              "Optical fibre",
+              "High data capacity; low electromagnetic interference",
+              "Splicing and installation require care"
+            ],
+            [
+              "Radio/microwave",
+              "Mobility; no continuous physical cable",
+              "Interference, limited spectrum and line-of-sight issues"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-ground-waves-sky-waves-and-diffraction",
+      "title": "2. Ground waves, sky waves and diffraction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Long-wavelength radio signals can diffract significantly around the curvature of the Earth and obstacles, enabling ground-wave coverage beyond straight-line sight under suitable conditions. Some radio frequencies are returned towards Earth by refraction in the ionosphere (often called sky waves), potentially travelling long distances. These paths depend on frequency and atmospheric conditions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-63-radio-paths.svg",
+          "caption": "Recognise the difference between ground wave, sky wave and line-of-sight paths.",
+          "alt": "A radio path can hug Earth, bounce through the ionosphere or go straight",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Science precision",
+          "text": "Sky-wave propagation is primarily due to refraction in ionised layers; the simple classroom “reflection” picture is an approximation."
+        }
+      ]
+    },
+    {
+      "id": "section-03-frequency-bands-and-radio-propagation",
+      "title": "3. Frequency bands and radio propagation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Longer wavelengths are associated with lower frequencies according to \\(c=f\\lambda\\). In free space, high-frequency microwaves can carry large data rates but often require a nearly unobstructed line of sight and are affected by rain at some frequency bands. Lower-frequency bands may diffract around obstacles more effectively, but do not automatically offer unlimited bandwidth."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-64-radio-frequency.svg",
+          "caption": "The wavelength influences diffraction, antenna design and propagation path.",
+          "alt": "A lower frequency means a longer wavelength",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "c=f\\lambda",
+          "label": "Electromagnetic wave relationship in free space"
+        },
+        {
+          "type": "example",
+          "title": "Find a radio wavelength",
+          "problem": "A transmitter operates at \\(100\\,\\mathrm{MHz}\\). Estimate its wavelength in air using \\(c=3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Convert frequency",
+              "detail": "\\(f=1.0\\times10^8\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "Divide",
+              "detail": "\\(\\lambda=c/f=3.0\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(\\lambda\\approx3.0\\,\\mathrm m\\)",
+          "meaning": "A 100 MHz radio wave has a wavelength of only a few metres."
+        }
+      ]
+    }
+  ]
+}

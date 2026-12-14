@@ -1,0 +1,112 @@
+{
+  "id": "13-24-am-fm-modulation",
+  "title": "13.24 · Amplitude and Frequency Modulation",
+  "subtitle": "Decode AM envelopes, FM spacing and carrier frequency.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.6.4",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-information-rides-a-faster-carrier",
+      "title": "1. Why information rides a faster carrier",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A low-frequency information signal can be used to vary a much faster carrier wave suitable for transmission and tuned reception. In amplitude modulation (AM), carrier amplitude follows the message while its nominal carrier frequency remains fixed. In frequency modulation (FM), instantaneous carrier frequency changes with the message while carrier amplitude remains approximately fixed."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-71-amfm-traces.svg",
+          "caption": "Both carry information using a higher-frequency carrier.",
+          "alt": "AM changes height; FM changes spacing",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Carrier frequency",
+          "text": "The high-frequency oscillation chosen to transport an information signal."
+        },
+        {
+          "type": "callout",
+          "title": "Remember the difference",
+          "text": "AM = changing envelope height; FM = changing wave spacing, not its peak height."
+        }
+      ]
+    },
+    {
+      "id": "section-02-read-the-waveform-from-its-time-graph",
+      "title": "2. Read the waveform from its time graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For an AM signal, the slowly changing outline of the peaks is the envelope and follows the information signal. The rapid oscillations within it correspond to the carrier. For FM, carrier cycles crowd together as instantaneous frequency rises and spread out as it falls. Read a period from the time axis and convert using \\(f=1/T\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-72-am-envelope.svg",
+          "caption": "Count rapid carrier cycles within one slow message envelope.",
+          "alt": "Two timescales coexist in an AM signal",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "f=\\frac1T",
+          "label": "Frequency from a measured waveform period"
+        },
+        {
+          "type": "example",
+          "title": "Carrier and audio frequencies",
+          "problem": "A graph shows 100 carrier cycles during one complete 5.0 ms modulation cycle. Estimate the carrier and modulation frequencies.",
+          "steps": [
+            {
+              "title": "Message frequency",
+              "detail": "\\(f_M=1/(5.0\\times10^{-3})=200\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "Carrier frequency",
+              "detail": "\\(f_c=100/(5.0\\times10^{-3})=2.0\\times10^4\\,\\mathrm{Hz}\\)."
+            }
+          ],
+          "answer": "f_c=20\\,\\mathrm{kHz};\\ f_M=200\\,\\mathrm{Hz}",
+          "meaning": "Distinguish rapid oscillations from the slowly varying envelope."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-noise-does-to-am-and-fm",
+      "title": "3. What noise does to AM and FM",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Noise that changes received signal amplitude can directly corrupt an AM message because amplitude carries its information. FM receivers can reject some amplitude variation through limiting, although they still suffer under strong interference and weak reception. Frequency deviations and the bandwidth they occupy must be considered when deciding how many channels fit in an available band."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-73-fm-frequency.svg",
+          "caption": "The vertical amplitude stays approximately constant throughout the illustrated FM trace.",
+          "alt": "Closer cycles mean higher instantaneous FM frequency",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "AM: message changes carrier amplitude; frequency remains centred on the carrier.",
+            "FM: message changes instantaneous frequency; amplitude is approximately fixed.",
+            "The modulation circuits themselves are outside AQA’s required detail."
+          ]
+        }
+      ]
+    }
+  ]
+}

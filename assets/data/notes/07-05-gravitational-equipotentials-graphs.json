@@ -1,0 +1,104 @@
+{
+  "id": "07-05-gravitational-equipotentials-graphs",
+  "title": "07.5 · Gravitational Equipotentials and Graphs",
+  "subtitle": "Connect the gradient and area of graphs to gravitational work.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.2.3",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-equipotentials-connect-equal-energy-points",
+      "title": "1. Equipotentials connect equal-energy points",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An equipotential surface contains points of the same potential. Moving a test mass around such a surface changes no gravitational potential energy, so no work against the field is required for that displacement. For an isolated spherical mass, equipotentials are concentric spheres; on a two-dimensional diagram they appear as circles."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-13-gravity-equipotential.svg",
+          "caption": "Radial field lines cut concentric equipotentials at right angles.",
+          "alt": "Move sideways with no change in potential",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "W_{\\rm ext}=m\\Delta V",
+          "label": "Along an equipotential \\(\\Delta V=0\\)"
+        }
+      ]
+    },
+    {
+      "id": "section-02-gradient-field-is-downhill-in-potential",
+      "title": "2. Gradient: field is downhill in potential",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The gravitational field points in the direction of the steepest decrease in potential. The signed field component along a coordinate is the negative gradient of potential; a larger potential change over a short radial distance corresponds to a stronger field. Use a tangent to a V–r graph to estimate local field magnitude."
+        },
+        {
+          "type": "equation",
+          "latex": "g_r=-\\frac{\\mathrm dV}{\\mathrm dr}",
+          "label": "Radial component; outward r is positive"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-14-gravity-gradient.svg",
+          "caption": "Steeper V–r curve means a larger magnitude of the radial gravitational field.",
+          "alt": "A tangent links field strength to potential",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Read the axes first",
+          "text": "The slope of V against r gives signed field; the area under the g-versus-r curve gives a potential difference with consistent sign convention."
+        }
+      ]
+    },
+    {
+      "id": "section-03-area-potential-difference-from-field",
+      "title": "3. Area: potential difference from field",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Potential difference is related to the integral of gravitational field along a path. For a radial outward path, \\(V_B-V_A=-\\int_A^B g_r\\,dr\\), where the signed field is inward (negative). If a graph plots the positive inward magnitude \\(g\\) against increasing radius, the area under that positive curve between A and B equals the positive rise in potential \\(V_B-V_A\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-15-gravity-area.svg",
+          "caption": "The area between two radii gives the increase in gravitational potential for an outward move.",
+          "alt": "Area under a positive g–r curve",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Field from graph gradient",
+          "problem": "On a gravitational potential–distance graph, V rises by 1.2 × 10⁶ J kg⁻¹ across a short outward interval of 3.0 × 10⁵ m. Estimate local gravitational field magnitude.",
+          "steps": [
+            {
+              "title": "Estimate gradient",
+              "detail": "\\(\\Delta V/\\Delta r=1.2\\times10^6/(3.0\\times10^5)=4.0\\,\\mathrm{J\\,kg^{-1}\\,m^{-1}}\\)."
+            },
+            {
+              "title": "Convert units",
+              "detail": "\\(4.0\\,\\mathrm{J\\,kg^{-1}\\,m^{-1}}=4.0\\,\\mathrm{N\\,kg^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(4.0\\,\\mathrm{N\\,kg^{-1}}\\)",
+          "meaning": "This is a local estimate when the graph section is approximately straight."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "08-05-random-nuclear-decay",
+  "title": "08.5 · Randomness of Radioactive Decay",
+  "subtitle": "Probability, activity, detector counts and the dice model.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-random-does-not-mean-patternless-in-a-larg",
+      "title": "1. Random does not mean patternless in a large sample",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each unstable nucleus has a characteristic probability of decaying per unit time, independent of its age under unchanged conditions. The exact time when a particular nucleus decays cannot be predicted; for many nuclei, however, the average fraction disappearing during each equal time interval is statistically predictable. This creates smooth exponential decay curves from many individually random events."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-13-decay-randomness.svg",
+          "caption": "A die model removes a roughly fixed fraction of remaining counters each round.",
+          "alt": "Individual events are random; the trend is predictable",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Activity",
+          "text": "The number of nuclear decays per second. The SI unit is the becquerel (Bq), equal to one decay per second."
+        },
+        {
+          "type": "callout",
+          "title": "Memory model",
+          "text": "Imagine 1,000 dice: after each roll, remove every die showing six. You cannot predict which dice leave, but you can predict the average fraction left."
+        }
+      ]
+    },
+    {
+      "id": "section-02-decay-probability-and-decay-constant",
+      "title": "2. Decay probability and decay constant",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The decay constant \\(\\lambda\\) has units s⁻¹ and describes probability per unit time in the infinitesimal-interval limit. For a short interval \\(\\Delta t\\), the probability that an undecayed nucleus decays is approximately \\(\\lambda\\Delta t\\), provided \\(\\lambda\\Delta t\\ll1\\). Larger decay constant means nuclei are less likely to survive for a given duration."
+        },
+        {
+          "type": "equation",
+          "latex": "P(\\text{decay during }\\Delta t)\\approx\\lambda\\Delta t",
+          "label": "Small intervals only; λΔt ≪ 1"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-14-decay-probability.svg",
+          "caption": "The individual chance is steady even though the population gets smaller.",
+          "alt": "The chance per short interval stays constant",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Chance during a short interval",
+          "problem": "A nuclide has \\(\\lambda=2.0\\times10^{-4}\\,\\mathrm{s^{-1}}\\). Estimate the probability that one surviving nucleus decays in 10 s.",
+          "steps": [
+            {
+              "title": "Use the approximation",
+              "detail": "\\(P\\approx\\lambda\\Delta t\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(P\\approx2.0\\times10^{-4}\\times10=2.0\\times10^{-3}\\)."
+            }
+          ],
+          "answer": "About 0.002 or 0.20%",
+          "meaning": "The approximation is good because \\(\\lambda\\Delta t=0.002\\) is small."
+        }
+      ]
+    },
+    {
+      "id": "section-03-counts-activity-and-source-geometry",
+      "title": "3. Counts, activity and source geometry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The activity describes the total decays occurring in the source, but a detector normally captures only some emitted radiation. Its recorded count rate depends on distance, solid angle, emission type, absorption and detection efficiency. For a fixed geometry, background-corrected counts can still track activity proportionally as the source decays."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-15-decay-detection.svg",
+          "caption": "Emission directions and detector efficiency separate measured count rate from total activity.",
+          "alt": "Not every nuclear decay produces a detector count",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quantity",
+            "Meaning",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Number of undecayed nuclei, N",
+              "How many unstable nuclei remain",
+              "Dimensionless count"
+            ],
+            [
+              "Activity, A",
+              "Mean nuclear decays per second",
+              "Bq (s⁻¹)"
+            ],
+            [
+              "Detector count rate, C",
+              "Detected events per second",
+              "counts s⁻¹"
+            ],
+            [
+              "Decay constant, λ",
+              "Decay probability rate",
+              "s⁻¹"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "Do not claim detector counts per second *equal* source activity without a justified efficiency and geometry correction."
+        }
+      ]
+    }
+  ]
+}

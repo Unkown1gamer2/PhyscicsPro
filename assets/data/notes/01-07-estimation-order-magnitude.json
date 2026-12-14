@@ -1,0 +1,239 @@
+{
+  "id": "01-07-estimation-order-magnitude",
+  "title": "01.7 · Orders of Magnitude and Estimating Physical Quantities",
+  "subtitle": "Make a defensible estimate even when you are not given exact data.",
+  "topic": "Measurements and Their Errors",
+  "year": "1",
+  "spec": "3.1.3",
+  "readingMinutes": 17,
+  "reviewStatus": "Original Physics Pro learning material; curriculum mapping checked against the AQA 7408 specification",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.1",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/measurements-and-their-errors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-an-estimate-is-an-argument-not-a-guess",
+      "title": "1. An estimate is an argument, not a guess",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many physics questions cannot be answered by looking up one exact number. Instead, break the unknown quantity into pieces you can estimate, use rounded values and combine them with physical equations. The goal is often the correct order of magnitude, not several decimal places."
+        },
+        {
+          "type": "definition",
+          "term": "Order of magnitude",
+          "text": "An approximate scale expressed as a power of ten. In this context, giving an estimate to the nearest order of magnitude means reporting the nearest power of ten."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, a length near 300 m is on the scale of \\(10^2\\) to \\(10^3\\) m. Because 300 is just below \\(\\sqrt{10}\\times100\\approx316\\) m, the nearest power of ten is \\(10^2\\) m. In routine exam contexts a sensible one-significant-figure estimate may be more useful than forcing a single power-of-ten label."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-22-order-magnitude-scale.svg",
+          "caption": "A logarithmic scale groups vastly different lengths using powers of ten.",
+          "alt": "Logarithmic number line with 10 to the minus six through 10 to the six metres.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Precision warning",
+          "text": "Do not report 5 decimal places from an estimate built on approximate assumptions. State assumptions and quote only justified significant figures."
+        }
+      ]
+    },
+    {
+      "id": "2-the-three-step-estimate-method",
+      "title": "2. The three-step estimate method",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Model the situation: choose a simple relationship connecting the quantity to familiar ones.",
+            "Select plausible values and convert them to consistent units.",
+            "Calculate, round and check whether the answer makes physical sense."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-23-estimate-funnel.svg",
+          "caption": "Simplify the physical problem, use rounded inputs and sanity-check the result.",
+          "alt": "Three stage funnel from model to round values to order-of-magnitude answer.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "A rough estimate can be tested by upper and lower plausible bounds. If reasonable assumptions all lead to a similar power of ten, the conclusion is robust."
+        }
+      ]
+    },
+    {
+      "id": "3-worked-example-footsteps-in-a-kilometre",
+      "title": "3. Worked example: footsteps in a kilometre",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Estimate the number of walking steps needed to cover 1 km. One plausible adult step length is around 0.7–0.8 m. Using 0.75 m gives roughly 1000/0.75 ≈ 1300 steps."
+        },
+        {
+          "type": "example",
+          "title": "Worked example: simple ratio estimate",
+          "problem": "An average walking step is approximately 0.75 m. Estimate the number of steps in 1.0 km.",
+          "steps": [
+            {
+              "title": "1. Convert the distance",
+              "detail": "\\(1.0\\,\\mathrm{km}=1000\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Divide by step length",
+              "detail": "\\(N\\approx1000/0.75\\approx1.3\\times10^3\\)."
+            },
+            {
+              "title": "3. State the scale",
+              "detail": "The step count is of order \\(10^3\\)."
+            }
+          ],
+          "answer": "About 1300 steps; order of magnitude \\(10^3\\).",
+          "meaning": "A reasonable variation in stride length does not change the main power-of-ten conclusion."
+        },
+        {
+          "type": "callout",
+          "title": "Good assumptions",
+          "text": "An exam estimate should make its assumptions visible. An unexplained precise answer is less defensible than a clearly modelled approximation."
+        }
+      ]
+    },
+    {
+      "id": "4-worked-example-energy-used-by-a-light",
+      "title": "4. Worked example: energy used by a light",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A 10 W lamp operated for 3 hours uses energy \\(E=Pt\\). To estimate in SI units, use a time of \\(10^4\\) s (3 h ≈ 1.08×10⁴ s). That gives energy around \\(10^5\\) J."
+        },
+        {
+          "type": "example",
+          "title": "Worked example: lamp energy estimate",
+          "problem": "Estimate the energy transferred by a 10 W LED lamp running for about 3 hours.",
+          "steps": [
+            {
+              "title": "1. Convert time",
+              "detail": "\\(3\\,\\mathrm h\\approx1.1\\times10^4\\,\\mathrm s\\)."
+            },
+            {
+              "title": "2. Use power relation",
+              "detail": "\\(E=Pt\\approx10\\times1.1\\times10^4\\)."
+            },
+            {
+              "title": "3. Quote scale",
+              "detail": "\\(E\\approx1.1\\times10^5\\,\\mathrm J\\), order \\(10^5\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "About \\(10^5\\,\\mathrm J\\).",
+          "meaning": "Using round physical inputs makes the estimate fast without losing its useful scale."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-24-lamp-energy-estimate.svg",
+          "caption": "The useful chain is power × time = energy, with hours converted to seconds.",
+          "alt": "Diagram showing lamp with 10 W power, 3 h time, 1e5 joule energy.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Conversion trap",
+          "text": "A watt is a joule per second, so using hours directly in \\(E=Pt\\) gives watt-hours rather than joules."
+        }
+      ]
+    },
+    {
+      "id": "5-worked-example-number-of-raindrops",
+      "title": "5. Worked example: number of raindrops",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine 1 mm of rain falling over a square garden of area 100 m². Rainfall depth multiplied by area gives a volume of \\(0.001\\times100=0.1\\,\\mathrm{m^3}\\), or roughly 100 litres. A typical raindrop might have a volume of order \\(10^{-8}\\,\\mathrm{m^3}\\) (depending strongly on its diameter), so there could be about \\(10^7\\) drops in the garden."
+        },
+        {
+          "type": "example",
+          "title": "Worked example: Fermi-style estimate",
+          "problem": "Estimate the number of droplets in 1 mm of rain falling on 100 m², assuming each drop is approximately 3 mm in diameter.",
+          "steps": [
+            {
+              "title": "1. Water volume",
+              "detail": "\\(V_\\mathrm{rain}=10^{-3}\\times100=0.10\\,\\mathrm{m^3}\\)."
+            },
+            {
+              "title": "2. One drop as a sphere",
+              "detail": "\\(r\\approx1.5\\times10^{-3}\\,\\mathrm m\\), so \\(V_\\mathrm{drop}\\approx4\\pi r^3/3\\approx1.4\\times10^{-8}\\,\\mathrm{m^3}\\)."
+            },
+            {
+              "title": "3. Divide volumes",
+              "detail": "\\(N\\approx0.10/(1.4\\times10^{-8})\\approx7\\times10^6\\)."
+            },
+            {
+              "title": "4. State order of magnitude",
+              "detail": "Nearest power-of-ten scale is approximately \\(10^7\\) drops."
+            }
+          ],
+          "answer": "Roughly seven million drops, order \\(10^7\\).",
+          "meaning": "This estimate depends on assumed droplet diameter, but the model makes that dependence explicit."
+        },
+        {
+          "type": "callout",
+          "title": "Watch cubic scaling",
+          "text": "Drop volume scales with diameter cubed; doubling assumed diameter makes each drop roughly eight times larger."
+        }
+      ]
+    },
+    {
+      "id": "6-decide-whether-an-estimate-is-sensible",
+      "title": "6. Decide whether an estimate is sensible",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A useful final check asks three questions: Are the units right? Are the main assumptions plausible? Would a factor-of-two change in an assumption make the result absurd? If the answers are reassuring, your order-of-magnitude estimate may be fit for purpose."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Weak estimate",
+            "Stronger estimate"
+          ],
+          "rows": [
+            [
+              "“About 1000” with no explanation",
+              "“1000 m ÷ roughly 0.75 m per step ≈ 1300 steps”"
+            ],
+            [
+              "Several decimal places",
+              "One or two significant figures"
+            ],
+            [
+              "Unstated assumptions",
+              "Plausible values and a simple physical model"
+            ],
+            [
+              "No units",
+              "Consistent SI units and a final unit"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Order-of-magnitude reasoning is useful throughout the course, not only in section 3.1.",
+            "A clearly stated simplifying assumption is better than an invented exact value.",
+            "Sanity-check results against everyday scales and known physical quantities."
+          ]
+        }
+      ]
+    }
+  ]
+}

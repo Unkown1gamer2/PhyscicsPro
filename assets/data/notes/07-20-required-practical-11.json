@@ -1,0 +1,113 @@
+{
+  "id": "07-20-required-practical-11",
+  "title": "07.20 · Required Practical 11 — Search Coil and Angle",
+  "subtitle": "Use induced-voltage traces to infer flux linkage.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.3 · Required practical 11",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-a-search-coil-actually-measures",
+      "title": "1. What a search coil actually measures",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Required Practical 11 uses a search coil and oscilloscope to investigate how flux linkage varies with coil angle. A stationary coil in a steady magnetic field has a fixed flux linkage but no induced emf. To detect an emf, the coil’s orientation or the field must change. With a digital oscilloscope, the signed area under the induced-emf-versus-time trace during a controlled rotation equals the change in flux linkage in magnitude."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta(N\\Phi)=-\\int \\varepsilon\\,dt",
+          "label": "Signed change from the emf time trace"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-58-rp11-search-coil.svg",
+          "caption": "A voltage pulse appears only while flux linkage changes.",
+          "alt": "Static angle gives zero emf despite nonzero flux",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Critical distinction",
+          "text": "An oscilloscope does not measure steady magnetic flux directly; it records induced voltage due to changing flux."
+        }
+      ]
+    },
+    {
+      "id": "section-02-design-a-reliable-angle-investigation",
+      "title": "2. Design a reliable angle investigation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Place a coil of known area and turns in a reproducible, approximately uniform field. Set a starting angle \\(\\theta\\) between the coil’s normal and the field, then rotate it reproducibly to a fixed final orientation while recording the complete induced voltage trace. Integrate the signed trace to obtain the change in flux linkage; combine with the known final linkage to infer the initial linkage. Keep the angle convention and final reference orientation consistent."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-59-rp11-angle-protocol.svg",
+          "caption": "A consistent end position lets integrated emf reveal the initial flux linkage.",
+          "alt": "Start at angle θ; rotate to a common reference",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Mark angles clearly from the surface normal, not the face of the coil.",
+            "Use the same coil, magnetic field and final reference position each trial.",
+            "Record the complete waveform during rotation and integrate with sign.",
+            "Plot inferred initial linkage against cosθ; a linear pattern supports NBA cosθ."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Practical control",
+          "text": "Keep the coil position inside the field region unchanged apart from rotation; stray-field variation can spoil the angle relation."
+        }
+      ]
+    },
+    {
+      "id": "section-03-analyse-the-measurements-and-uncertainty",
+      "title": "3. Analyse the measurements and uncertainty",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For an ideal uniform field, initial linkage is \\(NBA\\cos\\theta\\). A graph against \\(\\cos\\theta\\) has gradient \\(NBA\\). Errors include uncertain coil area, field nonuniformity, probe zero offset, inaccurate angle setting, inconsistent final orientation and missed portions of the voltage pulse."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-60-rp11-linkage-cos-graph.svg",
+          "caption": "The gradient of linkage versus cosθ is NBA when B and area remain constant.",
+          "alt": "Cosθ gives a straight line",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Infer field from a gradient",
+          "problem": "A 150-turn coil of area 0.010 m² gives a flux-linkage vs cosθ gradient of 0.30 Wb-turn. Calculate B.",
+          "steps": [
+            {
+              "title": "Gradient equation",
+              "detail": "\\(\\mathrm{gradient}=NBA\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(B=0.30/(150\\times0.010)\\)."
+            }
+          ],
+          "answer": "\\(B=0.20\\,\\mathrm T\\)",
+          "meaning": "A linear relationship also checks the angular model."
+        }
+      ]
+    }
+  ]
+}

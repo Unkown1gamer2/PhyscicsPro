@@ -1,0 +1,125 @@
+{
+  "id": "09-12-hertzsprung-russell-diagram",
+  "title": "09.12 · Hertzsprung–Russell Diagram and Stellar Evolution",
+  "subtitle": "Read the reversed axes, stellar families and Sun-like evolutionary track.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.5",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-map-of-temperature-and-intrinsic-brightness",
+      "title": "1. A map of temperature and intrinsic brightness",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Hertzsprung–Russell diagram compares luminosity or absolute magnitude with surface temperature or spectral class. Unlike ordinary graphs, temperature usually decreases from left to right. On an absolute-magnitude axis, more negative values are plotted higher because they represent intrinsically brighter stars. The main sequence slopes from hot luminous stars at the upper left to cool faint stars at the lower right."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-34-hr-master.svg",
+          "caption": "The Sun sits on the G-type main sequence; giants and white dwarfs occupy different regions.",
+          "alt": "The stellar map has a backwards x-axis",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Main sequence",
+          "text": "The region occupied by stars whose cores are stably fusing hydrogen into helium."
+        },
+        {
+          "type": "callout",
+          "title": "Axes matter",
+          "text": "Left = hotter. Upper = more luminous or more negative absolute magnitude. Reversed axes cause many avoidable exam errors."
+        }
+      ]
+    },
+    {
+      "id": "section-02-what-positions-tell-you-about-radius",
+      "title": "2. What positions tell you about radius",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A red giant is cool at the surface yet highly luminous, which implies an enormous emitting area and thus a large radius. A white dwarf is very hot but relatively faint, so its surface area must be small. The Stefan–Boltzmann relation connects location on the HR diagram to relative size as well as temperature."
+        },
+        {
+          "type": "paragraph",
+          "text": "An HR diagram is an observation-based classification diagram, not a map of physical position in space. Two stars at opposite ends of the galaxy can sit in the same place on the diagram if their temperatures and luminosities are similar. Luminosity class and spectral class provide different information: a red giant can share a cool spectral type with a much fainter red dwarf while having a vastly greater emitting area. This distinction is the bridge from graph position to stellar radius."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-35-hr-radius-map.svg",
+          "caption": "Giants are bright for their cool temperature; white dwarfs are faint despite being hot.",
+          "alt": "Brightness + temperature reveals star size",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P\\propto R^2T^4",
+          "label": "How HR position relates to radius for approximate black bodies"
+        },
+        {
+          "type": "example",
+          "title": "Compare radii",
+          "problem": "Two stars have equal luminosity. Star B has twice the temperature of A. Find \\(R_B/R_A\\).",
+          "steps": [
+            {
+              "title": "Equal power",
+              "detail": "\\(R_A^2T_A^4=R_B^2T_B^4\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(R_B/R_A=(T_A/T_B)^2\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(R_B/R_A=(1/2)^2=1/4\\)."
+            }
+          ],
+          "answer": "\\(R_B=0.25R_A\\)",
+          "meaning": "The hotter star can be smaller while having the same total luminosity."
+        }
+      ]
+    },
+    {
+      "id": "section-03-trace-the-sun-like-stellar-life-cycle",
+      "title": "3. Trace the Sun-like stellar life cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A contracting cloud forms a protostar, which moves towards the main sequence as its core grows hotter. During its long main-sequence lifetime it fuses hydrogen into helium. When central hydrogen becomes depleted, it expands and moves towards the giant region. After shedding its outer layers, the exposed core becomes a hot white dwarf, which cools over time towards lower luminosities. Sun-like stars do not end as core-collapse supernovae."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-36-hr-solar-evolution.svg",
+          "caption": "Protostar → main sequence → red giant → white dwarf → cooling track.",
+          "alt": "Follow a Sun-like star across the diagram",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The Sun: class G, approximately 5800 K, absolute magnitude near +4.8.",
+            "Main-sequence luminosity is sustained by core hydrogen fusion.",
+            "A white dwarf is a compact stellar remnant, no longer undergoing sustained core fusion."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam focus",
+          "text": "Draw the evolutionary path with directional arrows and locate the Sun, giants and white dwarfs accurately."
+        }
+      ]
+    }
+  ]
+}

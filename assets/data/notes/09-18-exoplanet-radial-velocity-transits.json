@@ -1,0 +1,130 @@
+{
+  "id": "09-18-exoplanet-radial-velocity-transits",
+  "title": "09.18 · Detecting Exoplanets: Wobble and Transits",
+  "subtitle": "Read stellar Doppler signals and the telltale transit light curve.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.3.4",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-the-planet-hides-in-the-glare",
+      "title": "1. Why the planet hides in the glare",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A star is vastly brighter than its planet and the angular separation can be very small, especially for a distant planetary system. Direct detection is therefore difficult. Two indirect techniques avoid trying to image the planet itself: the radial-velocity method detects a periodic wobble of the star, and the transit method detects a brief repeated reduction in received starlight when a planet crosses in front of the stellar disc."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-52-exoplanet-detection-pair.svg",
+          "caption": "One method measures the host star’s motion; the other measures its changing brightness.",
+          "alt": "A planet reveals itself by its effects",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Radial velocity requires a measurable line-of-sight motion.",
+            "A transit requires a favourable alignment with the observer.",
+            "Repeated periodic signals improve confidence that a planet is present."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Detection bias",
+          "text": "Not every system transits from Earth, and the techniques are more sensitive to some planet sizes and orbital periods than others."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-radial-velocity-wobble",
+      "title": "2. The radial-velocity wobble",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A star and planet orbit a common centre of mass. The star therefore moves slightly towards and away from Earth during the orbit, shifting spectral lines in alternating directions. The repeating velocity signal gives the orbital period, while the amplitude is related to planetary mass, host mass and orbital inclination. A nearly face-on orbit produces little line-of-sight velocity change."
+        },
+        {
+          "type": "paragraph",
+          "text": "The two exoplanet methods offer complementary measurements. A transit depth constrains the planet’s size relative to its star, while a radial-velocity amplitude constrains a mass-related quantity. If both signals come from the same system and the stellar properties are known, a planet’s mean density can sometimes be estimated, offering clues about rocky or gaseous composition. However, false positives, stellar activity and orbital inclination must be considered before claiming a new planet."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-53-exoplanet-rv.svg",
+          "caption": "The Doppler shift of the star repeats once per orbit, allowing the period to be measured.",
+          "alt": "An unseen planet makes the star wobble",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{\\Delta\\lambda}{\\lambda_0}\\simeq\\frac{v_{\\mathrm r}}{c}",
+          "label": "Small radial-velocity Doppler shift"
+        },
+        {
+          "type": "callout",
+          "title": "Interpretation",
+          "text": "The star’s radial-velocity curve is evidence for its motion about the system barycentre, not a direct trace of the planet moving across the sky."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-transit-light-curve",
+      "title": "3. The transit light curve",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transit happens when a planet moves between its star and the observer. The measured stellar flux dips and then recovers. For a dark planet passing fully across a uniformly bright stellar disc, the fractional depth is approximately the area ratio \\((R_p/R_*)^2\\). Real observations can include limb darkening, grazing transits and noise; the simplified relation is the A-level-sized starting point."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-54-exoplanet-transit-curve.svg",
+          "caption": "The planet blocks part of the star; the flux-versus-time graph records a repeatable trough.",
+          "alt": "A tiny dip makes a distant world visible",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{\\Delta F}{F}\\approx\\left(\\frac{R_p}{R_*}\\right)^2",
+          "label": "Ideal transit depth approximation"
+        },
+        {
+          "type": "example",
+          "title": "Estimate the size of a planet",
+          "problem": "A transit dims a star by 1.0%. Estimate the planet-to-star radius ratio, assuming a central transit and uniform stellar surface brightness.",
+          "steps": [
+            {
+              "title": "Convert",
+              "detail": "\\(\\Delta F/F=0.010\\)."
+            },
+            {
+              "title": "Square-root",
+              "detail": "\\(R_p/R_*=\\sqrt{0.010}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(R_p/R_*=0.10\\)."
+            }
+          ],
+          "answer": "\\(R_p\\approx0.10R_*\\)",
+          "meaning": "A small brightness dip measures an area ratio, not a radius ratio directly."
+        },
+        {
+          "type": "callout",
+          "title": "AQA focus",
+          "text": "Know both radial-velocity and transit methods and recognise a typical transit light curve; do not assume direct imaging is easy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "13-11-inverting-amplifier",
+  "title": "13.11 · Inverting Amplifiers and Virtual Earth",
+  "subtitle": "Derive and apply the negative-feedback gain equation.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.4.1",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-inverting-amplifier-reverses-polarity",
+      "title": "1. The inverting amplifier reverses polarity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Connect the non-inverting input to 0 V. Feed the signal through an input resistor \\(R_{in}\\) to the inverting input and return the output through feedback resistor \\(R_f\\). With ideal negative feedback, the inverting input is held close to 0 V even though it is not physically connected to ground. This point is a virtual earth."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-32-inverting-circuit.svg",
+          "caption": "Input current through Rin is balanced by feedback current through Rf.",
+          "alt": "Two resistors set the gain and reverse the sign",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Virtual earth",
+          "text": "A point held near 0 V by negative feedback, not a real wire connection to ground."
+        },
+        {
+          "type": "callout",
+          "title": "Ideal model",
+          "text": "A virtual earth is near zero potential, but it is not a sink where input current disappears."
+        }
+      ]
+    },
+    {
+      "id": "section-02-derive-gain-using-current-balance",
+      "title": "2. Derive gain using current balance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because the ideal op-amp draws no input current, the current through \\(R_{in}\\) must continue through \\(R_f\\). The inverting input is approximately 0 V and so input current is \\(V_{in}/R_{in}\\); feedback current toward the output is \\((0-V_{out})/R_f\\). Equate the currents to obtain the negative closed-loop gain."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-33-inverting-current.svg",
+          "caption": "No current enters the ideal inverting input.",
+          "alt": "Trace the same current through both resistors",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{V_{out}}{V_{in}}=-\\frac{R_f}{R_{in}}",
+          "label": "Inverting closed-loop voltage gain"
+        },
+        {
+          "type": "example",
+          "title": "Gain and output voltage",
+          "problem": "An inverting amplifier has \\(R_{in}=10\\,\\mathrm{k\\Omega}\\), \\(R_f=47\\,\\mathrm{k\\Omega}\\) and \\(V_{in}=0.20\\,\\mathrm V\\). Find its output in the linear range.",
+          "steps": [
+            {
+              "title": "Find gain",
+              "detail": "\\(G=-47/10=-4.7\\)."
+            },
+            {
+              "title": "Multiply by input",
+              "detail": "\\(V_{out}=-4.7\\times0.20=-0.94\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(V_{out}=-0.94\\,\\mathrm V\\)",
+          "meaning": "Negative output indicates inversion."
+        }
+      ]
+    },
+    {
+      "id": "section-03-when-gain-calculations-fail-physically",
+      "title": "3. When gain calculations fail physically",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a calculated output exceeds available supply rails, a real op-amp saturates and the simple gain relation no longer predicts the actual voltage. Frequency limitations can also reduce gain at high frequency. Check the magnitude against plausible supply voltages before accepting an answer."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-34-inverting-saturation.svg",
+          "caption": "The linear gain relation only applies before the amplifier reaches its output limits.",
+          "alt": "A calculated line is clipped by the power supply",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Spot saturation",
+          "problem": "An inverting stage has gain −10 and input +2.0 V but only ±12 V supplies. Can the output be −20 V?",
+          "steps": [
+            {
+              "title": "Ideal linear prediction",
+              "detail": "\\(V_{out}=(-10)(2.0)=-20\\,\\mathrm V\\)."
+            },
+            {
+              "title": "Physical limit",
+              "detail": "The negative rail is near −12 V, so the stage saturates before −20 V."
+            }
+          ],
+          "answer": "No; output saturates near its negative limit.",
+          "meaning": "The feedback approximation breaks down outside the linear output range."
+        }
+      ]
+    }
+  ]
+}

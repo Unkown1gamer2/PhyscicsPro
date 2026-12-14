@@ -1,0 +1,104 @@
+{
+  "id": "10-17-generator-and-pet",
+  "title": "10.17 · Molybdenum–Technetium Generator and PET",
+  "subtitle": "Generator use, positrons, 511 keV photons and coincidence detection.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.1",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-generator-makes-short-lived-tc-99m-access",
+      "title": "1. The generator makes short-lived Tc-99m accessible",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Molybdenum-99 is a parent radionuclide that decays to metastable technetium-99m. In a generator, the parent is held on an appropriate column and a suitable solution is passed through to elute the daughter Tc-99m for use. The parent’s longer half-life allows a generator to supply the short-lived daughter repeatedly over a working period, reducing dependence on immediate production beside each hospital."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-49-PET-generator.svg",
+          "caption": "Molybdenum-99 in a generator yields Tc-99m as its radioactive daughter.",
+          "alt": "A longer-lived parent supplies a shorter-lived tracer",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Elution",
+          "text": "Washing a suitable solution through a generator to separate and collect the daughter radiopharmaceutical component."
+        }
+      ]
+    },
+    {
+      "id": "section-02-pet-detects-annihilation-in-opposite-directio",
+      "title": "2. PET detects annihilation in opposite directions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Positron-emission tomography uses a positron-emitting tracer. After slowing in tissue, a positron annihilates with an electron, usually producing two gamma photons of 511 keV moving in nearly opposite directions. A ring of detectors identifies near-simultaneous photon arrivals, providing a line along which annihilation occurred. Many events allow a computer to reconstruct the tracer distribution."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-50-PET-annihilation.svg",
+          "caption": "Coincident 511 keV photons locate a line of response through the patient.",
+          "alt": "One annihilation, two opposite photons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "e^++e^-\\rightarrow2\\gamma\\qquad(E_\\gamma\\approx511\\,\\mathrm{keV})",
+          "label": "Electron–positron annihilation at rest"
+        },
+        {
+          "type": "callout",
+          "title": "Do not mix detectors",
+          "text": "PET coincidence localisation is different from a conventional collimated single-photon gamma-camera measurement."
+        }
+      ]
+    },
+    {
+      "id": "section-03-from-photon-pairs-to-a-functional-image",
+      "title": "3. From photon pairs to a functional image",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The PET signal provides information about where the labelled biological compound is concentrated and therefore can indicate metabolic or other physiological activity. A reconstructed PET image is a map of tracer distribution, not a conventional photograph of tissue boundaries. PET often provides functional information while CT or MR can provide complementary anatomical localisation. Because a radionuclide is administered, ionising exposure is part of the comparison."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-51-PET-coincidence-ring.svg",
+          "caption": "Coincidence events measured around the body are combined computationally.",
+          "alt": "Intersect many response lines to build a map",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Annihilation energy",
+          "problem": "Calculate the total photon energy from a positron–electron annihilation at rest.",
+          "steps": [
+            {
+              "title": "Each photon",
+              "detail": "\\(E_\\gamma\\approx511\\,\\mathrm{keV}\\)."
+            },
+            {
+              "title": "Pair of photons",
+              "detail": "\\(E_{\\mathrm{total}}\\approx2\\times511=1022\\,\\mathrm{keV}\\)."
+            }
+          ],
+          "answer": "1.022\\,\\mathrm{MeV}",
+          "meaning": "The emitted photons carry the rest energy of the two particles (neglecting any initial kinetic energy)."
+        }
+      ]
+    }
+  ]
+}

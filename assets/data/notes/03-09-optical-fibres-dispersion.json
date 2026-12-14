@@ -1,0 +1,244 @@
+{
+  "id": "03-09-optical-fibres-dispersion",
+  "title": "03.9 · Optical Fibres, Dispersion and Signal Loss",
+  "subtitle": "See how total internal reflection guides signals—and how pulse spreading limits communication.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.2.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-light-trapped-in-a-guided-core",
+      "title": "1. Light trapped in a guided core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An optical fibre carries light pulses along a transparent core surrounded by cladding with slightly lower refractive index. Rays striking the core–cladding interface at a sufficiently large angle to the normal undergo total internal reflection, keeping guided light confined to the core. A polymer protective coating surrounds the cladding and provides mechanical protection."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-42-fibre-cross-section.svg",
+          "caption": "Core n1 > cladding n2: the interface can give total internal reflection.",
+          "alt": "Cross-section of stepped core and cladding with zig-zag guided ray",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "In the AQA step-index model, the refractive index changes abruptly at the boundary rather than gradually through the cladding. The exact condition for guidance depends on ray angle and refractive-index difference; not every ray entering at an arbitrary direction will be guided."
+        },
+        {
+          "type": "definition",
+          "term": "Step-index optical fibre",
+          "text": "An optical fibre whose core has an approximately uniform refractive index, changing abruptly to a lower index in the cladding."
+        },
+        {
+          "type": "callout",
+          "title": "Cladding function",
+          "text": "Cladding provides a lower-index optical boundary for total internal reflection and helps protect the guided core from unwanted contact with external materials."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-pulse-is-an-information-symbol",
+      "title": "2. A pulse is an information symbol",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Digital information is commonly transmitted by sending pulses of light that represent patterns of bits. At the output a photodetector produces electrical signals when light reaches it. Ideally a narrow pulse entering the fibre would remain narrow and strong; real fibres broaden and weaken pulses, making adjacent data symbols harder to distinguish."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-43-fibre-pulse.svg",
+          "caption": "An originally narrow pulse broadens and decreases in height after a long fibre, increasing overlap risk.",
+          "alt": "Input sharp light pulse and output broadened weaker pulse",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Pulse broadening",
+          "text": "An increase in duration or time spread of a light pulse as it travels through a communication fibre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two principal causes in the AQA course are modal dispersion and material dispersion. Separately, attenuation from absorption and other losses reduces received pulse energy; do not confuse smaller amplitude with a longer pulse duration."
+        }
+      ]
+    },
+    {
+      "id": "section-03-modal-dispersion-several-routes-several-ar",
+      "title": "3. Modal dispersion: several routes, several arrival times",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a multimode step-index fibre, one ray can travel near the axis while another zig-zags and takes a longer geometric route. If the speed within the core is approximately the same for both, their different path lengths produce different travel times. The initial short pulse spreads as the contributions arrive at different moments."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-44-modal-paths.svg",
+          "caption": "A short axial route and longer zig-zag route do not arrive simultaneously.",
+          "alt": "Optical fibre with direct and zig-zag modes labelled short and long paths",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Reducing the number of supported modes, for example by using a suitable single-mode fibre, substantially reduces intermodal pulse broadening. The effect is particularly clear in the simplified step-index geometry studied here."
+        },
+        {
+          "type": "callout",
+          "title": "Key contrast",
+          "text": "Modal dispersion concerns different *paths or modes*; it does not require the source to contain several colours."
+        }
+      ]
+    },
+    {
+      "id": "section-04-material-dispersion-different-colours-diff",
+      "title": "4. Material dispersion: different colours, different speeds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A real light source emits a small range of wavelengths rather than an infinitely narrow single wavelength. The refractive index of the glass depends on wavelength, so these spectral components propagate at different group speeds. As they separate in time, the pulse becomes broader even when following the same guided mode."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-45-material-dispersion.svg",
+          "caption": "Two spectral components in one pulse arrive at different times because the glass is dispersive.",
+          "alt": "Blue and red components shown separating in time during propagation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Using a light source with a narrower wavelength spectrum helps reduce material dispersion. For rigorous fibre engineering, the group velocity and waveguide effects matter, but AQA requires the qualitative idea that different wavelengths propagate at different speeds in a dispersive substance."
+        },
+        {
+          "type": "callout",
+          "title": "Comparing remedies",
+          "text": "Single-mode design principally tackles modal dispersion; a narrow spectral-width source principally tackles material dispersion. Neither remedy automatically eliminates every loss."
+        }
+      ]
+    },
+    {
+      "id": "section-05-absorption-and-why-loss-matters",
+      "title": "5. Absorption and why loss matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some light energy is absorbed by the fibre material or impurities and converted into thermal energy. Other losses can arise from scattering, connectors or excessive bending. The received light pulse may then be too weak to distinguish reliably from detector noise. Signal repeaters or optical amplifiers can extend range, depending on the communications system."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-46-fibre-loss.svg",
+          "caption": "Pulse height falls as energy is absorbed and scattered; broadening is a separate problem.",
+          "alt": "Transmission along fibre showing strong and weak pulses with energy-loss icons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Cladding does not make the fibre lossless. A fibre can guide light via total internal reflection while still attenuating the pulse with distance. Pulse spreading limits how closely pulses may be sent; attenuation limits detectability. These two constraints can act together."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Effect",
+            "Cause",
+            "Problem",
+            "Typical mitigation"
+          ],
+          "rows": [
+            [
+              "Modal dispersion",
+              "Different ray paths / modes",
+              "Arrival-time spread",
+              "Single-mode guidance"
+            ],
+            [
+              "Material dispersion",
+              "Different wavelengths at different speeds",
+              "Arrival-time spread",
+              "Narrowband light source"
+            ],
+            [
+              "Absorption and loss",
+              "Energy removed along fibre",
+              "Weaker received signal",
+              "Low-loss glass; appropriate amplification"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-06-an-exam-style-fibre-calculation-and-compar",
+      "title": "6. An exam-style fibre calculation and comparison",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Critical angle of a core–cladding interface",
+          "problem": "A step-index fibre has core refractive index 1.48 and cladding index 1.46. Calculate the critical angle at the boundary for light travelling in the core.",
+          "steps": [
+            {
+              "title": "1. Check direction",
+              "detail": "From n1 = 1.48 to n2 = 1.46; total internal reflection is possible."
+            },
+            {
+              "title": "2. Insert into relation",
+              "detail": "\\(\\sin\\theta_c=1.46/1.48=0.986486\\)."
+            },
+            {
+              "title": "3. Evaluate",
+              "detail": "\\(\\theta_c=\\sin^{-1}(0.986486)\\approx80.6^\\circ\\)."
+            }
+          ],
+          "answer": "\\(\\theta_c\\approx80.6^\\circ\\), measured from the boundary normal.",
+          "meaning": "The large critical angle means guided rays generally meet the interface at a grazing angle."
+        },
+        {
+          "type": "example",
+          "title": "What limits data rate?",
+          "problem": "An input pulse lasts 5 ns. After a long multimode fibre, the detected pulse width is about 30 ns. Describe the problem and name a specific improvement.",
+          "steps": [
+            {
+              "title": "1. Compare widths",
+              "detail": "Pulse duration has increased by about 25 ns."
+            },
+            {
+              "title": "2. Identify effect",
+              "detail": "Broadened pulses can overlap with closely spaced following pulses."
+            },
+            {
+              "title": "3. Suggest fix",
+              "detail": "A single-mode fibre can reduce modal dispersion; a narrowband source helps material dispersion."
+            }
+          ],
+          "answer": "Pulse broadening reduces the maximum reliably distinguishable pulse rate.",
+          "meaning": "An optical amplifier may restore amplitude but cannot by itself undo dispersion."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Core refractive index must exceed that of cladding for total internal reflection.",
+            "Modal dispersion: different guided routes; material dispersion: different spectral components.",
+            "Absorption weakens signals; dispersion broadens pulses.",
+            "AQA restricts the optical-fibre treatment to step-index fibres."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Final retrieval",
+          "text": "What does the cladding do? Why can two rays in a multimode fibre arrive at different times? How can a narrow wavelength spread reduce broadening? Be able to answer all three independently."
+        }
+      ]
+    }
+  ]
+}

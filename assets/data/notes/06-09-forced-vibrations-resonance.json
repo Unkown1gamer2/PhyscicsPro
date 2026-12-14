@@ -1,0 +1,116 @@
+{
+  "id": "06-09-forced-vibrations-resonance",
+  "title": "06.9 · Forced Vibrations, Resonance and Damping",
+  "subtitle": "Why the right rhythm builds motion and how damping controls the peak.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.4",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-free-versus-forced-vibrations",
+      "title": "1. Free versus forced vibrations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A system vibrates freely at its natural frequency after a displacement or impulse. Forced vibrations occur when a driver applies an external periodic force. After transient motion has died away, the steady-state driven oscillator moves at the driving frequency, which can differ from its natural frequency."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-25.svg",
+          "caption": "The driver controls the steady-state frequency; the system controls its response amplitude.",
+          "alt": "Natural motion versus driven motion",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Resonance",
+          "text": "A large response when the driving frequency is near the system’s natural frequency; damping limits its amplitude."
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "A system does not always vibrate at its natural frequency when forced. Its long-term oscillation follows the driver."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-resonance-can-be-useful-or-dangerous",
+      "title": "2. Why resonance can be useful or dangerous",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Near resonance the driver transfers energy efficiently over many cycles, increasing the steady-state amplitude when damping is low. Examples include a child on a swing being pushed at the right rhythm, resonance boxes for musical instruments and vibration in bridges or machinery. Real structures have several modes, each potentially with a resonant frequency."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-26.svg",
+          "caption": "Damping lowers and broadens the resonance response; the exact peak position can also shift.",
+          "alt": "The sharp peak is an energy-transfer warning",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Low damping: taller, narrower resonance curve.",
+            "Greater damping: lower, broader resonance curve.",
+            "At resonance the motion can reach large amplitudes if the driving continues; energy input is balanced by dissipated energy in steady state."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Stationary-wave link",
+          "text": "Resonant modes also occur on strings and in air columns: boundary conditions select which frequencies can support large standing-wave amplitudes."
+        }
+      ]
+    },
+    {
+      "id": "section-03-analyse-a-resonance-graph",
+      "title": "3. Analyse a resonance graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plot steady-state amplitude against driving frequency while keeping driving-force amplitude controlled. Compare the peak heights and widths under different damping. Avoid treating resonance as a single universal formula: the precise peak frequency depends on the system and damping."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-27.svg",
+          "caption": "Increase drive frequency gradually, wait for transients to settle, then measure amplitude.",
+          "alt": "A driver sweeps through frequencies",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Predict the effect of damping",
+          "problem": "Two identical oscillators receive identical sinusoidal driving forces. Oscillator B has greater damping. Compare their resonance curves.",
+          "steps": [
+            {
+              "title": "Peak height",
+              "detail": "B has a lower maximum response because more energy is dissipated per cycle."
+            },
+            {
+              "title": "Peak sharpness",
+              "detail": "B shows a broader, less sharply defined peak."
+            },
+            {
+              "title": "Driving frequency",
+              "detail": "Both settle to the driving frequency rather than continuing at their undriven natural frequency."
+            }
+          ],
+          "answer": "Lower, broader peak for B.",
+          "meaning": "The sharpness of the peak is a practical way to compare damping."
+        }
+      ]
+    }
+  ]
+}

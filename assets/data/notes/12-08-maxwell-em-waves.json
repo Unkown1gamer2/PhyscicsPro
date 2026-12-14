@@ -1,0 +1,121 @@
+{
+  "id": "12-08-maxwell-em-waves",
+  "title": "12.8 · Maxwell: Light Is Electromagnetic",
+  "subtitle": "How an electrical calculation predicted the speed of light.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.3",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-moving-electric-field-makes-a-magnetic-fiel",
+      "title": "1. A moving electric field makes a magnetic field",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Maxwell unified electricity and magnetism into equations that predict a self-propagating disturbance. In free space, oscillating electric and magnetic fields are perpendicular to each other and to the direction of propagation. The changing fields sustain one another; they do not need vibrating material particles as a carrier."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-22-maxwell-field-triad.svg",
+          "caption": "An electromagnetic wave propagates while E and B oscillate at right angles.",
+          "alt": "Three perpendicular directions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Wave not medium",
+          "text": "Electromagnetic waves can propagate through empty space. Their fields are physical quantities, not oscillations of air particles."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-unexpected-numerical-prediction",
+      "title": "2. The unexpected numerical prediction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Maxwell’s equations imply a wave speed fixed by two electromagnetic constants: the permeability and permittivity of free space. Their measured values yield approximately \\(3.00\\times10^8\\,\\mathrm{m\\,s^{-1}}\\), matching the measured speed of light. This provided the crucial connection: visible light is itself an electromagnetic wave."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-23-maxwell-speed.svg",
+          "caption": "Magnetism and electricity predict light speed through μ₀ and ε₀.",
+          "alt": "A speed hidden in electrical constants",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "c=\\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}",
+          "label": "Speed of electromagnetic waves in vacuum"
+        },
+        {
+          "type": "example",
+          "title": "Calculate c",
+          "problem": "Use \\(\\mu_0=4\\pi\\times10^{-7}\\,\\mathrm{H\\,m^{-1}}\\) and \\(\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F\\,m^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Multiply constants",
+              "detail": "\\(\\mu_0\\epsilon_0\\approx1.112\\times10^{-17}\\)."
+            },
+            {
+              "title": "Square root and invert",
+              "detail": "\\(c=1/\\sqrt{1.112\\times10^{-17}}\\)."
+            }
+          ],
+          "answer": "\\(c\\approx3.00\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "This numerical agreement was historically striking evidence for Maxwell’s theory."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-the-constants-mean",
+      "title": "3. What the constants mean",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Permittivity \\(\\epsilon_0\\) characterises electric-field behaviour in free space, including the field strength associated with charge. Permeability \\(\\mu_0\\) characterises magnetic-field behaviour in free space, including the field around currents. The relationship for \\(c\\) shows that light speed is determined by the electromagnetic properties of a vacuum."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-24-maxwell-constants.svg",
+          "caption": "Electric and magnetic properties combine to set c.",
+          "alt": "Two constants meet in one wave speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Effect of changing a constant in a model",
+          "problem": "If a hypothetical medium had effective permittivity four times larger but the same permeability, how would its electromagnetic wave speed compare?",
+          "steps": [
+            {
+              "title": "Use proportionality",
+              "detail": "\\(v\\propto1/\\sqrt{\\mu\\epsilon}\\)."
+            },
+            {
+              "title": "Form ratio",
+              "detail": "\\(v_{\\rm new}/v_{\\rm old}=1/\\sqrt4=1/2\\)."
+            }
+          ],
+          "answer": "Half as large (in the simplified nondispersive model).",
+          "meaning": "The relationship depends on the material parameters; vacuum constants themselves are fixed."
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "In free space \\(c\\) is invariant. The simplified medium relation assumes relevant effective material properties and is not a universal statement for arbitrary dispersive substances."
+        }
+      ]
+    }
+  ]
+}

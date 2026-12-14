@@ -1,0 +1,304 @@
+{
+  "id": "02-06-quarks-antiquarks-hadrons",
+  "title": "02.6 · Quarks, Antiquarks and Hadron Structure",
+  "subtitle": "Assemble protons, neutrons, pions and kaons from three quark flavours.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.6",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-the-three-quark-flavours-you-must-know",
+      "title": "1. The three quark flavours you must know",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The AQA specification only requires up, down and strange quarks, plus their antiquarks. Quarks have fractional electric charges. Each quark has baryon number \\(+1/3\\), and each antiquark has \\(-1/3\\)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quark",
+            "Symbol",
+            "Electric charge / e",
+            "Baryon number",
+            "Strangeness"
+          ],
+          "rows": [
+            [
+              "Up",
+              "u",
+              "+2/3",
+              "+1/3",
+              "0"
+            ],
+            [
+              "Down",
+              "d",
+              "−1/3",
+              "+1/3",
+              "0"
+            ],
+            [
+              "Strange",
+              "s",
+              "−1/3",
+              "+1/3",
+              "−1"
+            ],
+            [
+              "Anti-up",
+              "ū",
+              "−2/3",
+              "−1/3",
+              "0"
+            ],
+            [
+              "Anti-down",
+              "d̄",
+              "+1/3",
+              "−1/3",
+              "0"
+            ],
+            [
+              "Anti-strange",
+              "s̄",
+              "+1/3",
+              "−1/3",
+              "+1"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-21-quark-charge-tiles.svg",
+          "caption": "Quark fractions add to ordinary hadron charges. Charge, baryon number and strangeness are separate bookkeeping systems.",
+          "alt": "Six quark and antiquark tiles with fractional electric charges",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Antiquarks reverse the signs",
+          "text": "For every quark, its antiquark has the opposite electric charge, baryon number and strangeness."
+        }
+      ]
+    },
+    {
+      "id": "2-build-a-proton-and-a-neutron",
+      "title": "2. Build a proton and a neutron",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A proton is \\(uud\\), so its charge is \\(+2/3+2/3-1/3=+1\\). A neutron is \\(udd\\), so its charge is \\(+2/3-1/3-1/3=0\\). Three quarks give baryon number \\(+1\\) in each case."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-22-build-proton-neutron.svg",
+          "caption": "The charge fractions on the three tiles must add to +1 for a proton and 0 for a neutron.",
+          "alt": "Proton uud and neutron udd with a charge addition calculation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "Q_p=(\\tfrac23+\\tfrac23-\\tfrac13)e=+e",
+          "label": "Proton charge from quarks"
+        },
+        {
+          "type": "equation",
+          "latex": "Q_n=(\\tfrac23-\\tfrac13-\\tfrac13)e=0",
+          "label": "Neutron charge from quarks"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — check a baryon",
+          "problem": "Three quarks have charges \\(+2e/3,-e/3,-e/3\\). Find their total charge and baryon number.",
+          "steps": [
+            {
+              "title": "1. Add electric charge",
+              "detail": "\\((2-1-1)e/3=0\\)."
+            },
+            {
+              "title": "2. Count baryon number",
+              "detail": "\\(3\\times(1/3)=1\\)."
+            },
+            {
+              "title": "3. Identify",
+              "detail": "This combination is \\(udd\\), a neutron."
+            }
+          ],
+          "answer": "Charge 0; baryon number +1.",
+          "meaning": "A neutron is neutral without being its own antiparticle."
+        }
+      ]
+    },
+    {
+      "id": "3-antibaryons-use-three-antiquarks",
+      "title": "3. Antibaryons use three antiquarks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An antiproton is \\(\\bar u\\bar u\\bar d\\), charge \\(-e\\) and baryon number \\(-1\\). An antineutron is \\(\\bar u\\bar d\\bar d\\), charge zero and baryon number \\(-1\\). The bar means antiparticle; it does not merely reverse the order of letters."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Proton: \\(uud\\); antiproton: \\(\\bar u\\bar u\\bar d\\).",
+            "Neutron: \\(udd\\); antineutron: \\(\\bar u\\bar d\\bar d\\).",
+            "Baryon number distinguishes neutrons from antineutrons even though each has zero electric charge."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Three of a kind?",
+          "text": "Not every arbitrary three-quark combination is required for the AQA examination. Proton and neutron, plus their antiparticles, are the specified baryons."
+        }
+      ]
+    },
+    {
+      "id": "4-mesons-pair-a-quark-with-an-antiquark",
+      "title": "4. Mesons pair a quark with an antiquark",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A meson contains one quark and one antiquark, so total baryon number is zero. A positive pion can be represented as \\(u\\bar d\\); a negative pion is \\(d\\bar u\\). A positive kaon is \\(u\\bar s\\), while a negative kaon is \\(s\\bar u\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-23-meson-recipe.svg",
+          "caption": "Choose one quark and one antiquark; then calculate charge and strangeness.",
+          "alt": "Meson recipe cards for pi plus pi minus K plus K minus",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Meson",
+            "Composition",
+            "Charge / e",
+            "Strangeness"
+          ],
+          "rows": [
+            [
+              "\\(\\pi^+\\)",
+              "\\(u\\bar d\\)",
+              "+1",
+              "0"
+            ],
+            [
+              "\\(\\pi^-\\)",
+              "\\(d\\bar u\\)",
+              "−1",
+              "0"
+            ],
+            [
+              "\\(K^+\\)",
+              "\\(u\\bar s\\)",
+              "+1",
+              "+1"
+            ],
+            [
+              "\\(K^-\\)",
+              "\\(s\\bar u\\)",
+              "−1",
+              "−1"
+            ],
+            [
+              "\\(K^0\\)",
+              "\\(d\\bar s\\)",
+              "0",
+              "+1"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Neutral pions are more subtle quantum superpositions of quark–antiquark states; they are not needed as a single memorised quark combination here. Be careful not to invent a fictitious single-flavour formula for a neutral pion."
+        },
+        {
+          "type": "example",
+          "title": "Worked example — identify a meson",
+          "problem": "A meson contains \\(d\\bar s\\). Find its charge, baryon number and strangeness.",
+          "steps": [
+            {
+              "title": "1. Add charge",
+              "detail": "\\(Q=-e/3+e/3=0\\)."
+            },
+            {
+              "title": "2. Add baryon number",
+              "detail": "\\(B=1/3-1/3=0\\)."
+            },
+            {
+              "title": "3. Find strangeness",
+              "detail": "\\(S=0+1=+1\\)."
+            }
+          ],
+          "answer": "Neutral kaon \\(K^0\\); \\(Q=0,B=0,S=+1\\).",
+          "meaning": "Charge zero does not imply strangeness zero."
+        }
+      ]
+    },
+    {
+      "id": "5-beta-decay-changes-one-quark",
+      "title": "5. Beta decay changes one quark",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A neutron \\(udd\\) changes to a proton \\(uud\\) in beta-minus decay because one down quark changes to an up quark. The charge increases by \\(+e\\) inside the nucleon, balanced by the emitted electron of charge \\(-e\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "d\\rightarrow u+e^-+\\bar\\nu_e",
+          "label": "Beta-minus quark-level transformation (via W⁻)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beta-plus decay reverses the flavour change: one up quark becomes a down quark, converting a proton into a neutron inside an energetically allowed nucleus, accompanied by a positron and electron neutrino."
+        },
+        {
+          "type": "equation",
+          "latex": "u\\rightarrow d+e^++\\nu_e",
+          "label": "Beta-plus quark-level transformation (via W⁺)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-24-quark-flip.svg",
+          "caption": "One tile flips flavour while the other two remain; nuclear charge changes by one unit.",
+          "alt": "Neutron udd changing to proton uud and emitting beta products",
+          "width": 1000,
+          "height": 550
+        }
+      ]
+    },
+    {
+      "id": "6-fast-reconstruction-checklist",
+      "title": "6. Fast reconstruction checklist",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Count quarks: three means baryon; a quark–antiquark pair means meson.",
+            "Add fractional electric charges; do not guess from the meson name.",
+            "Add baryon numbers to get +1, −1 or 0.",
+            "Only the strange and antistrange components contribute to strangeness.",
+            "For beta-minus, down → up; for beta-plus, up → down."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Retrieval",
+          "text": "Why is \\(K^+\\) strange? It contains \\(\\bar s\\), which carries strangeness \\(+1\\), even though its electric charge also happens to be \\(+1e\\)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="Energy for a temperature rise">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Energy for a temperature rise</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">More mass or a larger temperature rise needs more energy at the same specific heat capacity.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<rect x="135" y="260" width="210" height="139" rx="12" fill="#eff6ff" stroke="#bfdbfe"/><rect x="610" y="222" width="210" height="177" rx="12" fill="#fee2e2" stroke="#fecaca"/><text x="240" y="302" fill="#2563eb" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">initial θ</text><text x="715" y="270" fill="#dc2626" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">θ + Δθ</text><path d="M360,319 L584,319" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#arrow-orange)"/><text x="465" y="287" fill="#d97706" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">Q = mcΔθ</text>
+</svg>

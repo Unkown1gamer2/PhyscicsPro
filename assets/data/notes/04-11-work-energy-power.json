@@ -1,0 +1,184 @@
+{
+  "id": "04-11-work-energy-power",
+  "title": "04.11 · Work, Energy, Power and Efficiency",
+  "subtitle": "Track where energy goes and remember the right area under each force graph.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.7",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-work-is-energy-transfer-by-a-force",
+      "title": "1. Work is energy transfer by a force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Work is done by a force when the point of application moves through a distance with a component along the force. Only the component parallel to displacement contributes to work. A person holding a heavy stationary box does no mechanical work on the box, despite exerting a force."
+        },
+        {
+          "type": "equation",
+          "latex": "W=Fs\\cos\\theta",
+          "label": "Work done by constant force F over displacement s; angle between force and displacement"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-37.svg",
+          "caption": "Force along displacement does positive work; perpendicular force does zero work.",
+          "alt": "Three cases force parallel perpendicular opposite displacement",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Pull a suitcase",
+          "problem": "A 60 N force pulls a suitcase 12 m along a floor at 35° above horizontal. Find the work done by the pulling force.",
+          "steps": [
+            {
+              "title": "1. Identify the angle",
+              "detail": "The direction of travel is horizontal; angle between force and displacement is 35°."
+            },
+            {
+              "title": "2. Use work formula",
+              "detail": "\\(W=Fs\\cos\\theta=60\\times12\\cos35^\\circ\\)."
+            }
+          ],
+          "answer": "\\(W=590\\,\\mathrm J\\) to two significant figures",
+          "meaning": "The upward part of the force does no work during purely horizontal displacement."
+        }
+      ]
+    },
+    {
+      "id": "section-02-variable-force-area-under-a-new-graph",
+      "title": "2. Variable force: area under a new graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If force changes with displacement, work done is the signed area under a force–displacement graph. For a force that rises linearly from 0 to \\(F\\) over distance \\(x\\), the area is a triangle: \\(W=\\tfrac12Fx\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-38.svg",
+          "caption": "Force–displacement area is work, just as force–time area is impulse.",
+          "alt": "Two juxtaposed graphs F versus s shaded work and F versus t shaded impulse",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "W=\\int F_\\parallel\\,ds",
+          "label": "Area under force–displacement graph, along motion"
+        },
+        {
+          "type": "callout",
+          "title": "Graph memory",
+          "text": "Area under F–s is **energy** (joules); area under F–t is **impulse** (newton seconds). Same force axis, different horizontal axis."
+        }
+      ]
+    },
+    {
+      "id": "section-03-kinetic-energy-and-gravitational-potential",
+      "title": "3. Kinetic energy and gravitational potential energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kinetic energy depends on the square of speed: doubling speed multiplies kinetic energy by four. Near Earth’s surface, the change in gravitational potential energy equals weight multiplied by vertical height change, provided g is approximately uniform."
+        },
+        {
+          "type": "equation",
+          "latex": "E_k=\\frac12mv^2",
+          "label": "Kinetic energy"
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta E_p=mg\\Delta h",
+          "label": "Change in gravitational potential energy"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-39.svg",
+          "caption": "Double speed gives four times the kinetic energy, not twice.",
+          "alt": "Kinetic energy comparison for v and 2v",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Vehicle kinetic energy",
+          "problem": "Calculate the kinetic energy of a 1200 kg car travelling at 15.0 m s⁻¹.",
+          "steps": [
+            {
+              "title": "1. Use energy formula",
+              "detail": "\\(E_k=\\tfrac12mv^2\\)."
+            },
+            {
+              "title": "2. Substitute",
+              "detail": "\\(E_k=\\tfrac12\\times1200\\times15.0^2\\)."
+            }
+          ],
+          "answer": "\\(1.35\\times10^5\\,\\mathrm J\\)",
+          "meaning": "Speed enters as v², so small speed increases can mean large energy increases."
+        }
+      ]
+    },
+    {
+      "id": "section-04-power-and-efficiency-explain-real-machines",
+      "title": "4. Power and efficiency explain real machines",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Power is the rate of energy transfer or rate of doing work. At constant speed, when force acts along velocity, power is \\(P=Fv\\). Efficiency is the useful energy or power output divided by the total energy or power input; it has no units and is at most 1 for a conventional machine energy balance."
+        },
+        {
+          "type": "equation",
+          "latex": "P=\\frac{W}{t}=\\frac{\\Delta E}{t},\\qquad P=Fv\\cos\\theta",
+          "label": "Rate of work; general force/velocity angle"
+        },
+        {
+          "type": "equation",
+          "latex": "\\eta=\\frac{E_{\\mathrm{useful}}}{E_{\\mathrm{input}}}=\\frac{P_{\\mathrm{useful}}}{P_{\\mathrm{input}}}",
+          "label": "Efficiency (multiply by 100 for %)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-40.svg",
+          "caption": "A lifting motor has energy in, useful gravitational energy out and losses.",
+          "alt": "Motor lifting a mass with useful energy and wasted energy arrows",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Motor and efficiency",
+          "problem": "A motor raises a 20.0 kg load through 3.0 m in 5.0 s while consuming 150 W electrical power. Find useful power and efficiency.",
+          "steps": [
+            {
+              "title": "1. Calculate gained GPE",
+              "detail": "\\(\\Delta E_p=20.0\\times9.81\\times3.0=589\\,\\mathrm J\\)."
+            },
+            {
+              "title": "2. Useful power",
+              "detail": "\\(P_u=589/5.0=117.7\\,\\mathrm W\\)."
+            },
+            {
+              "title": "3. Efficiency",
+              "detail": "\\(\\eta=117.7/150=0.785\\)."
+            }
+          ],
+          "answer": "Useful power 118 W; efficiency 78.5%",
+          "meaning": "The motor may have mechanical friction and electrical heating losses."
+        },
+        {
+          "type": "paragraph",
+          "text": "An investigation can measure mass, height, travel time and electrical input to estimate the efficiency of a motor lifting a load. Evaluate power supply measurement accuracy, timing, pulley friction and whether the lift speed is roughly constant."
+        }
+      ]
+    }
+  ]
+}

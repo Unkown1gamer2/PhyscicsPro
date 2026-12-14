@@ -1,0 +1,107 @@
+{
+  "id": "10-09-endoscopy",
+  "title": "10.9 · Fibre Optics and Flexible Endoscopy",
+  "subtitle": "Total internal reflection, coherent bundles and image delivery.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.4.2",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-trap-light-inside-a-fibre",
+      "title": "1. Trap light inside a fibre",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An optical fibre has a transparent core with refractive index greater than that of its surrounding cladding. Light reaching the core–cladding interface at a sufficiently large angle of incidence undergoes total internal reflection and remains guided within the core. The angle is measured from the normal to the boundary. In a flexible fibre a gentle bend allows guided light to negotiate the path, though severe bends can create losses."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-25-fibre-total-internal.svg",
+          "caption": "The core must have the higher refractive index for total internal reflection.",
+          "alt": "Bounces happen at the core–cladding boundary",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\sin\\theta_c=\\frac{n_2}{n_1}\\qquad (n_1>n_2)",
+          "label": "Critical angle at the core–cladding boundary"
+        },
+        {
+          "type": "example",
+          "title": "Critical angle",
+          "problem": "A fibre core has n₁ = 1.50 and its cladding n₂ = 1.46. Find the critical angle.",
+          "steps": [
+            {
+              "title": "Ratio",
+              "detail": "\\(\\sin\\theta_c=1.46/1.50=0.97333\\)."
+            },
+            {
+              "title": "Inverse sine",
+              "detail": "\\(\\theta_c=\\sin^{-1}(0.97333)\\)."
+            }
+          ],
+          "answer": "\\theta_c\\simeq76.7^\\circ",
+          "meaning": "Incidence at the side boundary must be greater than this angle for TIR."
+        }
+      ]
+    },
+    {
+      "id": "section-02-coherent-bundles-carry-the-image-not-just-lig",
+      "title": "2. Coherent bundles carry the image, not just light",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a coherent fibre bundle, the relative arrangement of individual fibres is preserved from one end to the other. Each fibre transmits light from a small image region, so their preserved positions allow a recognisable picture to emerge. In a non-coherent bundle the fibres are scrambled, which is suitable for illumination but would mix up the image information. An endoscope can have distinct illumination fibres and an imaging bundle or a miniature camera."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-26-fibre-coherent.svg",
+          "caption": "A coherent image bundle preserves the input spatial arrangement.",
+          "alt": "Keep the pixels in their original positions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Coherent bundle: ordered fibres transfer image information.",
+            "Non-coherent bundle: transmits illumination even with the output positions scrambled.",
+            "Flexible design permits viewing internal surfaces without a large surgical opening."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-endoscope-optics-and-trade-offs",
+      "title": "3. Endoscope optics and trade-offs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A flexible endoscope directs light towards internal tissue and collects light reflected from it. A small objective forms an optical image at the distal end, which is relayed to an observer or detector. Because the instrument is slender and flexible, it enables direct investigation with relatively small access routes. Limitations include restricted field of view, contamination control, and the finite number of image fibres or detector pixels."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-27-fibre-endoscope.svg",
+          "caption": "Separate optical paths light the tissue and transmit an image to the observer.",
+          "alt": "Illumination goes in; an image comes back",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Compare with ultrasound",
+          "text": "An endoscope requires access along a passage and gives a surface view. Ultrasound can generate cross-sectional information from outside the body."
+        }
+      ]
+    }
+  ]
+}

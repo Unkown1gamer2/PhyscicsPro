@@ -1,0 +1,105 @@
+{
+  "id": "12-10-planck-blackbody",
+  "title": "12.10 · Black-Body Radiation and Planck’s Quanta",
+  "subtitle": "Why the ultraviolet catastrophe forced a new energy model.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.4",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-hot-objects-emit-a-whole-spectrum",
+      "title": "1. Hot objects emit a whole spectrum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A hot solid gives off electromagnetic radiation over many wavelengths. Raising its temperature shifts the spectrum towards shorter wavelengths and increases total emitted energy. Classical physics struggled to predict the experimentally measured distribution, especially at high frequencies."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-28-blackbody-curves.svg",
+          "caption": "Illustrative black-body spectra shift and increase as temperature rises.",
+          "alt": "Higher temperature: taller, bluer-peaked curve",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Black body",
+          "text": "An ideal object that absorbs all incident electromagnetic radiation; in equilibrium its emitted spectrum depends only on its temperature."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-classical-prediction-broke",
+      "title": "2. Why classical prediction broke",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The classical Rayleigh–Jeans approach predicted that the energy density increases without limit towards very high frequency. This so-called ultraviolet catastrophe contradicted measurements: real hot bodies have a finite emission spectrum which decreases at sufficiently high frequencies. The failure was not a small calibration error; it exposed a problem with the assumed continuous exchange of energy."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-29-uv-catastrophe.svg",
+          "caption": "Classical high-frequency growth conflicts with the finite black-body curve.",
+          "alt": "One model diverges; the measured spectrum turns over",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam language",
+          "text": "The ultraviolet catastrophe is the false high-frequency divergence predicted by classical theory, not a claim that real black bodies release infinite ultraviolet energy."
+        }
+      ]
+    },
+    {
+      "id": "section-03-planck-breaks-energy-into-packets",
+      "title": "3. Planck breaks energy into packets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Max Planck proposed that oscillators exchange energy in discrete quanta, each of size \\(hf\\). Oscillator energies could take values \\(0,hf,2hf,\\ldots\\) rather than any arbitrary continuous value. This mathematical step matched the observed black-body spectrum and helped launch quantum theory."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-30-planck-energy-ladder.svg",
+          "caption": "For one frequency f, oscillator energies are integer multiples of hf.",
+          "alt": "Energy arrives in rungs, not a smooth ramp",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "E_n=nhf\\qquad(n=0,1,2,\\ldots)",
+          "label": "Planck quantisation of oscillator energy"
+        },
+        {
+          "type": "example",
+          "title": "Quantum energy at visible frequency",
+          "problem": "For \\(f=5.0\\times10^{14}\\,\\mathrm{Hz}\\), find the energy of one quantum. Take \\(h=6.63\\times10^{-34}\\,\\mathrm{J\\,s}\\).",
+          "steps": [
+            {
+              "title": "Multiply",
+              "detail": "\\(E=hf=(6.63\\times10^{-34})(5.0\\times10^{14})\\)."
+            }
+          ],
+          "answer": "\\(E=3.32\\times10^{-19}\\,\\mathrm J\\)",
+          "meaning": "Higher frequency means a larger energy quantum."
+        },
+        {
+          "type": "callout",
+          "title": "Historical nuance",
+          "text": "Planck originally quantised exchanges by oscillators. The photon interpretation of light was developed further by Einstein."
+        }
+      ]
+    }
+  ]
+}

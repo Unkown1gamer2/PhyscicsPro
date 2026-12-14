@@ -1,0 +1,134 @@
+{
+  "id": "12-18-mass-energy-equivalence",
+  "title": "12.18 · Mass–Energy Equivalence and Relativistic Kinetic Energy",
+  "subtitle": "Rest energy, the Lorentz factor, and why v cannot reach c.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.3.5",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-rest-energy-is-energy-even-without-motion",
+      "title": "1. Rest energy is energy even without motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Einstein showed that mass and energy are equivalent. A particle at rest has an energy \\(E_0=m_0c^2\\), where \\(m_0\\) is its invariant (rest) mass. For a moving particle with speed \\(v\\), total energy is \\(E=\\gamma m_0c^2\\). Relativistic kinetic energy is the extra energy above rest energy, so \\(E_k=(\\gamma-1)m_0c^2\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-52-relativity-energy-stack.svg",
+          "caption": "Total energy is the rest-energy baseline plus kinetic energy.",
+          "alt": "Separate rest energy from kinetic energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "E_0=m_0c^2\\qquad E=\\gamma m_0c^2",
+          "label": "Rest energy and total relativistic energy"
+        },
+        {
+          "type": "equation",
+          "latex": "E_k=(\\gamma-1)m_0c^2",
+          "label": "Relativistic kinetic energy"
+        },
+        {
+          "type": "callout",
+          "title": "Terminology",
+          "text": "AQA may discuss “mass varying with speed” using relativistic mass \\(m=\\gamma m_0\\). Modern practice usually treats rest mass \\(m_0\\) as invariant and describes increasing total energy instead."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-graph-bends-away-from-mv",
+      "title": "2. The graph bends away from ½mv²",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At speeds much less than c, \\(\\gamma\\) is close to one and the relativistic kinetic-energy equation approaches the familiar \\(\\tfrac12m_0v^2\\). At high speeds, the relativistic energy rises increasingly steeply. No finite energy makes an object with non-zero rest mass reach light speed."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-53-relativity-energy-graph.svg",
+          "caption": "At high v, relativistic kinetic energy exceeds the ½mv² prediction.",
+          "alt": "Classical and relativistic kinetic energy part ways",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-54-relativity-mass-graph.svg",
+          "caption": "In the historical relativistic-mass description, m/m₀ = γ rises as v approaches c; rest mass m₀ itself stays constant.",
+          "alt": "AQA mass-versus-speed curve",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Kinetic energy at 0.60c",
+          "problem": "A particle of rest mass \\(2.0\\times10^{-27}\\,\\mathrm{kg}\\) moves at 0.60c. Find its relativistic kinetic energy.",
+          "steps": [
+            {
+              "title": "Find γ",
+              "detail": "\\(\\gamma=1/\\sqrt{1-0.60^2}=1.25\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(E_k=(1.25-1)(2.0\\times10^{-27})(3.00\\times10^8)^2\\)."
+            }
+          ],
+          "answer": "\\(E_k=4.5\\times10^{-11}\\,\\mathrm J\\)",
+          "meaning": "This calculation uses rest mass, not a speed-dependent rest mass."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-rest-mass-conversion-intuition",
+      "title": "3. A rest-mass conversion intuition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The \\(c^2\\) factor is enormous, so even a small reduction in the rest mass of a system can correspond to a large release of energy. In nuclear transformations, the total energy of the complete isolated system is conserved; a mass defect reflects how rest energy and other energy stores relate."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-55-mass-energy-scale.svg",
+          "caption": "One milligram corresponds to 9 × 10¹⁰ joules of rest energy.",
+          "alt": "Small mass, huge energy scale",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "One milligram of mass energy",
+          "problem": "Find the rest energy corresponding to \\(1.0\\,\\mathrm{mg}\\) of mass.",
+          "steps": [
+            {
+              "title": "Convert units",
+              "detail": "\\(1.0\\,\\mathrm{mg}=1.0\\times10^{-6}\\,\\mathrm{kg}\\)."
+            },
+            {
+              "title": "Apply E = mc²",
+              "detail": "\\(E=(1.0\\times10^{-6})(3.00\\times10^8)^2\\)."
+            }
+          ],
+          "answer": "\\(E=9.0\\times10^{10}\\,\\mathrm J\\)",
+          "meaning": "The equivalent energy is enormous, but ordinary processes do not convert all matter into outgoing energy."
+        },
+        {
+          "type": "callout",
+          "title": "Arithmetic correction habit",
+          "text": "One milligram = 10⁻⁶ kg, so its rest energy is 9 × 10¹⁰ J; always check exponents."
+        }
+      ]
+    }
+  ]
+}

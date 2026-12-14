@@ -1,0 +1,18 @@
+<!-- Physics Pro Notes V10 original educational diagram -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 265" role="img" aria-labelledby="title desc">
+<title id="title">Microwave standing wave apparatus</title><desc id="desc">A microwave transmitter faces a reflecting metal plate. A movable receiver samples the standing wave, showing alternating strong and weak received signals.</desc>
+<rect width="760" height="265" fill="white"/>
+<text x="23" y="30" fill="#0f172a" font-size="16" font-family="Arial" font-weight="bold">Microwave standing-wave measurement (schematic)</text>
+<rect x="28" y="85" rx="14" width="111" height="76" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="83" y="113" text-anchor="middle" fill="#1e40af" font-size="13" font-weight="bold" font-family="Arial">Microwave</text><text x="83" y="131" text-anchor="middle" fill="#1e40af" font-size="13" font-weight="bold" font-family="Arial">transmitter</text>
+<rect x="634" y="63" width="18" height="119" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="643" y="200" text-anchor="middle" font-size="13" fill="#475569" font-family="Arial">Metal reflector</text>
+<path d="M150 102 H616" stroke="#2563eb" stroke-width="3" fill="none"/><path d="M616 102 l-13 -7 v14 z" fill="#2563eb"/>
+<path d="M616 147 H150" stroke="#7c3aed" stroke-width="3" fill="none"/><path d="M150 147 l13 -7 v14 z" fill="#7c3aed"/>
+<text x="280" y="92" fill="#2563eb" font-family="Arial" font-size="12">Incident microwaves</text>
+<text x="300" y="166" fill="#7c3aed" font-family="Arial" font-size="12">Reflected microwaves</text>
+<rect x="367" y="170" width="66" height="34" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="400" y="191" font-family="Arial" font-size="11" text-anchor="middle" fill="#5b21b6">Receiver</text>
+<path d="M400 170 V132" stroke="#7c3aed" stroke-width="2"/><line x1="270" y1="219" x2="528" y2="219" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="399" y="242" font-family="Arial" fill="#475569" font-size="12" text-anchor="middle">Move receiver and measure signal strength</text>
+</svg>

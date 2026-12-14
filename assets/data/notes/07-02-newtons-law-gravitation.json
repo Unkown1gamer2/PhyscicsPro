@@ -1,0 +1,112 @@
+{
+  "id": "07-02-newtons-law-gravitation",
+  "title": "07.2 · Newton’s Law of Gravitation",
+  "subtitle": "Use centre-to-centre separation and the inverse-square rule.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.2.1",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-newton-s-universal-law",
+      "title": "1. Newton’s universal law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every pair of point masses attracts. For two spherical bodies with spherically symmetric mass distributions, the field outside each body may be treated as though its mass were concentrated at its centre. The gravitational force acts along the line joining the centres. Its magnitude falls as the square of the centre-to-centre distance increases."
+        },
+        {
+          "type": "equation",
+          "latex": "F=\\frac{Gm_1m_2}{r^2}",
+          "label": "\\(G=6.67\\times10^{-11}\\,\\mathrm{N\\,m^2\\,kg^{-2}}\\)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-04-gravity-two-masses.svg",
+          "caption": "The force arrows are equal in magnitude, opposite in direction and lie along the centre line.",
+          "alt": "Two masses pull toward each other",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Distance trap",
+          "text": "For planets, use the distance between centres—not the height above the surface."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-the-square-appears",
+      "title": "2. Why the square appears",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A spherical source produces a field that spreads out radially. The surface area of a sphere grows as \\(4\\pi r^2\\); the same central source influences a larger surrounding area at greater distance. This geometrical picture helps remember why the field strength follows a \\(1/r^2\\) law."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-05-gravity-radius.svg",
+          "caption": "Doubling radius multiplies spherical area by four, so field strength reduces to one quarter.",
+          "alt": "One distance, four times the area",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Force between two objects",
+          "problem": "Two 2.0 kg masses are 0.50 m apart centre to centre. Estimate the gravitational force between them.",
+          "steps": [
+            {
+              "title": "Insert values",
+              "detail": "\\(F=6.67\\times10^{-11}\\times2.0\\times2.0/(0.50)^2\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(F=1.0672\\times10^{-9}\\,\\mathrm N\\)."
+            }
+          ],
+          "answer": "\\(1.1\\times10^{-9}\\,\\mathrm N\\)",
+          "meaning": "Gravity between everyday objects is tiny compared with Earth’s pull."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-law-has-assumptions",
+      "title": "3. The law has assumptions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Newton’s law gives the magnitude for point masses or spherically symmetric bodies when using their centre-to-centre separation. A body near a planet’s surface can be treated using \\(F\\approx mg\\), but \\(g\\) is not constant over large ranges of altitude. The forces on the two interacting masses have equal magnitude despite their very different accelerations."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-06-gravity-force-pairs.svg",
+          "caption": "The force pair follows Newton’s third law, while the lighter mass has the larger acceleration.",
+          "alt": "Same force; different accelerations",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Increasing either mass increases the force proportionally.",
+            "Doubling both masses makes the force four times as large.",
+            "Doubling distance cuts the force to one quarter."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Model limit",
+          "text": "Do not use the inverse-square point-mass expression for separation inside an extended spherical body without a suitable interior-field model."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "03-04-required-practical-1",
+  "title": "03.4 · Required Practical 1 — Stationary Waves on a String",
+  "subtitle": "A complete practical guide: apparatus, control variables, linearised graphs and evaluation.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.1.3 · Required practical 1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-the-practical-investigates",
+      "title": "1. What the practical investigates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Required practical 1 investigates how the frequency of stationary waves on a stretched string varies with vibrating length L, tension T and mass per unit length μ. Use a vibration generator driven by a signal generator; a pulley and hanging mass provide known tension and a movable bridge sets the active length."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-18-string-rp-rig.svg",
+          "caption": "Apparatus: oscillator, vibrating string, bridges, pulley and suspended mass.",
+          "alt": "Labelled stationary-wave string required practical apparatus",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "f_n=\\frac{n}{2L}\\sqrt{\\frac{T}{\\mu}}",
+          "label": "Harmonic n on a stretched string"
+        },
+        {
+          "type": "paragraph",
+          "text": "For the first harmonic, measure one loop between fixed ends. At resonance, a stationary pattern has stable nodes and antinodes. Frequency can be read from the calibrated generator; record the harmonic number rather than silently assuming every observed mode is the first harmonic."
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Use a safely secured pulley and masses; place a catch or tray under hanging masses, keep cables clear and avoid overloading the string or pulley."
+        }
+      ]
+    },
+    {
+      "id": "section-02-procedure-one-variable-at-a-time",
+      "title": "2. Procedure: one variable at a time",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Measure the string mass per unit length μ by measuring the mass m of a long known length ℓ and calculating μ = m/ℓ. Use a balance and a suitable length to reduce relative uncertainty.",
+            "Attach the string to the driver and run it over the pulley. Add hanging mass M to generate tension T ≈ Mg (neglect friction and string effects).",
+            "Set the first-harmonic mode: one stable antinode between effective fixed points. Adjust signal frequency until the pattern is clear; record f and L.",
+            "To test L, change L while holding M and the string material fixed; restore the same harmonic each time.",
+            "To test tension, change hanging mass while holding L and μ fixed.",
+            "To test μ, use different strings with measured μ while keeping L and tension fixed. Repeat readings and quantify uncertainty."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-19-string-rp-variables.svg",
+          "caption": "A fair test changes one of L, T or μ while controlling the other two and the harmonic number.",
+          "alt": "Three labelled experimental cards showing varied and controlled quantities",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "In practice, maintaining exactly the same tension as the string vibrates and identifying the exact fixed-end positions can be sources of uncertainty. State how you checked node positions instead of simply assuming the visible ends are perfect nodes."
+        }
+      ]
+    },
+    {
+      "id": "section-03-graphs-reveal-the-square-root-relationship",
+      "title": "3. Graphs reveal the square-root relationship",
+      "blocks": [
+        {
+          "type": "equation",
+          "latex": "f_1\\propto\\frac{1}{L}\\quad(T,\\mu\\text{ fixed})",
+          "label": "Length dependence"
+        },
+        {
+          "type": "equation",
+          "latex": "f_1^2=\\frac{T}{4L^2\\mu}",
+          "label": "Linearising the tension relationship"
+        },
+        {
+          "type": "equation",
+          "latex": "f_1^2\\propto\\frac{1}{\\mu}\\quad(T,L\\text{ fixed})",
+          "label": "Mass-per-unit-length dependence"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-20-string-rp-graphs.svg",
+          "caption": "Plot f against 1/L, and f² against tension: the ideal relationships are straight lines through the origin.",
+          "alt": "Two clean axes plots for stationary string experiment",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "For a graph of f² against T with fixed L and μ, gradient = \\(1/(4L^2\\mu)\\). Use the gradient to infer μ, or compare it with the independently measured μ. Use a large range of independent-variable values to distinguish a genuine trend from measurement scatter."
+        },
+        {
+          "type": "callout",
+          "title": "Better analysis",
+          "text": "Include units in graph labels: \\(f^2/\\mathrm{Hz^2}\\) against \\(T/\\mathrm N\\). Record the slope with its corresponding units."
+        }
+      ]
+    },
+    {
+      "id": "section-04-worked-practical-analysis",
+      "title": "4. Worked practical analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Infer μ from a tension graph",
+          "problem": "A 0.75 m long string is in the first harmonic. A graph of \\(f^2\\) versus tension has gradient \\(2.00\\times10^2\\,\\mathrm{Hz^2\\,N^{-1}}\\). Find μ.",
+          "steps": [
+            {
+              "title": "1. Use gradient relation",
+              "detail": "\\(G=1/(4L^2\\mu)\\)."
+            },
+            {
+              "title": "2. Rearrange",
+              "detail": "\\(\\mu=1/(4L^2G)\\)."
+            },
+            {
+              "title": "3. Substitute",
+              "detail": "\\(\\mu=1/[4(0.75)^2(200)]=2.22\\times10^{-3}\\,\\mathrm{kg\\,m^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(\\mu=2.22\\times10^{-3}\\,\\mathrm{kg\\,m^{-1}}\\)",
+          "meaning": "Gradient methods use every data point and usually improve reliability over calculating from a single reading."
+        },
+        {
+          "type": "example",
+          "title": "Find predicted ratio",
+          "problem": "You increase tension by a factor of 9 without changing length, μ or harmonic. What happens to the resonance frequency?",
+          "steps": [
+            {
+              "title": "1. Identify relationship",
+              "detail": "\\(f\\propto\\sqrt T\\)."
+            },
+            {
+              "title": "2. Take ratio",
+              "detail": "\\(f_2/f_1=\\sqrt{T_2/T_1}=\\sqrt9=3\\)."
+            }
+          ],
+          "answer": "Frequency triples.",
+          "meaning": "Because T appears under a square root, a ninefold tension increase only triples frequency."
+        },
+        {
+          "type": "paragraph",
+          "text": "If resonances are broad, use repeated frequency sweeps to find the centre of the resonance region rather than selecting the largest observed amplitude by eye in a single attempt."
+        }
+      ]
+    },
+    {
+      "id": "section-05-uncertainty-and-evaluation",
+      "title": "5. Uncertainty and evaluation",
+      "blocks": [
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-21-string-rp-errors.svg",
+          "caption": "Where uncertainty comes from: node-position judgement, pulley friction and nonuniform string.",
+          "alt": "Practical apparatus with three annotated uncertainty hotspots",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Measure L between effective node positions; an error in L directly affects f because f is inversely proportional to L.",
+            "Estimate μ using a long length of string so balance resolution is a smaller percentage of measured mass.",
+            "Pulley friction can make the actual tension differ from the assumed Mg. A freely moving pulley and repeated checks help.",
+            "Use multiple tension values and a best-fit graph rather than a single ratio.",
+            "Avoid parallax when measuring length and use a consistent criterion for resonance."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When comparing data with the model, discuss whether the graph passes near the origin within uncertainty. Do not forcibly draw a best-fit line through the origin if measurements suggest an offset. A non-zero intercept may indicate a systematic effect."
+        },
+        {
+          "type": "callout",
+          "title": "Write-up checklist",
+          "text": "State independent, dependent and control variables; apparatus, method, raw-data table, suitable transformed graph, uncertainty estimates, conclusion and improvements."
+        }
+      ]
+    }
+  ]
+}

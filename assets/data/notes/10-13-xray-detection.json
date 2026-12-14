@@ -1,0 +1,103 @@
+{
+  "id": "10-13-xray-detection",
+  "title": "10.13 · X-ray Detectors, Image Intensifiers and Contrast",
+  "subtitle": "Flat panels, screens, fluoroscopy and barium meals.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.5.2",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-digital-flat-panel-detectors",
+      "title": "1. Digital flat-panel detectors",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In an indirect-conversion flat-panel detector, incoming X-rays deposit energy in a scintillator that produces visible-light photons. A pixel array of photodiodes converts this light into electrical charge, then electronic scanning reads the pixels to build a digital image. Digital detection permits rapid display, storage and post-processing; it can also avoid chemical photographic processing. Image performance still depends on quantum noise, pixel size and the spread of light inside the scintillator."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-37-detector-flat-panel.svg",
+          "caption": "The scintillator, photodiodes and readout electronics form an image detector.",
+          "alt": "X-ray to light to charge to pixels",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Scintillator: absorbs X-ray energy and emits visible light.",
+            "Photodiodes: convert light into charge.",
+            "Electronic scanning: reads the array as digital image data."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-older-alternatives-and-their-purpose",
+      "title": "2. The older alternatives and their purpose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Traditional radiography can use a photographic film with intensifying screens that convert X-rays into visible light and increase the useful exposure of the film. In fluoroscopy, an image intensifier converts a faint X-ray image into a brighter visible image for real-time observation. Such methods are useful historical and conceptual comparisons with modern digital flat panels; all must manage patient radiation exposure."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-38-detector-intensifier.svg",
+          "caption": "A light-emitting screen makes more effective use of incident X-rays.",
+          "alt": "An intensifying system creates more usable light",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Fluoroscopy",
+          "text": "A moving X-ray imaging technique that permits real-time viewing, traditionally enhanced by an image intensifier."
+        }
+      ]
+    },
+    {
+      "id": "section-03-contrast-agents-make-similar-tissues-separabl",
+      "title": "3. Contrast agents make similar tissues separable",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soft tissues can attenuate an X-ray beam by similar amounts, giving poor natural contrast. A radiopaque substance such as barium sulfate absorbs more strongly and can outline the digestive tract in a barium-meal examination. Contrast agents change the absorption pattern rather than making X-rays non-ionising. Choosing contrast and detector settings requires both image clarity and patient safety to be considered."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-39-detector-barium.svg",
+          "caption": "Barium-containing regions attenuate strongly and appear more opaque to the X-ray beam.",
+          "alt": "A bright outline is created by different X-ray absorption",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Estimate detector signal fraction",
+          "problem": "A beam passes through a uniform layer and 30% of its photons reach an ideal detector. What fraction has been removed from the primary beam?",
+          "steps": [
+            {
+              "title": "Start from incoming fraction",
+              "detail": "\\(100\\%-30\\%=70\\%\\)."
+            }
+          ],
+          "answer": "70\\%",
+          "meaning": "The simple difference represents attenuation of the primary beam; scatter and real detector responses require more care."
+        },
+        {
+          "type": "callout",
+          "title": "Correct distinction",
+          "text": "A contrast agent affects absorption in the body. A digital contrast enhancement changes how recorded data are displayed."
+        }
+      ]
+    }
+  ]
+}

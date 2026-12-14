@@ -1,0 +1,121 @@
+{
+  "id": "11-05-angular-uniform-acceleration",
+  "title": "11.5 · Angular SUVAT: Spin-Up and Braking",
+  "subtitle": "Use constant-angular-acceleration equations with consistent signs.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-suvat-has-a-rotational-twin",
+      "title": "1. SUVAT has a rotational twin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a fixed axis and constant angular acceleration, every uniform-acceleration equation for linear movement has an angular counterpart. Replace linear displacement \\(s\\) by angular displacement \\(\\theta\\), linear speed \\(u,v\\) by angular speeds \\(\\omega_1,\\omega_2\\), and linear acceleration \\(a\\) by \\(\\alpha\\). The equations only apply when \\(\\alpha\\) is constant over the interval."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-13-angular-suvat-map.svg",
+          "caption": "The variables change, but the structure of the equations does not.",
+          "alt": "SUVAT translated into rotation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\omega_2=\\omega_1+\\alpha t\\qquad\\theta=\\tfrac12(\\omega_1+\\omega_2)t",
+          "label": "First pair of uniform-angular-acceleration equations"
+        },
+        {
+          "type": "equation",
+          "latex": "\\theta=\\omega_1t+\\tfrac12\\alpha t^2\\qquad \\omega_2^2=\\omega_1^2+2\\alpha\\theta",
+          "label": "Second pair of uniform-angular-acceleration equations"
+        }
+      ]
+    },
+    {
+      "id": "section-02-spin-up-without-getting-lost-in-units",
+      "title": "2. Spin up without getting lost in units",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A motor starting from rest may accelerate smoothly to a target angular speed. Convert rev/min into rad/s before substitution whenever necessary: one revolution is \\(2\\pi\\) radians and one minute is 60 seconds. Angular displacement can exceed one revolution; \\(\\theta=15\\pi\\,\\mathrm{rad}\\) means 7.5 complete turns, not an angle confined to 0–360°."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-14-angular-spinup-area.svg",
+          "caption": "A triangular area is the angle turned during uniform acceleration from rest.",
+          "alt": "Area under ω–time = total angle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Motor starts from rest",
+          "problem": "A motor accelerates uniformly from rest to 30 rad/s in 5.0 s. Find acceleration and angle turned.",
+          "steps": [
+            {
+              "title": "Angular acceleration",
+              "detail": "\\(\\alpha=(30-0)/5.0=6.0\\,\\mathrm{rad\\,s^{-2}}\\)."
+            },
+            {
+              "title": "Area below graph",
+              "detail": "\\(\\theta=\\tfrac12(0+30)(5.0)=75\\,\\mathrm{rad}\\)."
+            }
+          ],
+          "answer": "\\alpha=6.0\\,\\mathrm{rad\\,s^{-2}},\\quad\\theta=75\\,\\mathrm{rad}",
+          "meaning": "Remember the angle is not limited to \\(2\\pi\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-03-braking-and-choosing-signs",
+      "title": "3. Braking and choosing signs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a spinning wheel is slowing down, its angular acceleration acts opposite to its current angular velocity. A consistent sign choice avoids mistakes: take the initial rotation as positive and braking \\(\\alpha\\) as negative. If a wheel reverses its direction later, the sign of \\(\\omega\\) also changes; the simple distance travelled is not automatically the signed angular displacement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-15-angular-braking.svg",
+          "caption": "A straight descending ω–time line reaches zero at rest.",
+          "alt": "Braking torque gives negative angular acceleration",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Stopping angle",
+          "problem": "A wheel rotating at 24 rad/s is braked uniformly at \\(-4.0\\,\\mathrm{rad\\,s^{-2}}\\). Find its angular displacement until rest.",
+          "steps": [
+            {
+              "title": "Use speed–angle relation",
+              "detail": "\\(0^2=24^2+2(-4.0)\\theta\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(\\theta=576/8=72\\,\\mathrm{rad}\\)."
+            }
+          ],
+          "answer": "72\\,\\mathrm{rad}",
+          "meaning": "It continues turning while it decelerates: angular displacement is positive even though acceleration is negative."
+        },
+        {
+          "type": "callout",
+          "title": "Sign warning",
+          "text": "If a question asks for total angular distance after reversal, split the motion at the turning point and add magnitudes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "08-17-nuclear-exam-mastery",
+  "title": "08.17 · Nuclear Physics — Exam Mastery",
+  "subtitle": "Mixed problems, Required Practical 12 and an equation-selection guide.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.1–3.8.1.8 + RP12",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-choose-the-correct-physics-model-first",
+      "title": "1. Choose the correct physics model first",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most multi-step nuclear questions become easier when you identify whether the variable changing is distance, time, nuclear composition or mass. Distance-dependent gamma flux suggests inverse square; time-dependent activity suggests exponential decay; nuclear equations require A and Z conservation; reaction energy requires rest-mass differences."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-49-nuclear-model-map.svg",
+          "caption": "Distance → inverse square; time → exponential; nuclides → conservation; masses → E = mc².",
+          "alt": "Four questions route you to the right equation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question cue",
+            "Start with"
+          ],
+          "rows": [
+            [
+              "Gamma intensity changes with distance",
+              "Corrected C ∝ 1/r²"
+            ],
+            [
+              "Activity after elapsed time",
+              "A = A₀e^(−λt)"
+            ],
+            [
+              "Half-life and decay constant",
+              "T₁/₂ = ln 2 / λ"
+            ],
+            [
+              "Unidentified daughter nuclide",
+              "Conserve A and Z"
+            ],
+            [
+              "Energy released from masses",
+              "Q = Δm c²"
+            ],
+            [
+              "Nuclear radius vs nucleon count",
+              "R = r₀A^(1/3)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-complete-rp12-calculation",
+      "title": "2. A complete RP12 calculation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A gamma investigation uses equal counting intervals at several distances. Calculate count rate by dividing the number of counts by the duration, subtract measured background rate, then plot against the reciprocal of the squared source-to-detector separation. Report scale, units, uncertainty and whether points show a linear relationship. A straight trend with a nonzero intercept suggests background error or systematic geometry effects."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-50-nuclear-practical-master.svg",
+          "caption": "Raw counts become corrected rates, then are plotted against reciprocal distance squared.",
+          "alt": "Correct → linearise → evaluate",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Combine background correction with inverse square",
+          "problem": "At 0.25 m a counter records 300 counts in 30 s, while background is 2.0 counts s⁻¹. Predict raw counts in 30 s at 0.50 m.",
+          "steps": [
+            {
+              "title": "Correct near rate",
+              "detail": "\\(C_{1}=300/30-2.0=8.0\\,\\mathrm{s^{-1}}\\)."
+            },
+            {
+              "title": "Inverse-square prediction",
+              "detail": "\\(C_{2}=8.0(0.25/0.50)^2=2.0\\,\\mathrm{s^{-1}}\\)."
+            },
+            {
+              "title": "Add background and convert to counts",
+              "detail": "\\(N_{\\mathrm{raw}}=(2.0+2.0)\\times30=120\\)."
+            }
+          ],
+          "answer": "120 raw counts expected",
+          "meaning": "The detector records both the predicted source counts and background counts."
+        }
+      ]
+    },
+    {
+      "id": "section-03-how-to-self-check-every-answer",
+      "title": "3. How to self-check every answer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For numerical answers, verify conservation laws, SI units and sensible magnitude. Nuclear dimensions are commonly femtometres (10⁻¹⁵ m); typical nuclear energies are MeV; and nuclear activity is in Bq. Exponential decay never gives a negative surviving population. An absorbed gamma count rate must not be called activity unless detection efficiency is known."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-51-nuclear-exam-checklist.svg",
+          "caption": "Conservation, units, sign, scale and physical interpretation.",
+          "alt": "Five checks before handing in an answer",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Radiation: correct background and separate source activity from detected counts.",
+            "Decay: keep time units consistent with λ.",
+            "Radius: remember the difference between alpha closest approach and actual nuclear radius.",
+            "Binding: use mass *difference* and correct MeV conversion.",
+            "Reactor: distinguish moderator, coolant and control rods."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Recall challenge",
+          "text": "Why does radioactive activity halve repeatedly rather than fall by a constant count each hour? Why does gamma count rate fall as inverse-square even when source activity stays constant? These are different physical mechanisms."
+        }
+      ]
+    }
+  ]
+}

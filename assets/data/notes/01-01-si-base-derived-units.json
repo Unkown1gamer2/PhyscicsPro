@@ -1,0 +1,304 @@
+{
+  "id": "01-01-si-base-derived-units",
+  "title": "01.1 · SI Quantities, Base Units and Derived Units",
+  "subtitle": "Why the same six fundamental units can describe almost every quantity you measure.",
+  "topic": "Measurements and Their Errors",
+  "year": "1",
+  "spec": "3.1.1",
+  "readingMinutes": 17,
+  "reviewStatus": "Original Physics Pro learning material; curriculum mapping checked against the AQA 7408 specification",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.1",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/measurements-and-their-errors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-physics-begins-with-measurement",
+      "title": "1. Physics begins with measurement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A numerical value is not a complete measurement until its unit is stated. A length of “12” could mean 12 millimetres, 12 metres or 12 kilometres; these are radically different physical situations. The International System of Units (SI) makes measured results consistent and comparable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Think of SI units as the alphabet of measurement: a small collection of base units combines to express an enormous number of physical quantities. The AQA course specifically expects six of the seven official SI base units; the candela is not required."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-01-six-unit-tiles.svg",
+          "caption": "Six AQA-required SI base units, presented as the alphabet from which many compound units are built.",
+          "alt": "Six blue tiles identifying kilogram, metre, second, ampere, kelvin and mole.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Physical quantity",
+          "text": "A property that can be measured and expressed as a numerical value multiplied by a unit."
+        },
+        {
+          "type": "definition",
+          "term": "SI base quantity",
+          "text": "A quantity taken as a fundamental starting point in the SI framework; its base unit is not assembled from the other base units."
+        }
+      ]
+    },
+    {
+      "id": "2-the-six-base-units-you-must-know",
+      "title": "2. The six base units you must know",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Base quantity",
+            "SI base unit",
+            "Unit symbol"
+          ],
+          "rows": [
+            [
+              "Mass",
+              "kilogram",
+              "kg"
+            ],
+            [
+              "Length",
+              "metre",
+              "m"
+            ],
+            [
+              "Time",
+              "second",
+              "s"
+            ],
+            [
+              "Electric current",
+              "ampere",
+              "A"
+            ],
+            [
+              "Thermodynamic temperature",
+              "kelvin",
+              "K"
+            ],
+            [
+              "Amount of substance",
+              "mole",
+              "mol"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Unit symbols are case-sensitive: \\(\\mathrm{m}\\) means metres while \\(\\mathrm{M}\\) as a prefix means mega. The ampere symbol is \\(\\mathrm A\\); the kelvin symbol is \\(\\mathrm K\\), not °K. A mass of 2.5 kg is written with a space between the value and the unit."
+        },
+        {
+          "type": "callout",
+          "title": "AQA boundary",
+          "text": "You are not expected to recall formal definitions of the base quantities or perform dimensional analysis. The candela (luminous intensity) is excluded from the required base-unit list."
+        },
+        {
+          "type": "subheading",
+          "text": "Why the kilogram is unusual"
+        },
+        {
+          "type": "paragraph",
+          "text": "The SI base unit of mass is the kilogram rather than the gram. Consequently, converting a mass quoted in grams into base SI form requires dividing by 1000: 450 g = 0.450 kg."
+        }
+      ]
+    },
+    {
+      "id": "3-derived-units-are-physical-combinations",
+      "title": "3. Derived units are physical combinations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A derived unit is formed when physical relationships combine base quantities. Speed is distance divided by time, so its unit is metres per second. Force and energy combine several base units and often have short special names."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-02-derived-unit-tree.svg",
+          "caption": "Build derived units from the base units, rather than memorising unrelated symbols.",
+          "alt": "Flowchart deriving metres per second, newtons, joules and watts from kilogram, metre and second.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quantity",
+            "Relationship",
+            "SI unit",
+            "Base-unit form"
+          ],
+          "rows": [
+            [
+              "Area",
+              "length × width",
+              "m²",
+              "m²"
+            ],
+            [
+              "Volume",
+              "length × width × height",
+              "m³",
+              "m³"
+            ],
+            [
+              "Speed",
+              "distance / time",
+              "m s⁻¹",
+              "m s⁻¹"
+            ],
+            [
+              "Acceleration",
+              "change in velocity / time",
+              "m s⁻²",
+              "m s⁻²"
+            ],
+            [
+              "Force",
+              "mass × acceleration",
+              "N",
+              "kg m s⁻²"
+            ],
+            [
+              "Energy or work",
+              "force × distance",
+              "J",
+              "kg m² s⁻²"
+            ],
+            [
+              "Power",
+              "energy / time",
+              "W",
+              "kg m² s⁻³"
+            ],
+            [
+              "Charge",
+              "current × time",
+              "C",
+              "A s"
+            ],
+            [
+              "Potential difference",
+              "energy / charge",
+              "V",
+              "kg m² s⁻³ A⁻¹"
+            ]
+          ]
+        },
+        {
+          "type": "equation",
+          "latex": "F=ma",
+          "label": "Force equation"
+        },
+        {
+          "type": "equation",
+          "latex": "E=Fs",
+          "label": "Work done by a constant force parallel to the displacement"
+        },
+        {
+          "type": "equation",
+          "latex": "P=\\frac{E}{t}",
+          "label": "Power equation"
+        },
+        {
+          "type": "paragraph",
+          "text": "The equations above explain why \\(1\\,\\mathrm N=1\\,\\mathrm{kg\\,m\\,s^{-2}}\\), \\(1\\,\\mathrm J=1\\,\\mathrm{N\\,m}\\) and \\(1\\,\\mathrm W=1\\,\\mathrm{J\\,s^{-1}}\\). No separate unit needs to be invented for each combination."
+        }
+      ]
+    },
+    {
+      "id": "4-unit-algebra-checks-the-calculation",
+      "title": "4. Unit algebra checks the calculation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unit algebra uses units as if they were factors in a calculation. When dividing distance by time, \\(\\mathrm m/\\mathrm s\\) becomes \\(\\mathrm{m\\,s^{-1}}\\). A result with an inappropriate unit signals an error, even if its numerical arithmetic is correct."
+        },
+        {
+          "type": "example",
+          "title": "Worked example: calculate force in base units",
+          "problem": "A 0.75 kg trolley accelerates at 2.4 m s⁻². Find the resultant force and express its unit in base form.",
+          "steps": [
+            {
+              "title": "1. Select the equation",
+              "detail": "\\(F=ma\\)."
+            },
+            {
+              "title": "2. Substitute SI values",
+              "detail": "\\(F=0.75\\times2.4=1.8\\,\\mathrm N\\)."
+            },
+            {
+              "title": "3. Expand the unit",
+              "detail": "\\(1.8\\,\\mathrm N=1.8\\,\\mathrm{kg\\,m\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "\\(1.8\\,\\mathrm N\\) or \\(1.8\\,\\mathrm{kg\\,m\\,s^{-2}}\\)",
+          "meaning": "The numerical result is the same; only the unit is written differently."
+        },
+        {
+          "type": "callout",
+          "title": "Practical habit",
+          "text": "Convert to consistent SI units before substituting. In later chapters, unit checks will help you detect missing powers, factors and misplaced prefixes."
+        }
+      ]
+    },
+    {
+      "id": "5-absolute-temperature-and-temperature-change",
+      "title": "5. Absolute temperature and temperature change",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The kelvin is the SI unit of temperature. For a temperature in degrees Celsius, \\(T\\,\\mathrm{(K)}=\\theta\\,(^\\circ\\mathrm C)+273.15\\). A temperature difference has the same numerical magnitude in kelvin and degrees Celsius, even though the zero points differ."
+        },
+        {
+          "type": "equation",
+          "latex": "T\\,(\\mathrm K)=\\theta\\,(^\\circ\\mathrm C)+273.15",
+          "label": "Convert Celsius temperature to kelvin"
+        },
+        {
+          "type": "example",
+          "title": "Worked example: changing temperature",
+          "problem": "A liquid warms from 20.0 °C to 46.0 °C. Give its final temperature in kelvin and its temperature change in kelvin.",
+          "steps": [
+            {
+              "title": "1. Convert the final temperature",
+              "detail": "\\(46.0+273.15=319.15\\,\\mathrm K\\)."
+            },
+            {
+              "title": "2. Subtract the temperatures",
+              "detail": "\\(\\Delta T=46.0-20.0=26.0\\,\\mathrm K\\)."
+            }
+          ],
+          "answer": "Final temperature 319.15 K; temperature rise 26.0 K",
+          "meaning": "A temperature rise of 26 degrees Celsius is the same sized interval as 26 kelvin."
+        },
+        {
+          "type": "callout",
+          "title": "Exam traps",
+          "text": "Do not write degrees kelvin. Celsius and kelvin measure the same size of temperature interval, but only kelvin begins at absolute zero."
+        }
+      ]
+    },
+    {
+      "id": "6-key-takeaways",
+      "title": "6. Key takeaways",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Every physical measurement needs a number and a unit.",
+            "AQA requires mass, length, time, current, temperature and amount of substance with their six SI base units.",
+            "Derived units are combinations of base units: N, J, W and C are examples.",
+            "Convert inputs to consistent units before calculation.",
+            "A calculation with the wrong unit is not a reliable physics answer."
+          ]
+        }
+      ]
+    }
+  ]
+}

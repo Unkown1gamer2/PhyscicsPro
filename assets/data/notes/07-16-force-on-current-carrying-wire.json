@@ -1,0 +1,112 @@
+{
+  "id": "07-16-force-on-current-carrying-wire",
+  "title": "07.16 · Magnetic Flux Density and Force on a Wire",
+  "subtitle": "Calculate BIl force and apply Fleming’s left-hand rule.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.1",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-current-in-a-magnetic-field-feels-a-sideway",
+      "title": "1. Current in a magnetic field feels a sideways force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A current-carrying wire in a magnetic field experiences a force when the wire’s current direction has a component perpendicular to the field. In the special case of a uniform field perpendicular to the straight wire, the force magnitude is \\(F=BIl\\), where \\(l\\) is the effective wire length inside the field. In a general angle \\(\\theta\\), the force magnitude becomes \\(F=BIl\\sin\\theta\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "F=BIl\\sin\\theta",
+          "label": "θ between wire-current direction and B; perpendicular case F = BIl"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-46-magnetic-wire-force.svg",
+          "caption": "For perpendicular current and B, the force is perpendicular to both.",
+          "alt": "Current × field = sideways force",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Magnetic flux density",
+          "text": "Field strength measured by force per unit current per unit length of perpendicular conductor: 1 T = 1 N A⁻¹ m⁻¹."
+        }
+      ]
+    },
+    {
+      "id": "section-02-fleming-s-left-hand-rule-determines-directi",
+      "title": "2. Fleming’s left-hand rule determines direction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hold your left thumb, first finger and second finger mutually perpendicular. First finger points along magnetic field \\(B\\) from north to south; second finger shows conventional current \\(I\\); thumb gives the force direction. Electron flow is opposite to conventional current, so using electron direction without reversing it produces the wrong answer."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-47-magnetic-fleming.svg",
+          "caption": "First finger B, second finger I and thumb F are all at right angles.",
+          "alt": "A three-direction memory scaffold",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Magnetic field direction: first finger (north to south between pole faces).",
+            "Conventional current direction: second finger.",
+            "Force direction: thumb."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Rule check",
+          "text": "If current is parallel to B, the magnetic force on the wire is zero."
+        }
+      ]
+    },
+    {
+      "id": "section-03-quantitative-magnetic-force",
+      "title": "3. Quantitative magnetic force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Flux density is measured in tesla, T. A wire length used in \\(F=BIl\\) is the length actually within the relevant field, not the total length of the laboratory wire. If B, I and l each double, the force becomes eight times as large in the perpendicular case."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-48-magnetic-force-linear.svg",
+          "caption": "With two quantities fixed, a force-versus-third-variable graph is a straight line through the origin.",
+          "alt": "Force grows linearly with B, I and l",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Force on a wire",
+          "problem": "A straight wire of length 0.12 m carries 3.0 A at right angles to a uniform field of 0.40 T. Find the magnetic force.",
+          "steps": [
+            {
+              "title": "Choose the perpendicular case",
+              "detail": "\\(F=BIl\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(F=0.40\\times3.0\\times0.12\\)."
+            }
+          ],
+          "answer": "\\(F=0.144\\,\\mathrm N\\)",
+          "meaning": "Use Fleming’s rule for the direction."
+        }
+      ]
+    }
+  ]
+}

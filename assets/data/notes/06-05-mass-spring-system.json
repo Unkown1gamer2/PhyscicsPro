@@ -1,0 +1,126 @@
+{
+  "id": "06-05-mass-spring-system",
+  "title": "06.5 · Mass–Spring Oscillations",
+  "subtitle": "Use Hooke’s law to predict period and read a linearised plot.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-spring-converts-displacement-into-a-force",
+      "title": "1. A spring converts displacement into a force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a light spring within its elastic limit, Hooke’s law gives \\(F=-kx\\), where x is measured from the static equilibrium position of the oscillating mass. Combining \\(F=ma\\) with Hooke’s law yields \\(a=-(k/m)x\\), exactly the SHM condition."
+        },
+        {
+          "type": "equation",
+          "latex": "F=-kx\\qquad \\omega=\\sqrt{\\frac{k}{m}}",
+          "label": "k = spring constant; m = oscillating mass"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-13.svg",
+          "caption": "The unbalanced force is towards equilibrium on either side.",
+          "alt": "One spring, three positions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Equilibrium matters",
+          "text": "For a vertical spring, weight shifts the equilibrium downwards; it does not change the small-oscillation formula when k is constant."
+        }
+      ]
+    },
+    {
+      "id": "section-02-time-period-depends-on-mass-and-stiffness",
+      "title": "2. Time period depends on mass and stiffness",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A larger mass oscillates more slowly and a stiffer spring oscillates faster. The amplitude does not change the period for an ideal Hookean oscillator. The spring itself is assumed to have negligible mass for the standard formula."
+        },
+        {
+          "type": "equation",
+          "latex": "T=2\\pi\\sqrt{\\frac{m}{k}}",
+          "label": "Ideal mass–spring period"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-14.svg",
+          "caption": "Plot T² against mass: gradient = 4π²/k.",
+          "alt": "Straighten the spring period data",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Determine the spring constant",
+          "problem": "A 0.300 kg mass completes one oscillation in 0.80 s. Determine k.",
+          "steps": [
+            {
+              "title": "Rearrange",
+              "detail": "\\(k=4\\pi^2m/T^2\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(k=4\\pi^2\\times0.300/0.80^2\\)."
+            }
+          ],
+          "answer": "\\(18.5\\,\\mathrm{N\\,m^{-1}}\\)",
+          "meaning": "A mass four times as large produces a period twice as long, under the ideal assumptions."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-does-the-graph-slope-really-mean",
+      "title": "3. What does the graph slope really mean?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If \\(T^2=(4\\pi^2/k)m\\), the slope of a graph of period squared against mass is \\(4\\pi^2/k\\), not k. Using several masses, timing many oscillations and plotting T² against m allows a better estimate than relying on a single time reading."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-15.svg",
+          "caption": "The gradient of T²–m is 4π²/k, not k itself.",
+          "alt": "Extract k from slope",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Use a T²–m gradient",
+          "problem": "A T²–m graph has slope 1.80 s² kg⁻¹. Find the spring constant.",
+          "steps": [
+            {
+              "title": "Formula for gradient",
+              "detail": "\\(G=4\\pi^2/k\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(k=4\\pi^2/1.80\\)."
+            }
+          ],
+          "answer": "\\(21.9\\,\\mathrm{N\\,m^{-1}}\\)",
+          "meaning": "Always report units for gradient and final spring constant."
+        },
+        {
+          "type": "callout",
+          "title": "Practical warning",
+          "text": "Use small displacements and avoid lateral swinging; a large stretched extension may exceed the spring’s linear range."
+        }
+      ]
+    }
+  ]
+}

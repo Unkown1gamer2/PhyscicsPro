@@ -1,0 +1,109 @@
+{
+  "id": "12-17-length-contraction",
+  "title": "12.17 · Length Contraction and Simultaneity",
+  "subtitle": "Why distances depend on the frame in which both ends are measured.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.3.4",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-objects-contract-along-motion-not-across-it",
+      "title": "1. Objects contract along motion, not across it",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An object of proper length \\(L_0\\) is measured in the frame where it is at rest. An observer seeing the object moving parallel to its length measures a shorter length \\(L=L_0/\\gamma\\), provided the positions of both ends are recorded simultaneously in that observer’s frame. Dimensions perpendicular to the motion are unchanged by this effect."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-49-length-rod-frames.svg",
+          "caption": "The two endpoints must be measured at the same time in the observer’s frame.",
+          "alt": "The moving rod is measured shorter",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "L=L_0\\sqrt{1-\\frac{v^2}{c^2}}=\\frac{L_0}{\\gamma}",
+          "label": "Longitudinal length contraction"
+        },
+        {
+          "type": "definition",
+          "term": "Proper length",
+          "text": "Length measured in the rest frame of the object."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-catch-is-simultaneity",
+      "title": "2. The catch is simultaneity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To measure a moving rod, an observer must locate both ends simultaneously in their own frame. Observers moving relative to one another do not generally agree about which distant events are simultaneous. Length contraction is therefore not a physical squeezing caused by air resistance or friction; it follows from how space and time coordinates transform."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-50-length-simultaneity.svg",
+          "caption": "A moving rod’s length requires simultaneous position readings by the measuring observer.",
+          "alt": "One frame, simultaneous endpoints",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Direction trap",
+          "text": "Length contraction is only parallel to the relative velocity. Do not contract width and height of a rod moving along its length."
+        }
+      ]
+    },
+    {
+      "id": "section-03-evaluate-and-interpret-the-formula",
+      "title": "3. Evaluate and interpret the formula",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At low speeds the factor is extremely close to one, so contraction is negligible in daily life. Near c, the factor becomes much smaller. The formula uses the relative speed between the object’s rest frame and the measuring observer; nobody sees their own stationary ruler shrink."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-51-length-factor-graph.svg",
+          "caption": "The contraction factor \\(L/L_0\\) falls from one towards zero as v approaches c.",
+          "alt": "Longitudinal length shrinks towards c",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Moving spaceship length",
+          "problem": "A spacecraft is 120 m long in its rest frame. It passes Earth at 0.80c. What length does an Earth observer measure?",
+          "steps": [
+            {
+              "title": "Calculate the contraction factor",
+              "detail": "\\(\\sqrt{1-0.80^2}=0.60\\)."
+            },
+            {
+              "title": "Multiply",
+              "detail": "\\(L=120(0.60)=72\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(L=72\\,\\mathrm m\\)",
+          "meaning": "The spacecraft crew still measures the proper length of 120 m."
+        },
+        {
+          "type": "callout",
+          "title": "Combine with muons carefully",
+          "text": "A muon’s Earth-frame extended lifetime and its own frame’s contracted atmosphere are consistent descriptions of the same outcome."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "09-17-quasars-and-active-galaxies",
+  "title": "09.17 · Quasars and Supermassive Black Holes",
+  "subtitle": "Recognise distant radio-bright nuclei and interpret their large redshifts.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.3.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-bright-dot-that-was-not-a-nearby-star",
+      "title": "1. The bright dot that was not a nearby star",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Early surveys identified compact, star-like objects that were unusually powerful radio sources. Their optical spectra showed lines displaced by very large redshifts, revealing that the sources were extremely distant. A quasar is an exceptionally luminous active galactic nucleus powered by accretion of matter onto a supermassive black hole, not by ordinary nuclear fusion in a star."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-49-quasar-central-engine.svg",
+          "caption": "Gas spiralling into the accretion flow can radiate enormously while a jet may produce strong radio emission.",
+          "alt": "Small bright nucleus, huge host galaxy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Quasar",
+          "text": "An extremely luminous active galactic nucleus, often at large cosmological redshift, powered by accretion onto a supermassive black hole."
+        },
+        {
+          "type": "callout",
+          "title": "Avoid a common myth",
+          "text": "A black hole is not directly shining from inside its horizon. Radiation comes from hot material outside the horizon and often from jets."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-spectrum-gives-the-distance-clue",
+      "title": "2. The spectrum gives the distance clue",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A line pattern familiar from laboratory spectra can appear shifted to much longer wavelengths in quasar light. Its redshift is \\(z=(\\lambda_{\\mathrm{obs}}-\\lambda_0)/\\lambda_0\\). At large z the local non-relativistic Doppler expression \\(v\u0007pprox cz\\) should not be used as an accurate physical recession velocity; cosmological redshift and the adopted expansion model determine the distance relation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some quasars have prominent jets directed away from or near our line of sight, but the main huge radiative power is generally associated with matter losing gravitational potential energy in the accretion flow. A large redshift means the light has been stretched significantly by cosmic expansion. The high observed brightness despite enormous distance implies an extremely high luminosity. At such distances, concepts such as luminosity distance are needed to link flux and power accurately."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-50-quasar-redshift.svg",
+          "caption": "Identify several emission lines in order to recognise the large redshift of a quasar.",
+          "alt": "The same fingerprint, stretched",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "z=\\frac{\\lambda_{\\mathrm{obs}}-\\lambda_0}{\\lambda_0}",
+          "label": "Observed spectral redshift"
+        },
+        {
+          "type": "example",
+          "title": "Recognise a quasar line",
+          "problem": "An emission line with rest wavelength 121.6 nm is observed at 486.4 nm. What is the redshift?",
+          "steps": [
+            {
+              "title": "Ratio",
+              "detail": "\\(\\lambda_{\\mathrm{obs}}/\\lambda_0=486.4/121.6=4\\)."
+            },
+            {
+              "title": "Subtract one",
+              "detail": "\\(z=4-1\\)."
+            }
+          ],
+          "answer": "\\(z=3\\)",
+          "meaning": "Do not infer \\(v=3c\\) from the small-speed Doppler equation: it is invalid at this redshift."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-seeing-a-faint-object-can-imply-enormous-",
+      "title": "3. Why seeing a faint object can imply enormous power",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a source is very distant but still detectable, it may be intrinsically extraordinarily luminous. In a simplified Euclidean treatment with isotropic emission, estimate the power from measured flux and distance using \\(P=4\\pi d^2F\\). For distant quasars, cosmologists use luminosity distance rather than naive geometric distance, and account for spectral and cosmological effects."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-51-quasar-flux-distance.svg",
+          "caption": "The same flux observed from a far greater distance implies far greater source luminosity.",
+          "alt": "A distant lighthouse must be powerful",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P=4\\pi d_{\\mathrm L}^2F",
+          "label": "Bolometric luminosity with luminosity distance"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Radio emission helped reveal the original quasar population.",
+            "Large optical redshifts show quasars are cosmologically distant.",
+            "Hot accretion material and sometimes jets can outshine the host galaxy."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "AQA focus",
+          "text": "Know the observed bright radio source, large optical redshift and active supermassive-black-hole interpretation."
+        }
+      ]
+    }
+  ]
+}

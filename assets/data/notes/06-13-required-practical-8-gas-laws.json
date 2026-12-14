@@ -1,0 +1,117 @@
+{
+  "id": "06-13-required-practical-8-gas-laws",
+  "title": "06.13 · Required Practical 8 — Boyle’s and Charles’s Laws",
+  "subtitle": "Apparatus, method, graph choice, absolute pressure and errors.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.2.2 · Required practical 8",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-required-practical-8-asks-for-two-independe",
+      "title": "1. Required practical 8 asks for two independent tests",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AQA Required Practical 8 investigates Boyle’s law at constant temperature and Charles’s law at constant pressure. The two investigations need different controlled variables: a Boyle apparatus varies volume while temperature is kept constant; a Charles arrangement varies temperature while pressure is held constant."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-37.svg",
+          "caption": "Use a syringe and pressure sensor for Boyle; trapped gas in a heated, constant-pressure arrangement for Charles.",
+          "alt": "A pressure–volume rig and temperature–volume rig",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Record instrument resolutions, room pressure and temperature.",
+            "For Boyle: trap a fixed amount of gas, adjust volume slowly, wait for thermal equilibrium and record absolute pressure.",
+            "For Charles: keep pressure constant, vary temperature in a controlled water bath and record volume after equilibrium.",
+            "Use multiple repeats over a suitable range and plot the linearised relationship."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Use only appropriate laboratory apparatus. Avoid high pressures, hot glass and trapped gas that could over-pressurise a sealed vessel. Follow school-laboratory supervision."
+        }
+      ]
+    },
+    {
+      "id": "section-02-linearise-each-experiment-correctly",
+      "title": "2. Linearise each experiment correctly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At constant temperature, p ∝ 1/V: plot absolute p on the vertical axis against 1/V horizontally to expect a line through the origin. At constant pressure, V ∝ T: plot V against kelvin temperature T to expect a straight line through the origin in the ideal model. Extrapolating a V–°C line towards zero volume suggests absolute zero, but measurements are not valid all the way to the intercept."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-38.svg",
+          "caption": "Boyle linearisation: p vs 1/V. Charles: V vs absolute T.",
+          "alt": "Two straight lines reveal two gas laws",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Boyle’s law data",
+          "problem": "At constant temperature, a gas occupies 48 cm³ at 100 kPa. Find its volume at 160 kPa.",
+          "steps": [
+            {
+              "title": "Set p₁V₁ = p₂V₂",
+              "detail": "\\(V_2=(p_1V_1)/p_2\\)."
+            },
+            {
+              "title": "Substitute consistent units",
+              "detail": "\\(V_2=(100\\times48)/160=30\\,\\mathrm{cm^3}\\)."
+            }
+          ],
+          "answer": "\\(30\\,\\mathrm{cm^3}\\)",
+          "meaning": "Matching units cancel when using a ratio; p must represent absolute pressure."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-uncontrolled-variables-break-gas-experi",
+      "title": "3. Why uncontrolled variables break gas experiments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compressing air rapidly can warm it, breaking Boyle’s constant-temperature condition; let the gas re-equilibrate before recording. Gas leakage violates fixed amount of gas. A pressure gauge may read gauge pressure rather than absolute pressure; add atmospheric pressure when appropriate. In Charles’s law, the trapped gas must be genuinely at the bath temperature and able to change volume freely while keeping pressure nearly constant."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-39.svg",
+          "caption": "A rushed reading can lie above the isothermal curve after fast compression.",
+          "alt": "Predict how a warm compressed gas distorts the data",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Measure pressure with a sensor suitable for absolute pressure or convert gauge values.",
+            "Take compression readings in both directions to detect hysteresis or leaks.",
+            "Allow thermal equilibrium and stir the bath carefully for even temperature.",
+            "Show both random scatter and possible systematic calibration errors in evaluation."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Paper 3 thinking",
+          "text": "A straight line in p versus 1/V is strong evidence for Boyle’s law only if temperature and amount of gas have been controlled."
+        }
+      ]
+    }
+  ]
+}

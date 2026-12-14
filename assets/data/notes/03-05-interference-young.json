@@ -1,0 +1,262 @@
+{
+  "id": "03-05-interference-young",
+  "title": "03.5 · Interference, Coherence and Young’s Slits",
+  "subtitle": "Learn path difference, coherence and the fringe equation through clear patterns and calculations.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.2.1",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-when-waves-overlap-and-add",
+      "title": "1. When waves overlap and add",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Interference is the spatial pattern of constructive and destructive superposition of waves. To see stable bright and dark regions, the sources must be coherent: their phase difference must remain constant. A common frequency is necessary but not sufficient on its own if relative phase wanders unpredictably."
+        },
+        {
+          "type": "definition",
+          "term": "Path difference",
+          "text": "The difference between distances travelled by two waves from their respective coherent sources to the same observation point."
+        },
+        {
+          "type": "definition",
+          "term": "Coherent sources",
+          "text": "Sources that maintain a constant phase difference; in introductory AQA experiments their waves also have the same frequency."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-22-two-source-ripples.svg",
+          "caption": "Two coherent sources create alternating regions of constructive and destructive interference.",
+          "alt": "Two overlapping circular wavefront sources with bright and dark zones",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "At a point of observation, the resultant depends on the phase difference on arrival. If waves start in phase, a path difference of an integer wavelength gives constructive interference; an odd half-wavelength gives destructive interference."
+        }
+      ]
+    },
+    {
+      "id": "section-02-conditions-for-bright-and-dark-interferenc",
+      "title": "2. Conditions for bright and dark interference",
+      "blocks": [
+        {
+          "type": "equation",
+          "latex": "\\Delta = m\\lambda\\quad(m=0,1,2,\\dots)",
+          "label": "Constructive interference for in-phase coherent sources"
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta=(m+\\tfrac{1}{2})\\lambda\\quad(m=0,1,2,\\dots)",
+          "label": "Destructive interference for in-phase coherent sources"
+        },
+        {
+          "type": "paragraph",
+          "text": "These simple conditions depend on the waves beginning in phase. A fixed non-zero phase difference shifts where the maxima occur, and unequal wave amplitudes prevent the minimum from reaching exactly zero. Do not claim every destructive location is perfectly dark irrespective of source amplitude."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-23-path-difference.svg",
+          "caption": "One extra whole wavelength brings arrivals back into phase; half a wavelength puts them in antiphase.",
+          "alt": "Two paths from sources to screen showing whole and half wavelength differences",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Classify interference",
+          "problem": "Coherent in-phase waves of wavelength 0.40 m reach a detector with path difference 1.0 m. Is the interference maximum or minimum?",
+          "steps": [
+            {
+              "title": "1. Divide by wavelength",
+              "detail": "\\(\\Delta/\\lambda=1.0/0.40=2.5\\)."
+            },
+            {
+              "title": "2. Identify phase",
+              "detail": "Half-integer wavelength difference corresponds to a phase reversal."
+            }
+          ],
+          "answer": "Destructive interference (minimum).",
+          "meaning": "For equal amplitudes the resulting amplitude would be zero at the point."
+        },
+        {
+          "type": "callout",
+          "title": "Why this matters",
+          "text": "Interference of light was key historical evidence of wave behaviour: a stable pattern can be explained by superposition of coherent waves."
+        }
+      ]
+    },
+    {
+      "id": "section-03-young-s-double-slit-turn-phase-into-stripe",
+      "title": "3. Young’s double-slit: turn phase into stripes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A monochromatic source illuminates two narrow parallel slits separated by distance s. They act as two coherent secondary sources because the light comes from one original source. A screen at distance D displays approximately equally spaced light and dark fringes when D is much larger than slit separation and the observation angles are small."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-24-young-geometry.svg",
+          "caption": "Slit separation s controls fringe spacing: larger s means smaller spacing w.",
+          "alt": "Double-slit apparatus, rays to screen, D, slit gap s, fringe spacing w",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "w=\\frac{\\lambda D}{s}",
+          "label": "Young’s double-slit fringe-spacing equation (small-angle, D ≫ s)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The central bright fringe has zero path difference if the source arrangement is symmetric. Moving away from the centre, path difference grows and a sequence of maxima and minima appears. Measure several adjacent fringes and divide by the number of intervals for a more accurate w."
+        },
+        {
+          "type": "example",
+          "title": "Find a wavelength from fringes",
+          "problem": "Two slits are 0.30 mm apart and the screen is 2.4 m away. Adjacent bright fringes are 4.8 mm apart. Calculate the wavelength.",
+          "steps": [
+            {
+              "title": "1. Convert",
+              "detail": "\\(s=3.0\\times10^{-4}\\,\\mathrm m\\), \\(w=4.8\\times10^{-3}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Rearrange",
+              "detail": "\\(\\lambda=ws/D\\)."
+            },
+            {
+              "title": "3. Substitute",
+              "detail": "\\(\\lambda=(4.8\\times10^{-3})(3.0\\times10^{-4})/2.4=6.0\\times10^{-7}\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(\\lambda=600\\,\\mathrm{nm}\\).",
+          "meaning": "This is in the visible orange-red region."
+        }
+      ]
+    },
+    {
+      "id": "section-04-what-happens-if-an-experimental-variable-c",
+      "title": "4. What happens if an experimental variable changes?",
+      "blocks": [
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-25-interference-variable-cards.svg",
+          "caption": "Fringe spacing increases with wavelength or screen distance, but decreases with slit separation.",
+          "alt": "Three before-after double slit comparisons of λ, D, and s",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Change",
+            "Effect on w",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Double wavelength",
+              "Doubles",
+              "w proportional to λ"
+            ],
+            [
+              "Double screen distance D",
+              "Doubles",
+              "w proportional to D"
+            ],
+            [
+              "Double slit separation s",
+              "Halves",
+              "w inversely proportional to s"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The light intensity controls the visibility/brightness of the pattern but not the fringe spacing in this model. More light does not make the wavelength larger. The finite width of actual slits produces an overall diffraction envelope over the interference fringes."
+        },
+        {
+          "type": "callout",
+          "title": "Graph trick",
+          "text": "For constant s and λ, a graph of w against D should be linear with gradient λ/s."
+        }
+      ]
+    },
+    {
+      "id": "section-05-white-light-sound-and-microwaves",
+      "title": "5. White light, sound and microwaves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "White light contains a range of visible wavelengths. The central fringe can appear white because each wavelength has zero path difference there. Away from the centre, different wavelengths reach maxima at different positions; overlapping coloured patterns become less distinct farther out."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-26-white-light-fringes.svg",
+          "caption": "White central fringe with coloured side fringes; shorter wavelengths are generally closer to the centre for the same order.",
+          "alt": "White-light interference pattern with central white and neighbouring coloured fringes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Two coherent loudspeakers driven by the same audio generator can produce loud and quiet regions as a microphone moves through the sound field. Microwave sources and detectors can similarly demonstrate phase-dependent maxima and minima. Geometry and wavelength determine where interference occurs."
+        },
+        {
+          "type": "callout",
+          "title": "Safe laser experiment",
+          "text": "Use a low-power laser under supervision, keep the beam below eye level and terminated safely, and never look into a direct or reflected beam. Avoid shiny specular reflectors near the apparatus."
+        }
+      ]
+    },
+    {
+      "id": "section-06-wave-history-and-exam-decisions",
+      "title": "6. Wave history and exam decisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young’s interference experiment strengthened the wave explanation of light. Later phenomena, including the photoelectric effect, revealed that light also behaves as discrete photons. Physics models evolve because different experiments constrain what an adequate explanation must reproduce."
+        },
+        {
+          "type": "example",
+          "title": "Find slit separation",
+          "problem": "Light has wavelength 520 nm. A screen is 1.5 m from the double slits; measured adjacent fringe spacing is 2.6 mm. Find s.",
+          "steps": [
+            {
+              "title": "1. Rearrange",
+              "detail": "\\(s=\\lambda D/w\\)."
+            },
+            {
+              "title": "2. Convert",
+              "detail": "\\(\\lambda=5.20\\times10^{-7}\\,\\mathrm m\\), \\(w=2.6\\times10^{-3}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "3. Calculate",
+              "detail": "\\(s=(5.20\\times10^{-7}\\times1.5)/(2.6\\times10^{-3})=3.0\\times10^{-4}\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(s=0.30\\,\\mathrm{mm}\\).",
+          "meaning": "Higher slit separation gives narrower fringe spacing."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "State sources are coherent, not merely same colour.",
+            "Check which condition applies: integer λ for a maximum; half-odd integer λ for a minimum.",
+            "Always identify path difference as a difference in travel distances, not the lateral fringe distance."
+          ]
+        }
+      ]
+    }
+  ]
+}

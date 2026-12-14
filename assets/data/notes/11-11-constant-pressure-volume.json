@@ -1,0 +1,130 @@
+{
+  "id": "11-11-constant-pressure-volume",
+  "title": "11.11 · Constant-Pressure and Constant-Volume Changes",
+  "subtitle": "Understand rigid vessels, piston work and the p–V area.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-rigid-tank-cannot-expand",
+      "title": "1. A rigid tank cannot expand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a sealed rigid container is heated, its volume remains constant. Because the boundary cannot move, the gas does no expansion work, \\(W=0\\), in the simple closed-system model. The first law therefore reduces to \\(Q=\\Delta U\\). For a fixed amount of ideal gas, \\(p/T\\) is constant in kelvin, so pressure rises in proportion to absolute temperature."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-31-thermo-constant-volume.svg",
+          "caption": "Temperature and pressure rise with no boundary-work transfer.",
+          "alt": "Heating a sealed rigid vessel",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta V=0\\Rightarrow W=0\\Rightarrow Q=\\Delta U",
+          "label": "Constant-volume closed-system process"
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{p_1}{T_1}=\\frac{p_2}{T_2}\\quad(\\text{constant }V,n)",
+          "label": "Ideal-gas pressure–temperature relation"
+        }
+      ]
+    },
+    {
+      "id": "section-02-an-expanding-piston-against-constant-pressure",
+      "title": "2. An expanding piston against constant pressure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a piston moves against an approximately constant opposing pressure, the gas can do work equal to pressure multiplied by the change in volume. The rectangle under a horizontal line on the p–V graph represents that work. Expansion gives \\(\\Delta V>0\\), so work by the gas is positive; compression gives negative work under the AQA sign convention."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-32-thermo-constant-pressure.svg",
+          "caption": "For a horizontal p–V path, the signed work is \\(p\\Delta V\\).",
+          "alt": "Constant pressure makes a rectangular work area",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "W=p\\Delta V\\qquad\\text{(constant pressure)}",
+          "label": "Boundary work at constant pressure"
+        },
+        {
+          "type": "example",
+          "title": "Piston expansion",
+          "problem": "Gas expands from 0.0040 to 0.0090 m³ at constant pressure 150 kPa. Find its work.",
+          "steps": [
+            {
+              "title": "Volume change",
+              "detail": "\\(\\Delta V=0.0090-0.0040=0.0050\\,\\mathrm{m^3}\\)."
+            },
+            {
+              "title": "Pressure in pascals",
+              "detail": "\\(p=150\\,000\\,\\mathrm{Pa}\\)."
+            },
+            {
+              "title": "Multiply",
+              "detail": "\\(W=(150\\,000)(0.0050)=750\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "W=750\\,\\mathrm J",
+          "meaning": "Remember Pa × m³ = J."
+        }
+      ]
+    },
+    {
+      "id": "section-03-graph-direction-determines-the-sign",
+      "title": "3. Graph direction determines the sign",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A horizontal line on a p–V plot can describe either expansion or compression; the arrow direction matters. Moving to the right means volume increases and work by the gas is positive. Moving left means work by the gas is negative. A vertical line shows constant volume and zero boundary work even if pressure rises dramatically."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-33-thermo-path-arrows.svg",
+          "caption": "Rightward expansion and leftward compression have opposite signs of work.",
+          "alt": "One graph, two possible directions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "First law on a constant-pressure path",
+          "problem": "A gas receives 1.20 kJ by heating and does 750 J of work. Find \\(\\Delta U\\).",
+          "steps": [
+            {
+              "title": "Convert units",
+              "detail": "\\(Q=1.20\\,\\mathrm{kJ}=1200\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Subtract work",
+              "detail": "\\(\\Delta U=Q-W=1200-750=450\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\Delta U=450\\,\\mathrm J",
+          "meaning": "Most supplied energy is shared between internal energy and external work."
+        },
+        {
+          "type": "callout",
+          "title": "Not a universal formula",
+          "text": "\\(W=p\\Delta V\\) only directly applies if pressure is constant. For changing pressure, use the signed area under the path on the p–V graph."
+        }
+      ]
+    }
+  ]
+}

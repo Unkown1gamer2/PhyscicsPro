@@ -1,0 +1,149 @@
+{
+  "id": "10-22-imaging-comparisons",
+  "title": "10.22 · Compare Medical Imaging Methods",
+  "subtitle": "Choose a modality using signal, resolution, convenience and safety.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.6",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-image-anatomy-or-image-physiology",
+      "title": "1. Image anatomy or image physiology?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An imaging method is not defined solely by how sharp its picture looks. X-ray and CT methods mainly reveal the attenuation structure of tissues; ultrasound maps acoustic echoes; MR reconstructs signals from hydrogen nuclei; PET and gamma cameras show the distribution of radiotracers. A functional tracer image can answer a biological question that a fine anatomical image cannot. Always state what physical signal the method detects."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-64-comparison-signals.svg",
+          "caption": "Different imaging techniques measure different physical effects and therefore reveal different information.",
+          "alt": "Six methods, six kinds of signals",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Method",
+            "What is detected",
+            "Ionising?",
+            "Typical strength"
+          ],
+          "rows": [
+            [
+              "Ultrasound",
+              "Reflected sound pulses",
+              "No",
+              "Real-time soft tissue motion"
+            ],
+            [
+              "Endoscopy",
+              "Reflected visible light",
+              "No",
+              "Direct internal surface viewing"
+            ],
+            [
+              "MR",
+              "RF response from hydrogen nuclei",
+              "No",
+              "Soft-tissue cross-sections"
+            ],
+            [
+              "X-ray / CT",
+              "Transmitted X-rays",
+              "Yes",
+              "Dense structures / cross-sections"
+            ],
+            [
+              "Gamma camera",
+              "Single emitted gamma photons",
+              "Yes",
+              "Tracer distribution"
+            ],
+            [
+              "PET",
+              "Coincident annihilation gamma photons",
+              "Yes",
+              "Functional tracer distribution"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-three-way-decision-resolution-convenience-a",
+      "title": "2. A three-way decision: resolution, convenience and safety",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For every comparison state the diagnostic purpose, expected spatial resolution, convenience and safety. Ultrasound is portable and non-ionising but often cannot see through bone or gas. MR avoids ionising radiation and gives rich soft-tissue contrast but costs more and has magnetic-safety constraints. CT is fast and anatomically informative but uses ionising X-rays. Endoscopy can show fine surface detail but requires physical access to the region. Nuclear medicine supplies functional information at the cost of administered radionuclide exposure."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-65-comparison-matrix.svg",
+          "caption": "Technique choice depends on trade-offs rather than a universal ranking.",
+          "alt": "No single winner for every medical question",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Resolution: can two nearby structures be distinguished?",
+            "Convenience: time, portability, accessibility, patient access and expense.",
+            "Safety: ionising dose, strong-field hazards and procedure-specific risks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-use-a-justified-comparison-in-an-exam",
+      "title": "3. Use a justified comparison in an exam",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A strong answer compares techniques using the same criterion in the same sentence. For example, ultrasound offers live imaging without ionising radiation but has limited penetration through gas and bone; CT can image a wider range of deep structures rapidly but delivers an X-ray dose. Avoid saying one technique is always best or that non-ionising imaging is risk-free. Some questions deliberately require a trade-off instead of a single winner."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-66-comparison-decision.svg",
+          "caption": "Pick the physical signal that can reveal the required feature while respecting practical and safety constraints.",
+          "alt": "Start with the clinical question, then compare limitations",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare two choices",
+          "problem": "A patient needs a quick cross-sectional image of a suspected bone fracture near an air-filled region. Explain why CT may be preferred over ultrasound, and give one disadvantage.",
+          "steps": [
+            {
+              "title": "Imaging benefit",
+              "detail": "X-rays penetrate the region in a way that permits reconstruction of bone structures; ultrasound is strongly disrupted by gas/bone interfaces."
+            },
+            {
+              "title": "Trade-off",
+              "detail": "CT uses ionising radiation and is relatively expensive compared with a simple ultrasound examination."
+            }
+          ],
+          "answer": "CT may give useful deep anatomical detail, but involves X-ray dose.",
+          "meaning": "The question asks for a balanced comparison, not just a list of scanner names."
+        },
+        {
+          "type": "callout",
+          "title": "AQA assessment boundary",
+          "text": "Comparisons are restricted to resolution, convenience and safety considerations. Keep other comments subordinate to those criteria."
+        }
+      ]
+    }
+  ]
+}

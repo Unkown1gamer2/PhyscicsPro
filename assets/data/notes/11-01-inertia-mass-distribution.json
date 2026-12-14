@@ -1,0 +1,126 @@
+{
+  "id": "11-01-inertia-mass-distribution",
+  "title": "11.1 · Moment of Inertia: Mass Distribution",
+  "subtitle": "Why weight at the rim changes how difficult a wheel is to spin.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-spin-resistance-of-a-mass",
+      "title": "1. The spin-resistance of a mass",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A 2 kg mass at the rim of a wheel is much harder to accelerate rotationally than the same mass very close to its axle. Both have the same mass, but the outer mass travels through a greater distance for every radian, so it makes a larger contribution to rotational inertia. Moment of inertia \\(I\\) is the rotational counterpart of inertial mass: it depends on how the mass is distributed about the specified rotation axis, not simply on total mass."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-01-inertia-axis-rings.svg",
+          "caption": "Equal masses at different radii give very different contributions to moment of inertia.",
+          "alt": "Where mass sits matters more than how much you see",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Moment of inertia",
+          "text": "The sum of each small mass times the square of its perpendicular distance from the axis of rotation. SI unit: \\(\\mathrm{kg\\,m^2}\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "I=\\sum_i m_i r_i^2",
+          "label": "Moment of inertia for particles about a specified axis"
+        }
+      ]
+    },
+    {
+      "id": "section-02-from-one-particle-to-a-whole-object",
+      "title": "2. From one particle to a whole object",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A single particle at perpendicular distance \\(r\\) contributes \\(mr^2\\). To model an object made of small pieces, calculate \\(mr^2\\) for each piece and add. Moving a mass twice as far from the axis multiplies its contribution by four. This quadratic dependence explains why flywheel rims can be efficient stores of rotational kinetic energy."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-02-inertia-fourfold.svg",
+          "caption": "Each highlighted point mass contributes in proportion to the square of its radius.",
+          "alt": "Distance doubles; inertia contribution quadruples",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "I=mr^2\\qquad\\text{(one point mass)}",
+          "label": "Special case for a particle"
+        },
+        {
+          "type": "example",
+          "title": "Two point masses on a light rod",
+          "problem": "Two 0.30 kg masses are fixed at perpendicular radii 0.20 m and 0.50 m from a light axle. Find their combined moment of inertia.",
+          "steps": [
+            {
+              "title": "Calculate each contribution",
+              "detail": "\\(I_1=0.30(0.20)^2=0.012\\,\\mathrm{kg\\,m^2}\\), \\(I_2=0.30(0.50)^2=0.075\\,\\mathrm{kg\\,m^2}\\)."
+            },
+            {
+              "title": "Add contributions",
+              "detail": "\\(I=0.012+0.075=0.087\\,\\mathrm{kg\\,m^2}\\)."
+            }
+          ],
+          "answer": "I=0.087\\,\\mathrm{kg\\,m^2}",
+          "meaning": "The outer mass contributes over six times as much inertia even though the two masses are identical."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-axis-belongs-in-the-answer",
+      "title": "3. The axis belongs in the answer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A uniform disc rotating around its central axle has a different moment of inertia from the same disc rotating about another axis. You must always name or infer the correct rotation axis. In AQA questions, the expression for an extended solid object will be provided if it is needed; you are expected to use the expression correctly and interpret its physical meaning."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-03-inertia-axis-choice.svg",
+          "caption": "Moving the rotation axis changes the distances used in the sum.",
+          "alt": "The same object can resist rotation differently",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Do not confuse quantities",
+          "text": "Mass is measured in kg; moment of inertia is measured in \\(\\mathrm{kg\\,m^2}\\). A larger radius does not increase mass, but it greatly increases rotational inertia."
+        },
+        {
+          "type": "example",
+          "title": "Change the radius",
+          "problem": "A 0.50 kg point mass moves from 0.10 m to 0.30 m from an axle. How many times greater is its contribution to \\(I\\)?",
+          "steps": [
+            {
+              "title": "Form the ratio",
+              "detail": "\\(I_2/I_1=(r_2/r_1)^2\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\((0.30/0.10)^2=9\\)."
+            }
+          ],
+          "answer": "9\\text{ times larger}",
+          "meaning": "The mass and axis remain unchanged; only radial position changes."
+        }
+      ]
+    }
+  ]
+}

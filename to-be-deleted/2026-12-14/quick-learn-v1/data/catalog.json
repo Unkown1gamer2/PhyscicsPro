@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "topics": [
+    {
+      "id": "measurements",
+      "label": "Measurements & Errors",
+      "year": "year1",
+      "spec": "3.1"
+    },
+    {
+      "id": "particles",
+      "label": "Particles & Radiation",
+      "year": "year1",
+      "spec": "3.2"
+    },
+    {
+      "id": "waves",
+      "label": "Waves",
+      "year": "year1",
+      "spec": "3.3"
+    },
+    {
+      "id": "mechanics",
+      "label": "Mechanics & Materials",
+      "year": "year1",
+      "spec": "3.4"
+    },
+    {
+      "id": "electricity",
+      "label": "Electricity",
+      "year": "year1",
+      "spec": "3.5"
+    },
+    {
+      "id": "further-mechanics",
+      "label": "Further Mechanics & Thermal",
+      "year": "year2",
+      "spec": "3.6"
+    },
+    {
+      "id": "fields",
+      "label": "Fields & Their Consequences",
+      "year": "year2",
+      "spec": "3.7"
+    },
+    {
+      "id": "nuclear",
+      "label": "Nuclear Physics",
+      "year": "year2",
+      "spec": "3.8"
+    },
+    {
+      "id": "astrophysics",
+      "label": "Astrophysics",
+      "year": "options",
+      "spec": "3.9"
+    },
+    {
+      "id": "medical",
+      "label": "Medical Physics",
+      "year": "options",
+      "spec": "3.10"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering Physics",
+      "year": "options",
+      "spec": "3.11"
+    },
+    {
+      "id": "turning-points",
+      "label": "Turning Points in Physics",
+      "year": "options",
+      "spec": "3.12"
+    },
+    {
+      "id": "electronics",
+      "label": "Electronics",
+      "year": "options",
+      "spec": "3.13"
+    }
+  ]
+}

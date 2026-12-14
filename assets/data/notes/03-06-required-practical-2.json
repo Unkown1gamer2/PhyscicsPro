@@ -1,0 +1,222 @@
+{
+  "id": "03-06-required-practical-2",
+  "title": "03.6 · Required Practical 2 — Double Slit and Diffraction Grating",
+  "subtitle": "Full practical methods, data reduction, uncertainties and wavelength determination.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.2.1 · Required practical 2",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-aim-and-experimental-strategy",
+      "title": "1. Aim and experimental strategy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Required practical 2 covers *both* Young’s double-slit interference and interference using a plane transmission diffraction grating. The experiments use patterns of maxima to estimate the wavelength of monochromatic light. Record enough values to evaluate uncertainty instead of taking one fringe or angle reading."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-27-practical-two-overview.svg",
+          "caption": "Two branches of the same required practical: fringe spacing and grating orders.",
+          "alt": "Side-by-side Young slit and diffraction grating laboratory benches",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Laser safety",
+          "text": "Never look into the direct beam or a specular reflection. Secure the laser; keep the beam below eye level and use a matte beam stop. Follow local laboratory risk assessment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use a darkened region if necessary to view the pattern, but maintain enough light to handle equipment safely. A single source ensures coherence at double slits; the grating produces sharply separated principal maxima."
+        }
+      ]
+    },
+    {
+      "id": "section-02-young-s-double-slit-measurements",
+      "title": "2. Young’s double slit: measurements",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Clamp the laser and illuminate the double slits. Arrange a screen perpendicular to the beam at measured distance D.",
+            "Measure D from the slit plane to the screen using a metre rule, noting its resolution and the reference points.",
+            "Mark several adjacent bright fringes and measure the distance x spanning N fringe intervals. Use w = x/N.",
+            "Repeat at several D values if practical, while keeping slit separation s fixed. A plot of w against D has gradient λ/s.",
+            "Use known s from the slide manufacturer or a reliable separate measurement, then calculate λ = ws/D."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-28-fringe-many-intervals.svg",
+          "caption": "Measure a span containing many fringe gaps, then divide by the number of gaps.",
+          "alt": "Screen with 11 bright fringes and a bracket spanning ten intervals",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda=\\frac{ws}{D}\\quad\\text{with}\\quad w=\\frac{x}{N}",
+          "label": "Wavelength by Young’s fringes"
+        },
+        {
+          "type": "example",
+          "title": "Use ten spacings",
+          "problem": "Ten adjacent fringe intervals occupy 29.0 mm. D = 2.00 m and s = 0.40 mm. Find λ.",
+          "steps": [
+            {
+              "title": "1. Find w",
+              "detail": "\\(w=29.0\\,\\mathrm{mm}/10=2.90\\,\\mathrm{mm}\\)."
+            },
+            {
+              "title": "2. Convert and rearrange",
+              "detail": "\\(\\lambda=ws/D\\)."
+            },
+            {
+              "title": "3. Substitute",
+              "detail": "\\(\\lambda=(2.90\\times10^{-3})(4.00\\times10^{-4})/2.00\\)."
+            }
+          ],
+          "answer": "\\(\\lambda=5.80\\times10^{-7}\\,\\mathrm m=580\\,\\mathrm{nm}\\).",
+          "meaning": "The spacing measurement averages over ten gaps, lowering the relative effect of an endpoint reading error."
+        }
+      ]
+    },
+    {
+      "id": "section-03-grating-measuring-an-order-angle",
+      "title": "3. Grating: measuring an order angle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Replace double slits with a transmission diffraction grating. At normal incidence the central order is n = 0, with first orders at positive and negative angles on either side. Grating line density may be quoted in lines per millimetre; convert to groove spacing d in metres."
+        },
+        {
+          "type": "equation",
+          "latex": "d=\\frac{1}{N_{\\mathrm{lines/m}}}\\qquad d\\sin\\theta=n\\lambda",
+          "label": "Normal-incidence transmission grating"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-29-grating-angle-method.svg",
+          "caption": "Measure the angle to an order: geometry uses tan θ = y/D when the screen is parallel to the grating.",
+          "alt": "Grating, central order, first-order spots, screen y and distance D",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Measure the grating-to-screen distance D and lateral offset y of the nth-order maximum from the central spot.",
+            "Calculate θ = arctan(y/D), keeping the calculator in degrees or radians consistently.",
+            "Convert grating line density to d, then calculate λ = d sinθ / n.",
+            "Measure +n and −n orders; average symmetric angles or offsets to reduce alignment error."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Do not confuse",
+          "text": "For a grating the normal-incidence condition is \\(d\\sin\\theta=n\\lambda\\), not Young’s fringe-spacing equation."
+        }
+      ]
+    },
+    {
+      "id": "section-04-graph-methods-uncertainty-and-evaluation",
+      "title": "4. Graph methods, uncertainty and evaluation",
+      "blocks": [
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-30-grating-error-sources.svg",
+          "caption": "Uncertainties arise at the grating orientation, screen position and spot centre.",
+          "alt": "Three annotated sources of uncertainty in grating setup",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "For Young’s experiment, a plot of w versus D may produce a well-defined gradient. Repeated positions, narrow pencil marks, large spans and accurate screen distance improve the result. The slit gap is often a manufacturer-specified value; its uncertainty still matters."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the grating, use multiple measurable orders where possible and compare λ from n = 1, 2 and more, subject to the maximum order available. Angular uncertainty can become significant at small displacement; choose a sufficiently large D without making spots too dim."
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{percentage uncertainty in }\\lambda\\approx\\text{percentage uncertainty in }w+\\text{in }s+\\text{in }D",
+          "label": "Approximate upper bound in product/division method"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Record units and resolutions, including the screen ruler and grating specification.",
+            "Report a justified number of significant figures.",
+            "Identify possible misalignment rather than claiming every discrepancy is random.",
+            "Compare the measured wavelength with an appropriately cited or manufacturer value if available."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Fair conclusion",
+          "text": "Explain whether two independent ways of estimating wavelength agree within their estimated uncertainties."
+        }
+      ]
+    },
+    {
+      "id": "section-05-derive-the-grating-equation",
+      "title": "5. Derive the grating equation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine parallel incoming wavefronts reaching neighbouring slit centres a distance d apart. At an observation angle θ to the grating normal, a ray from one slit travels an additional distance d sinθ relative to its neighbour. For an interference maximum, this path difference must be an integer number n of wavelengths."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-31-grating-path-triangle.svg",
+          "caption": "The small right-angle triangle has hypotenuse d and path-difference side d sin θ.",
+          "alt": "Neighbouring rays from grating slits with path-difference triangle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta=d\\sin\\theta=n\\lambda\\quad(n=0,1,2,\\dots)",
+          "label": "Constructive grating orders, normal incidence"
+        },
+        {
+          "type": "example",
+          "title": "First order wavelength",
+          "problem": "A grating has 600 lines per mm. First order maxima are seen at ±20.5°. Find λ.",
+          "steps": [
+            {
+              "title": "1. Convert spacing",
+              "detail": "600 lines mm⁻¹ = \\(6.00\\times10^5\\,\\mathrm{lines\\,m^{-1}}\\), so \\(d=1.667\\times10^{-6}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Use order formula",
+              "detail": "\\(\\lambda=d\\sin(20.5^\\circ)/1\\)."
+            },
+            {
+              "title": "3. Evaluate",
+              "detail": "\\(\\lambda=1.667\\times10^{-6}\\times0.350=5.84\\times10^{-7}\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(\\lambda\\approx584\\,\\mathrm{nm}\\).",
+          "meaning": "The grating spacing is not the same as the slit width."
+        },
+        {
+          "type": "callout",
+          "title": "Researcher habit",
+          "text": "Always preserve the raw observations in a table. A polished graph is no substitute for recorded raw measurements and uncertainty."
+        }
+      ]
+    }
+  ]
+}

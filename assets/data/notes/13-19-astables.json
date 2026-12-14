@@ -1,0 +1,122 @@
+{
+  "id": "13-19-astables",
+  "title": "13.19 · Astable Oscillators and Clock Signals",
+  "subtitle": "Generate regular digital pulses and quantify their timing.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.5.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-astable-means-no-stable-resting-state",
+      "title": "1. Astable means no stable resting state",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An astable oscillator switches repeatedly between high and low output states without a separate triggering pulse. Its rectangular output supplies clock pulses for counters and other sequential circuits. The switching is typically controlled by charging and discharging in an external resistance–capacitance timing network."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-56-astable-rc.svg",
+          "caption": "The RC time scale sets the approximate oscillation period for a particular circuit.",
+          "alt": "A capacitor controls when the next pulse begins",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Astable oscillator",
+          "text": "A circuit with no stable output state, continually switching between high and low."
+        },
+        {
+          "type": "callout",
+          "title": "Specification scope",
+          "text": "Know how an external RC network can vary frequency; a specific 555 timer or transistor circuit is not required."
+        }
+      ]
+    },
+    {
+      "id": "section-02-frequency-pulse-width-and-duty-cycle",
+      "title": "2. Frequency, pulse width and duty cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Let the high duration be \\(t_H\\) and low duration be \\(t_L\\). The period is their sum; frequency is its reciprocal. Duty cycle is the fraction of the period that the output stays high, usually as a percentage. Mark-to-space ratio compares the high and low durations directly."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-57-astable-pulses.svg",
+          "caption": "Duty cycle and mark-to-space ratio answer different questions.",
+          "alt": "Pulse width is not the whole period",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "T=t_H+t_L\\,,\\qquad f=\\frac1T",
+          "label": "Pulse period and frequency"
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathrm{duty\\ cycle}=\\frac{t_H}{T}\\times100\\%",
+          "label": "Percentage high-time"
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathrm{mark:space}=t_H:t_L",
+          "label": "High-to-low time ratio"
+        }
+      ]
+    },
+    {
+      "id": "section-03-control-the-clock-by-changing-r-or-c",
+      "title": "3. Control the clock by changing R or C",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Increasing timing resistance or capacitance generally increases the charging/discharging time and lowers running frequency, for a given oscillator configuration. This is the practical significance of an external RC timing network. The exact numerical relationship depends on the circuit, so use component-specific formulas only if supplied."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-58-astable-control.svg",
+          "caption": "A slower charging network stretches the period.",
+          "alt": "Longer RC timing produces fewer clock pulses each second",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Read an asymmetric pulse",
+          "problem": "An oscillator is high for 2.0 ms and low for 3.0 ms. Calculate period, frequency, duty cycle and mark-to-space ratio.",
+          "steps": [
+            {
+              "title": "Period",
+              "detail": "\\(T=2.0+3.0=5.0\\,\\mathrm{ms}\\)."
+            },
+            {
+              "title": "Frequency",
+              "detail": "\\(f=1/0.005=200\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "Duty cycle",
+              "detail": "\\(2.0/5.0\\times100=40\\%\\)."
+            },
+            {
+              "title": "Ratio",
+              "detail": "\\(2:3\\)."
+            }
+          ],
+          "answer": "T=5.0\\,\\mathrm{ms};\\ f=200\\,\\mathrm{Hz};\\ 40\\%;\\ 2:3",
+          "meaning": "Do not treat high-time as the period unless low-time is negligible."
+        }
+      ]
+    }
+  ]
+}

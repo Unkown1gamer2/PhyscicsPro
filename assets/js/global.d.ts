@@ -17,6 +17,7 @@ declare global {
     openDataSheet: () => void;
     handleStartNow: () => void;
     handleSampleAnswer: () => void;
+    toggleTopicDropdown: (element: HTMLElement) => void;
     scrollToTop: () => void;
     toggleTheme: () => void;
     updateThemeToggleIcon: () => void;

@@ -1,0 +1,139 @@
+{
+  "id": "11-16-refrigerators-heat-pumps",
+  "title": "11.16 · Refrigerators, Heat Pumps and COP",
+  "subtitle": "Move heat uphill using work and calculate cooling/heating performance.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.6",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-heat-engine-run-in-reverse-needs-work-input",
+      "title": "1. A heat engine run in reverse needs work input",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A refrigerator or a heat pump uses external work to move energy from a cooler region to a warmer one, against the natural direction of heat flow. Both devices have the same basic energy balance: energy extracted from the cold side plus work input equals energy delivered at the hot side. The useful output differs: a refrigerator aims to remove heat from the cold space, whereas a heat pump aims to deliver heat to the warm space."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-46-reverse-heat-flow.svg",
+          "caption": "A refrigerator values cooling \\(Q_C\\); a heat pump values delivered heating \\(Q_H\\).",
+          "alt": "One machine, two useful outputs",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "Q_{\\mathrm H}=Q_{\\mathrm C}+W",
+          "label": "Energy balance for a refrigerator or heat pump"
+        },
+        {
+          "type": "definition",
+          "term": "Coefficient of performance (COP)",
+          "text": "Useful heat transferred divided by the work input. COP can be greater than one because the device transfers existing thermal energy rather than making it entirely from work."
+        }
+      ]
+    },
+    {
+      "id": "section-02-choose-the-correct-cop-numerator",
+      "title": "2. Choose the correct COP numerator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For refrigeration, COP uses energy removed from the cold interior \\(Q_C\\). For heat-pump heating, COP uses the energy supplied to the warm interior \\(Q_H\\). This is the main exam trap: the denominator is work input in both, but the numerator is chosen by the desired use. The ideal reversible maximum expressions depend on source and sink temperatures in kelvin; real devices have lower COP."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-47-reverse-cop-side.svg",
+          "caption": "The two COP numerators differ even when the same physical device is used.",
+          "alt": "Cold-side benefit or hot-side benefit?",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathrm{COP}_{\\mathrm{ref}}=\\frac{Q_C}{W}\\qquad\\mathrm{COP}_{\\mathrm{hp}}=\\frac{Q_H}{W}",
+          "label": "Refrigerator and heat-pump performance"
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathrm{COP}_{\\mathrm{ref,max}}=\\frac{T_C}{T_H-T_C},\\quad\\mathrm{COP}_{\\mathrm{hp,max}}=\\frac{T_H}{T_H-T_C}",
+          "label": "Reversible maximum COP (kelvin)"
+        },
+        {
+          "type": "example",
+          "title": "Heat pump energy balance",
+          "problem": "A heat pump uses 500 J of electrical work to transfer 1500 J from the outside environment. Find heat delivered indoors and heating COP.",
+          "steps": [
+            {
+              "title": "Energy conservation",
+              "detail": "\\(Q_H=Q_C+W=1500+500=2000\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Heating COP",
+              "detail": "\\(\\mathrm{COP}_{hp}=2000/500=4.0\\)."
+            }
+          ],
+          "answer": "Q_H=2000\\,\\mathrm J,\\quad \\mathrm{COP}_{hp}=4.0",
+          "meaning": "The 2000 J delivered is not entirely created from electrical input; 1500 J came from outside."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-smaller-temperature-lift-is-easier",
+      "title": "3. A smaller temperature lift is easier",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The larger the hot-to-cold temperature difference, the more work is needed for the same idealised quantity of transferred heat. For an ideal reversible refrigerator between 280 K and 300 K, the theoretical COP is 14; if the hot-side temperature rises to 320 K with the cold side fixed at 280 K, the ideal COP drops to 7. This provides the engineering intuition behind energy-efficient low-temperature heating systems."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-48-reverse-lift-cop.svg",
+          "caption": "The ideal COP falls sharply as the temperature lift increases.",
+          "alt": "A bigger temperature gap costs more work",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "The theoretical COP limit",
+          "problem": "An ideal heat pump operates with outside source 278 K and indoor sink 308 K. Find its maximum heating COP.",
+          "steps": [
+            {
+              "title": "Use kelvin temperatures",
+              "detail": "\\(T_C=278\\,\\mathrm K,\\;T_H=308\\,\\mathrm K\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(\\mathrm{COP}_{hp,max}=308/(308-278)=308/30\\approx10.3\\)."
+            }
+          ],
+          "answer": "\\mathrm{COP}_{hp,max}\\approx10.3",
+          "meaning": "A practical heat pump is below this ideal reversible upper limit."
+        },
+        {
+          "type": "callout",
+          "title": "Not perpetual motion",
+          "text": "A COP greater than one does not break conservation of energy: work is used to transfer additional thermal energy already present in the environment. Do not call COP a thermal efficiency."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Refrigerator: useful cooling \\(Q_C\\), so \\(\\mathrm{COP}_{ref}=Q_C/W\\).",
+            "Heat pump: useful heating \\(Q_H\\), so \\(\\mathrm{COP}_{hp}=Q_H/W\\).",
+            "Ideal \\(\\mathrm{COP}_{hp}=\\mathrm{COP}_{ref}+1\\) for the same reservoirs and reversible device."
+          ]
+        }
+      ]
+    }
+  ]
+}

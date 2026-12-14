@@ -1,0 +1,10 @@
+Upgrade my existing Physics Pro Quick Learn V1 to the attached **finished Quick Learn V2**.
+
+The code is ALREADY WRITTEN. Your task is **integration and testing only**, not redesigning the feature.
+
+1. Back up the current Quick Learn files. Inspect the existing live project and preserve its `/quick-learn` route.
+2. Replace ONLY `quick-learn.html`, `assets/css/quick-learn.css`, `assets/js/quick-learn.js`, `assets/data/quick-learn/{videos,catalog,sources,review_queue}.json`, `tools/{import_shorts,import_videos,publish_reviewed}.py`, `tools/requirements.txt`, the optional workflow example, and Quick Learn-specific tests with the supplied V2 versions. Merge any user-added video data instead of blindly deleting it. Do not change shared global CSS/JS, header/footer, Liquid Glass navigation, Notes, MultiLearn, Videos, Exam Questions, authentication or homepage unless essential for a broken route.
+3. V2 intentionally replaces the narrow 9:16 phone mock-up with a responsive **16:9 landscape short-video player**. Keep the right-side arrows, keyboard/swipe navigation, mixed feed, Year 1/Year 2/Options filters, topic filter, YouTube click-to-load consent, and quizzes after every 2 videos.
+4. The new pilot has **14 standalone short YouTube videos** (3:40–6:59), mostly from InkPhysics plus two from ZPhysics. They are NOT native Shorts or chapter clips. Do not invent video IDs or claim playback is verified. Check real playback and note any failures. Quiz drafts are topic-aligned but not verified against exact video transcripts.
+5. Run `python -m unittest discover -s tests -v`, `node --check assets/js/quick-learn.js`, and the supplied frontend smoke test using a temporary `.cjs` copy if the project uses `"type":"module"`. Test the page in a real browser at desktop and mobile widths, with dark mode, and check the console.
+6. Report exactly what you changed, what passed, and any playback/quiz verification still needed. Do not start unrelated tasks.

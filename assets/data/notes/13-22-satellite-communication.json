@@ -1,0 +1,107 @@
+{
+  "id": "13-22-satellite-communication",
+  "title": "13.22 · Satellite Communication Links",
+  "subtitle": "Uplink, downlink, microwave bands and propagation delay.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.6.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-satellites-are-relay-stations",
+      "title": "1. Why satellites are relay stations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A communications satellite receives a signal from an Earth station, processes or frequency-translates it, then retransmits it towards another region. Uplink means Earth to satellite; downlink means satellite to Earth. They normally use different frequency allocations to prevent a powerful transmitted signal from overwhelming a receiver on the same equipment."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-65-satellite-link.svg",
+          "caption": "A satellite relays microwave communication over large ground distances.",
+          "alt": "Separate uplink and downlink channels preserve reception",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Receiver de-sensing",
+          "text": "Reduced receiver sensitivity when a strong nearby transmission interferes with weak incoming signals."
+        },
+        {
+          "type": "callout",
+          "title": "Key AQA phrase",
+          "text": "Uplink and downlink need different frequencies so receivers are not de-sensed."
+        }
+      ]
+    },
+    {
+      "id": "section-02-frequency-and-line-of-sight",
+      "title": "2. Frequency and line of sight",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Satellite links commonly use microwave bands where directional antennas are practical. Their signals travel approximately in straight lines, so stations need a clear view of the satellite. The exact frequencies vary across services and bands; common examples include C-, Ku- and Ka-band systems. Higher-frequency links can offer broad bandwidth but may suffer more rain attenuation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-66-satellite-bands.svg",
+          "caption": "Separate carrier bands allow multiple links to coexist.",
+          "alt": "Spectrum is partitioned into different radio services",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Uplink: Earth station → satellite.",
+            "Downlink: satellite → Earth station.",
+            "Geostationary satellites appear fixed relative to a point on Earth but introduce noticeable path delay."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-estimate-the-propagation-time",
+      "title": "3. Estimate the propagation time",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a geostationary satellite, the altitude above Earth’s surface is roughly 35,800 km. A simplified up-and-down path is therefore about twice that altitude, with actual slant range sometimes longer. An estimate of delay follows directly from distance divided by the speed of light."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-67-satellite-delay.svg",
+          "caption": "Space-based relays trade huge coverage for longer propagation paths.",
+          "alt": "Even light needs time for a satellite round trip",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Minimum one-relay delay",
+          "problem": "Estimate the travel time for a ground→geostationary satellite→ground signal using two vertical 35,800 km legs and \\(c=3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Path",
+              "detail": "\\(d=2\\times35\\,800\\,\\mathrm{km}=7.16\\times10^7\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Time",
+              "detail": "\\(t=d/c=7.16\\times10^7/(3.0\\times10^8)\\)."
+            }
+          ],
+          "answer": "t\\approx0.239\\,\\mathrm s",
+          "meaning": "This is an idealised one-way via-satellite delay without processing."
+        }
+      ]
+    }
+  ]
+}

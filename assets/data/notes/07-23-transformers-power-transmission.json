@@ -1,0 +1,126 @@
+{
+  "id": "07-23-transformers-power-transmission",
+  "title": "07.23 · Transformers and High-Voltage Power Transmission",
+  "subtitle": "Follow voltage, current and unavoidable losses through the grid.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.6",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-transformer-transfers-energy-by-changing-",
+      "title": "1. A transformer transfers energy by changing flux",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transformer has primary and secondary coils linked by a changing magnetic flux in a magnetic core. An alternating input produces changing core flux, which induces emf in both coils. In an ideal transformer the ratio of secondary to primary voltage equals the ratio of turns: \\(V_s/V_p=N_s/N_p\\). A static dc supply does not produce sustained transformer action in the ideal steady state."
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{V_s}{V_p}=\\frac{N_s}{N_p}",
+          "label": "Ideal transformer rms voltages"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-67-transformer-core.svg",
+          "caption": "More turns on the secondary means a higher secondary voltage.",
+          "alt": "One changing flux links two coils",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Step-up and step-down",
+          "text": "Step-up voltage means more turns on the secondary. It does not create energy."
+        }
+      ]
+    },
+    {
+      "id": "section-02-power-and-efficiency",
+      "title": "2. Power and efficiency",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For an ideal transformer, input and output powers are equal: \\(V_pI_p=V_sI_s\\). Therefore a step-up in voltage accompanies a step-down in current. A real transformer has efficiency below 100% because of winding resistance, eddy currents, hysteresis, leakage flux and other losses. Thin insulated core laminations reduce eddy-current loops."
+        },
+        {
+          "type": "equation",
+          "latex": "\\eta=\\frac{P_{\\rm out}}{P_{\\rm in}}\\times100\\%,\\qquad V_pI_p\\approx V_sI_s",
+          "label": "Power equality exact only for an ideal transformer"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-68-transformer-losses.svg",
+          "caption": "Resistive heating, eddy currents and core losses reduce output power.",
+          "alt": "Where real transformer energy goes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Transformer turns ratio",
+          "problem": "A transformer has 250 turns on its primary and 1500 on its secondary. With a 12 V rms input, calculate ideal output voltage.",
+          "steps": [
+            {
+              "title": "Turns ratio",
+              "detail": "\\(N_s/N_p=1500/250=6\\)."
+            },
+            {
+              "title": "Output voltage",
+              "detail": "\\(V_s=12\\times6=72\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(72\\,\\mathrm{V\\ rms}\\)",
+          "meaning": "The secondary has six times the primary turns."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-transmission-uses-high-voltage",
+      "title": "3. Why transmission uses high voltage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Transmitting the same electrical power at a higher voltage allows a lower line current because \\(P=VI\\) for a power-factor-one approximation. Resistive loss in a cable is \\(P_{\\rm loss}=I^2R\\), so reducing current sharply reduces heating. If current is halved at fixed line resistance, resistive power loss becomes one quarter. Transformers allow grid voltage to be stepped up for transmission and back down for use."
+        },
+        {
+          "type": "equation",
+          "latex": "P_{\\rm loss}=I^2R",
+          "label": "Line resistance heating"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-69-transformer-grid.svg",
+          "caption": "High transmission voltage means lower current for the same transferred power.",
+          "alt": "Step up to reduce I²R transmission losses",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare transmission losses",
+          "problem": "A line has resistance 8.0 Ω. Compare cable losses for currents 100 A and 25 A.",
+          "steps": [
+            {
+              "title": "Initial",
+              "detail": "\\(P_1=100^2\\times8.0=80,000\\,\\mathrm W\\)."
+            },
+            {
+              "title": "Reduced current",
+              "detail": "\\(P_2=25^2\\times8.0=5,000\\,\\mathrm W\\)."
+            }
+          ],
+          "answer": "\\(80\\,\\mathrm{kW}\\) versus \\(5.0\\,\\mathrm{kW}\\)",
+          "meaning": "Quartering current reduces resistive loss by a factor of 16."
+        }
+      ]
+    }
+  ]
+}

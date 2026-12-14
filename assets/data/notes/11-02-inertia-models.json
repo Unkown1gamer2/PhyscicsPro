@@ -1,0 +1,124 @@
+{
+  "id": "11-02-inertia-models",
+  "title": "11.2 · Moment of Inertia: Shapes and Models",
+  "subtitle": "Compare hoops, discs and composite rotating systems.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.1",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-hoop-a-disc-and-a-solid-cylinder",
+      "title": "1. A hoop, a disc and a solid cylinder",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine two flywheels of equal mass and radius: one a thin hoop with nearly all mass at its outer rim, the other a solid disc containing material nearer the axle. The hoop has the larger moment of inertia, because more of its mass sits at the largest radius. As an illustrative comparison, the familiar central-axis models are \\(I_{\\mathrm{hoop}}=MR^2\\) and \\(I_{\\mathrm{disc}}=\\tfrac12MR^2\\), but AQA supplies extended-body formulae when required."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-04-inertia-hoop-disc.svg",
+          "caption": "The thin hoop puts more of its mass at the rim than a uniform solid disc.",
+          "alt": "Same mass, same radius; different spin resistance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "More mass at larger perpendicular distances → greater \\(I\\).",
+            "More total mass, with the same shape and size → proportionally greater \\(I\\).",
+            "A different axis can change \\(I\\) even if the mass and shape stay fixed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-pick-the-correct-formula-and-its-axis",
+      "title": "2. Pick the correct formula — and its axis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There is no single universal \\(I=MR^2\\) formula for every extended object. For a compound system, combine the provided moment-of-inertia values only when they refer to the same rotation axis. A point-mass expression can always be used to reason about a simple set of discrete masses; for a continuous object, use its supplied geometric expression."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-05-inertia-mass-map.svg",
+          "caption": "Mass at larger radius carries more rotational inertia per kilogram.",
+          "alt": "A colour map of rotational importance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Provided disc formula",
+          "problem": "A uniform disc of mass 3.0 kg and radius 0.40 m has \\(I=\\tfrac12MR^2\\). Find \\(I\\).",
+          "steps": [
+            {
+              "title": "Use supplied expression",
+              "detail": "\\(I=\\tfrac12MR^2\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(I=0.5(3.0)(0.40)^2=0.24\\,\\mathrm{kg\\,m^2}\\)."
+            }
+          ],
+          "answer": "0.24\\,\\mathrm{kg\\,m^2}",
+          "meaning": "Compare with a thin hoop of the same mass/radius: \\(0.48\\,\\mathrm{kg\\,m^2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-03-build-a-composite-wheel",
+      "title": "3. Build a composite wheel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A wheel can be idealised as a hub with two attached masses. If a fixed hub has moment of inertia \\(I_0\\) and external objects act like point masses, the total \\(I\\) is the sum of the hub’s own value and the point-mass terms. This makes it possible to understand a real engineering design without knowing every microscopic detail."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-06-inertia-composite.svg",
+          "caption": "For components on the same axis, inertia contributions add.",
+          "alt": "Assemble the parts, then add their moments",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "I_{\\mathrm{total}}=I_0+\\sum m_i r_i^2",
+          "label": "Composite rotating system"
+        },
+        {
+          "type": "example",
+          "title": "Disc with rim weights",
+          "problem": "A central disc has \\(I_0=0.25\\,\\mathrm{kg\\,m^2}\\). Two 0.40 kg weights are placed 0.50 m from the axle. Find total inertia.",
+          "steps": [
+            {
+              "title": "Weights",
+              "detail": "\\(\\Delta I=2(0.40)(0.50)^2=0.20\\,\\mathrm{kg\\,m^2}\\)."
+            },
+            {
+              "title": "Add the disc",
+              "detail": "\\(I=0.25+0.20=0.45\\,\\mathrm{kg\\,m^2}\\)."
+            }
+          ],
+          "answer": "I_{\\mathrm{total}}=0.45\\,\\mathrm{kg\\,m^2}",
+          "meaning": "Adding small rim masses can substantially alter a wheel’s rotational response."
+        },
+        {
+          "type": "callout",
+          "title": "Exam check",
+          "text": "For a compound model, each radius must be perpendicular to the common axle, not just any distance you can see in the picture."
+        }
+      ]
+    }
+  ]
+}

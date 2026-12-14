@@ -1,0 +1,113 @@
+{
+  "id": "13-02-mosfet-characteristics",
+  "title": "13.2 · MOSFET Characteristics and Threshold Voltage",
+  "subtitle": "Read current–voltage graphs and identify the controlling potentials.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.1.1",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-read-the-output-characteristic-family",
+      "title": "1. Read the output-characteristic family",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "MOSFET output characteristics show drain current \\(I_D\\) against drain–source voltage \\(V_{DS}\\) for different fixed gate–source voltages \\(V_{GS}\\). At very small \\(V_{DS}\\), the device can behave approximately like a voltage-dependent resistor. At larger \\(V_{DS}\\), the curve becomes flatter as the device enters a saturation region. Higher \\(V_{GS}\\) generally allows a larger drain current."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-04-mosfet-output.svg",
+          "caption": "Different fixed gate voltages give different drain-current versus drain-voltage characteristics.",
+          "alt": "A family of curves tells you what each gate setting permits",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Output characteristic",
+          "text": "A graph of drain current against drain-to-source voltage for a chosen gate-to-source voltage."
+        },
+        {
+          "type": "callout",
+          "title": "Do not confuse two kinds of saturation",
+          "text": "The MOSFET saturation region on an output graph is not the same as a fully on ideal switch with negligible voltage drop."
+        }
+      ]
+    },
+    {
+      "id": "section-02-transfer-curve-threshold-and-the-source-referenc",
+      "title": "2. Transfer curve, threshold and the source reference",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transfer characteristic plots drain current versus gate–source voltage for a specified drain–source voltage. Current remains very small below threshold, then increases as the gate field strengthens. Because source voltage may not equal ground in all circuits, the controlling quantity is always \\(V_{GS}\\), not simply gate voltage to ground."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-05-mosfet-transfer.svg",
+          "caption": "Current rises when the gate-to-source potential exceeds threshold.",
+          "alt": "The gate voltage is a control dial, not a drain-current supply",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V_{DS}=V_D-V_S",
+          "label": "Drain voltage measured relative to source"
+        },
+        {
+          "type": "example",
+          "title": "Finding the controlling voltage",
+          "problem": "A MOSFET source is at 1.0 V and its gate is at 4.5 V. Find \\(V_{GS}\\).",
+          "steps": [
+            {
+              "title": "Subtract potentials",
+              "detail": "\\(V_{GS}=V_G-V_S=4.5-1.0\\)."
+            }
+          ],
+          "answer": "\\(V_{GS}=3.5\\,\\mathrm V\\)",
+          "meaning": "A transistor with a raised source needs a correspondingly higher gate voltage."
+        }
+      ]
+    },
+    {
+      "id": "section-03-aqa-symbols-and-the-current-notation",
+      "title": "3. AQA symbols and the current notation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AQA refers to drain, source, gate, \\(V_{DS}\\), \\(V_{GS}\\), threshold voltage \\(V_{th}\\) and the device current characteristic. Some datasheets use \\(I_{DSS}\\) for a characteristic drain-current parameter; its exact convention depends on the device family. In examination work, use the symbol and definition supplied by the question or datasheet rather than assuming it means the same thing as the actual load current in every circuit."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-06-mosfet-terminals.svg",
+          "caption": "Measure potential differences between the named pins.",
+          "alt": "Name the three terminals before using the graph",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "An insulated gate provides very high input resistance.",
+            "Use n-channel enhancement-mode operation for this AQA option.",
+            "Read \\(I_D\\) and \\(V_{DS}\\) from the specified \\(V_{GS}\\) curve."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Scope",
+          "text": "Detailed semiconductor fabrication and p-channel or depletion-mode devices are not required here."
+        }
+      ]
+    }
+  ]
+}

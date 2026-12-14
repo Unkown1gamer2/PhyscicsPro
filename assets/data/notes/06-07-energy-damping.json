@@ -1,0 +1,121 @@
+{
+  "id": "06-07-energy-damping",
+  "title": "06.7 · Energy in SHM and Damping",
+  "subtitle": "Track where energy goes through a cycle and as oscillations decay.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.3",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-energy-swaps-stores-without-leaving-the-osc",
+      "title": "1. Energy swaps stores without leaving the oscillator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In ideal undamped SHM, total mechanical energy is constant. For a mass on a spring, elastic potential energy grows with the square of displacement from equilibrium and kinetic energy fills the remainder. At a turning point kinetic energy is zero; at equilibrium potential energy relative to the equilibrium position is minimum and speed maximum."
+        },
+        {
+          "type": "equation",
+          "latex": "E_\\mathrm{total}=\\tfrac12 kA^2",
+          "label": "Ideal spring oscillator total energy"
+        },
+        {
+          "type": "equation",
+          "latex": "E_\\mathrm p=\\tfrac12 kx^2\\qquad E_\\mathrm k=\\tfrac12 k(A^2-x^2)",
+          "label": "Energy against displacement"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-19.svg",
+          "caption": "At x = 0 kinetic energy is greatest; at ±A elastic energy is greatest.",
+          "alt": "Two energy stores, one constant total",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Model note",
+          "text": "These expressions are for an ideal mass–spring oscillator using displacement from equilibrium. For a vertical spring, gravity contributes a constant shift to the combined potential energy reference."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-two-energy-curves-have-half-the-period",
+      "title": "2. The two energy curves have half the period",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Displacement changes sign once every half cycle, but energies are proportional to squares. As a result, kinetic and potential energy exchange twice during every complete oscillation. A diagram of E against time has period T/2, unlike the x–t curve which repeats after T."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-20.svg",
+          "caption": "The total energy line is flat even though kinetic and potential vary.",
+          "alt": "Energy trades places twice per cycle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Energy at a displacement",
+          "problem": "A mass–spring oscillator has k = 80 N m⁻¹ and amplitude 0.050 m. Calculate total energy and elastic potential energy at x = 0.030 m.",
+          "steps": [
+            {
+              "title": "Total energy",
+              "detail": "\\(E=\\tfrac12 kA^2=0.5\\times80\\times0.050^2=0.100\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Elastic energy",
+              "detail": "\\(E_p=0.5\\times80\\times0.030^2=0.036\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Kinetic energy",
+              "detail": "\\(E_k=0.100-0.036=0.064\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(E=0.100\\,\\mathrm J,\\;E_p=0.036\\,\\mathrm J,\\;E_k=0.064\\,\\mathrm J\\)",
+          "meaning": "Energy conservation makes many speed calculations possible without solving x(t)."
+        }
+      ]
+    },
+    {
+      "id": "section-03-damping-removes-energy-and-amplitude",
+      "title": "3. Damping removes energy and amplitude",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Damping occurs when non-conservative forces such as drag or friction transfer energy away from the oscillator. With weak damping, the period remains close to the undamped value while the amplitude gradually decays. For stronger damping the motion may be too strongly suppressed to cross equilibrium repeatedly."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-21.svg",
+          "caption": "A damped oscillator loses amplitude and energy over time.",
+          "alt": "The decaying oscillation envelope",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Underdamped: oscillates with a decreasing amplitude.",
+            "Critical damping: returns towards equilibrium rapidly without overshoot in a standard linear model.",
+            "Overdamped: returns without oscillating but more slowly than at critical damping."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam distinction",
+          "text": "Damping describes energy loss. Driving is an external periodic force supplying energy. They are different ideas."
+        }
+      ]
+    }
+  ]
+}

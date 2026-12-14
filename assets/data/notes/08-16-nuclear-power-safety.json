@@ -1,0 +1,107 @@
+{
+  "id": "08-16-nuclear-power-safety",
+  "title": "08.16 · Nuclear Power Safety and Waste",
+  "subtitle": "Shielding, residual heat, remote handling and balanced evaluation.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.8",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-fundamental-safety-goals",
+      "title": "1. The fundamental safety goals",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nuclear safety requires controlling reactivity, removing heat and containing radioactive material. Shielding reduces exposure; remote fuel handling avoids unnecessary close contact; barriers contain radioactive releases. An emergency shutdown stops the chain reaction rapidly, but fission products continue to release decay heat. Cooling therefore remains essential even after the reactor becomes subcritical."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-46-reactor-defence-layers.svg",
+          "caption": "Reactivity control, cooling and containment must work together.",
+          "alt": "Safety is multiple independent barriers",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Minimise exposure time, maximise distance and choose suitable shielding.",
+            "Fuel is handled and stored with remote equipment and heavy shielding where necessary.",
+            "Emergency core shutdown and continued residual-heat removal solve different problems."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Main distinction",
+          "text": "Shutdown is not instant zero power: the chain reaction falls sharply, but radioactive decay products still release heat."
+        }
+      ]
+    },
+    {
+      "id": "section-02-radioactive-waste-is-classified-by-how-it-",
+      "title": "2. Radioactive waste is classified by how it must be managed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nuclear plants produce radioactive materials with different activity, half-lives, chemical forms and heat outputs. Short-lived low-activity material may be stored until it decays sufficiently, subject to regulations; high-level waste can require cooling, shielding and long-term isolation. Options include engineered storage containers and carefully selected geological disposal environments. Controls also seek to prevent groundwater contamination and unauthorised access."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-47-waste-time-scales.svg",
+          "caption": "Radiological hazard and heat output change with nuclide mix and time.",
+          "alt": "Different wastes need different timescales",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Why half-life matters",
+          "problem": "An isotope’s half-life is 30 years. Approximately what fraction of its original nuclei remains after 120 years?",
+          "steps": [
+            {
+              "title": "Count intervals",
+              "detail": "\\(120/30=4\\) half-lives."
+            },
+            {
+              "title": "Compute",
+              "detail": "\\((1/2)^4=1/16\\)."
+            }
+          ],
+          "answer": "6.25% remain",
+          "meaning": "Activity scales with the remaining population for a single nuclide."
+        }
+      ]
+    },
+    {
+      "id": "section-03-make-a-balanced-scientific-evaluation",
+      "title": "3. Make a balanced scientific evaluation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nuclear fission power produces a large amount of steady energy with low direct operational carbon dioxide emissions, but reactors require extensive safety systems, fuel-cycle controls, capital investment, decommissioning plans and waste management. Scientific evaluation should distinguish probability of an accident from its consequences, and separate radiation risk from other environmental and economic factors."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-48-nuclear-risk-benefit.svg",
+          "caption": "Compare climate, reliability, waste, accident severity and cost without treating them as the same quantity.",
+          "alt": "Balance risks, benefits and evidence",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam-quality evaluation",
+          "text": "State a specific benefit and a specific drawback, explain the physical mechanism behind each, then reach a qualified judgement."
+        }
+      ]
+    }
+  ]
+}

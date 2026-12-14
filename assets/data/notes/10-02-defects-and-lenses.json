@@ -1,0 +1,128 @@
+{
+  "id": "10-02-defects-and-lenses",
+  "title": "10.2 · Defects of Vision and Correcting Lenses",
+  "subtitle": "Myopia, hypermetropia, astigmatism, powers and prescriptions.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.1.2",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-converging-and-diverging-correction",
+      "title": "1. Converging and diverging correction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A converging lens has positive focal length and positive power; a diverging lens has negative focal length and negative power. Lens power measures focusing strength in dioptres (D), equal to inverse focal length in metres. When a correcting lens is held close to the eye, its power approximately adds to that of the eye’s refracting system; this approximation has limits when the lens is separated significantly from the cornea."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-04-vision-lens-signs.svg",
+          "caption": "A convex converging lens bends parallel rays towards a focus; a concave diverging lens makes them spread.",
+          "alt": "Which sign belongs to which lens?",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P=\\frac{1}{f}\\qquad(f\\text{ in metres; }P\\text{ in dioptres})",
+          "label": "Thin-lens power definition"
+        },
+        {
+          "type": "example",
+          "title": "From lens power to focal length",
+          "problem": "Find the focal length of a correcting lens with power −2.50 D.",
+          "steps": [
+            {
+              "title": "Rearrange",
+              "detail": "\\(f=1/P\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(f=1/(-2.50)=-0.400\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "f=-0.400\\,\\mathrm m",
+          "meaning": "Negative focal length tells you the lens is diverging."
+        }
+      ]
+    },
+    {
+      "id": "section-02-myopia-and-hypermetropia",
+      "title": "2. Myopia and hypermetropia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A myopic (short-sighted) eye is too powerful for its length or the eyeball is too long: parallel rays from distant objects would come to a focus before the retina. A diverging correcting lens spreads the incoming light so the eye focuses it on the retina. A hypermetropic (long-sighted) eye is underpowered for near objects or too short: near-object rays would focus behind the retina. A converging lens supplies additional optical power."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-05-vision-correction-pair.svg",
+          "caption": "A negative lens treats myopia and a positive lens treats hypermetropia.",
+          "alt": "Correct the image position, not the eyeball",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Myopia and the far point",
+          "problem": "A myopic eye has a far point of 0.50 m. Estimate the power of a contact lens that makes a distant object appear to be at the far point.",
+          "steps": [
+            {
+              "title": "Virtual-image requirement",
+              "detail": "\\(u\\to\\infty\\); the diverging lens forms a virtual image at \\(v=-0.50\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Effective focal length",
+              "detail": "\\(f\\simeq-0.50\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Lens power",
+              "detail": "\\(P=1/(-0.50)=-2.0\\,\\mathrm D\\)."
+            }
+          ],
+          "answer": "P=-2.0\\,\\mathrm D",
+          "meaning": "The negative sign is essential. This is a thin-lens, contact-lens approximation."
+        }
+      ]
+    },
+    {
+      "id": "section-03-astigmatism-and-the-prescription-line",
+      "title": "3. Astigmatism and the prescription line",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Astigmatism occurs when the optical system has different refracting powers along different meridians, so a point cannot be focused sharply in every orientation at once. Cylindrical lens power can correct the difference. A prescription commonly includes sphere (SPH), cylinder (CYL) and axis in degrees, where the cylinder axis gives the orientation of zero added cylindrical power. The axis lies in the range 0° to 180°."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-06-vision-astigmatism.svg",
+          "caption": "Cylindrical correction acts differently across two perpendicular meridians.",
+          "alt": "One eye, different focal directions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "SPH indicates the spherical correction in dioptres.",
+            "CYL indicates the extra power acting in a perpendicular meridian.",
+            "Axis specifies orientation, not the direction in which light travels."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "Astigmatism is not the same thing as simple long-sightedness. A prescription with a cylinder term has orientation as well as magnitude."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "11-08-rotational-work-power",
+  "title": "11.8 · Work, Power and Frictional Torque",
+  "subtitle": "Shaft energy, motor power and real mechanical losses.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.6",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-torque-does-work-through-an-angle",
+      "title": "1. Torque does work through an angle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A tangential force does work as a wheel turns. For a constant torque acting through angular displacement \\(\\theta\\), the transferred work is \\(W=\\tau\\theta\\). The angle must be expressed in radians. Because the torque and angular displacement have directions, work is positive when torque assists rotation and negative when it opposes motion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-22-rot-work-arc.svg",
+          "caption": "Torque multiplied by angular displacement is mechanical work.",
+          "alt": "The lever arm moves along an arc",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "W=\\tau\\theta",
+          "label": "Work by constant torque through angle θ"
+        },
+        {
+          "type": "example",
+          "title": "Work done by a shaft",
+          "problem": "A shaft delivers a constant torque of 8.0 N m through 12 revolutions. Calculate the work done.",
+          "steps": [
+            {
+              "title": "Convert angle",
+              "detail": "\\(\\theta=12(2\\pi)=24\\pi\\,\\mathrm{rad}\\)."
+            },
+            {
+              "title": "Multiply",
+              "detail": "\\(W=8.0(24\\pi)=192\\pi\\,\\mathrm J\\approx603\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "6.0\\times10^2\\,\\mathrm J\\text{ (2 s.f.)}",
+          "meaning": "Degrees or number of turns cannot be substituted directly for radians in this formula."
+        }
+      ]
+    },
+    {
+      "id": "section-02-power-is-how-fast-rotational-work-happens",
+      "title": "2. Power is how fast rotational work happens",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Power is the rate at which energy is transferred. If a shaft rotates at angular speed \\(\\omega\\) while delivering torque \\(\\tau\\), the instantaneous mechanical power is \\(P=\\tau\\omega\\). At fixed power, a faster-spinning shaft delivers a lower torque; a slower shaft can deliver more torque. This relationship is central to machines and gearboxes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-23-rot-power-gearbox.svg",
+          "caption": "A gear system trades shaft speed against shaft torque, subject to losses.",
+          "alt": "Power = torque × angular speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P=\\tau\\omega",
+          "label": "Mechanical shaft power"
+        },
+        {
+          "type": "example",
+          "title": "Power from a motor",
+          "problem": "A motor shaft rotates at 120 rad/s and supplies torque 35 N m. Find the delivered power.",
+          "steps": [
+            {
+              "title": "Multiply torque and speed",
+              "detail": "\\(P=\\tau\\omega=35(120)=4200\\,\\mathrm W\\)."
+            },
+            {
+              "title": "Convert unit",
+              "detail": "\\(4200\\,\\mathrm W=4.2\\,\\mathrm{kW}\\)."
+            }
+          ],
+          "answer": "4.2\\,\\mathrm{kW}",
+          "meaning": "This is mechanical output power at the shaft, not necessarily electrical input power."
+        }
+      ]
+    },
+    {
+      "id": "section-03-where-does-frictional-power-go",
+      "title": "3. Where does frictional power go?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a rotating shaft experiences friction, part of the driving power turns into thermal energy and sometimes sound. For a constant opposing torque at angular speed \\(\\omega\\), the power dissipated is the magnitude \\(P_{\\mathrm{loss}}=\\tau_{\\mathrm{friction}}\\omega\\). The useful output equals the input mechanical power minus the resistive losses, provided no additional energy is accumulating in rotational motion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-24-rot-loss-power.svg",
+          "caption": "A Sankey-style energy flow prevents the common mistake of ignoring bearing friction.",
+          "alt": "Power splits into useful output and losses",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Bearings absorb energy",
+          "problem": "A shaft turns at 40 rad/s. Bearing friction opposes motion with torque 2.5 N m. Calculate frictional power loss.",
+          "steps": [
+            {
+              "title": "Use loss formula",
+              "detail": "\\(P_{\\mathrm{loss}}=\\tau_{\\mathrm f}\\omega\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(2.5\\times40=100\\,\\mathrm W\\)."
+            }
+          ],
+          "answer": "100\\,\\mathrm W",
+          "meaning": "Even a shaft at constant speed needs driving power to compensate for this loss."
+        },
+        {
+          "type": "callout",
+          "title": "Exam equation choice",
+          "text": "Use \\(I\\alpha\\) for acceleration, \\(\\tau\\theta\\) for work and \\(\\tau\\omega\\) for power. The symbols look similar, so check the requested unit."
+        }
+      ]
+    }
+  ]
+}

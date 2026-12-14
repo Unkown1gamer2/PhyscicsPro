@@ -1,0 +1,129 @@
+{
+  "id": "04-07-drag-terminal-speed",
+  "title": "04.7 · Friction, Drag, Lift and Terminal Speed",
+  "subtitle": "See how resistance changes motion and why terminal speed is not stopping.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.4",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-contact-friction-and-fluid-resistance",
+      "title": "1. Contact friction and fluid resistance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Friction is a force opposing relative motion or impending relative motion between contacting surfaces. In fluid motion, drag opposes an object’s motion relative to the fluid, and is generally greater at greater speed. AQA requires qualitative discussion, not a separate test of static-versus-dynamic friction distinctions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-22.svg",
+          "caption": "Direction matters: friction opposes sliding; drag points opposite relative velocity.",
+          "alt": "Sliding block with friction and applied force and falling body with drag",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Lift is a fluid force that can act perpendicular to the relative flow. Its value depends on flow and shape; for A-level explanations, identify its direction and role rather than assuming lift always equals weight."
+        },
+        {
+          "type": "callout",
+          "title": "Don’t invent a constant",
+          "text": "A friction force does not have to equal a driving force. It balances only when the net force in that direction is zero."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-falling-objects-can-reach-terminal-spe",
+      "title": "2. Why falling objects can reach terminal speed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A falling body initially accelerates downwards because its weight exceeds upward resistive force. As speed rises, drag rises. Terminal speed is reached when drag plus any other upward forces equals weight, so the resultant force and acceleration become zero. The object still falls at a constant nonzero speed."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-23.svg",
+          "caption": "Terminal speed is a force balance, not a halt.",
+          "alt": "Three frames falling object: weight greater drag, approaching, equal at terminal",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "mg=D+U\\quad\\Longrightarrow\\quad a=0",
+          "label": "Terminal-speed balance including upthrust U where relevant"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-24.svg",
+          "caption": "Velocity approaches a horizontal asymptote when drag grows with speed.",
+          "alt": "Falling velocity time curve saturating at terminal speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "If a parachute opens, drag suddenly increases at the same speed. The resultant becomes upward, so downward velocity decreases until a new, lower terminal speed is reached. Acceleration may point upward while velocity still points downward."
+        },
+        {
+          "type": "callout",
+          "title": "Key distinction",
+          "text": "Zero acceleration does not mean zero velocity. At terminal speed a falling object is still moving."
+        }
+      ]
+    },
+    {
+      "id": "section-03-drag-lift-and-vehicle-maximum-speed",
+      "title": "3. Drag, lift and vehicle maximum speed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vehicle reaches a maximum steady speed on a level road when forward driving force is balanced by resistive forces. Increasing engine output can raise maximum steady speed; increasing frontal area or drag generally lowers it. Air resistance also shortens the range of projectiles and makes the ascent and descent asymmetric."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-25.svg",
+          "caption": "A parachute changes drag and produces a new terminal-speed plateau.",
+          "alt": "Velocity-time graph with sharp parachute opening and lower terminal speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find net acceleration",
+          "problem": "A 72 kg skydiver has weight 706 N down and upward drag 490 N (ignore upthrust). Find the magnitude of acceleration.",
+          "steps": [
+            {
+              "title": "1. Take downward positive",
+              "detail": "Net force \\(=706-490=216\\,\\mathrm N\\) downward."
+            },
+            {
+              "title": "2. Apply Newton’s second law",
+              "detail": "\\(a=F_{\\mathrm{net}}/m=216/72\\)."
+            }
+          ],
+          "answer": "\\(3.00\\,\\mathrm{m\\,s^{-2}}\\) downward",
+          "meaning": "This is not terminal speed because the forces do not balance."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "At low speed after release, weight exceeds drag.",
+            "As speed rises, drag increases and acceleration magnitude falls.",
+            "At terminal speed, vertical resultant is zero.",
+            "After parachute deployment, drag can exceed weight and reduce the downward speed."
+          ]
+        }
+      ]
+    }
+  ]
+}

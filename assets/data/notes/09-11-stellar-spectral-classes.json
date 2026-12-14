@@ -1,0 +1,167 @@
+{
+  "id": "09-11-stellar-spectral-classes",
+  "title": "09.11 · Stellar Spectral Classes and Absorption Lines",
+  "subtitle": "OBAFGKM, stellar colour, and why Balmer lines peak at class A.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.4",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-obafgkm-temperature-ladder",
+      "title": "1. The OBAFGKM temperature ladder",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spectral type sorts stars primarily by their characteristic atmospheric spectra and temperature. From hottest to coolest the seven principal classes are O, B, A, F, G, K and M. O stars appear blue and M stars red. The Sun belongs to class G, with an effective surface temperature of about 5800 K. Spectral type is not simply a direct measurement of how much hydrogen a star contains."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-31-spectral-class-ladder.svg",
+          "caption": "Colour and temperature move together across the standard spectral sequence.",
+          "alt": "O B A F G K M — hot to cool",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Class",
+            "Typical colour",
+            "AQA temperature range"
+          ],
+          "rows": [
+            [
+              "O",
+              "Blue",
+              "25 000–50 000 K"
+            ],
+            [
+              "B",
+              "Blue",
+              "11 000–25 000 K"
+            ],
+            [
+              "A",
+              "Blue-white",
+              "7 500–11 000 K"
+            ],
+            [
+              "F",
+              "White",
+              "6 000–7 500 K"
+            ],
+            [
+              "G",
+              "Yellow-white",
+              "5 000–6 000 K"
+            ],
+            [
+              "K",
+              "Orange",
+              "3 500–5 000 K"
+            ],
+            [
+              "M",
+              "Red",
+              "Below 3 500 K"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Memory",
+          "text": "Oh Be A Fine Girl/Guy, Kiss Me is an old mnemonic; the physical trend is blue-to-red as the atmosphere gets cooler."
+        }
+      ]
+    },
+    {
+      "id": "section-02-absorption-lines-are-an-atomic-thermometer",
+      "title": "2. Absorption lines are an atomic thermometer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The strength of a spectral line depends on how many atoms occupy the lower energy level required for that transition. Hydrogen Balmer absorption involves electrons initially in the n=2 level and absorbing photons to higher levels. At lower temperatures too few hydrogen atoms occupy n=2; at very high temperatures much hydrogen is ionised. Balmer absorption is therefore strongest around A-type stars rather than always increasing with temperature."
+        },
+        {
+          "type": "paragraph",
+          "text": "Different atoms and ions require different excitation and ionisation energies, so the strongest visible absorption feature changes with stellar temperature. In Balmer absorption the lower level must be n=2. At low temperature most neutral hydrogen occupies n=1, making Balmer absorption weak even when hydrogen is abundant. At very high temperature hydrogen is often ionised, so there are fewer neutral atoms left to produce Balmer lines. Around type A, both conditions favour strong visible hydrogen absorption."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-32-balmer-levels.svg",
+          "caption": "Too cold: little n=2 population; too hot: much hydrogen ionised; A-type conditions favour strong Balmer lines.",
+          "alt": "A strong line needs the right starting level",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta E=hf=\\frac{hc}{\\lambda}",
+          "label": "Absorbed photon energy for a permitted atomic transition"
+        },
+        {
+          "type": "callout",
+          "title": "Main misconception",
+          "text": "The strongest hydrogen lines do not necessarily mean the greatest hydrogen abundance. Temperature and ionisation control line visibility."
+        }
+      ]
+    },
+    {
+      "id": "section-03-recognise-broad-patterns-without-memorising-e",
+      "title": "3. Recognise broad patterns without memorising everything",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hot O and B stars show important helium features; A stars show strong hydrogen Balmer lines; progressively cooler stars display stronger signatures from neutral metals and molecules such as TiO in M stars. Dark absorption lines occur at specific wavelengths because atoms absorb only photons matching allowed energy-level changes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-33-spectral-absorption-bars.svg",
+          "caption": "Different atmospheric conditions make a characteristic pattern of missing wavelengths.",
+          "alt": "Dark-line barcodes change with class",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "O: ionised helium, helium and hydrogen lines.",
+            "B: helium and hydrogen lines.",
+            "A: strongest hydrogen Balmer lines; ionised-metal lines.",
+            "F/G: ionised metal lines and, later, neutral metal lines.",
+            "K/M: neutral atoms become prominent; M stars have molecular features such as TiO."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Hydrogen photon energy",
+          "problem": "A Balmer absorption line has wavelength 486 nm. Find its photon energy using \\(h=6.63\times10^{-34}\\,\\mathrm{J\\,s}\\) and \\(c=3.00\times10^8\\,\\mathrm{m\\,s^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Convert",
+              "detail": "\\(\\lambda=486\\times10^{-9}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Formula",
+              "detail": "\\(E=hc/\\lambda\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(E\\approx4.09\\times10^{-19}\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(E\\approx4.09\\times10^{-19}\\,\\mathrm J\\)",
+          "meaning": "A spectral line corresponds to a precise photon energy, not a broad thermal colour band."
+        }
+      ]
+    }
+  ]
+}

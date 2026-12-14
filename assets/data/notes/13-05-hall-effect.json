@@ -1,0 +1,116 @@
+{
+  "id": "13-05-hall-effect",
+  "title": "13.5 · Hall Effect Sensors and Tachometers",
+  "subtitle": "Detect motion and orientation from magnetic-field changes.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.1.4",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-sensor-that-responds-to-magnetic-field",
+      "title": "1. A sensor that responds to magnetic field",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Hall effect sensor produces an electrical output related to the magnetic field at the device. AQA expects uses, not a detailed derivation of the Hall voltage. Magnetic sensing can detect proximity to a magnet, a rotating shaft or changes in the orientation of a device relative to a magnetic field."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-14-hall-sensor.svg",
+          "caption": "A Hall device senses nearby magnet position or direction.",
+          "alt": "A magnetic field becomes an electrical measurement",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Hall effect sensor",
+          "text": "A semiconductor magnetic-field sensor whose electrical output changes with the field."
+        },
+        {
+          "type": "callout",
+          "title": "Specification scope",
+          "text": "The microscopic charge-deflection mechanism is not required; focus on applications and system behaviour."
+        }
+      ]
+    },
+    {
+      "id": "section-02-tachometers-count-magnetic-passes",
+      "title": "2. Tachometers: count magnetic passes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Attach a small magnet to a rotating wheel. A fixed Hall sensor produces one pulse each time the magnet passes. Counting pulses per second gives revolutions per second if there is one magnet; with several magnets, divide by the number of pulses per revolution."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-15-hall-tachometer.svg",
+          "caption": "A pulse train lets a controller calculate rotation rate.",
+          "alt": "Each magnetic pass becomes a pulse",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "n=\\frac{f_{pulses}}{p}\\quad(\\mathrm{rev\\,s^{-1}})",
+          "label": "Rotational frequency with p pulses per revolution"
+        },
+        {
+          "type": "example",
+          "title": "Hall tachometer calculation",
+          "problem": "A wheel carrying two magnets produces 300 pulses in 10 s. Calculate its speed in rpm.",
+          "steps": [
+            {
+              "title": "Pulse frequency",
+              "detail": "\\(f_p=300/10=30\\,\\mathrm{s^{-1}}\\)."
+            },
+            {
+              "title": "Correct for two magnets",
+              "detail": "\\(n=30/2=15\\,\\mathrm{rev\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Convert to rpm",
+              "detail": "\\(15\\times60=900\\,\\mathrm{rpm}\\)."
+            }
+          ],
+          "answer": "900\\,\\mathrm{rpm}",
+          "meaning": "Never forget the number of magnets or pulses per revolution."
+        }
+      ]
+    },
+    {
+      "id": "section-03-attitude-and-orientation-sensing",
+      "title": "3. Attitude and orientation sensing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a device whose orientation changes, sensors can measure components of the local magnetic field along different axes. Combining calibrated axes can provide an estimate of heading or attitude; other sensors are often used because magnetic interference and tilt create uncertainty. AQA’s required idea is the practical use as a magnetic field or attitude sensor."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-16-hall-attitude.svg",
+          "caption": "Magnetic-field components support orientation estimation.",
+          "alt": "Three axes tell a device which way it points",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tachometer: detect repetitive magnetic pulses.",
+            "Attitude sensor: track field direction or strength as orientation changes.",
+            "Principles of operation of the Hall element are outside the requirement."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "11-04-angular-kinematics",
+  "title": "11.4 · Angular Displacement, Speed and Graphs",
+  "subtitle": "Radians, angular rates and how to read rotation graphs.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-translate-straight-line-motion-into-angular-moti",
+      "title": "1. Translate straight-line motion into angular motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine a marker on a rotating wheel. It traces a circular path but the wheel’s angle provides a simpler description. Angular displacement \\(\\theta\\) is the angle swept through, measured in radians; angular speed \\(\\omega\\) is the rate of change of angle; angular acceleration \\(\\alpha\\) is the rate at which angular velocity changes. Angular velocity is signed according to the chosen positive direction of rotation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-10-angular-radian-wheel.svg",
+          "caption": "A rotating pointer sweeps an angle about the axle.",
+          "alt": "One turn = 2π radians",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\omega=\\frac{\\Delta\\theta}{\\Delta t}\\qquad\\alpha=\\frac{\\Delta\\omega}{\\Delta t}",
+          "label": "Mean angular speed and acceleration over an interval"
+        },
+        {
+          "type": "definition",
+          "term": "Angular velocity",
+          "text": "Angular displacement per unit time with an indicated direction of rotation; SI unit \\(\\mathrm{rad\\,s^{-1}}\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-02-what-the-graphs-tell-you",
+      "title": "2. What the graphs tell you",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The gradient of an angular-displacement–time graph gives angular velocity. The gradient of an angular-velocity–time graph gives angular acceleration; its signed area gives angular displacement. The angular-acceleration–time graph gives change in angular velocity from signed area. These are the exact angular analogues of the standard linear-motion graphs."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-11-angular-motion-graphs.svg",
+          "caption": "Read acceleration as slope of ω–t, and angle as the signed area beneath ω–t.",
+          "alt": "Gradients and areas tell the story",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Constant \\(\\omega\\): straight line in \\(\\theta\\)–time, horizontal line in \\(\\omega\\)–time.",
+            "Constant positive \\(\\alpha\\): straight rising line in \\(\\omega\\)–time.",
+            "Negative angular acceleration does not necessarily mean clockwise rotation; it means angular velocity is decreasing with your chosen sign convention."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Read a graph",
+          "problem": "Angular velocity rises uniformly from 4 to 16 rad/s in 6 s. Determine mean angular acceleration.",
+          "steps": [
+            {
+              "title": "Change in angular velocity",
+              "detail": "\\(\\Delta\\omega=16-4=12\\,\\mathrm{rad\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Divide by time",
+              "detail": "\\(\\alpha=12/6=2.0\\,\\mathrm{rad\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "2.0\\,\\mathrm{rad\\,s^{-2}}",
+          "meaning": "The answer is the gradient of the ω–t line."
+        }
+      ]
+    },
+    {
+      "id": "section-03-connect-a-point-on-the-rim-to-the-rotation",
+      "title": "3. Connect a point on the rim to the rotation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A point at radius \\(r\\) travels an arc length \\(s=r\\theta\\), provided \\(\\theta\\) is in radians. Its tangential speed is \\(v=r\\omega\\). Different points on one rigid spinning object have the same \\(\\omega\\) but different tangential speeds. This distinction matters when an exam question combines rotation with the motion of a belt or wheel rim."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-12-angular-rim-speed.svg",
+          "caption": "The outer particle covers a longer distance in every turn.",
+          "alt": "Same ω, different rim speeds",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "s=r\\theta\\qquad v=r\\omega",
+          "label": "Arc length and tangential speed"
+        },
+        {
+          "type": "example",
+          "title": "The edge of a rotor",
+          "problem": "A rotor of radius 0.18 m spins at 25 rad/s. Find the tangential speed at its rim.",
+          "steps": [
+            {
+              "title": "Relate speeds",
+              "detail": "\\(v=r\\omega\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(v=0.18(25)=4.5\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "4.5\\,\\mathrm{m\\,s^{-1}}",
+          "meaning": "Angular speed is shared by the whole rigid rotor; linear speed increases with radius."
+        }
+      ]
+    }
+  ]
+}

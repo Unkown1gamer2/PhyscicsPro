@@ -1,0 +1,130 @@
+{
+  "id": "11-07-angular-momentum",
+  "title": "11.7 · Angular Momentum, Impulse and Conservation",
+  "subtitle": "Why a skater spins faster and how torque changes angular momentum.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.5",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-a-spinning-system-carries",
+      "title": "1. What a spinning system carries",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a rigid body rotating about a fixed principal axis, angular momentum is \\(L=I\\omega\\). Large inertia or high angular speed increases the magnitude. Angular momentum is conserved when the resultant external torque about the chosen axis is zero. This law explains why a spinning skater speeds up after drawing their arms inward: their moment of inertia decreases while angular momentum remains approximately constant."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-19-angular-skater.svg",
+          "caption": "The skater changes \\(I\\); with negligible external torque, \\(I\\omega\\) stays constant.",
+          "alt": "Pull arms in: spin faster",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "L=I\\omega\\qquad I_1\\omega_1=I_2\\omega_2",
+          "label": "Angular momentum and conservation where external torque is negligible"
+        },
+        {
+          "type": "definition",
+          "term": "Angular momentum",
+          "text": "A measure of a system’s rotational motion; SI unit \\(\\mathrm{kg\\,m^2\\,s^{-1}}\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-conservation-calculation",
+      "title": "2. A conservation calculation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When the same isolated rotating system changes shape, its moment of inertia can change. Provided the net external torque about the rotation axis is negligible, the product \\(I\\omega\\) remains unchanged. Do not assume rotational kinetic energy is also constant: the skater does muscular work while moving their arms."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-20-angular-momentum-inverse.svg",
+          "caption": "The conservation relationship traces an inverse trend between inertia and angular speed.",
+          "alt": "A smaller I means a larger ω",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Skater pulls arms inward",
+          "problem": "A skater’s moment of inertia falls from 4.0 to 2.5 kg m² while initially rotating at 3.0 rad/s. Find the new angular speed.",
+          "steps": [
+            {
+              "title": "Conservation",
+              "detail": "\\(I_1\\omega_1=I_2\\omega_2\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(\\omega_2=(4.0\\times3.0)/2.5=4.8\\,\\mathrm{rad\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "4.8\\,\\mathrm{rad\\,s^{-1}}",
+          "meaning": "The skater speeds up without requiring an external turning impulse."
+        },
+        {
+          "type": "example",
+          "title": "Energy is not conserved as rotational energy alone",
+          "problem": "For that skater, calculate the increase in rotational kinetic energy.",
+          "steps": [
+            {
+              "title": "Initially",
+              "detail": "\\(E_1=0.5(4.0)(3.0)^2=18\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Finally",
+              "detail": "\\(E_2=0.5(2.5)(4.8)^2=28.8\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Change",
+              "detail": "\\(\\Delta E=10.8\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\Delta E=+10.8\\,\\mathrm J",
+          "meaning": "The extra kinetic energy comes from work the skater does while pulling in their arms."
+        }
+      ]
+    },
+    {
+      "id": "section-03-torque-applied-for-time-makes-angular-impulse",
+      "title": "3. Torque applied for time makes angular impulse",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "External torque changes angular momentum. When torque is constant, its product with the duration is angular impulse. This makes the time duration of a force relevant in sports: a longer contact time can change a spinning ball’s angular momentum more for the same torque. For non-constant torque, angular impulse is the area under a torque–time graph."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-21-angular-impulse-graph.svg",
+          "caption": "The signed area beneath a torque–time curve gives change in angular momentum.",
+          "alt": "Angular impulse is an area",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\tau\\Delta t=\\Delta(I\\omega)\\quad\\text{(constant net torque)}",
+          "label": "Angular impulse"
+        },
+        {
+          "type": "callout",
+          "title": "Key distinction",
+          "text": "Momentum conservation requires negligible net external torque, not the absence of all internal forces. Internal work can change rotational kinetic energy."
+        }
+      ]
+    }
+  ]
+}

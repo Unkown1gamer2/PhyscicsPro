@@ -1,0 +1,202 @@
+{
+  "id": "04-13-bulk-properties-solids",
+  "title": "04.13 · Bulk Properties, Springs, Stress and Strain",
+  "subtitle": "Explore density, elasticity, material failure and the energy inside a stretched spring.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.2.1",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-density-and-what-bulk-properties-describe",
+      "title": "1. Density and what bulk properties describe",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Density is mass per unit volume. Because it is a bulk property, a larger sample of uniform material has proportionally greater mass but the same density at a fixed temperature. For an irregular object, volume can be estimated by water displacement if the material and experimental conditions allow it."
+        },
+        {
+          "type": "equation",
+          "latex": "\\rho=\\frac{m}{V}",
+          "label": "Density, kg m⁻³"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-44.svg",
+          "caption": "Equal-sized cubes of different materials can have different masses because density differs.",
+          "alt": "Two cubes equal volume different particle packing visual",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "A metal sample",
+          "problem": "A solid sample has mass 0.54 kg and volume \\(2.0\\times10^{-4}\\,\\mathrm{m^3}\\). Calculate its density.",
+          "steps": [
+            {
+              "title": "1. Use SI units",
+              "detail": "Mass 0.54 kg; volume 0.00020 m³."
+            },
+            {
+              "title": "2. Divide",
+              "detail": "\\(\\rho=0.54/(2.0\\times10^{-4})\\)."
+            }
+          ],
+          "answer": "\\(2.7\\times10^3\\,\\mathrm{kg\\,m^{-3}}\\)",
+          "meaning": "Watch conversions from cm³: 1 cm³ = 10⁻⁶ m³."
+        }
+      ]
+    },
+    {
+      "id": "section-02-hooke-s-law-and-spring-constant",
+      "title": "2. Hooke’s law and spring constant",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Within the proportional region for an ideal spring, applied force is proportional to extension from natural length. The spring constant k is the gradient of the linear force–extension plot. Beyond the limit of proportionality the relation may bend; beyond the elastic limit, unloading can leave permanent extension."
+        },
+        {
+          "type": "equation",
+          "latex": "F=k\\Delta L",
+          "label": "Hooke’s law within proportional region"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-45.svg",
+          "caption": "Force–extension line begins straight, then curves past the proportional region.",
+          "alt": "Force against extension graph with proportional and nonlinear regions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Spring extension",
+          "problem": "An ideal spring stretches 35 mm under 7.0 N. Determine its spring constant.",
+          "steps": [
+            {
+              "title": "1. Convert extension",
+              "detail": "\\(\\Delta L=0.035\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Rearrange",
+              "detail": "\\(k=F/\\Delta L=7.0/0.035\\)."
+            }
+          ],
+          "answer": "\\(k=200\\,\\mathrm{N\\,m^{-1}}\\)",
+          "meaning": "Spring constant measures stiffness; it is not the same thing as the Young modulus."
+        }
+      ]
+    },
+    {
+      "id": "section-03-stress-strain-and-how-specimens-deform",
+      "title": "3. Stress, strain and how specimens deform",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tensile stress is force per original cross-sectional area. Tensile strain is extension divided by original length, a dimensionless ratio. These normalised quantities allow comparisons between samples of different dimensions."
+        },
+        {
+          "type": "equation",
+          "latex": "\\sigma=\\frac{F}{A},\\qquad \\varepsilon=\\frac{\\Delta L}{L_0}",
+          "label": "Engineering tensile stress and strain"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-46.svg",
+          "caption": "Stress depends on area, whereas strain scales extension by original length.",
+          "alt": "Two wires same force different area, extension length notation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Elastic deformation",
+          "text": "The specimen returns to its original dimensions once the load is removed, within the relevant range."
+        },
+        {
+          "type": "definition",
+          "term": "Plastic deformation",
+          "text": "The specimen retains permanent deformation after unloading."
+        },
+        {
+          "type": "paragraph",
+          "text": "The breaking stress is the tensile stress at which a specimen fractures. Materials may have different yield, ultimate tensile and breaking behaviour, so read the exact graph labels rather than assuming each material fractures at its maximum recorded stress."
+        }
+      ]
+    },
+    {
+      "id": "section-04-brittle-and-ductile-materials-on-a-graph",
+      "title": "4. Brittle and ductile materials on a graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brittle materials tend to fracture with little plastic deformation; ductile materials can undergo substantial plastic strain. Force–extension and stress–strain curves show the onset of nonlinear deformation, plastic extension and failure. A stress–strain curve is not just a scaled copy of a force–extension graph unless geometry has been accounted for."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-47.svg",
+          "caption": "Brittle fracture can occur near the elastic region; ductile specimens can extend plastically before breaking.",
+          "alt": "Two stress strain curves brittle and ductile with labelled elastic plastic portions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "What elastic limit means",
+          "text": "The limit of proportionality and elastic limit are related but not identical: a material can deviate from proportionality and still recover its original length."
+        }
+      ]
+    },
+    {
+      "id": "section-05-elastic-strain-energy-is-area-under-a-load",
+      "title": "5. Elastic strain energy is area under a load graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Elastic strain energy stored while stretching a spring equals the work done on it, represented by area under its force–extension curve. Only within the Hooke’s-law region is the area a triangle and hence \\(U=\\tfrac12 kx^2\\). On unloading, ideal elastic energy is recovered; plastic deformation and internal losses may make loading/unloading areas different."
+        },
+        {
+          "type": "equation",
+          "latex": "U=\\frac12F\\Delta L=\\frac12k(\\Delta L)^2",
+          "label": "Linear Hooke-region strain energy"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-48.svg",
+          "caption": "The shaded triangle under F versus extension is energy stored in a linear spring.",
+          "alt": "Force-extension plot with shaded triangular elastic energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Stored spring energy",
+          "problem": "A spring with k = 300 N m⁻¹ is extended by 0.080 m within its proportional range. Find the stored energy.",
+          "steps": [
+            {
+              "title": "1. Use energy formula",
+              "detail": "\\(U=\\tfrac12kx^2\\)."
+            },
+            {
+              "title": "2. Substitute",
+              "detail": "\\(U=0.5\\times300\\times0.080^2\\)."
+            }
+          ],
+          "answer": "\\(U=0.96\\,\\mathrm J\\)",
+          "meaning": "The energy scales with the square of extension for a linear spring."
+        },
+        {
+          "type": "paragraph",
+          "text": "A compressed spring can transfer energy to a mass’s kinetic energy and then gravitational potential energy. If friction is present, account for dissipation. The force–extension area for a nonlinear material must be found from the actual curve, not the triangle formula."
+        }
+      ]
+    }
+  ]
+}

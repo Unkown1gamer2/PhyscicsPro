@@ -1,0 +1,109 @@
+{
+  "id": "07-19-magnetic-flux-linkage",
+  "title": "07.19 · Magnetic Flux and Flux Linkage",
+  "subtitle": "Master BA cosθ, flux, turns and rotating coils.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-flux-counts-field-passing-through-area",
+      "title": "1. Flux counts field passing through area",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Magnetic flux \\(\\Phi\\) is a scalar measure of magnetic field through a surface, defined by \\(\\Phi=BA\\cos\\theta\\) for a uniform field over a flat surface. Angle \\(\\theta\\) is measured between field B and the surface normal, not the plane itself. When the normal is parallel to B, flux is maximum; when the normal is perpendicular, flux is zero."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Phi=BA\\cos\\theta",
+          "label": "Unit of flux: weber (Wb = T m²)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-55-magnetic-flux-angle.svg",
+          "caption": "Facing the field gives maximum flux; edge-on to the field gives zero.",
+          "alt": "Angle to the normal, not the sheet",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Magnetic flux",
+          "text": "The surface integral of magnetic flux density normal to the surface; \\(BA\\cos\\theta\\) for uniform B and flat area."
+        }
+      ]
+    },
+    {
+      "id": "section-02-flux-linkage-counts-turns",
+      "title": "2. Flux linkage counts turns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a coil has N identical turns cutting the same magnetic flux, its flux linkage is \\(N\\Phi=NBA\\cos\\theta\\). It has units of weber-turn, normally represented simply as Wb because the number of turns is dimensionless. The flux linkage depends on the coil area, number of turns, field and orientation."
+        },
+        {
+          "type": "equation",
+          "latex": "N\\Phi=NBA\\cos\\theta",
+          "label": "Uniform B and identically linked turns"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-56-magnetic-flux-linkage.svg",
+          "caption": "Doubling N doubles linkage without changing the flux through a single turn.",
+          "alt": "More turns link the same flux repeatedly",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Flux linkage in a coil",
+          "problem": "A 200-turn coil has area 0.015 m² in a 0.12 T field. The angle between its normal and B is 60°. Find the flux linkage.",
+          "steps": [
+            {
+              "title": "Flux per turn",
+              "detail": "\\(\\Phi=BA\\cos60^\\circ=0.12\\times0.015\\times0.5\\)."
+            },
+            {
+              "title": "Multiply by turns",
+              "detail": "\\(N\\Phi=200\\times0.0009\\)."
+            }
+          ],
+          "answer": "\\(0.18\\,\\mathrm{Wb\\!\\cdot turn}\\)",
+          "meaning": "Be certain that the stated angle is to the normal."
+        }
+      ]
+    },
+    {
+      "id": "section-03-predict-a-rotating-coil-s-flux",
+      "title": "3. Predict a rotating coil’s flux",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A coil rotating uniformly about an axis perpendicular to a uniform magnetic field has a varying angle \\(\\theta=\\omega t\\) if it starts with its normal aligned to B. Its flux linkage follows \\(N\\Phi=NBA\\cos\\omega t\\). The maximum positive and negative values are \\(\\pm NBA\\); flux linkage passes through zero when the coil’s normal is perpendicular to the field."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-57-magnetic-flux-rotation.svg",
+          "caption": "Linkage is highest when the normal points along B and zero a quarter-turn later.",
+          "alt": "Rotating a coil makes flux linkage a cosine",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Angle error",
+          "text": "A surface itself parallel to B has zero flux; a surface perpendicular to B has maximum flux."
+        }
+      ]
+    }
+  ]
+}

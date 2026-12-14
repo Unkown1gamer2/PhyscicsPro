@@ -1,0 +1,170 @@
+{
+  "id": "05-06-required-practical-5-resistivity",
+  "title": "05.6 · Required Practical 5 — Resistivity of a Wire",
+  "subtitle": "Carry out the whole experiment, graph the result and evaluate uncertainty.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.3 · Required practical 5",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-required-practical-5-the-central-idea",
+      "title": "1. Required Practical 5: the central idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AQA Required Practical 5 determines the resistivity of a uniform wire using a micrometer, ammeter and voltmeter. Vary the measured length of the same test wire, determine its resistance for each length, then obtain resistivity from the R–L gradient and the cross-sectional area. A single measurement is possible in principle, but a gradient reduces sensitivity to fixed contact and lead resistance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-20.svg",
+          "caption": "Micrometer measures diameter; ammeter and voltmeter yield R = V/I at controlled wire lengths.",
+          "alt": "Required practical five wire length circuit meter placement",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "R=\\frac VI\\qquad \\rho=A\\times\\mathrm{gradient}(R\\text{ vs }L)",
+          "label": "Primary measurement and analysis equations"
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Use a low voltage, a current-limited source and brief switch closure; resistance wire can heat. Keep the slider contact firm but do not scratch or break the wire."
+        }
+      ]
+    },
+    {
+      "id": "section-02-measure-diameter-and-cross-sectional-area-reli",
+      "title": "2. Measure diameter and cross-sectional area reliably",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A micrometer screw gauge measures the wire diameter. Check the zero error, apply consistent force using the ratchet, and take readings at several positions and orientations to check for nonuniformity. Convert the mean diameter to metres and calculate area from \\(A=\\pi d^2/4\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-21.svg",
+          "caption": "A micrometer reading is the sleeve reading plus thimble contribution, corrected for zero error.",
+          "alt": "Micrometer labelled sleeve thimble zero and jaw contact",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "A=\\frac{\\pi d^2}{4}",
+          "label": "Circular cross-sectional area"
+        },
+        {
+          "type": "example",
+          "title": "Diameter to area",
+          "problem": "The mean wire diameter is 0.36 mm. Calculate its cross-sectional area.",
+          "steps": [
+            {
+              "title": "1. Convert diameter",
+              "detail": "\\(d=0.36\\times10^{-3}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Square the diameter",
+              "detail": "\\(d^2=1.296\\times10^{-7}\\,\\mathrm{m^2}\\)."
+            },
+            {
+              "title": "3. Multiply by π/4",
+              "detail": "\\(A=1.02\\times10^{-7}\\,\\mathrm{m^2}\\)."
+            }
+          ],
+          "answer": "\\(A=1.02\\times10^{-7}\\,\\mathrm{m^2}\\)",
+          "meaning": "The squared factor of 10³ is often where exam answers go wrong."
+        }
+      ]
+    },
+    {
+      "id": "section-03-collect-data-and-draw-the-right-graph",
+      "title": "3. Collect data and draw the right graph",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Secure a straight uniform wire along a metre ruler; make a defined electrical contact at the chosen length L.",
+            "Set up a low-voltage dc circuit with ammeter in series and voltmeter across the measured section of wire.",
+            "At each length record V and I quickly, then open the switch to minimise heating.",
+            "Repeat readings at several lengths over a wide range; compute R = V/I for each.",
+            "Plot R (Ω) vertically against L (m) horizontally and fit a straight line with a sensible intercept.",
+            "Measure the gradient from two widely separated positions on the best-fit line; calculate resistivity as gradient × area."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-22.svg",
+          "caption": "Gradient of R against L measures ρ/A; a nonzero intercept need not be ignored.",
+          "alt": "Worked R L graph with annotated gradient and intercept",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "From an R–L gradient",
+          "problem": "The best-fit graph has slope 5.20 Ω m⁻¹ for wire diameter 0.50 mm. Determine resistivity.",
+          "steps": [
+            {
+              "title": "1. Calculate area",
+              "detail": "\\(A=\\pi(0.50\\times10^{-3})^2/4=1.96\\times10^{-7}\\,\\mathrm{m^2}\\)."
+            },
+            {
+              "title": "2. Use slope relation",
+              "detail": "\\(\\rho=5.20\\times1.96\\times10^{-7}\\)."
+            }
+          ],
+          "answer": "\\(\\rho=1.02\\times10^{-6}\\,\\Omega\\,\\mathrm m\\)",
+          "meaning": "A contact resistance offset changes intercept more than the best-fit slope if it stays constant."
+        }
+      ]
+    },
+    {
+      "id": "section-04-uncertainty-evaluation-and-better-decisions",
+      "title": "4. Uncertainty, evaluation and better decisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If \\(\\rho=\\pi d^2 m/4\\), where m is the R–L gradient, the approximate percentage uncertainty in \\(\\rho\\) is twice the percentage uncertainty in diameter plus the percentage uncertainty in gradient, using a conservative sum of fractional uncertainties. In many school experiments the small wire diameter dominates."
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{\\Delta\\rho}{\\rho}\\approx 2\\frac{\\Delta d}{d}+\\frac{\\Delta m}{m}",
+          "label": "Approximate maximum fractional uncertainty"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-23.svg",
+          "caption": "A 2% diameter uncertainty creates approximately 4% area uncertainty.",
+          "alt": "Uncertainty magnification from diameter squared",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A long measured wire length reduces the fractional uncertainty in length, but also raises resistance and possible heating.",
+            "Use more length points and a wide range to improve gradient determination.",
+            "A loose crocodile clip makes contact resistance variable; this can spoil the linear trend.",
+            "Repeating diameter measurements around the wire checks if its cross-section is uniform.",
+            "Allow cooling time or reduce current to limit thermal variation in resistivity."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Don’t force a zero intercept",
+          "text": "A line not passing through the origin may indicate a systematic offset. Investigate it and report it rather than hiding it."
+        }
+      ]
+    }
+  ]
+}

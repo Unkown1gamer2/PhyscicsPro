@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550" role="img" aria-label="Run a simple expansion clock backwards">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 3 L 0 6 Z" fill="#2563eb"/></marker><linearGradient id="spectrum"><stop offset="0" stop-color="#7a68c4"/><stop offset=".23" stop-color="#5687d6"/><stop offset=".43" stop-color="#5db6ae"/><stop offset=".64" stop-color="#f1dc7c"/><stop offset=".83" stop-color="#f4a46a"/><stop offset="1" stop-color="#d56f7f"/></linearGradient></defs>
+<rect width="1000" height="550" rx="25" fill="#f6faff"/><rect x="22" y="19" width="956" height="511" rx="20" fill="#fff" stroke="#d9e4f0" stroke-width="2"/>
+<rect x="54" y="47" width="8" height="59" rx="4" fill="#2563eb"/>
+<text x="82" y="76" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27" fill="#173c6b">Run a simple expansion clock backwards</text>
+<text x="82" y="105" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#64748b">Extrapolating a straight recession relation suggests a characteristic time of order 1/H.</text>
+<circle cx="495" cy="320" r="31" fill="#f8deb3" stroke="#ec9b24" stroke-width="1"/><circle cx="495" cy="320" r="80" fill="none" stroke="#2563eb" stroke-width="2"/><circle cx="495" cy="320" r="155" fill="none" stroke="#2563eb" stroke-width="2"/><circle cx="495" cy="320" r="221" fill="none" stroke="#2563eb" stroke-width="2"/><text x="500" y="483" fill="#2563eb" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Rewind a simplified expansion: t ≈ 1/H₀</text>
+</svg>

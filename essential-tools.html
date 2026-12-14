@@ -19,13 +19,13 @@
             theme: {
                 extend: {
                     colors: {
-                        background: 'hsl(var(--background))',
-                        foreground: 'hsl(var(--foreground))',
-                        accent: 'hsl(var(--accent))',
-                        'accent-foreground': 'hsl(var(--accent-foreground))',
-                        muted: 'hsl(var(--muted))',
-                        'muted-foreground': 'hsl(var(--muted-foreground))',
-                        border: 'hsl(var(--border))',
+                        background: 'var(--background)',
+                        foreground: 'var(--foreground)',
+                        accent: 'var(--accent)',
+                        'accent-foreground': 'var(--accent-foreground)',
+                        muted: 'var(--muted)',
+                        'muted-foreground': 'var(--muted-foreground)',
+                        border: 'var(--border)',
                     }
                 }
             }
@@ -51,20 +51,14 @@
 
             <!-- Tools Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Card 1: Notes -->
-                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToNotes()">
+                <!-- Card 1: Multi Learn -->
+                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToMultiLearn()">
                     <div class="w-full h-48 rounded-xl overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Notes" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+                        <img src="assets/images/multilearn.jpg" alt="Multi Learn" class="w-full h-full object-cover">
                     </div>
                     <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Notes</h3>
-                            <p class="text-xs text-muted-foreground">Comprehensive study notes</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
+                        <div><h3 class="font-bold text-lg">Multi Learn</h3><p class="text-xs text-muted-foreground">Adaptive learning</p></div>
+                        <button class="bg-blue-500 text-white px-5 py-1.5 rounded-full text-sm font-bold hover:opacity-90 transition-all">OPEN</button>
                     </div>
                 </div>
 
@@ -74,112 +68,77 @@
                         <img src="assets/images/videos.jpg" alt="Videos" class="w-full h-full object-cover">
                     </div>
                     <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Video Tutorials</h3>
-                            <p class="text-xs text-muted-foreground">Expert explanations</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
+                        <div><h3 class="font-bold text-lg">Video Tutorials</h3><p class="text-xs text-muted-foreground">Expert explanations</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
                     </div>
                 </div>
 
-                <!-- Card 3: Past Papers -->
-                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToPastPapers()">
-                    <div class="w-full h-48 rounded-xl overflow-hidden relative">
-                        <img src="assets/images/past paper.jpg" alt="Past Papers" class="w-full h-full object-cover">
-                    </div>
-                    <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Past Papers</h3>
-                            <p class="text-xs text-muted-foreground">Real exams & mark schemes</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Card 4: Multi Learn -->
-                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToMultiLearn()">
-                    <div class="w-full h-48 rounded-xl overflow-hidden relative">
-                        <img src="assets/images/multilearn.jpg" alt="Multi Learn" class="w-full h-full object-cover">
-                    </div>
-                    <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Multi Learn</h3>
-                            <p class="text-xs text-muted-foreground">Adaptive learning</p>
-                        </div>
-                        <button class="bg-blue-500 text-white px-5 py-1.5 rounded-full text-sm font-bold hover:opacity-90 transition-all animate-pulse-subtle">
-                            OPEN
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Card 5: Exam Questions -->
+                <!-- Card 3: Exam Questions -->
                 <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToExamQuestions()">
                     <div class="w-full h-48 rounded-xl overflow-hidden relative">
                         <img src="assets/images/exam questions.jpg" alt="Exam Questions" class="w-full h-full object-cover">
                     </div>
                     <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Exam Questions</h3>
-                            <p class="text-xs text-muted-foreground">Topic-based practice</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
+                        <div><h3 class="font-bold text-lg">Exam Questions</h3><p class="text-xs text-muted-foreground">Topic-based practice</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
                     </div>
                 </div>
 
-                <!-- Card 6: Specification Guide -->
+                <!-- Card 4: Past Papers -->
+                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToPastPapers()">
+                    <div class="w-full h-48 rounded-xl overflow-hidden relative">
+                        <img src="assets/images/past paper.jpg" alt="Past Papers" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div><h3 class="font-bold text-lg">Past Papers</h3><p class="text-xs text-muted-foreground">Real exams & mark schemes</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Notes -->
+                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToNotes()">
+                    <div class="w-full h-48 rounded-xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Notes" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div><h3 class="font-bold text-lg">Notes</h3><p class="text-xs text-muted-foreground">Comprehensive study notes</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
+                    </div>
+                </div>
+
+                <!-- Card 6: Quick Learn -->
+                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="navigateToQuickLearn()">
+                    <div class="w-full h-48 rounded-xl overflow-hidden relative bg-purple-100 flex items-center justify-center">
+                        <svg class="w-20 h-20 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div><h3 class="font-bold text-lg">Quick Learn</h3><p class="text-xs text-muted-foreground">Revision scroll</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
+                    </div>
+                </div>
+
+                <!-- Card 7: Specification Guide -->
                 <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="openSpecificationGuide()">
                     <div class="w-full h-48 rounded-xl overflow-hidden relative bg-blue-100 flex items-center justify-center">
                         <svg class="w-20 h-20 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
                     </div>
                     <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Specification Guide</h3>
-                            <p class="text-xs text-muted-foreground">Course guide & topics</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Card 7: Data Booklet -->
-                <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="openDataSheet()">
-                    <div class="w-full h-48 rounded-xl overflow-hidden relative bg-green-100 flex items-center justify-center">
-                        <svg class="w-20 h-20 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    </div>
-                    <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Data Booklet</h3>
-                            <p class="text-xs text-muted-foreground">Constants & values</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
+                        <div><h3 class="font-bold text-lg">Specification</h3><p class="text-xs text-muted-foreground">Course guide & topics</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
                     </div>
                 </div>
 
                 <!-- Card 8: Formula Sheet -->
                 <div class="glass-card-apple rounded-2xl p-4 flex flex-col gap-4 group cursor-pointer hover:bg-white/50 transition-all" onclick="openFormulaSheet()">
-                    <div class="w-full h-48 rounded-xl overflow-hidden relative bg-purple-100 flex items-center justify-center">
-                        <svg class="w-20 h-20 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    <div class="w-full h-48 rounded-xl overflow-hidden relative bg-green-100 flex items-center justify-center">
+                        <svg class="w-20 h-20 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
                     </div>
                     <div class="flex justify-between items-center">
-                        <div>
-                            <h3 class="font-bold text-lg">Formula Sheet</h3>
-                            <p class="text-xs text-muted-foreground">Equations & formulae</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">
-                            OPEN
-                        </button>
+                        <div><h3 class="font-bold text-lg">Formula Sheet</h3><p class="text-xs text-muted-foreground">Equations & formulae</p></div>
+                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-5 py-1.5 rounded-full text-sm font-bold hover:bg-accent hover:text-white transition-all">OPEN</button>
                     </div>
                 </div>
-                
             </div>
             
         </div>

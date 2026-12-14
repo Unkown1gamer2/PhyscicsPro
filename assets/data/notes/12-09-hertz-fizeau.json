@@ -1,0 +1,122 @@
+{
+  "id": "12-09-hertz-fizeau",
+  "title": "12.9 · Hertz and Fizeau: Measuring Electromagnetic Waves",
+  "subtitle": "Sparks, standing waves and a toothed-wheel speedometer for light.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-hertz-makes-invisible-waves-visible",
+      "title": "1. Hertz makes invisible waves visible",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Heinrich Hertz used a spark-gap transmitter that created rapidly oscillating charge and currents, generating electromagnetic waves. A small receiver loop with its own gap sparked when the waves induced a sufficiently large voltage. This established radio-wave generation and detection as physical realities rather than merely mathematical predictions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-25-hertz-spark-gap.svg",
+          "caption": "Oscillating charges radiate; a receiver responds to the changing field.",
+          "alt": "A spark makes another distant spark",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Mechanism",
+          "text": "The receiver gap is not proof that current particles flew directly from the transmitter. Electromagnetic fields transported energy between them."
+        }
+      ]
+    },
+    {
+      "id": "section-02-measuring-wavelength-and-wave-speed",
+      "title": "2. Measuring wavelength and wave speed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hertz studied reflection and standing-wave patterns. Once a wavelength and the oscillation frequency were known, the wave speed could be calculated with \\(v=f\\lambda\\). The measured value agreed with light speed, confirming that radio waves and visible light belong to the same electromagnetic family."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-26-hertz-standing-wave.svg",
+          "caption": "A spatial standing-wave pattern allows wavelength to be estimated.",
+          "alt": "Nodes and antinodes show wavelength",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "v=f\\lambda",
+          "label": "Wave speed from wavelength and frequency"
+        },
+        {
+          "type": "example",
+          "title": "Radio-wave speed",
+          "problem": "A radio-wave experiment measures wavelength 3.0 m and frequency \\(1.00\\times10^8\\,\\mathrm{Hz}\\). Calculate wave speed.",
+          "steps": [
+            {
+              "title": "Apply wave equation",
+              "detail": "\\(v=f\\lambda=(1.00\\times10^8)(3.0)\\)."
+            }
+          ],
+          "answer": "\\(v=3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "Radio waves and light have the same vacuum propagation speed."
+        }
+      ]
+    },
+    {
+      "id": "section-03-fizeau-times-light-with-a-rotating-wheel",
+      "title": "3. Fizeau times light with a rotating wheel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fizeau passed light through a gap between teeth of a rotating wheel toward a distant reflector and back. At particular rotation rates the returning light was blocked by the next tooth. Measuring the distance, number of teeth and wheel rate gave the light travel time and hence its speed. This ingenious arrangement converted an enormous speed into an observable mechanical rotation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-27-fizeau-toothed-wheel.svg",
+          "caption": "At the first extinction a returning ray meets the tooth next to the starting gap.",
+          "alt": "An ordinary wheel acts as a nanosecond stopwatch",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "c\\approx4LNf",
+          "label": "First-extinction idealisation: distance L, N equally spaced teeth and rotation frequency f"
+        },
+        {
+          "type": "example",
+          "title": "Fizeau simplified measurement",
+          "problem": "A wheel has 720 teeth and turns at 12.0 revolutions per second at first extinction. The reflecting mirror is 8.63 km from the wheel. Estimate c.",
+          "steps": [
+            {
+              "title": "Use the first-extinction condition",
+              "detail": "\\(c\\approx4LNf\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(c=4(8.63\\times10^3)(720)(12.0)\\)."
+            }
+          ],
+          "answer": "\\(c\\approx2.98\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "The ray travels out and back: both distance and wheel timing matter."
+        },
+        {
+          "type": "callout",
+          "title": "Formula conditions",
+          "text": "This simple wheel relation is for the first extinction with N evenly spaced teeth and N gaps; later extinctions require a different timing factor."
+        }
+      ]
+    }
+  ]
+}

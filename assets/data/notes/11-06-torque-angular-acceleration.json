@@ -1,0 +1,131 @@
+{
+  "id": "11-06-torque-angular-acceleration",
+  "title": "11.6 · Torque and Angular Acceleration",
+  "subtitle": "Turning force, net torque and rotational Newton’s second law.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.4",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-turning-force-needs-a-lever-arm",
+      "title": "1. A turning force needs a lever arm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A force makes a wheel turn more effectively when it acts further from the axle and is applied tangentially. Torque is the magnitude of the turning effect: for a tangential force \\(F\\) acting at radius \\(r\\), \\(\\tau=Fr\\). More generally, multiply force by the perpendicular distance between the axis and the force’s line of action. The same torque can arise from a large force with a short lever arm or a small force with a long lever arm."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-16-torque-lever.svg",
+          "caption": "The perpendicular lever arm controls the turning effect.",
+          "alt": "Push at the rim, not near the axle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\tau=Fr_\\perp\\qquad\\text{(also written }T=Fr\\text{ for tangential }F\\text{)}",
+          "label": "Torque is force × perpendicular lever arm"
+        },
+        {
+          "type": "definition",
+          "term": "Net torque",
+          "text": "The signed sum of all applied turning effects about the specified axis; SI unit \\(\\mathrm{N\\,m}\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-02-newton-s-second-law-for-rotation",
+      "title": "2. Newton’s second law for rotation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Net torque changes angular velocity just as net force changes linear velocity. With constant moment of inertia about a fixed axis, the rotational form of Newton’s second law is \\(\\tau_{\\mathrm{net}}=I\\alpha\\). A massive rim can produce large \\(I\\), so a given net torque causes a smaller angular acceleration."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-17-torque-alpha.svg",
+          "caption": "The same applied torque produces a smaller angular acceleration for a larger \\(I\\).",
+          "alt": "More inertia means less angular acceleration",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\tau_{\\mathrm{net}}=I\\alpha",
+          "label": "Rotational equation of motion"
+        },
+        {
+          "type": "example",
+          "title": "Motor-driven rotor",
+          "problem": "A motor delivers net torque 12 N m to a rotor with \\(I=3.0\\,\\mathrm{kg\\,m^2}\\). Find angular acceleration.",
+          "steps": [
+            {
+              "title": "Rearrange",
+              "detail": "\\(\\alpha=\\tau/I\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(\\alpha=12/3.0=4.0\\,\\mathrm{rad\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "4.0\\,\\mathrm{rad\\,s^{-2}}",
+          "meaning": "This must be the net torque after subtracting opposing torques."
+        }
+      ]
+    },
+    {
+      "id": "section-03-frictional-and-driving-torques-oppose",
+      "title": "3. Frictional and driving torques oppose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bearings, air resistance and machine loads can create torques opposing rotation. The torque in \\(I\\alpha\\) is the resultant torque, not automatically the motor’s rated driving torque. At constant angular speed, \\(\\alpha=0\\) so the driving and resistive torques balance; an engine still has to do work against resistance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-18-torque-friction.svg",
+          "caption": "Subtract opposing torques before applying the rotational motion equation.",
+          "alt": "Driving torque minus resistance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\tau_{\\mathrm{net}}=\\tau_{\\mathrm{drive}}-\\tau_{\\mathrm{resist}}",
+          "label": "A chosen positive sense of rotation"
+        },
+        {
+          "type": "example",
+          "title": "Include bearing resistance",
+          "problem": "A motor applies 18 N m clockwise, friction provides 3.0 N m anticlockwise and \\(I=5.0\\,\\mathrm{kg\\,m^2}\\). Find \\(\\alpha\\).",
+          "steps": [
+            {
+              "title": "Net torque",
+              "detail": "\\(\\tau_{\\mathrm{net}}=18-3.0=15\\,\\mathrm{N\\,m}\\)."
+            },
+            {
+              "title": "Acceleration",
+              "detail": "\\(\\alpha=15/5.0=3.0\\,\\mathrm{rad\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "3.0\\,\\mathrm{rad\\,s^{-2}}\\text{ clockwise}",
+          "meaning": "The driving torque is not the torque to substitute into \\(I\\alpha\\) when resistance acts."
+        },
+        {
+          "type": "callout",
+          "title": "Units trap",
+          "text": "Torque uses N m, the same dimensional units as energy, but it is a turning effect and is not measured or interpreted as a joule."
+        }
+      ]
+    }
+  ]
+}

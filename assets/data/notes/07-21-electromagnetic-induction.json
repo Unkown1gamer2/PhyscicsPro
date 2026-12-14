@@ -1,0 +1,117 @@
+{
+  "id": "07-21-electromagnetic-induction",
+  "title": "07.21 · Electromagnetic Induction — Faraday and Lenz",
+  "subtitle": "Learn what causes emf and why induced current opposes change.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.4",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-faraday-s-law-changing-linkage-generates-em",
+      "title": "1. Faraday’s law: changing linkage generates emf",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The magnitude of induced emf equals the rate of change of flux linkage. A coil can experience induction because B changes, its area changes or its angle changes. With a constant field and a fixed stationary coil, the linkage is constant and no emf is induced. Faster changes or more turns increase the induced emf magnitude."
+        },
+        {
+          "type": "equation",
+          "latex": "\\varepsilon=-\\frac{\\mathrm d(N\\Phi)}{\\mathrm dt}",
+          "label": "Faraday’s law with Lenz’s sign convention"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-61-induction-magnet-coil.svg",
+          "caption": "Move the magnet faster and the change in flux happens in less time.",
+          "alt": "A moving magnet gives a voltage pulse",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Faraday’s law",
+          "text": "The magnitude of induced emf is the rate of change of magnetic flux linkage."
+        }
+      ]
+    },
+    {
+      "id": "section-02-lenz-s-law-is-the-direction-rule",
+      "title": "2. Lenz’s law is the direction rule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The induced current, if there is a closed circuit, produces a magnetic effect that opposes the change in flux linkage that caused it. This is Lenz’s law. If a north pole approaches a coil, the near face of the coil becomes a north pole to oppose the approach. When the north pole moves away, the near face becomes a south pole to oppose separation. The minus sign in Faraday’s law encodes this opposition."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-62-induction-lenz.svg",
+          "caption": "Approaching north pole: near coil face acts north; withdrawing north pole: near face acts south.",
+          "alt": "The induced field opposes the change",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "First identify whether the linked flux is increasing or decreasing.",
+            "Choose an induced field that opposes that *change*.",
+            "Use a coil right-hand grip rule to find the corresponding conventional current."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Not an anti-field law",
+          "text": "Lenz’s law opposes change in flux, not always the original magnetic field itself."
+        }
+      ]
+    },
+    {
+      "id": "section-03-moving-conductor-and-rotating-coil-applicat",
+      "title": "3. Moving conductor and rotating coil applications",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A straight conductor of active length l moving at speed v perpendicular to a uniform magnetic field has induced emf magnitude \\(\\varepsilon=Blv\\) when its motion and length are mutually perpendicular to B. For a coil rotating with angular speed \\(\\omega\\), an ideal sinusoidal induced emf is \\(\\varepsilon=NBA\\omega\\sin\\omega t\\) if flux linkage begins at maximum."
+        },
+        {
+          "type": "equation",
+          "latex": "\\varepsilon_{\\rm rod}=Blv,\\qquad \\varepsilon_{\\rm coil}=NBA\\omega\\sin(\\omega t)",
+          "label": "Ideal perpendicular geometries"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-63-induction-moving-rod.svg",
+          "caption": "A moving rod cuts field lines; its emf increases with B, length and speed.",
+          "alt": "A conductor sweeps out flux area",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Rotating coil maximum emf",
+          "problem": "A 100-turn coil of area 0.020 m² rotates at 50 rad s⁻¹ in a 0.15 T field. Find maximum induced emf.",
+          "steps": [
+            {
+              "title": "Use amplitude",
+              "detail": "\\(\\varepsilon_0=NBA\\omega\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(100\\times0.15\\times0.020\\times50=15\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(15\\,\\mathrm V\\)",
+          "meaning": "The instantaneous emf varies sinusoidally between ±15 V."
+        }
+      ]
+    }
+  ]
+}

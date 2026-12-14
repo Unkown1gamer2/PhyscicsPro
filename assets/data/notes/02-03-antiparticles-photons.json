@@ -1,0 +1,247 @@
+{
+  "id": "02-03-antiparticles-photons",
+  "title": "02.3 · Antiparticles, Photons, Annihilation and Pair Production",
+  "subtitle": "Turn mass-energy into photons and photons into matter without losing conservation laws.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.3",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-every-particle-has-an-antiparticle-partner",
+      "title": "1. Every particle has an antiparticle partner",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An antiparticle has the same rest mass as its corresponding particle, but opposite electric charge where the particle is charged. Other additive quantum numbers, such as baryon and lepton number, are also reversed. Neutral particles can have distinct antiparticles even though neither carries electric charge."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-08-mirror-particles.svg",
+          "caption": "Think mirror labels: equal rest mass; opposite charge and relevant quantum numbers.",
+          "alt": "Mirrored electron positron and proton antiproton cards",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Particle",
+            "Corresponding antiparticle",
+            "Electric charge"
+          ],
+          "rows": [
+            [
+              "Electron \\(e^-\\)",
+              "Positron \\(e^+\\)",
+              "−e ↔ +e"
+            ],
+            [
+              "Proton \\(p\\)",
+              "Antiproton \\(\\bar p\\)",
+              "+e ↔ −e"
+            ],
+            [
+              "Neutron \\(n\\)",
+              "Antineutron \\(\\bar n\\)",
+              "0 ↔ 0"
+            ],
+            [
+              "Electron neutrino \\(\\nu_e\\)",
+              "Electron antineutrino \\(\\bar\\nu_e\\)",
+              "0 ↔ 0"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "A neutral particle can have an antiparticle",
+          "text": "The neutron and antineutron have zero electric charge but opposite baryon number. Electric charge alone does not define matter versus antimatter."
+        }
+      ]
+    },
+    {
+      "id": "2-particle-energies-and-electronvolts",
+      "title": "2. Particle energies and electronvolts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Particle masses are often expressed through rest energies in electronvolts rather than kilograms. \\(1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J\\); \\(1\\,\\mathrm{MeV}=10^6\\,\\mathrm{eV}\\). Electron and positron rest energies are both approximately 0.511 MeV."
+        },
+        {
+          "type": "equation",
+          "latex": "1\\,\\mathrm{MeV}=1.602\\times10^{-13}\\,\\mathrm J",
+          "label": "Energy unit conversion"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — MeV to joules",
+          "problem": "Convert 2.50 MeV into joules.",
+          "steps": [
+            {
+              "title": "1. Convert to electronvolts",
+              "detail": "\\(2.50\\,\\mathrm{MeV}=2.50\\times10^6\\,\\mathrm{eV}\\)."
+            },
+            {
+              "title": "2. Multiply by joules per eV",
+              "detail": "\\(2.50\\times10^6\\times1.602\\times10^{-19}\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(4.01\\times10^{-13}\\,\\mathrm J\\).",
+          "meaning": "MeV is a unit of energy, not a different fundamental physical quantity."
+        }
+      ]
+    },
+    {
+      "id": "3-photons-are-discrete-energy-packets",
+      "title": "3. Photons are discrete energy packets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electromagnetic radiation transfers energy in discrete quanta called photons. Each photon of frequency \\(f\\) has energy \\(E=hf\\). Since light travels in vacuum at speed \\(c=f\\lambda\\), its energy can also be written \\(hc/\\lambda\\). A blue photon has higher energy than a red photon because it has higher frequency."
+        },
+        {
+          "type": "equation",
+          "latex": "E=hf=\\frac{hc}{\\lambda}",
+          "label": "Energy of a photon in vacuum"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use \\(h=6.63\\times10^{-34}\\,\\mathrm{J\\,s}\\) and \\(c=3.00\\times10^8\\,\\mathrm{m\\,s^{-1}}\\) unless the question supplies other values."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-09-photon-spectrum.svg",
+          "caption": "Photon energy grows with frequency. The illustration does not imply a wave contains little photon beads along its path.",
+          "alt": "Electromagnetic frequency scale from radio to gamma with increasing photon energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — violet photon",
+          "problem": "Estimate the energy of a photon of wavelength 400 nm in vacuum.",
+          "steps": [
+            {
+              "title": "1. Convert wavelength",
+              "detail": "\\(400\\,\\mathrm{nm}=4.00\\times10^{-7}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Use photon equation",
+              "detail": "\\(E=hc/\\lambda\\)."
+            },
+            {
+              "title": "3. Substitute",
+              "detail": "\\(E=(6.63\\times10^{-34})(3.00\\times10^8)/(4.00\\times10^{-7})\\)."
+            }
+          ],
+          "answer": "\\(4.97\\times10^{-19}\\,\\mathrm J\\), about \\(3.10\\,\\mathrm{eV}\\).",
+          "meaning": "Shorter wavelength means more energy per photon."
+        }
+      ]
+    },
+    {
+      "id": "4-annihilation-matter-and-antimatter-meet",
+      "title": "4. Annihilation: matter and antimatter meet",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When an electron and positron annihilate, their rest energies and any initial kinetic energies become electromagnetic radiation. If both are essentially at rest in their centre-of-momentum frame, two gamma photons go in opposite directions, each with energy equal to 0.511 MeV."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-10-annihilation.svg",
+          "caption": "Two opposite photons balance total momentum when slow electron and positron annihilate.",
+          "alt": "Electron and positron arrows converging and two gamma rays leaving opposite sides",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "e^-+e^+\\rightarrow\\gamma+\\gamma",
+          "label": "Electron–positron annihilation"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — photon frequency after annihilation",
+          "problem": "A slow electron and positron annihilate to produce two equal photons. Each photon has energy 0.511 MeV. Calculate its frequency.",
+          "steps": [
+            {
+              "title": "1. Convert photon energy",
+              "detail": "\\(E=0.511\\times10^6\\times1.602\\times10^{-19}=8.19\\times10^{-14}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "2. Apply photon equation",
+              "detail": "\\(f=E/h\\)."
+            },
+            {
+              "title": "3. Calculate",
+              "detail": "\\(f=8.19\\times10^{-14}/(6.63\\times10^{-34})\\)."
+            }
+          ],
+          "answer": "\\(f\\approx1.24\\times10^{20}\\,\\mathrm{Hz}\\).",
+          "meaning": "This does not require calculating \\(mc^2\\); the rest energy was supplied."
+        }
+      ]
+    },
+    {
+      "id": "5-pair-production-create-a-particle-pair",
+      "title": "5. Pair production: create a particle pair",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sufficiently energetic gamma photon can create a particle–antiparticle pair, commonly an electron and a positron. Near a nucleus, the nucleus can recoil to conserve momentum. The threshold photon energy must supply at least the combined rest energies: 1.022 MeV for an electron–positron pair."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-11-pair-production.svg",
+          "caption": "A nearby nucleus recoils: momentum must be conserved when one photon produces an electron–positron pair.",
+          "alt": "Gamma photon passing near a nucleus and splitting to electron and positron tracks",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\gamma+\\mathrm{nucleus}\\rightarrow e^-+e^++\\mathrm{recoiling\\ nucleus}",
+          "label": "Pair production near a nucleus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Any photon energy beyond the minimum may appear as kinetic energy of the pair and recoil of the nucleus. A photon cannot produce a free electron–positron pair in empty space on its own while conserving both energy and momentum."
+        },
+        {
+          "type": "callout",
+          "title": "Core comparison",
+          "text": "Annihilation: particle + antiparticle → photons. Pair production: high-energy photon + nearby nucleus → particle + antiparticle + recoiling nucleus."
+        }
+      ]
+    },
+    {
+      "id": "6-exam-traps-and-applications",
+      "title": "6. Exam traps and applications",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Positron emission tomography (PET) relies on detecting gamma photons produced after positrons annihilate with electrons. Their near-opposite directions can be used to locate the annihilation event along a line, with further processing required to reconstruct an image."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Know equal particle/antiparticle mass but opposite charge where applicable.",
+            "Do not confuse a photon’s energy with the total energy of an entire light beam.",
+            "Convert nm into m and MeV into J before applying equations.",
+            "For slow electron–positron annihilation, photons are opposite in direction.",
+            "Pair production requires conservation of both energy and momentum."
+          ]
+        }
+      ]
+    }
+  ]
+}

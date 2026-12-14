@@ -1,0 +1,121 @@
+{
+  "id": "13-07-sampling-pcm",
+  "title": "13.7 · Sampling, Quantisation and PCM",
+  "subtitle": "Turn continuous audio into a measurable digital bit stream.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.2.1",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-sampling-decides-when-the-measurement-is-made",
+      "title": "1. Sampling decides when the measurement is made",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sampling records the analogue voltage at regularly spaced instants. Sampling frequency \\(f_s\\) is the number of samples taken per second; the time between samples is \\(T_s=1/f_s\\). Sampling more often helps follow faster changes in the signal, but produces more data. For a band-limited signal, the Nyquist criterion requires a sampling rate greater than twice its highest frequency for unambiguous reconstruction in ideal conditions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-20-sampling-points.svg",
+          "caption": "Samples are discrete measurements of a continuous voltage.",
+          "alt": "Dots measure the same wave at successive moments",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "T_s=\\frac{1}{f_s}",
+          "label": "Sampling interval"
+        },
+        {
+          "type": "equation",
+          "latex": "f_s>2f_{max}",
+          "label": "Nyquist sampling condition for ideal band-limited reconstruction"
+        }
+      ]
+    },
+    {
+      "id": "section-02-quantisation-decides-how-finely-the-value-is-sto",
+      "title": "2. Quantisation decides how finely the value is stored",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quantisation rounds each sampled amplitude to the nearest allowed level. With n bits per sample there are \\(2^n\\) codes. Increasing bit depth makes the level spacing smaller for a fixed voltage range and reduces quantisation error. The rounding error is irreversible, so a reconstructed waveform approximates the original, rather than reproducing it perfectly."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-21-quantisation-stairs.svg",
+          "caption": "More bits mean smaller amplitude steps for the same measurement range.",
+          "alt": "A continuous wave is snapped onto a staircase of levels",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "How much resolution?",
+          "problem": "An 8-bit ADC spans 0–5.12 V with 256 equal levels. Estimate one quantisation interval.",
+          "steps": [
+            {
+              "title": "Find code count",
+              "detail": "\\(2^8=256\\)."
+            },
+            {
+              "title": "Divide span by count",
+              "detail": "\\(\\Delta V\\approx5.12/256=0.020\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(\\Delta V\\approx20\\,\\mathrm{mV}\\)",
+          "meaning": "The convention for defining endpoints can slightly change the quoted step size."
+        }
+      ]
+    },
+    {
+      "id": "section-03-pulse-code-modulation-pcm",
+      "title": "3. Pulse code modulation (PCM)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "PCM represents a sampled analogue message as a sequence of fixed-width binary words. The bit rate for a single uncompressed channel is the sampling frequency multiplied by bits per sample. For multiple independent channels, multiply by the number of channels. This is a raw bit rate before headers, error-correction data or compression are included."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-22-pcm-words.svg",
+          "caption": "A short binary word is transmitted for each quantised sample.",
+          "alt": "Waveform → samples → numbers → bit stream",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "R_b=f_s\\,n\\,N_c",
+          "label": "Raw bit rate for n bits per sample and N_c channels"
+        },
+        {
+          "type": "example",
+          "title": "Stereo audio bit rate",
+          "problem": "Calculate the raw bit rate for stereo audio at 44.1 kHz with 16 bits per sample.",
+          "steps": [
+            {
+              "title": "One channel",
+              "detail": "\\(44\\,100\\times16=705\\,600\\,\\mathrm{bit\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Two channels",
+              "detail": "\\(R=705\\,600\\times2=1\\,411\\,200\\,\\mathrm{bit\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "1.4112\\,\\mathrm{Mbit\\,s^{-1}}",
+          "meaning": "The calculation assumes uncompressed PCM with two channels."
+        }
+      ]
+    }
+  ]
+}

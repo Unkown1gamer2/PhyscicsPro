@@ -1,0 +1,31 @@
+PHYSICS PRO — QUICK LEARN V4 CORRECTION (SMALL PATCH)
+
+I need a correction to V3. The 4 MCQs per video are correct, but V3 mistakenly made the quiz a MANDATORY full-screen slide in the video feed. I want the original video-scrolling feed and an OPTIONAL right-hand question panel instead.
+
+The attached ZIP contains exactly THREE replacement website files:
+  quick-learn.html
+  assets/css/quick-learn.css
+  assets/js/quick-learn.js
+
+Compare these with the CURRENT live files before applying. Merge any site-specific customisations, later sound fixes, or changes from other work. Do not overwrite unrelated changes. Make a backup of the three live files first. Do NOT replace videos.json or any other data file: keep all existing 14 videos, 56 draft MCQs, and any newer videos already added.
+
+REQUIRED UI:
+- Desktop: left column = current video title, topic, creator, video progress and session statistics; centre = existing 16:9 YouTube player and up/down navigation; right = an optional 'Test yourself' card.
+- The right card starts CLOSED. Clicking 'Test yourself · 4 MCQs' opens the questions for the CURRENT video. Clicking Close collapses them. The video keeps playing while the panel opens/closes.
+- Four MCQs per video, displayed one at a time INSIDE THE RIGHT PANEL. Clicking an answer reveals correct/incorrect feedback and an explanation. 'Next question' cycles through them; the fourth offers 'Finish quiz'. Answers persist when revisiting a video during the session.
+- The user NEVER has to answer any questions to continue scrolling. Up/down arrows, keyboard ArrowUp/ArrowDown and mouse wheel navigation move directly between VIDEOS. Quiz cards must NOT be separate feed slides, and unanswered questions must NEVER disable Next Video.
+- Remove the nested quiz scrollbars and fixed 470px quiz height. The right-hand quiz panel expands to fit its content; ordinary page scrolling is fine. The video player remains 16:9 and should not be resized into a quiz card.
+- Keep existing Year 1 / Year 2 / Options / topic filters, YouTube consent, theme, shared header/footer/floating nav, routes, and working sound-on-by-default/mute preference. Do not regress the mute fix.
+- On small screens, stack the current video information, player and optional quiz panel. Full mobile polishing can happen later, but prevent horizontal overflow.
+- All questions are topic-aligned DRAFTS, not transcript-verified. Do not claim they are video-verified.
+
+VALIDATE:
+1. 14 videos in the existing V3 JSON, 4 questions each = 56 questions; the unfiltered feed should now contain 14 VIDEO slides, not 28 slides.
+2. Clicking Next Video works WITHOUT answering a question; wheel and keyboard/arrows still move video-to-video.
+3. Right-hand quiz opens/closes without interrupting video; answers, explanations, question progression and session counts work.
+4. Quiz panel has no nested scrollbars and does not alter player aspect ratio.
+5. Filters, sound setting and YouTube playback still work.
+6. Update old tests if they assert mandatory quiz slides, 28-slide feed or answer gates. If a CommonJS test runs under package.json type:module, use .cjs or a temporary CommonJS copy.
+7. Test desktop in browser and report any YouTube iframe wheel-capture/autoplay restrictions accurately.
+
+Do not modify homepage, global CSS, accounts, other pages, or Temp. Report changes and any remaining issues.

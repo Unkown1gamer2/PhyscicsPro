@@ -1,0 +1,136 @@
+{
+  "id": "06-01-radians-and-angular-speed",
+  "title": "06.1 · Circular Motion — Radians and Angular Speed",
+  "subtitle": "See why the radius changes linear speed but not turns per second.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.1",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-angles-are-more-useful-as-radians",
+      "title": "1. Angles are more useful as radians",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A point on a rotating wheel repeatedly changes direction even if its speed stays constant. Angular displacement measures the angle swept out about the centre. In radian measure, an angle is the ratio of arc length to radius: \\(\\theta=s/r\\). A whole revolution is \\(2\\pi\\) rad, not \\(360\\) rad."
+        },
+        {
+          "type": "definition",
+          "term": "Radian",
+          "text": "The angle at the centre of a circle subtended by an arc equal in length to the radius."
+        },
+        {
+          "type": "equation",
+          "latex": "\\theta=\\frac{s}{r}\\qquad 2\\pi\\,\\mathrm{rad}=360^\\circ",
+          "label": "Use s and r in the same length units."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-01.svg",
+          "caption": "When the arc length equals the radius, the central angle is 1 rad.",
+          "alt": "One radian on a circle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Memory image",
+          "text": "Imagine unwrapping the radius and placing it along the rim. About 6.28 radius-lengths fit around one full revolution."
+        }
+      ]
+    },
+    {
+      "id": "section-02-turns-per-second-become-radians-per-second",
+      "title": "2. Turns per second become radians per second",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Angular speed \\(\\omega\\) measures how quickly the angle changes; for uniform circular motion \\(\\omega=\\Delta\\theta/\\Delta t\\). If the wheel completes \\(f\\) turns each second, each turn supplies \\(2\\pi\\) rad, so \\(\\omega=2\\pi f=2\\pi/T\\). The AQA course asks for the magnitude of angular speed, not the vector direction of angular velocity."
+        },
+        {
+          "type": "equation",
+          "latex": "\\omega=\\frac{\\Delta\\theta}{\\Delta t}=2\\pi f=\\frac{2\\pi}{T}",
+          "label": "Angular speed in rad s⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-02.svg",
+          "caption": "Frequency counts complete turns; angular speed counts the angle swept.",
+          "alt": "Converting rev/s to rad/s",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Fan blade speed",
+          "problem": "A laboratory turntable makes 150 revolutions per minute. Determine its angular speed.",
+          "steps": [
+            {
+              "title": "Convert frequency",
+              "detail": "\\(f=150/60=2.50\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "Convert turns into radians",
+              "detail": "\\(\\omega=2\\pi f=5\\pi\\,\\mathrm{rad\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(15.7\\,\\mathrm{rad\\,s^{-1}}\\)",
+          "meaning": "Do not use rpm as if it were already hertz."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-point-farther-out-travels-faster",
+      "title": "3. A point farther out travels faster",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "All points on a rigid rotating disc have the same angular speed, but their linear speeds differ. A point near the rim travels a longer circumference in the same time, giving \\(v=\\omega r\\). That speed is tangential to the orbit at that instant."
+        },
+        {
+          "type": "equation",
+          "latex": "v=\\omega r=\\frac{2\\pi r}{T}",
+          "label": "Tangential speed"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-03.svg",
+          "caption": "Points on a disc share ω but not v; the outer marker travels farther each turn.",
+          "alt": "Linear versus angular speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Two points on one disc",
+          "problem": "A disc rotates at \\(12\\,\\mathrm{rad\\,s^{-1}}\\). Find the speed at radii 0.10 m and 0.25 m.",
+          "steps": [
+            {
+              "title": "Inner",
+              "detail": "\\(v_1=12\\times0.10=1.2\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Outer",
+              "detail": "\\(v_2=12\\times0.25=3.0\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(1.2\\,\\mathrm{m\\,s^{-1}}\\) and \\(3.0\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "Same angular rate does not mean equal linear speed."
+        },
+        {
+          "type": "callout",
+          "title": "Exam check",
+          "text": "Angles in rad; speeds in m s⁻¹. A radius supplied in cm must be converted to metres."
+        }
+      ]
+    }
+  ]
+}

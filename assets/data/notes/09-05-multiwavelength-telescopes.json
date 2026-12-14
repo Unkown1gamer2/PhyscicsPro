@@ -1,0 +1,116 @@
+{
+  "id": "09-05-multiwavelength-telescopes",
+  "title": "09.5 · Radio, Infrared, UV and X-ray Telescopes",
+  "subtitle": "Why astronomers use different instruments and observing locations.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.1.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-radio-dishes-gather-long-wavelengths",
+      "title": "1. Radio dishes gather long wavelengths",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A single-dish radio telescope uses a large conducting reflector to direct radio waves towards a receiver. Radio wavelengths are far larger than visible-light wavelengths, so a dish must be very large to achieve similarly fine diffraction-limited angular resolution. Unlike an optical lens, a radio dish collects electromagnetic signals using reflective surfaces and an electronic receiver."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-13-multiwavelength-radio.svg",
+          "caption": "Radio wavelengths demand a far larger diameter for the same angular resolution.",
+          "alt": "The wavelength ladder",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\theta_{\\min}\\approx 1.22\\frac{\\lambda}{D}",
+          "label": "Diffraction-limited angular resolution of a circular aperture"
+        },
+        {
+          "type": "callout",
+          "title": "Observatory siting",
+          "text": "Ground-based radio astronomy can operate in daylight and through clouds, but radio interference from human technology is a major concern."
+        }
+      ]
+    },
+    {
+      "id": "section-02-choose-a-telescope-for-the-atmosphere",
+      "title": "2. Choose a telescope for the atmosphere",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The atmosphere is relatively transparent in the visible and selected radio bands, and partly transparent in certain infrared windows. Much ultraviolet and essentially all astronomical X-ray radiation is absorbed before reaching ground level, so those telescopes generally need satellites or high-altitude platforms. Infrared observatories benefit from dry, cold sites or space because water vapour and warm objects emit and absorb infrared."
+        },
+        {
+          "type": "paragraph",
+          "text": "Radio receivers detect electromagnetic oscillations electronically. A 21 cm hydrogen radio line passes through dust more easily than visible light and is used to trace neutral hydrogen in galaxies. Infrared observations reveal cooler objects and dust-obscured regions, though infrared sensors may need cryogenic cooling. UV and X-ray telescopes reveal much hotter and more energetic processes such as young massive stars and hot accreting gas. Each band probes a different physical emission mechanism."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-14-multiwavelength-atmosphere.svg",
+          "caption": "Visible and radio windows are wide; most ultraviolet and X-rays are blocked.",
+          "alt": "The atmosphere is a selective filter",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Optical telescopes: conventional lenses or mirrors plus cameras.",
+            "Radio telescopes: dishes and sensitive radio receivers.",
+            "Infrared telescopes: minimise thermal background and atmospheric absorption.",
+            "X-ray telescopes: space-based grazing-incidence mirrors because X-rays are poorly reflected at normal incidence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-collecting-power-resolution-and-use",
+      "title": "3. Collecting power, resolution and use",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A dish or mirror with a greater diameter captures radiation from a larger area, approximately proportional to diameter squared. At a fixed wavelength a larger aperture also provides better angular resolution. Radio interferometers combine signals from several antennas to synthesise high resolving power, but the collecting area is determined by the physical dish areas and the interferometer has a more complex response."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-15-multiwavelength-instruments.svg",
+          "caption": "An optical mirror, radio dish and grazing-incidence X-ray shell collect different bands of radiation.",
+          "alt": "Match wavelength to the instrument",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Why radio dishes must be huge",
+          "problem": "An optical telescope uses \\(\\lambda=500\\,\\mathrm{nm}\\) and aperture 0.50 m. What diameter would a radio dish need for the same ideal resolution at \\(\\lambda=0.10\\,\\mathrm m\\)?",
+          "steps": [
+            {
+              "title": "Equal resolution",
+              "detail": "\\(\\lambda_{\\mathrm{opt}}/D_{\\mathrm{opt}}=\\lambda_{\\mathrm{radio}}/D_{\\mathrm{radio}}\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(D_{\\mathrm{radio}}=0.10\\times0.50/(5.0\\times10^{-7})\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(D_{\\mathrm{radio}}=1.0\\times10^5\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(100\\,\\mathrm{km}\\text{ (ideal single-aperture comparison)}\\)",
+          "meaning": "This is why array baselines are especially useful for radio astronomy; real observations have other practical limitations."
+        }
+      ]
+    }
+  ]
+}

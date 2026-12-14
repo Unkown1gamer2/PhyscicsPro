@@ -1,0 +1,30 @@
+PHYSICS PRO — QUICK LEARN V5 SMALL PATCH
+
+Apply ONLY these four changed website files from the attached ZIP:
+  quick-learn.html
+  assets/css/quick-learn.css
+  assets/js/quick-learn.js
+  assets/data/quick-learn/videos.json
+
+Do NOT re-import V2/V3/V4 or overwrite unrelated website files. Back up the current four files, compare against them, and merge site-specific changes (especially working sound-on-by-default, existing YouTube consent, shared navigation, and any newly added videos). The supplied videos.json is based on the V4 14-video library. If more videos have since been added, MERGE the 14 new fifth questions by video.id; do not delete newer videos or approved questions.
+
+EXPECTED V5:
+- Keep V4 desktop design: left video information/progress, central 16:9 player with arrows, right optional question panel. Preserve shared header/footer/floating nav and dark mode.
+- The right panel now offers FIVE sequential, OPTIONAL MCQs per video, with correct/incorrect feedback and explanation. No nested question scrollbar. 14 existing videos = 70 draft questions. No questions are claimed transcript-verified.
+- After each pair of FILTERED videos, insert a skippable recap card in the central feed with SIX MCQs: randomly choose three of the five from each preceding video. Show one question at a time, feedback, Next, Previous and Skip. Random selections and answers must remain stable when revisiting the recap within the same session.
+- Recaps must never block scrolling: up/down arrows, keyboard ArrowUp/ArrowDown and wheel navigate past them without answering. Video navigation still works normally. The final recap should allow finishing/restarting the feed.
+- Recap cards use the existing central player width but may be taller to fit question content; never create internal question scrollbars. On mobile, stack layout and allow normal page scrolling.
+- Replace single-topic dropdown with accessible MULTI-SELECT checkbox dropdown. Multiple topics are ORed (e.g. Waves + Electricity); Year 1/Year 2/Options selection still works as an AND filter. No checked topics means all topics. Year change clears topic selection to avoid hidden incompatible filters. Reset clears all filters.
+- All topic choices come from catalog.json, unchanged. No other data/importer/tools changes required.
+- Preserve the V4 sound fix: sound enabled by default and user's mute preference retained between videos, subject to browser autoplay policy.
+
+TESTS:
+1. Unfiltered feed: 14 videos + 7 recaps = 21 slides; every video has 5 questions; each recap has 6 questions, 3 from each of its two videos.
+2. Open optional right panel, answer questions 1–5, check explanation and session statistics. Navigate without answering and return; answers/step persist.
+3. Navigate Video 1 -> Video 2 -> Recap -> Video 3 by arrows, keyboard and wheel, WITHOUT answering the recap. Verify Skip also works.
+4. Answer all six recap questions, verify Next/Previous, final recap completion, and no duplication of scoring on revisit.
+5. Select multiple topics; ensure filtered feed contains only selected topics, recaps are rebuilt after each pair, and year/reset filters behave as specified.
+6. No JS console errors, no internal quiz scrollbars or horizontal overflow, video aspect ratio remains 16:9, mobile works, YouTube consent/sound unchanged.
+7. Update any old V4 smoke tests expecting 14 feed slides or 4 MCQs; test current expectations. If CommonJS tests conflict with package.json type:module, run as .cjs or a temporary CommonJS copy.
+
+Do not touch homepage, global styles, accounts, other pages, or Temp. Report changed files, tests, and any remaining YouTube autoplay/iframe-wheel limitations.

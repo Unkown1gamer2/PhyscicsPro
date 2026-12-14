@@ -1,0 +1,114 @@
+{
+  "id": "08-04-required-practical-12",
+  "title": "08.4 · Required Practical 12 — Gamma Inverse-Square Law",
+  "subtitle": "Complete method, graph, uncertainties and safe handling.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.2 · RP12",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-the-inverse-square-law-predicts",
+      "title": "1. What the inverse-square law predicts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A small isotropic point source distributes radiation into larger spherical areas as distance increases. Since the area of a sphere is \\(4\\pi r^2\\), intensity falls as \\(1/r^2\\) when absorption and scattering are negligible. A gamma detector measuring a fixed solid-angle fraction at different source distances should therefore record a *corrected* rate proportional to \\(1/r^2\\) in the appropriate far-field geometry."
+        },
+        {
+          "type": "equation",
+          "latex": "C_{\\mathrm{corrected}}\\propto\\frac{1}{r^2}",
+          "label": "After background subtraction and with fixed detector geometry"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-10-gamma-spheres.svg",
+          "caption": "Doubling distance gives four times the spherical area and one quarter the intensity.",
+          "alt": "The same radiation spreads across bigger spheres",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "What is r?",
+          "text": "Measure from the effective gamma-emitting region to the sensitive volume of the detector, not merely from the front of the shielding case. A systematic distance offset matters especially when r is small."
+        }
+      ]
+    },
+    {
+      "id": "section-02-required-practical-12-design-a-reliable-te",
+      "title": "2. Required practical 12: design a reliable test",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use an appropriately licensed sealed gamma source handled by a trained supervisor, a Geiger–Müller tube or counter, measured source-to-detector distances and fixed counting intervals. Record background with the source removed or securely shielded as instructed. Count at several distances, preferably repeating measurements and choosing intervals long enough to give useful statistics. Apply time, distance and shielding precautions throughout."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-11-gamma-rp12-apparatus.svg",
+          "caption": "Use the same source and detector geometry, and repeat the count interval at each distance.",
+          "alt": "A fixed detector, multiple measured positions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Measure background counts for a known time and calculate the background rate.",
+            "At each distance r, record source-present counts and measurement time.",
+            "Calculate corrected rate: source-present rate minus background rate.",
+            "Plot corrected rate against 1/r²; the ideal trend is a straight line through the origin.",
+            "Discuss random uncertainty, background fluctuations, absorption, detector dead time and the distance-zero offset."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Radiation safety",
+          "text": "Never improvise a radioactive-source experiment at home. In school, follow the teacher or radiation-protection supervisor’s instructions and local rules."
+        }
+      ]
+    },
+    {
+      "id": "section-03-test-a-dataset-and-discuss-uncertainty",
+      "title": "3. Test a dataset and discuss uncertainty",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If source strength and detector setup stay fixed, the product \\(Cr^2\\) should be nearly constant. Real counts are random. For N independent events counted in time t, a useful first approximation for counting uncertainty is \\(\\sqrt N\\), giving rate uncertainty \\(\\sqrt N/t\\). Subtracting measured background introduces its own uncertainty; assess whether deviations exceed the expected counting scatter."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-12-gamma-rp12-graph.svg",
+          "caption": "Corrected count rate against 1/r² should be approximately a straight line.",
+          "alt": "The linearised plot tests the model",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Checking the inverse-square prediction",
+          "problem": "At 0.20 m, a corrected rate is 80 counts s⁻¹. Estimate the corrected rate at 0.40 m under ideal point-source conditions.",
+          "steps": [
+            {
+              "title": "Distance ratio",
+              "detail": "\\(r_2/r_1=0.40/0.20=2\\)."
+            },
+            {
+              "title": "Square ratio",
+              "detail": "\\(C_2=C_1(r_1/r_2)^2=80(1/2)^2\\)."
+            }
+          ],
+          "answer": "\\(20\\,\\mathrm{counts\\,s^{-1}}\\)",
+          "meaning": "The measured raw rate will additionally contain background counts."
+        }
+      ]
+    }
+  ]
+}

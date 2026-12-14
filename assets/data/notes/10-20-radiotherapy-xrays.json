@@ -1,0 +1,103 @@
+{
+  "id": "10-20-radiotherapy-xrays",
+  "title": "10.20 · External Radiotherapy with High-energy X-rays",
+  "subtitle": "Crossfire geometry, beam shaping and dose limitation.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.4",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-destroy-target-cells-while-sparing-neighbours",
+      "title": "1. Destroy target cells while sparing neighbours",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "High-energy X-rays can damage cell DNA sufficiently to stop cancer cells dividing or to kill them. In external-beam radiotherapy, radiation is generated outside the patient and aimed towards a tumour. Because X-rays also pass through and interact with healthy tissue, the treatment plan must deliver an adequate dose to the target while limiting exposure to the surrounding organs."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-58-therapy-target.svg",
+          "caption": "External X-rays deliver energy along their paths, so geometry matters.",
+          "alt": "The tumour is targeted, but every beam crosses tissue",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "External-beam radiotherapy",
+          "text": "Treatment where a source outside the body directs high-energy radiation towards a defined target volume."
+        }
+      ]
+    },
+    {
+      "id": "section-02-multiple-directions-focus-dose-into-the-targe",
+      "title": "2. Multiple directions focus dose into the target",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A single broad beam deposits radiation along a relatively long path. Several beams arriving from different directions can overlap in the tumour, giving the target a higher combined dose than many neighbouring regions. Beam shaping, shielding, precise patient positioning and computer-guided planning further reduce avoidable irradiation. Fractions distributed over different treatment sessions can also assist tissue recovery in appropriate regimens."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-59-therapy-crossfire.svg",
+          "caption": "The highest combined exposure is concentrated near the planned target.",
+          "alt": "Many directions, one high-dose overlap",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Collimate and shape the beam around the target.",
+            "Use beams from different angles to limit dose along any one path.",
+            "Aim and immobilise the patient carefully, and minimise unnecessary fields."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-balance-effective-dose-with-secondary-risk",
+      "title": "3. Balance effective dose with secondary risk",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Radiotherapy is not diagnostic imaging: the intended effect is therapeutic tissue damage. A successful treatment may accept some healthy-tissue dose, provided the clinical plan keeps it within justified limits. The difference between ionising treatment and imaging is the intended biological outcome and dose pattern, not a change in what X-rays fundamentally are."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-60-therapy-dose-map.svg",
+          "caption": "A planned field shapes where therapeutic radiation is deposited.",
+          "alt": "The intended high-dose region should match the target",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Combine planned beams",
+          "problem": "A point in a target receives 1.5 Gy from each of four independent fields. Find total absorbed dose there.",
+          "steps": [
+            {
+              "title": "Add the contributions",
+              "detail": "\\(D=4\\times1.5=6.0\\,\\mathrm{Gy}\\)."
+            }
+          ],
+          "answer": "D=6.0\\,\\mathrm{Gy}",
+          "meaning": "The absorbed doses add at a location; different tissue points may receive different contributions."
+        },
+        {
+          "type": "callout",
+          "title": "Safe context",
+          "text": "This is a physics model of dose addition, not a recommended treatment setting or clinical prescription."
+        }
+      ]
+    }
+  ]
+}

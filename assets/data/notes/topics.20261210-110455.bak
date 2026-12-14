@@ -1,0 +1,124 @@
+{
+  "version": 10,
+  "topics": [
+    {
+      "id": "measurements",
+      "title": "Measurements and Their Errors",
+      "section": "3.1",
+      "year": "1",
+      "description": "Measurements, uncertainties, errors and practical data skills."
+    },
+    {
+      "id": "particles",
+      "title": "Particles and Radiation",
+      "section": "3.2",
+      "year": "1",
+      "description": "Particles, interactions, photons and quantum phenomena."
+    },
+    {
+      "id": "waves",
+      "title": "Waves",
+      "section": "3.3",
+      "year": "1",
+      "description": "Progressive and stationary waves, interference, diffraction and refraction."
+    },
+    {
+      "id": "mechanics",
+      "title": "Mechanics and Materials",
+      "section": "3.4",
+      "year": "1",
+      "description": "Motion, forces, energy, materials and their behaviour."
+    },
+    {
+      "id": "electricity",
+      "title": "Electricity",
+      "section": "3.5",
+      "year": "1",
+      "description": "Circuits, electrical quantities, resistance and potential dividers."
+    },
+    {
+      "id": "further-mechanics",
+      "title": "Further Mechanics and Thermal Physics",
+      "section": "3.6",
+      "year": "2",
+      "description": "Circular motion, oscillations, thermal physics and gases."
+    },
+    {
+      "id": "fields",
+      "title": "Fields and Their Consequences",
+      "section": "3.7",
+      "year": "2",
+      "description": "Gravitational, electric and magnetic fields and their effects."
+    },
+    {
+      "id": "nuclear",
+      "title": "Nuclear Physics",
+      "section": "3.8",
+      "year": "2",
+      "description": "Radioactivity, nuclear energy and particle detection."
+    },
+    {
+      "id": "astrophysics",
+      "title": "Astrophysics",
+      "section": "3.9",
+      "year": "option",
+      "description": "Telescopes, stars, cosmology and astronomy."
+    },
+    {
+      "id": "medical",
+      "title": "Medical Physics",
+      "section": "3.10",
+      "year": "option",
+      "description": "Imaging, medical applications and diagnostic techniques."
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering Physics",
+      "section": "3.11",
+      "year": "option",
+      "description": "Rotational dynamics, thermodynamics and engineering systems."
+    },
+    {
+      "id": "turning-points",
+      "title": "Turning Points in Physics",
+      "section": "3.12",
+      "year": "option",
+      "description": "The development of important ideas and discoveries in physics."
+    },
+    {
+      "id": "electronics",
+      "title": "Electronics",
+      "section": "3.13",
+      "year": "option",
+      "description": "Electronic components, logic and signal processing."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "stationary-waves",
+      "title": "Stationary Waves",
+      "topic": "Waves",
+      "topicId": "waves",
+      "year": "1",
+      "spec": "3.3.1.3",
+      "estimatedMinutes": 18,
+      "description": "Superposition, nodes and antinodes, harmonics, resonant strings, sound and microwaves.",
+      "tags": [
+        "waves",
+        "stationary",
+        "standing waves",
+        "interference",
+        "harmonics",
+        "strings",
+        "resonance",
+        "superposition",
+        "microwaves",
+        "sound"
+      ],
+      "file": "stationary-waves.json",
+      "status": "published",
+      "order": 1
+    }
+  ],
+  "build": "v10"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "07-06-circular-orbits",
+  "title": "07.6 · Circular Orbits and Kepler’s Relationship",
+  "subtitle": "Derive orbital speed and period from gravity.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.2.4",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-gravity-provides-centripetal-force",
+      "title": "1. Gravity provides centripetal force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a circular satellite orbit, the satellite continuously falls toward the central body but has enough tangential speed to keep missing it. Gravity is the required inward resultant force. Equating Newton’s gravitational force with the centripetal force gives the orbital speed in terms of the central mass and orbit radius."
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{GMm}{r^2}=\\frac{mv^2}{r}\\quad\\Longrightarrow\\quad v=\\sqrt{\\frac{GM}{r}}",
+          "label": "Circular orbit; m cancels"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-16-orbit-circular-force.svg",
+          "caption": "Its velocity is tangential; gravitational acceleration points toward Earth.",
+          "alt": "A satellite is always falling sideways",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Key deduction",
+          "text": "For ideal circular orbits around the same mass, greater radius means smaller orbital speed."
+        }
+      ]
+    },
+    {
+      "id": "section-02-period-and-kepler-type-dependence",
+      "title": "2. Period and Kepler-type dependence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The satellite travels one circumference \\(2\\pi r\\) in period \\(T\\), so \\(v=2\\pi r/T\\). Combining this with the circular-orbit speed result produces \\(T^2=4\\pi^2r^3/(GM)\\). Hence \\(T^2\\propto r^3\\) for a fixed central mass. Use radius from the planet’s centre."
+        },
+        {
+          "type": "equation",
+          "latex": "T^2=\\frac{4\\pi^2}{GM}r^3",
+          "label": "Circular-orbit period relationship"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-17-orbit-period-radius.svg",
+          "caption": "The T²–r³ plot is a straight line for orbits around one central mass.",
+          "alt": "Farther away means a longer year",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare orbit periods",
+          "problem": "Two circular satellites orbit the same planet at radii r and 4r. Find the ratio of their periods.",
+          "steps": [
+            {
+              "title": "Use the power",
+              "detail": "\\(T\\propto r^{3/2}\\)."
+            },
+            {
+              "title": "Form the ratio",
+              "detail": "\\(T_2/T_1=(4r/r)^{3/2}=4^{3/2}=8\\)."
+            }
+          ],
+          "answer": "\\(T_2=8T_1\\)",
+          "meaning": "Period grows faster than radius."
+        }
+      ]
+    },
+    {
+      "id": "section-03-graphical-techniques",
+      "title": "3. Graphical techniques",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A plot of \\(T^2\\) against \\(r^3\\) has gradient \\(4\\pi^2/(GM)\\). A log–log plot of \\(T\\) against \\(r\\) has gradient \\(3/2\\). Both approaches can test the predicted power law using measured orbital data. For a circular orbit, the central mass controls the relationship, not the satellite mass."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-18-orbit-loglog.svg",
+          "caption": "Plot T² against r³ for a line or log T against log r for a slope of 1.5.",
+          "alt": "Two different plots, one orbital law",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find central mass from a graph",
+          "problem": "A graph of T² against r³ has gradient \\(9.90\\times10^{-14}\\,\\mathrm{s^2\\,m^{-3}}\\). Determine the central mass using \\(G=6.67\\times10^{-11}\\).",
+          "steps": [
+            {
+              "title": "Rearrange gradient",
+              "detail": "\\(M=4\\pi^2/(G\\times\\mathrm{gradient})\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(M=39.478/(6.67\\times10^{-11}\\times9.90\\times10^{-14})\\)."
+            }
+          ],
+          "answer": "\\(M\\approx5.98\\times10^{24}\\,\\mathrm{kg}\\)",
+          "meaning": "This is consistent with Earth’s mass."
+        }
+      ]
+    }
+  ]
+}

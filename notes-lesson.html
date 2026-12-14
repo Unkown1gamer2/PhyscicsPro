@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Physics Pro Notes V10: unmistakable versioned prototype -->
+  <meta name="physics-pro-notes-version" content="v10" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Physics Pro V10 | Study Notes</title>
+  <meta name="description" content="Detailed original AQA A-Level Physics study notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode:'class', theme:{ extend:{ colors:{
+      background:'var(--background)',foreground:'var(--foreground)',accent:'var(--accent)',
+      muted:'var(--muted)', 'muted-foreground':'var(--muted-foreground)',border:'var(--border)'
+    } } } };
+    window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']] } };
+  </script>
+  <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" onload="document.dispatchEvent(new Event('pp-mathjax-ready'))"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/notes.css" />
+</head>
+<body>
+  <div class="min-h-screen bg-background">
+    <div id="navigation"></div>
+    <main data-notes-version="v10" class="pp-notes-main" id="main-content">
+      <div class="pp-notes-wrap pp-notes-wrap--lesson">
+        <div id="lesson-shell" class="pp-lesson-shell"><p role="status">Loading lesson…</p></div>
+      </div>
+    </main>
+    <div id="footer"></div>
+  </div>
+  <script type="module" src="assets/js/script.js"></script>
+  <script type="module" src="assets/js/notes.js"></script>
+</body>
+</html>

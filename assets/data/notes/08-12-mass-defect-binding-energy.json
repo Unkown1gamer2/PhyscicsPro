@@ -1,0 +1,131 @@
+{
+  "id": "08-12-mass-defect-binding-energy",
+  "title": "08.12 · Mass Defect and Nuclear Binding Energy",
+  "subtitle": "Understand E = mc², u, MeV and binding energy per nucleon.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.6",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-assembled-nuclei-can-weigh-less",
+      "title": "1. Why assembled nuclei can weigh less",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The measured mass of a bound nucleus is smaller than the sum of its separate free protons and neutrons. The missing mass corresponds to energy released when the nucleus forms, and to the energy that must be supplied to separate it completely. This energy is the total nuclear binding energy; it is a positive quantity."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta m=Zm_p+(A-Z)m_n-m_{\\mathrm{nucleus}}",
+          "label": "Binding-energy mass defect using nuclear masses"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-34-binding-mass-defect.svg",
+          "caption": "The difference has an energy equivalent: E = Δmc².",
+          "alt": "Bound mass is less than free-particle mass",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Binding energy",
+          "text": "Energy needed to separate a nucleus completely into its isolated constituent nucleons."
+        },
+        {
+          "type": "callout",
+          "title": "Sign convention",
+          "text": "For binding energy, \\(\\Delta m\\) is free-nucleon mass minus bound-nucleus mass, giving a positive value. For reaction energy, use initial total mass minus final total mass."
+        }
+      ]
+    },
+    {
+      "id": "section-02-convert-between-kilograms-atomic-mass-unit",
+      "title": "2. Convert between kilograms, atomic mass units and MeV",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One unified atomic mass unit u is one-twelfth of the mass of a carbon-12 atom. For nuclear calculations use \\(1\\,\\mathrm u\\approx1.66054\\times10^{-27}\\,\\mathrm{kg}\\) and \\(1\\,\\mathrm u\\,c^2\\approx931.5\\,\\mathrm{MeV}\\). One electronvolt is \\(1.602\\times10^{-19}\\,\\mathrm J\\). Be careful when mixing tabulated atomic masses and bare-nucleus masses: electron masses must be accounted for consistently."
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\Delta mc^2,\\qquad 1\\,\\mathrm u\\,c^2\\approx931.5\\,\\mathrm{MeV}",
+          "label": "Mass–energy equivalence"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-35-binding-unit-converter.svg",
+          "caption": "Mass defect in kg → J; mass defect in u → MeV.",
+          "alt": "Two clean routes to the same energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Convert a mass defect to binding energy",
+          "problem": "A nucleus has mass defect 0.0300 u. Calculate its binding energy in MeV.",
+          "steps": [
+            {
+              "title": "Use the factor",
+              "detail": "\\(E=(0.0300)(931.5)\\,\\mathrm{MeV}\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(E=27.945\\,\\mathrm{MeV}\\)."
+            }
+          ],
+          "answer": "\\(27.9\\,\\mathrm{MeV}\\) to 3 significant figures",
+          "meaning": "Multiply a mass difference in u by 931.5 to get energy in MeV."
+        }
+      ]
+    },
+    {
+      "id": "section-03-calculate-binding-energy-per-nucleon",
+      "title": "3. Calculate binding energy per nucleon",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Total binding energy increases with how many nucleons a nucleus contains, so it is not by itself a fair measure of how tightly each nucleon is bound. Divide binding energy by nucleon number A to obtain average binding energy per nucleon, typically expressed in MeV per nucleon. Nuclei near the iron/nickel region have among the greatest average values."
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{binding energy per nucleon}=\\frac{E_b}{A}",
+          "label": "A = total nucleon number"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-36-binding-per-nucleon.svg",
+          "caption": "An average per nucleon is the comparison that predicts energy-releasing directions.",
+          "alt": "Divide by A to compare different-sized nuclei",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compute average binding energy",
+          "problem": "A nucleus has 180 MeV of binding energy and 24 nucleons. Find binding energy per nucleon.",
+          "steps": [
+            {
+              "title": "Divide",
+              "detail": "\\(180/24=7.50\\)."
+            },
+            {
+              "title": "State unit",
+              "detail": "Energy per nucleon is \\(7.50\\,\\mathrm{MeV\\ nucleon^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(7.50\\,\\mathrm{MeV\\ nucleon^{-1}}\\)",
+          "meaning": "A larger total binding energy does not automatically mean greater average stability."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "05-01-charge-current-potential-difference",
+  "title": "05.1 · Charge, Current and Potential Difference",
+  "subtitle": "Understand what actually moves, what is conserved and where each joule goes.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.1",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-electricity-is-charge-moving-not-energy-partic",
+      "title": "1. Electricity is charge moving, not energy particles escaping",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric charge is a property of particles, measured in coulombs (C). Electrons carry negative charge, protons carry equal positive charge, and charge is conserved. In a metal, mobile electrons drift through a lattice of positive ions; the ions remain approximately fixed in place. The electrical signal transfers energy around the circuit much faster than any individual electron drifts."
+        },
+        {
+          "type": "definition",
+          "term": "Electric current",
+          "text": "The rate at which electric charge passes a chosen cross-section of a conductor."
+        },
+        {
+          "type": "equation",
+          "latex": "I=\\frac{\\Delta Q}{\\Delta t}",
+          "label": "For a constant current; 1 A = 1 C s⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-01.svg",
+          "caption": "Electrons drift left while conventional current points right; both describe the same physical conduction.",
+          "alt": "Conductor cross section showing electron drift left and conventional current right",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "Conventional current is the direction positive charge would move. In a metal it is opposite to the electron drift direction. Do not change the sign of I just because electrons are negative."
+        }
+      ]
+    },
+    {
+      "id": "section-02-charge-comes-in-indivisible-sized-packets",
+      "title": "2. Charge comes in indivisible-sized packets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The magnitude of the charge on an electron is the elementary charge \\(e\\approx1.60\\times10^{-19}\\,\\mathrm C\\). The charge on an electron is \\(-e\\) and on a proton is \\(+e\\). For a count of \\(N\\) identical charge carriers the magnitude is \\(Q=Ne\\), provided each carries a single elementary charge."
+        },
+        {
+          "type": "equation",
+          "latex": "Q=Ne",
+          "label": "Charge magnitude on N singly charged particles"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-02.svg",
+          "caption": "One coulomb corresponds to roughly 6.25 × 10¹⁸ elementary charges.",
+          "alt": "Scale analogy: single electron charge versus enormous count in one coulomb",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Counting electrons",
+          "problem": "How many electrons pass a point in 12 s when a current of 0.40 A flows?",
+          "steps": [
+            {
+              "title": "1. Find the total charge",
+              "detail": "\\(Q=It=0.40\\times12=4.8\\,\\mathrm C\\)."
+            },
+            {
+              "title": "2. Divide by the elementary charge",
+              "detail": "\\(N=Q/e=4.8/(1.60\\times10^{-19})\\)."
+            }
+          ],
+          "answer": "\\(3.0\\times10^{19}\\) electrons",
+          "meaning": "The answer is a count, so it has no units."
+        },
+        {
+          "type": "callout",
+          "title": "Measurement detail",
+          "text": "An ammeter is inserted in series to measure current through a branch. An ideal ammeter has zero resistance; a real one has a small resistance."
+        }
+      ]
+    },
+    {
+      "id": "section-03-potential-difference-measures-transferred-ener",
+      "title": "3. Potential difference measures transferred energy per charge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Potential difference (pd) between two points is energy transferred from electrical stores to other forms per unit charge passing between those points. A volt is one joule per coulomb, not one joule per second. The same amount of charge can transfer different amounts of energy across different components."
+        },
+        {
+          "type": "definition",
+          "term": "Potential difference",
+          "text": "Work done or energy transferred per unit charge between two points."
+        },
+        {
+          "type": "equation",
+          "latex": "V=\\frac{W}{Q}\\qquad W=VQ",
+          "label": "1 V = 1 J C⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-03.svg",
+          "caption": "Voltage is the energy drop per coulomb: compare a 3 V resistor and a 6 V resistor in the same series path.",
+          "alt": "Energy packets representing voltage drops",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Energy across a component",
+          "problem": "A 5.0 V component has a charge of 2.4 C pass through it. Calculate the energy transferred.",
+          "steps": [
+            {
+              "title": "1. Use energy per unit charge",
+              "detail": "\\(W=VQ\\)."
+            },
+            {
+              "title": "2. Substitute",
+              "detail": "\\(W=5.0\\times2.4=12\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(12\\,\\mathrm J\\)",
+          "meaning": "The pd specifies energy per coulomb, independent of how quickly it passes."
+        }
+      ]
+    },
+    {
+      "id": "section-04-measuring-pd-and-current-properly",
+      "title": "4. Measuring pd and current properly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ideal voltmeter is connected in parallel with the component whose pd is needed and has infinite resistance, so it draws no current. An ideal ammeter is connected in series and has zero resistance, so it produces no additional voltage drop. Unless an exam question says otherwise, AQA treats both as ideal."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-04.svg",
+          "caption": "A in series; V across the component. Instrument placement is part of the circuit physics.",
+          "alt": "Correct circuit for ammeter in series and voltmeter in parallel",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The current in a single unbranched series path is the same everywhere.",
+            "A voltmeter measures the energy difference between two nodes, not the energy of a charge by itself.",
+            "Real instruments perturb circuits slightly; ideal instruments are a stated examination model."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Check yourself",
+          "text": "A charge of 0.60 C receives 2.4 J across a source. The energy supplied per coulomb is \\(2.4/0.60=4.0\\,\\mathrm{V}\\)."
+        }
+      ]
+    }
+  ]
+}

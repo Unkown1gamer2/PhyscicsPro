@@ -1,0 +1,184 @@
+{
+  "id": "04-01-vectors-equilibrium",
+  "title": "04.1 · Scalars, Vectors and Resolving Forces",
+  "subtitle": "Think in arrows: resolve forces, build resultants and understand equilibrium.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-difference-between-an-amount-and-a-dir",
+      "title": "1. The difference between an amount and a direction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A scalar describes magnitude alone. A vector describes magnitude *and direction*. The distinction matters whenever opposite or angled contributions can cancel or combine. A driver travels 4 km east then 4 km west: distance is 8 km, but displacement is zero."
+        },
+        {
+          "type": "definition",
+          "term": "Scalar",
+          "text": "A physical quantity with magnitude but no direction: speed, mass, energy, work, distance and temperature."
+        },
+        {
+          "type": "definition",
+          "term": "Vector",
+          "text": "A physical quantity with both magnitude and direction: displacement, velocity, acceleration, force, weight and momentum."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-01.svg",
+          "caption": "Vectors have magnitude and direction; a return journey can have nonzero distance but zero displacement.",
+          "alt": "Path east then west with zero net displacement",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam distinction",
+          "text": "Mass is a scalar measured in kilograms; weight is a force and therefore a vector, measured in newtons. Speed is scalar; velocity is vector."
+        }
+      ]
+    },
+    {
+      "id": "section-02-vector-addition-draw-the-arrowheads-correc",
+      "title": "2. Vector addition: draw the arrowheads correctly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add vectors by placing the tail of the second at the head of the first. The resultant connects the starting tail to the final head. Order of addition does not change the final resultant. Scale drawings can use arbitrary angles; calculation of a resultant in AQA is limited to two perpendicular vectors."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-02.svg",
+          "caption": "Head-to-tail construction and a perpendicular resultant.",
+          "alt": "Perpendicular 3 and 4 unit arrows forming 5 unit resultant",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "R=\\sqrt{A^2+B^2}\\quad\\text{for perpendicular vectors}",
+          "label": "Pythagoras for right-angle vector sums"
+        },
+        {
+          "type": "equation",
+          "latex": "\\theta=\\tan^{-1}\\!\\left(\\frac{B}{A}\\right)",
+          "label": "Angle measured from the A direction"
+        },
+        {
+          "type": "example",
+          "title": "A displacement shortcut",
+          "problem": "A hiker walks 300 m east and then 400 m north. Calculate their final displacement.",
+          "steps": [
+            {
+              "title": "1. Construct two perpendicular vectors",
+              "detail": "A right triangle has horizontal side 300 m and vertical side 400 m."
+            },
+            {
+              "title": "2. Calculate magnitude",
+              "detail": "\\(R=\\sqrt{300^2+400^2}=500\\,\\mathrm m\\)."
+            },
+            {
+              "title": "3. Find direction",
+              "detail": "\\(\\theta=\\tan^{-1}(400/300)=53.1^\\circ\\) north of east."
+            }
+          ],
+          "answer": "\\(500\\,\\mathrm m\\), 53.1° north of east",
+          "meaning": "The actual distance walked is 700 m, not 500 m."
+        }
+      ]
+    },
+    {
+      "id": "section-03-resolving-force-arrows-into-two-directions",
+      "title": "3. Resolving force arrows into two directions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Instead of combining arrows, resolving a force separates a single vector into perpendicular components. If a force \\(F\\) makes angle \\(\\theta\\) above the horizontal, horizontal component is \\(F\\cos\\theta\\) and vertical component is \\(F\\sin\\theta\\). Which function is used depends on the angle shown."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-03.svg",
+          "caption": "The cosine component is adjacent to the labelled angle.",
+          "alt": "Force F resolved into horizontal and vertical components with angle theta",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "F_x=F\\cos\\theta,\\qquad F_y=F\\sin\\theta",
+          "label": "Angle measured from horizontal"
+        },
+        {
+          "type": "example",
+          "title": "Resolve a tension",
+          "problem": "A rope pulls with 80 N at 30° above horizontal. Find the horizontal and upward components.",
+          "steps": [
+            {
+              "title": "1. Identify the reference angle",
+              "detail": "30° is measured from the horizontal, so horizontal is adjacent."
+            },
+            {
+              "title": "2. Horizontal",
+              "detail": "\\(F_x=80\\cos30^\\circ=69.3\\,\\mathrm N\\)."
+            },
+            {
+              "title": "3. Vertical",
+              "detail": "\\(F_y=80\\sin30^\\circ=40.0\\,\\mathrm N\\)."
+            }
+          ],
+          "answer": "\\(69.3\\,\\mathrm N\\) horizontally and \\(40.0\\,\\mathrm N\\) upwards",
+          "meaning": "Switching sine and cosine gives the wrong physical components."
+        }
+      ]
+    },
+    {
+      "id": "section-04-inclined-planes-and-equilibrium-of-three-f",
+      "title": "4. Inclined planes and equilibrium of three forces",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a slope of angle \\(\\theta\\), weight \\(mg\\) resolves into \\(mg\\sin\\theta\\) parallel to the slope (downhill) and \\(mg\\cos\\theta\\) perpendicular into the slope. For a stationary object without other perpendicular forces, normal reaction balances \\(mg\\cos\\theta\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-04.svg",
+          "caption": "An angled plane becomes simple once axes run parallel and perpendicular to its surface.",
+          "alt": "Inclined plane with weight components and normal reaction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum F_x=0,\\quad\\sum F_y=0",
+          "label": "Equilibrium in two perpendicular directions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Three forces acting in one plane on one point are in equilibrium if their vector sum is zero. They form a closed head-to-tail triangle. This can be tested with three strings and masses attached to a ring on a force board."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-05.svg",
+          "caption": "Three forces form a closed vector triangle when the point is in equilibrium.",
+          "alt": "Three concurrent forces and closed force triangle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Memory hook",
+          "text": "An object at rest **or moving at constant velocity** is in translational equilibrium. It does not need to be stationary."
+        }
+      ]
+    }
+  ]
+}

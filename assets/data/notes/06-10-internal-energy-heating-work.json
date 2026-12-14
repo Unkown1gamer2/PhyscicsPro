@@ -1,0 +1,125 @@
+{
+  "id": "06-10-internal-energy-heating-work",
+  "title": "06.10 · Internal Energy, Heating, Work and Change of State",
+  "subtitle": "Tell particle kinetic energy from potential energy and follow the first law.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.2.1",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-internal-energy-is-a-microscopic-account",
+      "title": "1. Internal energy is a microscopic account",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Internal energy is the sum of the randomly distributed kinetic energies and potential energies of all particles in a body. The kinetic contribution includes microscopic translational, rotational and vibrational motion as applicable; the potential contribution reflects interactions between particles. The directed motion of a whole object is not its internal energy."
+        },
+        {
+          "type": "definition",
+          "term": "Internal energy",
+          "text": "The total of randomly distributed microscopic kinetic and potential energies of a system’s particles."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-28.svg",
+          "caption": "Internal energy is not just temperature multiplied by mass.",
+          "alt": "Particle movement and separation store energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Temperature is not energy",
+          "text": "Two objects can have the same temperature but very different internal energies because their masses, materials and states differ."
+        }
+      ]
+    },
+    {
+      "id": "section-02-heat-and-work-both-change-internal-energy",
+      "title": "2. Heat and work both change internal energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Heating is energy transfer caused by a temperature difference. Work is another way of transferring energy: compressing a gas can raise its internal energy even without heating. The first law of thermodynamics is energy conservation applied to thermal systems."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta U=Q-W_\\mathrm{by}\\quad\\text{(one consistent sign convention)}",
+          "label": "Q positive into the system; W_by positive when system does work"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-29.svg",
+          "caption": "Energy added by heating can increase internal energy or be transferred out as work.",
+          "alt": "Two ways energy enters or leaves",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "AQA asks for a qualitative treatment of the first law here. State your sign convention when writing a quantitative version because different textbooks define W differently."
+        },
+        {
+          "type": "callout",
+          "title": "Do not confuse",
+          "text": "Heat is energy in transfer, not a separate substance stored inside an object. Internal energy is a state property."
+        }
+      ]
+    },
+    {
+      "id": "section-03-heating-a-substance-versus-changing-its-sta",
+      "title": "3. Heating a substance versus changing its state",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "During a temperature rise within one phase, the particles’ average kinetic energy increases. During a phase change at constant temperature, supplied energy predominantly increases particle potential energy as intermolecular arrangements change; average kinetic energy does not increase in the ideal plateau model."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-30.svg",
+          "caption": "A melting or boiling plateau signals energy changing particle arrangement.",
+          "alt": "Temperature can stop rising while energy still enters",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "At an ideal constant-pressure melting plateau, temperature stays constant while latent energy is supplied.",
+            "During a temperature rise with no phase change, the specific heat equation is appropriate.",
+            "Use an energy balance across several stages when both warming and melting occur."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Heating through two stages",
+          "problem": "A 0.20 kg ice sample at 0 °C melts and the resulting water warms to 10 °C. Use fusion specific latent heat 334 kJ kg⁻¹ and water c = 4200 J kg⁻¹ K⁻¹.",
+          "steps": [
+            {
+              "title": "Melt the ice",
+              "detail": "\\(Q_1=ml=0.20\\times334000=66800\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Warm the liquid",
+              "detail": "\\(Q_2=mc\\Delta T=0.20\\times4200\\times10=8400\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Add the transfers",
+              "detail": "\\(Q=75200\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(7.52\\times10^4\\,\\mathrm J\\)",
+          "meaning": "A temperature plateau does not mean energy transfer has stopped."
+        }
+      ]
+    }
+  ]
+}

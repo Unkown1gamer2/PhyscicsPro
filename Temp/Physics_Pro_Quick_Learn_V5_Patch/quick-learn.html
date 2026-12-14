@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quick Learn: bite-sized AQA A-Level Physics videos and active-recall questions on Physics Pro.">
+  <title>Quick Learn | Physics Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+      background: 'var(--background)', foreground: 'var(--foreground)',
+      accent: 'var(--accent)', border: 'var(--border)'
+    } } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/quick-learn.css">
+</head>
+<body>
+  <!-- Reuses Physics Pro's existing header / floating navigation / footer injection. -->
+  <div id="navigation"></div>
+  <main class="ql-page" id="quick-learn">
+    <header class="ql-heading">
+      <div class="ql-eyebrow"><span class="ql-sparkle" aria-hidden="true">✦</span> AQA A-LEVEL PHYSICS</div>
+      <h1>Quick <span>Learn</span></h1>
+      <p>Short A-Level Physics videos, five optional questions per video, and skippable recaps every two videos.</p>
+    </header>
+
+    <section class="ql-filters" aria-label="Filter learning feed">
+      <div class="ql-year-tabs" id="ql-year-tabs" role="group" aria-label="Year filter">
+        <button type="button" data-year="all" class="ql-tab is-selected" aria-pressed="true">All</button>
+        <button type="button" data-year="year1" class="ql-tab" aria-pressed="false">Year 1</button>
+        <button type="button" data-year="year2" class="ql-tab" aria-pressed="false">Year 2</button>
+        <button type="button" data-year="options" class="ql-tab" aria-pressed="false">Options</button>
+      </div>
+      <div class="ql-topic-control ql-topic-control-multi" id="ql-topic-picker">
+        <span class="ql-topic-label">Topics</span>
+        <button type="button" id="ql-topic-toggle" class="ql-topic-toggle" aria-controls="ql-topic-menu" aria-expanded="false" aria-haspopup="true">All topics ▾</button>
+        <div id="ql-topic-menu" class="ql-topic-menu" hidden>
+          <div class="ql-topic-menu-title">Select multiple topics</div>
+          <div id="ql-topic-options" class="ql-topic-options" role="group" aria-label="Physics topics"></div>
+          <div class="ql-topic-menu-actions">
+            <button type="button" id="ql-topic-clear">Clear</button>
+            <button type="button" id="ql-topic-done">Done</button>
+          </div>
+        </div>
+      </div>
+      <button class="ql-reset" id="ql-reset" type="button" title="Reset filters">Reset filters</button>
+    </section>
+
+    <section class="ql-workspace" aria-label="Quick Learn video feed">
+      <aside class="ql-info ql-info-left" aria-label="Current video information">
+        <div class="ql-info-card ql-video-info-card">
+          <div class="ql-info-kicker">NOW LEARNING</div>
+          <h2 id="ql-current-title" class="ql-current-title">Loading…</h2>
+          <p id="ql-current-meta" class="ql-current-meta"></p>
+          <div class="ql-divider"></div>
+          <div class="ql-info-kicker">VIDEO PROGRESS</div>
+          <div id="ql-video-count" class="ql-video-count">—</div>
+          <div class="ql-progress-track" aria-hidden="true"><div id="ql-video-progress" class="ql-progress-fill"></div></div>
+          <div class="ql-divider"></div>
+          <div class="ql-info-kicker">SESSION CHECKPOINTS</div>
+          <div class="ql-stat-line"><span>Questions answered</span><strong id="ql-answered">0</strong></div>
+          <div class="ql-stat-line"><span>Correct answers</span><strong id="ql-correct">0</strong></div>
+        </div>
+      </aside>
+
+      <div class="ql-player-layout">
+        <div class="ql-player-frame" id="ql-player-frame" aria-label="Video or optional recap slide">
+          <div class="ql-track" id="ql-track">
+            <div class="ql-loading">Loading your learning feed…</div>
+          </div>
+          <div class="ql-position" id="ql-position" aria-label="Feed position">— / —</div>
+        </div>
+        <nav class="ql-slide-nav" aria-label="Navigate slides">
+          <button type="button" id="ql-prev" class="ql-arrow" aria-label="Previous slide" title="Previous (↑)" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg>
+          </button>
+          <button type="button" id="ql-next" class="ql-arrow ql-arrow-next" aria-label="Next slide" title="Next (↓)" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+          </button>
+          <span class="ql-nav-hint">↑ ↓</span>
+        </nav>
+      </div>
+
+      <aside class="ql-info ql-info-right" aria-label="Optional questions for current video">
+        <div class="ql-info-card ql-quiz-panel" id="ql-quiz-panel">
+          <div class="ql-info-kicker">QUICK CHECK</div>
+          <h2 class="ql-panel-heading" id="ql-panel-heading">Test yourself</h2>
+          <p class="ql-panel-description" id="ql-panel-description">Five MCQs for this video. Answer while watching, or skip and keep scrolling.</p>
+          <div class="ql-quiz-count" id="ql-quiz-count">0 / 5 answered · optional</div>
+          <button type="button" class="ql-primary-button ql-quiz-toggle" id="ql-quiz-toggle"
+            aria-controls="ql-quiz-body" aria-expanded="false">Test yourself · 5 MCQs →</button>
+          <div class="ql-quiz-body" id="ql-quiz-body" hidden></div>
+          <p class="ql-privacy-note">Questions are AQA topic-based drafts, not yet verified against each video transcript.</p>
+        </div>
+      </aside>
+    </section>
+    <p class="ql-status" id="ql-status" role="status" aria-live="polite">Loading videos…</p>
+  </main>
+  <div id="footer"></div>
+  <script src="assets/js/quick-learn.js" defer></script>
+  <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>

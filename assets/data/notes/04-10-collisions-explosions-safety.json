@@ -1,0 +1,172 @@
+{
+  "id": "04-10-collisions-explosions-safety",
+  "title": "04.10 · Collisions, Explosions and Crash Safety",
+  "subtitle": "Use one-dimensional momentum to explain sticking, recoil and safer impacts.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.6",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-conservation-gives-you-the-missing-speed",
+      "title": "1. Conservation gives you the missing speed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a one-dimensional collision over a short time, total momentum before equals total momentum after if external impulses are negligible. When objects stick together, both objects have a common final velocity; this does not mean kinetic energy is conserved."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-33.svg",
+          "caption": "Momentum conservation: two moving bodies become one common-moving body after a perfectly inelastic collision.",
+          "alt": "Two carts before collision and stuck together afterwards",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "m_1u_1+m_2u_2=m_1v_1+m_2v_2",
+          "label": "Signed momentum conservation"
+        },
+        {
+          "type": "example",
+          "title": "Carts that stick",
+          "problem": "A 2.0 kg trolley moving right at 3.0 m s⁻¹ collides with a stationary 1.0 kg trolley and they stick together. Find their speed.",
+          "steps": [
+            {
+              "title": "1. Choose right positive",
+              "detail": "Initial momentum \\(=2.0\\times3.0=6.0\\,\\mathrm{kg\\,m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Combine final masses",
+              "detail": "\\((2.0+1.0)v=6.0\\)."
+            },
+            {
+              "title": "3. Solve",
+              "detail": "\\(v=2.0\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(2.0\\,\\mathrm{m\\,s^{-1}}\\) right",
+          "meaning": "Momentum is conserved; kinetic energy decreases."
+        }
+      ]
+    },
+    {
+      "id": "section-02-elastic-inelastic-and-kinetic-energy",
+      "title": "2. Elastic, inelastic and kinetic energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In an *elastic* collision, total kinetic energy and momentum are conserved. In an *inelastic* collision, total momentum is conserved for an isolated system but some kinetic energy converts into heat, deformation, sound or other forms. A completely inelastic collision means objects stick together."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-34.svg",
+          "caption": "Conserved momentum does not guarantee conserved kinetic energy.",
+          "alt": "Before-after kinetic and internal energy bar chart",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Check whether a collision is elastic",
+          "problem": "A 1.0 kg body moving at 4.0 m s⁻¹ sticks to a stationary 1.0 kg body. Show whether kinetic energy is conserved.",
+          "steps": [
+            {
+              "title": "1. Final speed",
+              "detail": "\\(v=4.0/(1.0+1.0)=2.0\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Initial kinetic energy",
+              "detail": "\\(E_i=\\tfrac12(1.0)(4.0)^2=8.0\\,\\mathrm J\\)."
+            },
+            {
+              "title": "3. Final kinetic energy",
+              "detail": "\\(E_f=\\tfrac12(2.0)(2.0)^2=4.0\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "4.0 J of kinetic energy is transformed; collision is inelastic",
+          "meaning": "Total energy is still conserved, but not all of it remains kinetic."
+        }
+      ]
+    },
+    {
+      "id": "section-03-explosions-opposites-from-a-common-origin",
+      "title": "3. Explosions: opposites from a common origin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An explosion starts with internal stored energy; the fragments exert forces on one another and fly apart. If an object initially at rest splits into two fragments and external impulse is negligible, their momenta must be equal in magnitude and opposite in direction. Kinetic energy increases because stored energy is released."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-35.svg",
+          "caption": "Two fragments from a stationary object carry opposite signed momenta.",
+          "alt": "Explosion diagram with a massive slower fragment and lighter faster fragment",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Two-fragment recoil",
+          "problem": "A stationary device separates into a 0.60 kg fragment moving right at 5.0 m s⁻¹ and a 0.40 kg fragment. Find the second fragment’s velocity.",
+          "steps": [
+            {
+              "title": "1. Total initial momentum",
+              "detail": "Zero."
+            },
+            {
+              "title": "2. Balance after",
+              "detail": "\\(0.60(5.0)+0.40v_2=0\\)."
+            },
+            {
+              "title": "3. Solve",
+              "detail": "\\(v_2=-3.0/0.40=-7.5\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(7.5\\,\\mathrm{m\\,s^{-1}}\\) left",
+          "meaning": "Lighter fragment moves faster to provide equal opposite momentum."
+        }
+      ]
+    },
+    {
+      "id": "section-04-ethical-transport-design-and-collision-saf",
+      "title": "4. Ethical transport design and collision safety",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Seat belts, airbags and crumple zones increase the time over which a passenger’s momentum changes and spread forces over larger areas. For a given change in momentum, a longer impact duration generally reduces average force. Design also involves trade-offs: protection of pedestrians, passengers in vehicles of different masses and costs."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-36.svg",
+          "caption": "Crumple zones spread one change in momentum across more time, reducing average deceleration and force.",
+          "alt": "Two force time diagrams with same area and different widths",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Ethical reasoning",
+          "text": "Do not claim the crash has less momentum change merely because a car crumples. The change is set by the initial and final velocity; design changes the *duration and distribution* of force."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Momentum is conserved for an isolated collision system.",
+            "Kinetic energy is conserved only in an elastic collision.",
+            "Impulse for one object is its signed change in momentum.",
+            "An explosion converts internal energy into kinetic energy and redistributes momentum."
+          ]
+        }
+      ]
+    }
+  ]
+}

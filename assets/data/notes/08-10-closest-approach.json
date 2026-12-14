@@ -1,0 +1,111 @@
+{
+  "id": "08-10-closest-approach",
+  "title": "08.10 · Nuclear Radius from Alpha Scattering",
+  "subtitle": "Estimate the head-on turning point using electrostatic energy.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.5",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-an-alpha-particle-climbs-an-electrostatic-",
+      "title": "1. An alpha particle climbs an electrostatic hill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a fast alpha particle approaches a positively charged nucleus along a nearly head-on path, electrostatic repulsion slows it down. At closest approach, the initial kinetic energy has been converted (approximately) into electrical potential energy, assuming the target nucleus is effectively stationary and the alpha has not reached the nuclear-force range."
+        },
+        {
+          "type": "equation",
+          "latex": "E_k\\approx\\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{r_{\\min}}",
+          "label": "Head-on alpha; Z = target nuclear proton number"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-28-closest-approach.svg",
+          "caption": "The alpha stops momentarily at its turning point in a head-on approach.",
+          "alt": "Kinetic energy becomes electrical potential energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "What the result tells you",
+          "text": "The calculated closest-approach distance is an upper limit on nuclear radius: the alpha can turn around before actually reaching the nuclear surface."
+        }
+      ]
+    },
+    {
+      "id": "section-02-calculate-closest-approach-correctly",
+      "title": "2. Calculate closest approach correctly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Convert alpha kinetic energy from electronvolts to joules before using SI charge and permittivity values. Remember the alpha charge is +2e, not +e, and r is measured centre-to-centre. Use the correct nuclear Z for the target."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-29-closest-approach-energy.svg",
+          "caption": "The electric potential energy climbs as separation gets smaller.",
+          "alt": "Rearrange the energy equation for the turning distance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Head-on alpha against gold",
+          "problem": "An alpha has kinetic energy 5.0 MeV and approaches gold, Z=79. Estimate closest approach using \\(k=8.99\\times10^9\\) and \\(e=1.60\\times10^{-19}\\,\\mathrm C\\).",
+          "steps": [
+            {
+              "title": "Convert energy",
+              "detail": "\\(E_k=5.0\\times10^6\\times1.60\\times10^{-19}=8.0\\times10^{-13}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(r=k(2Ze^2)/E_k\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(r=8.99\\times10^9\\times158\\times(1.60\\times10^{-19})^2/(8.0\\times10^{-13})\\)."
+            }
+          ],
+          "answer": "\\(r\\approx4.5\\times10^{-14}\\,\\mathrm m\\)",
+          "meaning": "About 45 fm is greater than a heavy nucleus’s radius: it is a turning point, not a direct size measurement."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-alpha-scattering-has-a-limit-as-a-rule",
+      "title": "3. Why alpha scattering has a limit as a ruler",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Alpha scattering reveals that the nucleus is much smaller than an atom and places an upper bound on its size. But the alpha path is governed by repulsion, so turning at a given radius does not mean the nucleus extends all the way out to that radius. Electron diffraction can instead resolve nuclear size from wave interference at high electron momentum."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-30-nuclear-scales.svg",
+          "caption": "Do not draw the alpha turning point as the physical nuclear boundary.",
+          "alt": "Atom, turning point and nucleus are different scales",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Use \\(1\\,\\mathrm{fm}=10^{-15}\\,\\mathrm m\\) for nuclear-scale radii.",
+            "Recognise that the alpha is positive and the nucleus is positive: the Coulomb force is repulsive.",
+            "Do not confuse the Coulomb turning point with the de Broglie wavelength used in electron diffraction."
+          ]
+        }
+      ]
+    }
+  ]
+}

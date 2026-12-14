@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="A driver sweeps through frequencies">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">A driver sweeps through frequencies</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Increase drive frequency gradually, wait for transients to settle, then measure amplitude.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<rect x="160" y="258" width="130" height="68" rx="12" fill="#e0f2fe" stroke="#bfdbfe"/><text x="225" y="299" fill="#123b6a" font-size="20" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">Driver</text><polyline points="290.00,289.00 306.00,289.00 306.00,302.00 326.81,276.00 347.62,302.00 368.44,276.00 389.25,302.00 410.06,276.00 430.88,302.00 451.69,276.00 472.50,302.00 493.31,276.00 514.12,302.00 534.94,276.00 555.75,302.00 576.56,276.00 597.38,302.00 618.19,276.00 639.00,302.00 655.00,289.00" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="655" y="245" width="90" height="96" rx="12" fill="#2563eb" stroke="#2563eb"/><path d="M300,385 L740,385" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#arrow-orange)"/><text x="530" y="435" fill="#123b6a" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">Sweep frequency; record amplitude</text>
+</svg>

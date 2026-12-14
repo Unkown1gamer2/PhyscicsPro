@@ -1,0 +1,146 @@
+{
+  "id": "09-09-blackbody-radiation-and-wien",
+  "title": "09.9 · Black-Body Radiation and Wien’s Law",
+  "subtitle": "Read thermal spectra and estimate stellar surface temperatures.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-star-emits-a-broad-spectrum",
+      "title": "1. A star emits a broad spectrum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A hot, opaque emitting surface approximately produces a black-body spectrum: a continuous range of wavelengths with a single broad peak. Raising the temperature increases the emission at all wavelengths and moves the peak towards shorter wavelengths. Different stars therefore have different intrinsic colours, but a black-body curve must not be confused with an absorption-line spectrum, which has narrow missing bands superimposed."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-25-blackbody-curves.svg",
+          "caption": "Compare ideal thermal-emission curves at three temperatures on the same wavelength scale.",
+          "alt": "Hotter = higher and further left",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Black body",
+          "text": "An ideal surface that absorbs all incident electromagnetic radiation and emits a thermal spectrum determined by its absolute temperature."
+        },
+        {
+          "type": "callout",
+          "title": "Graph reading",
+          "text": "The peak wavelength shifts LEFT as the object gets HOTTER. The total area under a suitable spectral-power curve also grows rapidly with temperature."
+        }
+      ]
+    },
+    {
+      "id": "section-02-wien-s-displacement-law",
+      "title": "2. Wien’s displacement law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The peak wavelength \\(\\lambda_{\\max}\\) is inversely proportional to absolute temperature. The constant in Wien’s displacement law is approximately \\(2.90\times10^{-3}\\,\\mathrm{m\\,K}\\). Always express temperature in kelvin and wavelength in metres. This is a first estimate of photospheric temperature, not a guarantee that a real star is a perfect black body."
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda_{\\max}T\\approx2.90\\times10^{-3}\\,\\mathrm{m\\,K}",
+          "label": "Wien’s displacement law"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a thermal spectrum, the horizontal axis might represent wavelength or frequency. The peak position depends on which spectral-density variable is plotted, so Wien’s familiar coefficient belongs to the wavelength-form black-body curve. Treat it as a temperature estimate when a graph explicitly shows spectral output per unit wavelength. The observed light is also filtered by the star’s atmosphere and by intervening dust; a practical fit may use the entire measured continuum instead of only one peak."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-26-wien-colour-thermometer.svg",
+          "caption": "A smaller peak wavelength indicates a higher black-body temperature.",
+          "alt": "Peak colour works like a thermometer",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find a star’s effective temperature",
+          "problem": "A stellar thermal spectrum peaks at 500 nm. Estimate its black-body temperature.",
+          "steps": [
+            {
+              "title": "Convert",
+              "detail": "\\(\\lambda_{\\max}=500\\times10^{-9}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Rearrange Wien",
+              "detail": "\\(T=b/\\lambda_{\\max}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(T=2.90\\times10^{-3}/(500\\times10^{-9})=5800\\,\\mathrm K\\)."
+            }
+          ],
+          "answer": "\\(5.8\\times10^3\\,\\mathrm K\\)",
+          "meaning": "A wavelength near visible green does not imply the entire star looks green: its spectrum is broad."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-full-continuum-plus-dark-lines",
+      "title": "3. A full continuum plus dark lines",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real stellar atmospheres imprint absorption lines on an approximately continuous thermal background. Cooler gas above the bright photosphere absorbs specific photon energies associated with atomic transitions. Spectral classification uses the pattern of these dark lines in addition to the overall colour. The peak of the thermal continuum and the wavelengths of individual absorption lines answer different physical questions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-27-stellar-spectrum-lines.svg",
+          "caption": "The continuum reveals temperature; missing narrow bands reveal atomic transitions.",
+          "alt": "Two layers of information in one spectrum",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The stellar surface is approximated as a black-body emitter.",
+            "Outer gas produces characteristic absorption features.",
+            "Spectral lines depend on both chemical composition and excitation/ionisation conditions."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Do not overstate colour",
+          "text": "A black-body peak at one wavelength does not mean the star emits only that wavelength."
+        },
+        {
+          "type": "example",
+          "title": "Find peak wavelength",
+          "problem": "Estimate the wavelength of maximum black-body emission for a 4000 K star.",
+          "steps": [
+            {
+              "title": "Equation",
+              "detail": "\\(\\lambda_{\\max}=b/T\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(2.90\\times10^{-3}/4000\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(\\lambda_{\\max}=7.25\\times10^{-7}\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(725\\,\\mathrm{nm}\\)",
+          "meaning": "A cooler star peaks further towards the red than the Sun."
+        }
+      ]
+    }
+  ]
+}

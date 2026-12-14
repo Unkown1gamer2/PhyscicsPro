@@ -1,0 +1,193 @@
+{
+  "id": "02-09-electron-collisions-excitation",
+  "title": "02.9 · Electron Collisions, Excitation and Ionisation",
+  "subtitle": "Track exactly where an electron’s energy goes when it collides with an atom.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.2.2",
+  "readingMinutes": 19,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-collisions-can-exchange-energy",
+      "title": "1. Collisions can exchange energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When an incoming electron collides with an atom, it may scatter without changing the atom’s internal energy, transfer enough energy to excite the atom, or transfer enough energy to ionise it. The key distinction is whether an atomic electron remains bound."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-33-three-collision-outcomes.svg",
+          "caption": "Three collision doors: elastic, excitation or ionisation.",
+          "alt": "Three-panel electron collision paths and energy outcomes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Excitation",
+          "text": "Raising an atom from one bound energy state to a higher bound energy state without removing an electron."
+        },
+        {
+          "type": "definition",
+          "term": "Ionisation",
+          "text": "Removing an electron completely from an atom, producing a positive ion and a free electron."
+        },
+        {
+          "type": "callout",
+          "title": "Do not confuse the words",
+          "text": "An excited atom may still be electrically neutral. Ionisation changes its charge state."
+        }
+      ]
+    },
+    {
+      "id": "2-atoms-accept-only-specific-excitation-energies",
+      "title": "2. Atoms accept only specific excitation energies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electron can excite an atom if it transfers the correct energy difference between allowed atomic levels. For an isolated atom, bound electronic energy levels are discrete, so there are definite energy gaps. If the incident electron has more energy than needed, its leftover kinetic energy remains with moving particles."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-34-energy-staircase.svg",
+          "caption": "Excitation climbs between discrete steps; ionisation escapes beyond the top of the bound-state staircase.",
+          "alt": "Atomic energy staircase with bound levels and ionisation continuum",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "If an excited atom later returns to a lower energy state, the energy difference can be emitted as one or more photons. The wavelengths depend on the differences between the energy levels."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta E=hf",
+          "label": "Energy transferred by an emitted photon"
+        },
+        {
+          "type": "callout",
+          "title": "Useful distinction",
+          "text": "An incident free electron can give an atom energy through a collision; a photon emitted later carries the energy of a downward electronic transition."
+        }
+      ]
+    },
+    {
+      "id": "3-the-electronvolt-makes-this-manageable",
+      "title": "3. The electronvolt makes this manageable",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One electronvolt is the energy transferred when charge equal in magnitude to the elementary charge moves through a potential difference of 1 V. It is an energy unit: \\(1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "E=QV\\qquad\\text{and}\\qquad1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J",
+          "label": "Energy gained across a potential difference"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — incoming electron energy",
+          "problem": "An electron accelerates from rest through 25 V. Neglecting losses, what kinetic energy does it gain?",
+          "steps": [
+            {
+              "title": "1. Use charge magnitude",
+              "detail": "\\(|Q|=e\\)."
+            },
+            {
+              "title": "2. Use potential difference",
+              "detail": "\\(E=eV=25\\,\\mathrm{eV}\\)."
+            },
+            {
+              "title": "3. Convert to joules",
+              "detail": "\\(25\\times1.602\\times10^{-19}=4.01\\times10^{-18}\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(25\\,\\mathrm{eV}=4.01\\times10^{-18}\\,\\mathrm J\\).",
+          "meaning": "The energy gain is positive even though the electron carries negative charge; the direction of acceleration is determined by the field."
+        }
+      ]
+    },
+    {
+      "id": "4-how-a-fluorescent-lamp-works",
+      "title": "4. How a fluorescent lamp works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inside a fluorescent tube, electrons are accelerated through low-pressure mercury vapour. They collide with mercury atoms, raising their electrons to excited levels. When the atoms de-excite, some ultraviolet photons are emitted. A phosphor coating on the tube absorbs this ultraviolet radiation and re-emits much of the energy as visible light."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-35-fluorescent-sequence.svg",
+          "caption": "The ultraviolet photon is an intermediate energy carrier, not the visible light leaving the phosphor.",
+          "alt": "Flow sequence free electrons excited mercury UV photons phosphor visible light",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The sequence illustrates why excitation and emission involve quantised levels, while energy losses mean not every joule of electrical input emerges as visible light."
+        },
+        {
+          "type": "callout",
+          "title": "Exam order",
+          "text": "Electrons accelerate → excite mercury atoms → mercury emits ultraviolet → phosphor absorbs UV and emits visible light. Do not swap the last two steps."
+        }
+      ]
+    },
+    {
+      "id": "5-energy-budgeting-in-a-collision",
+      "title": "5. Energy budgeting in a collision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When an incoming electron excites an atom, its outgoing kinetic energy can fall by the energy gap, ignoring recoil and other losses. If the incoming electron lacks the threshold energy for a particular excitation, that transition cannot be produced by that collision."
+        },
+        {
+          "type": "example",
+          "title": "Worked example — excitation threshold",
+          "problem": "An electron has 12.0 eV kinetic energy and transfers 7.0 eV to excite an atom. Find its remaining kinetic energy, assuming negligible recoil.",
+          "steps": [
+            {
+              "title": "1. Start with electron kinetic energy",
+              "detail": "\\(12.0\\,\\mathrm{eV}\\)."
+            },
+            {
+              "title": "2. Subtract transferred excitation energy",
+              "detail": "\\(12.0-7.0=5.0\\,\\mathrm{eV}\\)."
+            },
+            {
+              "title": "3. State the assumption",
+              "detail": "No other significant energy transfer."
+            }
+          ],
+          "answer": "\\(5.0\\,\\mathrm{eV}\\).",
+          "meaning": "An inelastic collision can leave the incident electron moving; it need not stop completely."
+        }
+      ]
+    },
+    {
+      "id": "6-review",
+      "title": "6. Review",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Excitation raises an electron to a higher bound level.",
+            "Ionisation removes an electron from the atom altogether.",
+            "Use eV for microscopic energies, but convert when equations demand joules.",
+            "A fluorescent lamp is an application of excitation and radiative de-excitation.",
+            "The incident electron and emitted photon are different physical objects with different roles."
+          ]
+        }
+      ]
+    }
+  ]
+}

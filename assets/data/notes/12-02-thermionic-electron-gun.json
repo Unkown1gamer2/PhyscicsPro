@@ -1,0 +1,135 @@
+{
+  "id": "12-02-thermionic-electron-gun",
+  "title": "12.2 · Thermionic Emission and Electron Guns",
+  "subtitle": "How heating and voltage generate a controllable electron beam.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.1.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-thermionic-emission-heating-frees-electrons",
+      "title": "1. Thermionic emission: heating frees electrons",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a metal, some electrons already have enough energy to move within the lattice but remain trapped by the surface energy barrier. Heating the cathode gives more electrons sufficient energy to escape from its surface: thermionic emission. In an electron gun, an accelerating anode attracts the newly emitted electrons, and apertures focus them into a narrow beam."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-04-thermionic-gun.svg",
+          "caption": "Heater → emitting cathode → accelerating anode and focused beam.",
+          "alt": "The electron gun as a three-stage machine",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Thermionic emission",
+          "text": "The release of electrons from a heated metal surface when they acquire sufficient energy to escape."
+        },
+        {
+          "type": "callout",
+          "title": "Two roles, not one",
+          "text": "Heating releases electrons; the accelerating potential difference determines their gain in kinetic energy."
+        }
+      ]
+    },
+    {
+      "id": "section-02-potential-difference-becomes-kinetic-energy",
+      "title": "2. Potential difference becomes kinetic energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electron accelerated from rest through a potential difference \\(V\\) gains electrical energy \\(eV\\), where \\(e\\) is the positive magnitude of the electronic charge. Provided the electron remains non-relativistic and energy losses are negligible, this becomes its translational kinetic energy."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-05-electron-energy-bar.svg",
+          "caption": "Electrical work eV becomes electron kinetic energy when accelerated from rest.",
+          "alt": "Watch energy change form, not disappear",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "eV=\\tfrac12 m_{\\mathrm e}v^2",
+          "label": "Non-relativistic electron accelerated from rest"
+        },
+        {
+          "type": "equation",
+          "latex": "v=\\sqrt{\\frac{2eV}{m_{\\mathrm e}}}",
+          "label": "Speed for acceleration from rest (non-relativistic)"
+        },
+        {
+          "type": "example",
+          "title": "Speed after a 250 V acceleration",
+          "problem": "An electron starts approximately at rest and is accelerated through 250 V. Find its speed using \\(e=1.60\\times10^{-19}\\,\\mathrm C\\) and \\(m_e=9.11\\times10^{-31}\\,\\mathrm{kg}\\).",
+          "steps": [
+            {
+              "title": "Electrical work",
+              "detail": "\\(E=eV=1.60\\times10^{-19}\\times250=4.00\\times10^{-17}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Rearrange energy equation",
+              "detail": "\\(v=\\sqrt{2eV/m_e}=\\sqrt{8.00\\times10^{-17}/(9.11\\times10^{-31})}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(v\\approx9.37\\times10^6\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(v\\approx9.4\\times10^6\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "This is about 3% of light speed, so the non-relativistic calculation is a good approximation."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-useful-voltage-to-speed-intuition",
+      "title": "3. A useful voltage-to-speed intuition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "From \\(v\\propto\\sqrt V\\), quadrupling acceleration voltage only doubles the speed. Electrons with higher speeds can have shorter de Broglie wavelengths, which later explains why electron microscopes can resolve tiny features. At very large voltages, the familiar \\(\\tfrac12mv^2\\) model breaks down and special relativity is required."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-06-electron-root-graph.svg",
+          "caption": "A square-root graph gives the non-relativistic relationship v ∝ √V.",
+          "alt": "Voltage rises faster than electron speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare two guns",
+          "problem": "Gun A accelerates electrons through 100 V. Gun B uses 900 V. Find the ratio of electron speeds, assuming non-relativistic motion.",
+          "steps": [
+            {
+              "title": "Form a ratio",
+              "detail": "\\(v_B/v_A=\\sqrt{V_B/V_A}\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(v_B/v_A=\\sqrt{900/100}=3\\)."
+            }
+          ],
+          "answer": "Gun B electrons have three times the speed.",
+          "meaning": "The voltage is nine times as large, but speed scales with its square root."
+        },
+        {
+          "type": "callout",
+          "title": "Numerical caveat",
+          "text": "The simple equation assumes the electron begins at rest and the kinetic-energy gain is eV; it is not exact at speeds approaching c."
+        }
+      ]
+    }
+  ]
+}

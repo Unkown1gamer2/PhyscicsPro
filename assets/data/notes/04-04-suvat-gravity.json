@@ -1,0 +1,177 @@
+{
+  "id": "04-04-suvat-gravity",
+  "title": "04.4 · SUVAT Equations and Gravitational Acceleration",
+  "subtitle": "Solve constant-acceleration problems systematically and handle downward signs.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-when-suvat-is-allowed",
+      "title": "1. When SUVAT is allowed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For straight-line motion with constant acceleration, five quantities describe the motion: initial velocity u, final velocity v, acceleration a, displacement s, and elapsed time t. Choose a positive direction and keep a consistent sign convention. All four standard SUVAT equations assume acceleration is constant throughout the interval."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Symbol",
+            "Meaning",
+            "SI unit"
+          ],
+          "rows": [
+            [
+              "u",
+              "Initial velocity",
+              "m s⁻¹"
+            ],
+            [
+              "v",
+              "Final velocity",
+              "m s⁻¹"
+            ],
+            [
+              "a",
+              "Constant acceleration",
+              "m s⁻²"
+            ],
+            [
+              "s",
+              "Signed displacement",
+              "m"
+            ],
+            [
+              "t",
+              "Elapsed time",
+              "s"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-14.svg",
+          "caption": "The known and unknown quantities choose the correct SUVAT equation.",
+          "alt": "Five quantity formula selector grid",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "v=u+at",
+          "label": "Useful when s is missing"
+        },
+        {
+          "type": "equation",
+          "latex": "s=\\frac{u+v}{2}t",
+          "label": "Useful when a is missing"
+        },
+        {
+          "type": "equation",
+          "latex": "s=ut+\\frac12at^2",
+          "label": "Useful when v is missing"
+        },
+        {
+          "type": "equation",
+          "latex": "v^2=u^2+2as",
+          "label": "Useful when t is missing"
+        }
+      ]
+    },
+    {
+      "id": "section-02-how-to-solve-any-constant-acceleration-que",
+      "title": "2. How to solve any constant-acceleration question",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Sketch the line of motion and choose a positive direction.",
+            "Write u, v, a, s and t, filling values with correct signs and SI units.",
+            "Identify the missing quantity not needed in the equation.",
+            "Rearrange symbolically, substitute and check units.",
+            "Check the physical size, sign and number of significant figures of the result."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Stopping distance",
+          "problem": "A vehicle moving at 18.0 m s⁻¹ brakes uniformly at 4.50 m s⁻². Calculate its braking distance.",
+          "steps": [
+            {
+              "title": "1. Choose forward positive",
+              "detail": "\\(u=+18.0,\\;v=0,\\;a=-4.50\\)."
+            },
+            {
+              "title": "2. Use the no-time equation",
+              "detail": "\\(v^2=u^2+2as\\)."
+            },
+            {
+              "title": "3. Rearrange",
+              "detail": "\\(s=(0-18.0^2)/(2\\times-4.50)=36.0\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(36.0\\,\\mathrm m\\)",
+          "meaning": "This is only braking distance, not reaction or thinking distance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-15.svg",
+          "caption": "Stopping distance grows as the square of initial speed for constant braking deceleration.",
+          "alt": "Distance comparison at speed v and 2v: d and 4d",
+          "width": 1000,
+          "height": 550
+        }
+      ]
+    },
+    {
+      "id": "section-03-freefall-is-uniform-acceleration-only-unde",
+      "title": "3. Freefall is uniform acceleration only under a model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Close to Earth’s surface, a freely falling object has gravitational acceleration approximately 9.81 m s⁻² downward, provided air resistance is negligible. If upward is positive, \\(a=-g\\) for both upward and downward motion. Acceleration is not zero at the highest point of the flight."
+        },
+        {
+          "type": "equation",
+          "latex": "g\\approx9.81\\,\\mathrm{m\\,s^{-2}}\\quad\\text{downward}",
+          "label": "Near-Earth gravitational acceleration"
+        },
+        {
+          "type": "example",
+          "title": "Drop from rest",
+          "problem": "An object is released from rest and falls 3.20 m. Neglect drag. Find the time and its speed just before impact.",
+          "steps": [
+            {
+              "title": "1. Take downward positive",
+              "detail": "\\(u=0,\\;a=+9.81,\\;s=3.20\\)."
+            },
+            {
+              "title": "2. Use displacement",
+              "detail": "\\(3.20=\\tfrac12(9.81)t^2\\Rightarrow t=0.808\\,\\mathrm s\\)."
+            },
+            {
+              "title": "3. Find final speed",
+              "detail": "\\(v=gt=9.81\\times0.808=7.93\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(t=0.808\\,\\mathrm s\\), speed \\(7.93\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "Gravity acts throughout, even just before release and at the highest point of a separate upward throw."
+        },
+        {
+          "type": "callout",
+          "title": "Common error",
+          "text": "Do not automatically set a = +9.81: its algebraic sign depends on the direction you chose as positive."
+        }
+      ]
+    }
+  ]
+}

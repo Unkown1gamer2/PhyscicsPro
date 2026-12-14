@@ -1,0 +1,107 @@
+{
+  "id": "10-12-xray-controls",
+  "title": "10.12 · X-ray Beam Controls, Resolution and Dose",
+  "subtitle": "kVp, mA, exposure, filtering, collimation and sharpness.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.5.1",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-four-controls-four-different-effects",
+      "title": "1. Four controls, four different effects",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tube voltage (kVp) controls electron energy and hence the upper limit and general hardness of the X-ray spectrum. Tube current (mA) controls how many electrons hit the target each second, changing photon production rate. Exposure time also changes the total number of photons. Collimation limits the area irradiated; filtration preferentially removes lower-energy photons that would be absorbed by the patient without contributing much to the image."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-34-xray-control-dials.svg",
+          "caption": "Treat each control as an independent adjustment with a distinct consequence.",
+          "alt": "Voltage, current, time and collimation are different controls",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Higher kVp: higher maximum photon energy; usually greater penetrability.",
+            "Higher mA or longer exposure: more photons and usually greater exposure if other settings are unchanged.",
+            "Smaller field size: less unnecessary tissue exposed and often less scatter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-sharpness-contrast-and-dose-compete",
+      "title": "2. Sharpness, contrast and dose compete",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A smaller effective focal spot reduces geometrical penumbra and improves possible sharpness, but spreads heat less effectively and may restrict tube loading. Placing the detector near the patient and increasing the source-to-patient distance can reduce magnification and blur. Contrast depends on differences in tissue attenuation, X-ray spectrum and scatter. Higher exposure may reduce image noise but generally increases patient dose."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-35-xray-penumbra.svg",
+          "caption": "Geometrical unsharpness depends on source size and object–detector geometry.",
+          "alt": "A broad source gives a fuzzy shadow edge",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Geometric unsharpness",
+          "text": "Blur produced when the X-ray source has finite size, so different emitting points cast slightly displaced shadows."
+        }
+      ]
+    },
+    {
+      "id": "section-03-control-unnecessary-irradiation",
+      "title": "3. Control unnecessary irradiation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A good diagnostic image uses enough information for the clinical task while keeping exposure as low as reasonably practicable. Beam filtration, tight collimation, sensitive detection, suitable tube settings and avoiding repeat exposures all reduce unnecessary dose. Higher X-ray energy is not always better: it may lower tissue contrast even while improving penetration."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-36-xray-filtering.svg",
+          "caption": "A filter reduces easily absorbed photons that contribute dose more than image information.",
+          "alt": "Block the low-energy end before it reaches the body",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Estimate X-ray cutoff wavelength",
+          "problem": "An X-ray tube has a potential difference of 100 kV. Find the minimum wavelength using hc = 1.99 × 10⁻²⁵ J m and e = 1.60 × 10⁻¹⁹ C.",
+          "steps": [
+            {
+              "title": "Maximum photon energy",
+              "detail": "\\(E=eV=1.60\\times10^{-19}\\times10^5=1.60\\times10^{-14}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Convert to wavelength",
+              "detail": "\\(\\lambda_{\\min}=hc/E=1.99\\times10^{-25}/1.60\\times10^{-14}\\)."
+            }
+          ],
+          "answer": "\\lambda_{\\min}\\simeq1.24\\times10^{-11}\\,\\mathrm m",
+          "meaning": "Increasing voltage reduces the minimum wavelength."
+        },
+        {
+          "type": "callout",
+          "title": "Exam balance",
+          "text": "Describe the image-quality benefit and the radiation-dose or heat cost of a chosen control; avoid claiming one setting optimises everything simultaneously."
+        }
+      ]
+    }
+  ]
+}

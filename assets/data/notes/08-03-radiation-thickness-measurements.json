@@ -1,0 +1,124 @@
+{
+  "id": "08-03-radiation-thickness-measurements",
+  "title": "08.3 · Radiation Thickness Measurements",
+  "subtitle": "Industrial absorption gauges, background correction and attenuation.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.2",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-thickness-gauge-uses-absorption-as-its-s",
+      "title": "1. A thickness gauge uses absorption as its sensor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A moving sheet passes between a radioactive source and a detector. If the sheet becomes thicker, a larger fraction of the radiation is absorbed and the measured detector rate falls. The electronics compare that rate with a target value and adjust the rollers. This is feedback control rather than direct contact measurement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-07-thickness-gauge.svg",
+          "caption": "A controller responds to deviations from the target count rate.",
+          "alt": "The radiation gauge reads through a moving sheet",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Beta is often suitable for monitoring thin aluminium foil, paper or plastic.",
+            "Gamma is generally more suitable than beta for relatively thick steel sections.",
+            "Alpha is usually too readily absorbed for transmission measurements through ordinary sheets."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Trade-off",
+          "text": "A very penetrating source gives too little change in count when thickness varies; a poorly penetrating source may yield almost no transmitted counts."
+        }
+      ]
+    },
+    {
+      "id": "section-02-attenuation-is-not-radioactive-decay",
+      "title": "2. Attenuation is not radioactive decay",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a parallel narrow beam passes through uniform material, transmitted intensity is often modelled approximately by \\(I=I_0e^{-\\mu x}\\), where \\(x\\) is thickness and \\(\\mu\\) is a material- and photon-energy-dependent attenuation coefficient. This describes photons removed from a measured beam by interactions. It is not the same as radioactive nuclei decaying over time."
+        },
+        {
+          "type": "equation",
+          "latex": "I=I_0e^{-\\mu x}\\qquad x_{1/2}=\\frac{\\ln 2}{\\mu}",
+          "label": "Ideal narrow-beam exponential attenuation model"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-08-thickness-attenuation.svg",
+          "caption": "An exponential attenuation curve has equal fractional losses over equal thickness increments.",
+          "alt": "Transmission falls as the material gets thicker",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Thickness from an attenuation model",
+          "problem": "A gamma beam has an attenuation coefficient of \\(0.40\\,\\mathrm{mm^{-1}}\\). Calculate the thickness giving half the initial unscattered intensity.",
+          "steps": [
+            {
+              "title": "Set the half-value condition",
+              "detail": "\\(I/I_0=1/2=e^{-\\mu x}\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(x=\\ln 2/\\mu=0.693/0.40\\)."
+            }
+          ],
+          "answer": "\\(x\\approx1.73\\,\\mathrm{mm}\\)",
+          "meaning": "This half-value thickness is a distance through an absorber, not a radioactive half-life."
+        }
+      ]
+    },
+    {
+      "id": "section-03-interpret-a-practical-measurement",
+      "title": "3. Interpret a practical measurement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Count readings fluctuate because detections are random. Take measurements over equal times, subtract a separately determined background, and keep source-to-detector distance, collimation and detector settings fixed. A practical thickness gauge must be calibrated against known material thicknesses; scattering and geometry can make a simple exponential model insufficient."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-09-thickness-calibration.svg",
+          "caption": "Calibration points for known foils anchor the control system.",
+          "alt": "Turn detector counts into thickness",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "A count-rate comparison",
+          "problem": "With a fixed source, a 0.8 mm sheet produces a corrected detector rate of 200 s⁻¹. A new sheet gives 160 s⁻¹. What qualitative change does this indicate?",
+          "steps": [
+            {
+              "title": "Compare transmission",
+              "detail": "\\(160/200=0.80\\), so only 80% as many counts are recorded."
+            },
+            {
+              "title": "Interpret",
+              "detail": "At unchanged geometry and material, greater attenuation suggests a thicker sheet."
+            }
+          ],
+          "answer": "The new sheet is likely thicker",
+          "meaning": "A calibrated relation is needed to determine exactly how much thicker."
+        }
+      ]
+    }
+  ]
+}

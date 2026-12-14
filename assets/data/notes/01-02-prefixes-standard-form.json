@@ -1,0 +1,314 @@
+{
+  "id": "01-02-prefixes-standard-form",
+  "title": "01.2 · Prefixes, Standard Form and Energy Unit Conversions",
+  "subtitle": "Make very large and very small numbers manageable without losing a power of ten.",
+  "topic": "Measurements and Their Errors",
+  "year": "1",
+  "spec": "3.1.1",
+  "readingMinutes": 19,
+  "reviewStatus": "Original Physics Pro learning material; curriculum mapping checked against the AQA 7408 specification",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.1",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/measurements-and-their-errors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-prefixes-are-shortcuts-for-powers-of-ten",
+      "title": "1. Prefixes are shortcuts for powers of ten",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Physics spans distances smaller than an atom and much larger than Earth. Scientific notation keeps the size of each quantity explicit; prefixes package common powers of ten into a short symbol."
+        },
+        {
+          "type": "equation",
+          "latex": "a\\times10^n\\qquad (1\\leq |a|<10)",
+          "label": "Standard form for a non-zero number"
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, 0.0000042 m becomes \\(4.2\\times10^{-6}\\,\\mathrm m\\), which is 4.2 micrometres. The prefix acts on the unit, not on the number by itself."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-03-prefix-ladder.svg",
+          "caption": "One step on the ladder changes the power of ten. Memorise the symbol as well as its exponent.",
+          "alt": "Logarithmic ladder of required SI prefixes from tera to femto.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Prefix",
+            "Symbol",
+            "Multiplier"
+          ],
+          "rows": [
+            [
+              "tera",
+              "T",
+              "10¹²"
+            ],
+            [
+              "giga",
+              "G",
+              "10⁹"
+            ],
+            [
+              "mega",
+              "M",
+              "10⁶"
+            ],
+            [
+              "kilo",
+              "k",
+              "10³"
+            ],
+            [
+              "centi",
+              "c",
+              "10⁻²"
+            ],
+            [
+              "milli",
+              "m",
+              "10⁻³"
+            ],
+            [
+              "micro",
+              "µ",
+              "10⁻⁶"
+            ],
+            [
+              "nano",
+              "n",
+              "10⁻⁹"
+            ],
+            [
+              "pico",
+              "p",
+              "10⁻¹²"
+            ],
+            [
+              "femto",
+              "f",
+              "10⁻¹⁵"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Do not miss centi",
+          "text": "Centimetre is \\(10^{-2}\\) metres. The gaps between the other frequently used prefixes are often powers of \\(10^3\\), but centi breaks that pattern."
+        }
+      ]
+    },
+    {
+      "id": "2-converting-without-guessing",
+      "title": "2. Converting without guessing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A safe three-stage method is: convert the original unit into the underlying unit, perform any calculation, and convert into the target unit. This avoids ambiguous verbal rules such as “move the decimal to the right”."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-04-prefix-conversion.svg",
+          "caption": "Convert through the base unit: multiply by the source prefix, divide by the target prefix.",
+          "alt": "Flowchart converting 3.6 mm to 3600 micrometres through metres.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example: millimetres to micrometres",
+          "problem": "Convert 3.6 mm into µm.",
+          "steps": [
+            {
+              "title": "1. Expand the source prefix",
+              "detail": "\\(3.6\\,\\mathrm{mm}=3.6\\times10^{-3}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Write the target unit",
+              "detail": "\\(1\\,\\mathrm{\\mu m}=10^{-6}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "3. Divide by the target multiplier",
+              "detail": "\\(3.6\\times10^{-3}/10^{-6}=3.6\\times10^3\\)."
+            }
+          ],
+          "answer": "\\(3.6\\times10^3\\,\\mathrm{\\mu m}=3600\\,\\mathrm{\\mu m}\\)",
+          "meaning": "A smaller unit requires a larger numerical count for the same physical length."
+        },
+        {
+          "type": "paragraph",
+          "text": "Always distinguish capital \\(\\mathrm M\\) (mega, \\(10^6\\)) from lowercase \\(\\mathrm m\\) (milli, \\(10^{-3}\\)); the difference is a factor of one billion."
+        }
+      ]
+    },
+    {
+      "id": "3-when-the-unit-is-squared-or-cubed",
+      "title": "3. When the unit is squared or cubed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A prefix must also be raised to the power of a compound unit. Since \\(1\\,\\mathrm{cm}=10^{-2}\\,\\mathrm m\\), \\(1\\,\\mathrm{cm^2}=10^{-4}\\,\\mathrm{m^2}\\), and \\(1\\,\\mathrm{cm^3}=10^{-6}\\,\\mathrm{m^3}\\). The same logic applies to volumes measured in mm³ and densities involving cm³."
+        },
+        {
+          "type": "equation",
+          "latex": "(10^{-2}\\,\\mathrm m)^3=10^{-6}\\,\\mathrm{m^3}",
+          "label": "Why cubic centimetres are a millionth of a cubic metre"
+        },
+        {
+          "type": "example",
+          "title": "Worked example: converting density",
+          "problem": "Convert \\(2.70\\,\\mathrm{g\\,cm^{-3}}\\) to \\(\\mathrm{kg\\,m^{-3}}\\).",
+          "steps": [
+            {
+              "title": "1. Convert the mass unit",
+              "detail": "\\(1\\,\\mathrm g=10^{-3}\\,\\mathrm{kg}\\)."
+            },
+            {
+              "title": "2. Convert the volume unit",
+              "detail": "\\(1\\,\\mathrm{cm^3}=10^{-6}\\,\\mathrm{m^3}\\)."
+            },
+            {
+              "title": "3. Divide the two multipliers",
+              "detail": "\\(2.70\\times10^{-3}/10^{-6}=2.70\\times10^3\\)."
+            }
+          ],
+          "answer": "\\(2700\\,\\mathrm{kg\\,m^{-3}}\\)",
+          "meaning": "A single prefix in a denominator can change by several powers of ten when the unit is cubed."
+        },
+        {
+          "type": "callout",
+          "title": "Danger zone",
+          "text": "Never transform cm³ to m³ by dividing by 100. You must cube the conversion factor."
+        }
+      ]
+    },
+    {
+      "id": "4-electronvolts-and-joules",
+      "title": "4. Electronvolts and joules",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Electronvolt (eV)",
+          "text": "The energy transferred to a particle with charge equal in magnitude to the elementary charge when it moves through a potential difference of one volt."
+        },
+        {
+          "type": "paragraph",
+          "text": "The electronvolt is an energy unit, not a unit of electric potential difference. It is especially useful in particle, atomic and nuclear physics."
+        },
+        {
+          "type": "equation",
+          "latex": "1\\,\\mathrm{eV}=1.602176634\\times10^{-19}\\,\\mathrm J",
+          "label": "Electronvolt to joule"
+        },
+        {
+          "type": "equation",
+          "latex": "E=QV",
+          "label": "Electrical energy transfer at potential difference V"
+        },
+        {
+          "type": "example",
+          "title": "Worked example: photon energy in eV",
+          "problem": "Convert \\(4.0\\,\\mathrm{eV}\\) to joules.",
+          "steps": [
+            {
+              "title": "1. Use the conversion",
+              "detail": "\\(E=4.0\\times(1.602176634\\times10^{-19})\\,\\mathrm J\\)."
+            },
+            {
+              "title": "2. Calculate",
+              "detail": "\\(E=6.4087\\times10^{-19}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "3. Round sensibly",
+              "detail": "\\(E\\approx6.4\\times10^{-19}\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(6.4\\times10^{-19}\\,\\mathrm J\\)",
+          "meaning": "Converting an energy to a new unit does not change the energy itself."
+        }
+      ]
+    },
+    {
+      "id": "5-kilowatt-hours-and-joules",
+      "title": "5. Kilowatt-hours and joules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electrical energy bills commonly use kilowatt-hours (kWh). A kilowatt-hour is the energy transferred by a power of 1 kW operating for 1 hour."
+        },
+        {
+          "type": "equation",
+          "latex": "1\\,\\mathrm{kW\\,h}=1000\\,\\mathrm W\\times3600\\,\\mathrm s=3.6\\times10^6\\,\\mathrm J",
+          "label": "Kilowatt-hour in SI energy units"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-05-energy-units.svg",
+          "caption": "The same energy can be expressed in joules, electronvolts or kilowatt-hours depending on scale.",
+          "alt": "Energy unit conversion cards linking joules, electronvolts and kilowatt hours.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example: household energy",
+          "problem": "A 1.5 kW heater runs for 2.0 hours. Find the energy transferred in kWh and J.",
+          "steps": [
+            {
+              "title": "1. Power multiplied by time",
+              "detail": "\\(E=Pt=1.5\\times2.0=3.0\\,\\mathrm{kW\\,h}\\)."
+            },
+            {
+              "title": "2. Convert to joules",
+              "detail": "\\(E=3.0\\times3.6\\times10^6=1.08\\times10^7\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(3.0\\,\\mathrm{kW\\,h}=1.08\\times10^7\\,\\mathrm J\\)",
+          "meaning": "A kilowatt-hour is a unit of energy, despite having the word “watt” in it."
+        },
+        {
+          "type": "callout",
+          "title": "Quick checks",
+          "text": "Never treat \\(\\mathrm{kWh}\\) as a unit of power. The unit of power is watt (W), while kWh is power multiplied by time."
+        }
+      ]
+    },
+    {
+      "id": "6-exponents-and-sensible-answers",
+      "title": "6. Exponents and sensible answers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When multiplying scientific notation, multiply the coefficients and add the powers of ten. When dividing, divide coefficients and subtract powers of ten. Convert back to a coefficient between 1 and 10."
+        },
+        {
+          "type": "equation",
+          "latex": "(a\\times10^m)(b\\times10^n)=ab\\times10^{m+n}",
+          "label": "Multiplication in standard form"
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{a\\times10^m}{b\\times10^n}=\\frac ab\\times10^{m-n}",
+          "label": "Division in standard form"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Write prefixes as powers of ten before using your calculator.",
+            "Apply squared and cubed conversions to the whole unit.",
+            "Label every result with its proper unit.",
+            "Use an order-of-magnitude check to catch answers that are a factor of 1000 out."
+          ]
+        }
+      ]
+    }
+  ]
+}

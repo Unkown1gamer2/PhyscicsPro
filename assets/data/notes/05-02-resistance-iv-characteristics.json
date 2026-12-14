@@ -1,0 +1,162 @@
+{
+  "id": "05-02-resistance-iv-characteristics",
+  "title": "05.2 · Resistance and Current–Voltage Characteristics",
+  "subtitle": "Distinguish Ohm’s law from a definition and decode the three key graphs.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-resistance-is-a-ratio-ohm-s-law-is-a-condition",
+      "title": "1. Resistance is a ratio; Ohm’s law is a condition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Resistance relates the pd across an element to the current through it at that operating point. \\(R=V/I\\) is a definition; it does not automatically mean R stays constant. Ohm’s law describes an ohmic conductor whose current is directly proportional to pd when physical conditions, especially temperature, are constant."
+        },
+        {
+          "type": "definition",
+          "term": "Resistance",
+          "text": "The potential difference across a conductor divided by the current through it at a given operating condition."
+        },
+        {
+          "type": "equation",
+          "latex": "R=\\frac VI\\qquad V=IR",
+          "label": "Resistance unit: 1 Ω = 1 V A⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-05.svg",
+          "caption": "An ohmic conductor gives a straight I–V line through the origin at constant temperature.",
+          "alt": "I versus V axis with straight ohmic conductor response",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Graph rule",
+          "text": "On an I–V graph with I on the vertical axis, the gradient is \\(1/R\\) for an ohmic conductor. On a V–I graph with V vertical, the gradient is \\(R\\). Look at the axes before taking a slope."
+        }
+      ]
+    },
+    {
+      "id": "section-02-three-characteristic-curves-you-must-recognise",
+      "title": "2. Three characteristic curves you must recognise",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fixed resistor kept at constant temperature is approximately linear and symmetric through the origin. A filament lamp heats as current increases: hotter metal has greater resistance, so the gradient of its I–V graph decreases at larger |V|. A semiconductor diode passes appreciable current in its forward direction above its turn-on region but blocks most reverse current below breakdown."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-06.svg",
+          "caption": "Three I–V signatures: resistor, lamp and diode, all drawn with I vertical.",
+          "alt": "Side by side resistor straight line, lamp curve with falling slope, diode forward knee",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-07.svg",
+          "caption": "For a filament lamp, heating causes resistivity to rise; the curve gets shallower.",
+          "alt": "Filament lamp lattice heating analogy and I V nonlinearity",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Diode precision",
+          "text": "The forward-bias threshold is not a universal exact 0.7 V: the value depends on the diode and its current. Model reverse current as negligible unless details are supplied."
+        }
+      ]
+    },
+    {
+      "id": "section-03-obtain-a-characteristic-safely",
+      "title": "3. Obtain a characteristic safely",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To record an I–V characteristic, vary the applied pd across the component, measure current in series and pd in parallel, and plot I against V. Reverse the polarity where appropriate to obtain negative readings. For a diode, include a current-limiting resistor to prevent damaging forward current; never connect a diode directly across an unrestricted supply."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-08.svg",
+          "caption": "A variable supply drives a test component with a series ammeter and a parallel voltmeter.",
+          "alt": "Schematic I V experimental circuit with current limiting resistor",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Start with a small pd and current limit.",
+            "Adjust the supply in small steps, recording pairs of V and I.",
+            "For the resistor and lamp, reverse the polarity to show symmetry if safe.",
+            "Plot current against pd with units and smooth trend; determine R as V/I at a specified point for nonlinear components."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Read resistance from a graph",
+          "problem": "An ohmic conductor has \\(I=0.25\\,\\mathrm A\\) at \\(V=3.0\\,\\mathrm V\\). Find its resistance and I–V gradient.",
+          "steps": [
+            {
+              "title": "1. Calculate resistance",
+              "detail": "\\(R=V/I=3.0/0.25=12\\,\\Omega\\)."
+            },
+            {
+              "title": "2. Use axis orientation",
+              "detail": "If I is plotted vertically, gradient \\(=I/V=1/R\\)."
+            }
+          ],
+          "answer": "\\(R=12\\,\\Omega\\); gradient \\(=0.083\\,\\mathrm{A\\,V^{-1}}\\)",
+          "meaning": "The gradient is not 12 Ω when current is the vertical axis."
+        }
+      ]
+    },
+    {
+      "id": "section-04-nonlinear-does-not-mean-random",
+      "title": "4. Nonlinear does not mean random",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A temperature-dependent resistor can still have a well-defined resistance at each point: calculate \\(V/I\\) using the chosen readings. A tangent gradient on a nonlinear I–V curve is differential conductance, not generally the same as \\(I/V\\). Resist the temptation to compute resistance from a tangent unless the question explicitly asks for that."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-09.svg",
+          "caption": "On a nonlinear I–V curve the origin-to-point ratio and tangent slope are different quantities.",
+          "alt": "Nonlinear graph with secant from origin and tangent at point",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Filament at one operating point",
+          "problem": "A filament lamp has pd 6.0 V and current 0.40 A. What is its resistance at that point?",
+          "steps": [
+            {
+              "title": "1. Use the operating-point values",
+              "detail": "\\(R=V/I=6.0/0.40\\)."
+            }
+          ],
+          "answer": "\\(15\\,\\Omega\\)",
+          "meaning": "Its resistance at another voltage may be different due to heating."
+        },
+        {
+          "type": "callout",
+          "title": "Misconception",
+          "text": "An ohmic graph that passes through the origin proves constant resistance only for that measurement range and physical conditions."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "name": "Science Shorts \u2014 Shorts tab",
+      "url": "https://www.youtube.com/@ScienceShorts/shorts",
+      "type": "shorts-channel",
+      "notes": "Shorts often target GCSE; importer excludes clearly GCSE-only entries by default."
+    },
+    {
+      "name": "Science Shorts \u2014 channel videos",
+      "url": "https://www.youtube.com/@ScienceShorts/videos",
+      "type": "channel",
+      "notes": "A-Level topic summaries, not all vertical Shorts. Use --max-duration to avoid full-length videos."
+    }
+  ]
+}

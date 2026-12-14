@@ -1,0 +1,141 @@
+{
+  "id": "09-08-absolute-magnitude-and-distance",
+  "title": "09.8 · Absolute Magnitude, Parsecs and Distance",
+  "subtitle": "Standardise stars to 10 pc and calculate distances from magnitudes.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.2",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-fair-distance-comparison",
+      "title": "1. A fair-distance comparison",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Absolute magnitude M is defined as the apparent magnitude a star would have if placed at a standard distance of 10 parsecs. This removes the straightforward effect of distance from the comparison, though the value refers to a particular photometric band unless specified as bolometric. A star’s m and M can be linked if its distance is known."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-22-absolute-ten-pc.svg",
+          "caption": "The same standard distance makes intrinsic brightness comparisons more meaningful.",
+          "alt": "Move each star to the 10 pc line",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Parsec",
+          "text": "The distance at which 1 astronomical unit subtends an angle of one arcsecond; about 3.086 × 10^16 m, or 3.26 light years."
+        },
+        {
+          "type": "callout",
+          "title": "Core distinction",
+          "text": "m: how bright from Earth. M: how bright at 10 pc. A low numerical M still means high intrinsic brightness."
+        }
+      ]
+    },
+    {
+      "id": "section-02-distance-modulus-and-unit-control",
+      "title": "2. Distance modulus and unit control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a source without significant extinction, the distance modulus relates apparent magnitude, absolute magnitude and distance in parsecs. The equation assumes the radiation travels through space without a major loss from intervening dust and that the magnitudes use the same wavelength band. A light year is the distance light travels in one year; it is a distance, not a time."
+        },
+        {
+          "type": "equation",
+          "latex": "m-M=5\\log_{10}\\left(\\frac{d}{10\\,\\mathrm{pc}}\\right)",
+          "label": "Distance modulus (distance in parsecs)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The distance modulus follows from the inverse-square relation for flux combined with the logarithmic magnitude scale. Increasing distance tenfold reduces flux by a factor of one hundred, corresponding to a magnitude increase of five. Interstellar dust can absorb and scatter light, making a star look fainter than the empty-space prediction. A distance calculated without correcting for this extinction will generally be too large. The equation can be rearranged in either direction if units are tracked."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-23-distance-modulus-graph.svg",
+          "caption": "At 10 pc, m=M; moving ten times farther makes m five larger.",
+          "alt": "Five magnitudes per factor of ten in distance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "\\(1\\,\\mathrm{pc}\u0007pprox3.086\times10^{16}\\,\\mathrm m\\).",
+            "\\(1\\,\\mathrm{ly}\u0007pprox9.46\times10^{15}\\,\\mathrm m\\).",
+            "\\(1\\,\\mathrm{pc}\u0007pprox3.26\\,\\mathrm{ly}\\)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-use-magnitudes-to-infer-distance",
+      "title": "3. Use magnitudes to infer distance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Taking the difference m−M removes the unknown magnitude zero point. A positive distance modulus means the source is farther than 10 pc; a negative one means it is closer. The logarithm step can be undone by raising 10 to a suitable power. Extra dimming by dust gives an overestimate of distance unless extinction is corrected."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-24-distance-parallax.svg",
+          "caption": "Parallax is geometric for nearby stars; distance modulus connects observed and standardised brightness.",
+          "alt": "Two independent distance ideas",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Calculate stellar distance",
+          "problem": "A star has apparent magnitude 8.0 and absolute magnitude 3.0. Estimate its distance, ignoring extinction.",
+          "steps": [
+            {
+              "title": "Distance modulus",
+              "detail": "\\(m-M=5.0\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(5.0=5\\log_{10}(d/10)\\Rightarrow\\log_{10}(d/10)=1\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(d/10=10\\Rightarrow d=100\\,\\mathrm{pc}\\)."
+            }
+          ],
+          "answer": "\\(100\\,\\mathrm{pc}\\)",
+          "meaning": "A five-magnitude change corresponds to a tenfold distance change for the same source."
+        },
+        {
+          "type": "example",
+          "title": "Find apparent magnitude",
+          "problem": "A star has absolute magnitude M=+2 and is 1000 pc away. Find its apparent magnitude, neglecting extinction.",
+          "steps": [
+            {
+              "title": "Distance ratio",
+              "detail": "\\(d/10\\,\\mathrm{pc}=100\\)."
+            },
+            {
+              "title": "Magnitude difference",
+              "detail": "\\(m-M=5\\log_{10}(100)=10\\)."
+            },
+            {
+              "title": "Add",
+              "detail": "\\(m=2+10=12\\)."
+            }
+          ],
+          "answer": "\\(m=12\\)",
+          "meaning": "The larger m reflects the weaker observed flux at a greater distance."
+        }
+      ]
+    }
+  ]
+}

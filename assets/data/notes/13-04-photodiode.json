@@ -1,0 +1,108 @@
+{
+  "id": "13-04-photodiode",
+  "title": "13.4 · Photodiodes and Light Detection",
+  "subtitle": "Reverse bias, spectral response and scintillator particle detection.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.1.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-photodiode-turns-photons-into-a-current",
+      "title": "1. A photodiode turns photons into a current",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When photons are absorbed in the active region of a semiconductor photodiode, electron–hole pairs can be created. In photo-conductive mode the diode is reverse biased; the electric field separates the carriers, so a light-dependent photocurrent flows. The measured current is related to incident optical power over the device’s working range."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-10-photodiode-bias.svg",
+          "caption": "Photocurrent is sensed in an optical receiver.",
+          "alt": "Light makes charge carriers; reverse bias sweeps them apart",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Photoconductive mode",
+          "text": "Reverse-biased photodiode operation for fast light detection."
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "The photodiode senses light; reverse bias is provided by the circuit, not by incoming photons."
+        }
+      ]
+    },
+    {
+      "id": "section-02-read-its-current-voltage-characteristic",
+      "title": "2. Read its current–voltage characteristic",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Characteristic curves show diode current against voltage at different illumination levels. Under reverse bias, increasing light intensity increases the magnitude of reverse photocurrent. Photodiodes also produce a small dark current when no light is incident, so practical measurements need a suitable baseline."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-11-photodiode-iv.svg",
+          "caption": "Increasing illumination changes the reverse-current magnitude at a chosen reverse voltage.",
+          "alt": "Three illumination levels, three reverse currents",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Photocurrent and background",
+          "problem": "At fixed reverse bias a receiver reads \\(2.2\\,\\mu\\mathrm A\\) with light and \\(0.2\\,\\mu\\mathrm A\\) in darkness. Estimate photocurrent caused by the light.",
+          "steps": [
+            {
+              "title": "Subtract background",
+              "detail": "\\(I_{photo}=2.2-0.2=2.0\\,\\mu\\mathrm A\\)."
+            }
+          ],
+          "answer": "\\(I_{photo}=2.0\\,\\mu\\mathrm A\\)",
+          "meaning": "Treat the dark reading as a baseline rather than optical signal."
+        }
+      ]
+    },
+    {
+      "id": "section-03-spectral-response-and-scintillation",
+      "title": "3. Spectral response and scintillation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A photodiode does not respond equally strongly to every wavelength. A spectral response curve shows sensitivity versus wavelength, with a peak determined by the semiconductor and detector construction. In a particle detector a scintillator converts energy deposited by ionising radiation into flashes of light, which a photodiode then converts into electrical pulses."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-12-photodiode-spectral.svg",
+          "caption": "The spectral response curve determines the usable optical range.",
+          "alt": "The best wavelength depends on the detector material",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-13-photodiode-scintillator.svg",
+          "caption": "Indirect particle detection uses light as the intermediate signal.",
+          "alt": "Particle → scintillator flash → photodiode pulse",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Remember the chain",
+          "text": "Do not claim the photodiode directly counts every incident particle in a scintillation detector: the scintillator produces the detectable light."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "12-05-millikan-quantisation",
+  "title": "12.5 · Millikan: Charge Quantisation and Significance",
+  "subtitle": "Read the charge staircase and connect Millikan’s result to Thomson’s.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.1.4",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-repeating-tiny-unit-of-charge",
+      "title": "1. A repeating tiny unit of charge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Millikan did not find any arbitrary droplet charge. Different droplets carried charges that were approximately integer multiples of a smallest unit. This is strong evidence for quantisation: charge is not transferred in arbitrarily small amounts in ordinary electron-transfer processes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-13-millikan-charge-steps.svg",
+          "caption": "Allowed measured magnitudes cluster near e, 2e, 3e and so on.",
+          "alt": "A staircase rather than a continuous slider",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "Q=ne\\qquad(n\\in\\mathbb Z)",
+          "label": "Quantisation of charge"
+        },
+        {
+          "type": "definition",
+          "term": "Elementary charge",
+          "text": "\\(e=1.602176634\\times10^{-19}\\,\\mathrm C\\), the magnitude of a single electron’s charge."
+        },
+        {
+          "type": "callout",
+          "title": "Sign matters",
+          "text": "An oil drop can be positively or negatively charged. Integer multiples describe signed net charge; the measured magnitude is |n|e."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-rising-speed-alternative",
+      "title": "2. The rising-speed alternative",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A drop held in a fixed electric field can be made to move upwards at terminal speed. For that motion, an upward electric force balances downward effective weight and downward drag. Combining upward and downward terminal-speed equations eliminates the effective weight, providing a second route to charge."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-14-millikan-up-down.svg",
+          "caption": "Drag opposes the direction of motion; weight always points down.",
+          "alt": "Forces reverse with velocity, not with gravity",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "|Q|E=6\\pi\\eta r(v_{\\rm up}+v_{\\rm down})",
+          "label": "Charge from both terminal speeds, with effective weight eliminated"
+        },
+        {
+          "type": "example",
+          "title": "Charge from measured terminal speeds",
+          "problem": "For a droplet of radius \\(1.0\\times10^{-6}\\,\\mathrm m\\), air viscosity \\(1.8\\times10^{-5}\\,\\mathrm{Pa\\,s}\\), \\(v_{\\rm up}=1.6\\times10^{-4}\\,\\mathrm{m\\,s^{-1}}\\), \\(v_{\\rm down}=0.8\\times10^{-4}\\,\\mathrm{m\\,s^{-1}}\\) and field \\(4.0\\times10^4\\,\\mathrm{V\\,m^{-1}}\\), find |Q|.",
+          "steps": [
+            {
+              "title": "Add speeds",
+              "detail": "\\(v_{\\rm up}+v_{\\rm down}=2.4\\times10^{-4}\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Apply the equation",
+              "detail": "\\(|Q|=6\\pi(1.8\\times10^{-5})(1.0\\times10^{-6})(2.4\\times10^{-4})/(4.0\\times10^4)\\)."
+            }
+          ],
+          "answer": "\\(|Q|\\approx2.04\\times10^{-18}\\,\\mathrm C\\)",
+          "meaning": "Demonstration data; uncertainty and drop-size corrections matter when inferring the charge step."
+        }
+      ]
+    },
+    {
+      "id": "section-03-from-e-and-e-m-to-electron-mass",
+      "title": "3. From e and e/m to electron mass",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Millikan supplied the scale for the electron charge; Thomson supplied its specific charge. Together they yield the electron mass. This is a neat historical lesson: two different experiments can determine a quantity that neither could independently measure."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-15-millikan-thomson-combine.svg",
+          "caption": "Thomson measures e/m and Millikan measures e, allowing m to be calculated.",
+          "alt": "Two experiments unlock a third quantity",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "m_e=\\frac{e}{(e/m_e)}",
+          "label": "Combining electronic charge and specific charge"
+        },
+        {
+          "type": "example",
+          "title": "Calculate the electron mass",
+          "problem": "Use \\(e=1.602\\times10^{-19}\\,\\mathrm C\\) and \\(e/m_e=1.759\\times10^{11}\\,\\mathrm{C\\,kg^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Divide",
+              "detail": "\\(m_e=(1.602\\times10^{-19})/(1.759\\times10^{11})\\)."
+            }
+          ],
+          "answer": "\\(m_e\\approx9.11\\times10^{-31}\\,\\mathrm{kg}\\)",
+          "meaning": "Charge and specific charge are conceptually different, and their combination gives mass."
+        },
+        {
+          "type": "callout",
+          "title": "Data interpretation",
+          "text": "If charges cluster near multiples of e, look for the common smallest step—not the arithmetic average of all the charge values."
+        }
+      ]
+    }
+  ]
+}

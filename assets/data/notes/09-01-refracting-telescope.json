@@ -1,0 +1,125 @@
+{
+  "id": "09-01-refracting-telescope",
+  "title": "09.1 · Astronomical Refracting Telescope",
+  "subtitle": "Trace the image through two converging lenses in normal adjustment.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.1.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-objective-makes-the-first-image",
+      "title": "1. The objective makes the first image",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stars and distant galaxies send almost parallel light rays into a telescope. In an astronomical refractor, the large objective is a converging lens: it brings light from a distant object to a real, inverted image near its focal plane. The objective collects the light; the short-focal-length eyepiece lets the eye inspect the image at a larger angle."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-01-refractor-rays.svg",
+          "caption": "An objective forms a real inverted intermediate image; the eyepiece produces parallel emergent rays.",
+          "alt": "Two converging lenses in normal adjustment",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Normal adjustment",
+          "text": "The telescope is adjusted so the final virtual image is at infinity; the relaxed eye receives parallel rays."
+        },
+        {
+          "type": "callout",
+          "title": "Memory image",
+          "text": "Think of the objective as a projector making a tiny real picture and the eyepiece as a magnifying window over that picture."
+        }
+      ]
+    },
+    {
+      "id": "section-02-focal-planes-and-a-relaxed-eye",
+      "title": "2. Focal planes and a relaxed eye",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For normal adjustment the objective image is in the front focal plane of the eyepiece. Their focal planes coincide, so the distance between the lens centres is approximately the sum of the focal lengths. The final image is virtual and at infinity; this is why a relaxed eye can view it without accommodation."
+        },
+        {
+          "type": "equation",
+          "latex": "L\\simeq f_{\\mathrm{o}}+f_{\\mathrm{e}}",
+          "label": "Separation of objective and eyepiece in normal adjustment"
+        },
+        {
+          "type": "paragraph",
+          "text": "A field stop near the intermediate image restricts the angular area of sky that the eye can see. The useful magnification also depends on how much light emerges from the eyepiece and whether the eye is correctly positioned. These practical details change ease of viewing but do not change the ideal normal-adjustment relation. A ray diagram should show which image is real and which image is virtual, and should label the shared focal plane unambiguously."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-02-refractor-focal.svg",
+          "caption": "The objective and eyepiece share the intermediate focal plane.",
+          "alt": "The focal-plane hand-off",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The final image is inverted relative to the distant object.",
+            "Long objective focal length and short eyepiece focal length give larger angular magnification.",
+            "Use a ray diagram showing the actual intermediate image, not merely two separated lenses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-focal-length-calculation",
+      "title": "3. A focal-length calculation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The signed magnification of the inverted image is negative under some conventions. AQA usually asks for angular magnification as a magnitude, so show the ratio of the focal lengths and state that the astronomical image is inverted. Angular magnification describes angles, not an enlargement in physical diameter."
+        },
+        {
+          "type": "equation",
+          "latex": "|M|=\\frac{f_{\\mathrm{o}}}{f_{\\mathrm{e}}}",
+          "label": "Angular magnification in normal adjustment (magnitude)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-03-refractor-magnification.svg",
+          "caption": "The apparent angular size is multiplied, even though the light still comes from a very distant object.",
+          "alt": "Angular magnification rather than image height",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Design a simple refractor",
+          "problem": "An objective has focal length 1.20 m and the eyepiece has focal length 30 mm. Find the magnification magnitude and normal-adjustment separation.",
+          "steps": [
+            {
+              "title": "Unit conversion",
+              "detail": "\\(f_{\\mathrm{e}}=30\\,\\mathrm{mm}=0.030\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Magnification",
+              "detail": "\\(|M|=1.20/0.030=40\\)."
+            },
+            {
+              "title": "Length",
+              "detail": "\\(L\\simeq1.20+0.030=1.23\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(40\\times;\\quad L\\simeq1.23\\,\\mathrm m\\)",
+          "meaning": "An eyepiece with a smaller focal length gives larger angular magnification but a narrower useful viewing field."
+        }
+      ]
+    }
+  ]
+}

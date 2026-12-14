@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="Momentum reversal makes wall pressure">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Momentum reversal makes wall pressure</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">The normal component reverses at an elastic wall; sideways components remain unchanged.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<rect x="755" y="182" width="38" height="260" rx="2" fill="#cbd5e1" stroke="#94a3b8"/><circle cx="560" cy="316" r="11" fill="#2563eb" stroke="none" stroke-width="2"/><path d="M330,316 L700,316" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow-blue)"/><path d="M700,375 L335,375" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#arrow-orange)"/><text x="500" y="277" fill="#2563eb" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">before: +mcₓ</text><text x="500" y="415" fill="#d97706" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">after: −mcₓ</text><text x="804" y="460" fill="#64748b" font-size="19" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Wall</text>
+</svg>

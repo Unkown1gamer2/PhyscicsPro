@@ -1,0 +1,112 @@
+{
+  "id": "10-06-ecg",
+  "title": "10.6 · ECG Machines and the Normal Heart Waveform",
+  "subtitle": "Measure electrical potential differences and interpret P–QRS–T.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.3.1",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-electrodes-measure-voltage-differences-not-th",
+      "title": "1. Electrodes measure voltage differences, not the pulse itself",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electrocardiogram (ECG) records changing electrical potential differences between skin electrodes produced by coordinated electrical activity in the heart. The signals are small and susceptible to interference; a differential amplifier increases the wanted difference, while filtering and shielding help suppress noise. Electrode positions determine the direction of electrical activity measured, so the shape and sign of a tracing depend on which lead is used."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-16-ECG-electrodes.svg",
+          "caption": "A differential amplifier responds to the difference between two electrode signals.",
+          "alt": "The heart is monitored through potential differences",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "ECG lead",
+          "text": "A specified electrical view of the heart, obtained from a measured potential difference between defined electrode arrangements."
+        }
+      ]
+    },
+    {
+      "id": "section-02-read-p-qrs-and-t-in-order",
+      "title": "2. Read P, QRS and T in order",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The P wave is associated with atrial depolarisation; the QRS complex with ventricular depolarisation; and the T wave with ventricular repolarisation. Atrial repolarisation is usually obscured by the larger QRS complex. These labels describe electrical events rather than separate mechanical contractions, although the electrical changes trigger the heart’s mechanical action shortly afterwards."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-17-ECG-waveform.svg",
+          "caption": "P, QRS and T label different stages of cardiac electrical activity.",
+          "alt": "The normal ECG is a sequence of electrical events",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "P: atrial depolarisation.",
+            "QRS: ventricular depolarisation.",
+            "T: ventricular repolarisation."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Avoid this error",
+          "text": "The QRS complex is not the heart physically squeezing on the graph; the ECG measures voltage, not blood pressure or displacement."
+        }
+      ]
+    },
+    {
+      "id": "section-03-calculate-heart-rate-from-the-period",
+      "title": "3. Calculate heart rate from the period",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The time between successive similar peaks, commonly adjacent R peaks, gives the heart-beat period. Convert beats per second to beats per minute by multiplying by 60. Real signals can show baseline drift, mains interference and motion artefacts; ideal textbook traces usually assume regular timing for calculations."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-18-ECG-heart-rate.svg",
+          "caption": "Read the time axis and then convert seconds per beat to beats per minute.",
+          "alt": "Measure the R–R interval to find the rate",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathrm{heart\\ rate}\\ (\\mathrm{beats\\,min^{-1}})=\\frac{60}{T_{RR}/\\mathrm{s}}",
+          "label": "Heart rate from the R–R period"
+        },
+        {
+          "type": "example",
+          "title": "ECG timing",
+          "problem": "The interval between successive R peaks is 0.80 s. Find the rate.",
+          "steps": [
+            {
+              "title": "Read period",
+              "detail": "\\(T_{RR}=0.80\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(60/0.80=75\\)."
+            }
+          ],
+          "answer": "75\\;\\text{beats min}^{-1}",
+          "meaning": "The ECG time axis must be in seconds, not a number of grid squares alone."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "10-03-ear-detection",
+  "title": "10.3 · The Ear as a Sound Detection System",
+  "subtitle": "Transmission through eardrum, ossicles and cochlea.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.2.1",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-from-an-air-vibration-to-a-nerve-signal",
+      "title": "1. From an air vibration to a nerve signal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sound travels down the ear canal as a longitudinal pressure wave and makes the tympanic membrane (eardrum) vibrate. The malleus, incus and stapes transmit the oscillation through the middle ear. The stapes pushes at the oval window, setting fluid in the cochlea into motion. Movement of the basilar membrane bends sensory hair cells, which trigger electrical signals carried by the auditory nerve."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-07-ear-transmission.svg",
+          "caption": "Air pressure → eardrum → ossicles → cochlear fluid → hair-cell response.",
+          "alt": "The ear has a sequence of energy transfers",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Sound transduction",
+          "text": "Conversion of a mechanical vibration into an electrical response that a nervous system can interpret."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-the-three-ossicles-matter",
+      "title": "2. Why the three ossicles matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An airborne sound wave couples poorly straight into the liquid of the inner ear because the acoustic impedances are very different. The ossicles improve the transmission by applying forces over different areas and with a lever-like action; the small oval-window area helps create a larger pressure. The round window allows the nearly incompressible cochlear fluid to move as the oval window is driven."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-08-ear-impedance-match.svg",
+          "caption": "The pressure-transforming middle-ear arrangement improves sound transfer into fluid.",
+          "alt": "A large eardrum drives a smaller oval window",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Keep it physical",
+          "text": "The ossicles do not magically generate energy. Their action trades force, area and displacement to improve coupling between air and liquid."
+        }
+      ]
+    },
+    {
+      "id": "section-03-location-and-frequency-information",
+      "title": "3. Location and frequency information",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Along the cochlea the basilar membrane responds differently to different sound frequencies: high frequencies produce stronger motion near its stiff base and low frequencies farther along the more flexible region. The brain also uses timing and intensity differences between the two ears to help locate a sound source. Ear structure is therefore both a mechanical wave receiver and a selective sensor."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-09-ear-cochlea-map.svg",
+          "caption": "Different places along the basilar membrane respond strongly to different frequencies.",
+          "alt": "A frequency map folded into a spiral",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Sound wavelength in the ear canal",
+          "problem": "Estimate the wavelength of a 1700 Hz sound in air at 340 m s⁻¹.",
+          "steps": [
+            {
+              "title": "Wave relation",
+              "detail": "\\(\\lambda=v/f\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(\\lambda=340/1700=0.200\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\lambda=0.200\\,\\mathrm m",
+          "meaning": "The audible pressure wave travels in air before entering the middle-ear mechanism."
+        }
+      ]
+    }
+  ]
+}

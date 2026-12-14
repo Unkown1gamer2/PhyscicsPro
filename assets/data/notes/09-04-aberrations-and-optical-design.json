@@ -1,0 +1,146 @@
+{
+  "id": "09-04-aberrations-and-optical-design",
+  "title": "09.4 · Aberrations and Optical Design",
+  "subtitle": "Chromatic and spherical aberration, plus practical mirror–lens comparisons.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.1.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-chromatic-aberration-is-a-lens-problem",
+      "title": "1. Chromatic aberration is a lens problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ordinary glass has a refractive index that varies with wavelength. A simple converging lens bends shorter and longer wavelengths by different amounts, so blue and red rays come to different axial foci. That produces chromatic aberration, seen as coloured fringes or reduced image sharpness. Mirror reflection does not separate wavelengths in this way, so an ideal reflecting primary avoids this specific aberration."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-10-chromatic-foci.svg",
+          "caption": "A lens produces different focal positions for different colours of light.",
+          "alt": "Colours disagree about the focus",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Chromatic aberration",
+          "text": "Image blur or coloured fringes caused when different wavelengths are refracted by different amounts."
+        },
+        {
+          "type": "callout",
+          "title": "Exam comparison",
+          "text": "Say a refractor is subject to chromatic aberration; a reflecting primary avoids it. Do not claim reflectors cannot have any optical defects."
+        }
+      ]
+    },
+    {
+      "id": "section-02-spherical-aberration-depends-on-mirror-shape",
+      "title": "2. Spherical aberration depends on mirror shape",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A spherical mirror does not bring all rays parallel to its principal axis to the same focus: marginal rays and paraxial rays meet at different distances. A properly shaped parabolic concave mirror focuses parallel on-axis rays at one point, removing spherical aberration for that ideal geometry. Manufacturing and alignment still matter in practice."
+        },
+        {
+          "type": "paragraph",
+          "text": "A lens can be corrected partly by combining glasses with different dispersion, while a parabolic mirror does not have the basic colour-focus problem in the first place. However, the parabolic shape is only free from spherical aberration for on-axis parallel light. Stars farther off the central direction can produce coma, especially in simple reflectors. Comparing real telescopes therefore requires specifying which aberration, aperture, field of view and observation band are under discussion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-11-spherical-vs-parabolic.svg",
+          "caption": "Spherical and parabolic mirror surfaces behave differently for a parallel incident beam.",
+          "alt": "The edge-ray test",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Spherical aberration can occur with both lenses and spherical mirrors.",
+            "A parabolic primary removes on-axis spherical aberration.",
+            "Coma and atmospheric seeing are separate potential limits to observed image quality."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-strengths-and-trade-offs-in-one-table",
+      "title": "3. Strengths and trade-offs in one table",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Large lens blanks are heavy and must transmit light without excessive absorption or distortion. A large mirror has a reflective coating, can be supported from the back and is generally easier to scale up. Reflectors can require collimation and regular cleaning or recoating; refractors often have simpler sealed optical paths at smaller apertures."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-12-optical-tradeoffs.svg",
+          "caption": "A compact reflector, a long refractor and a detector can be compared without confusing magnification with resolution.",
+          "alt": "Choose the optical design to match the job",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Refracting telescope",
+            "Reflecting telescope"
+          ],
+          "rows": [
+            [
+              "Main element",
+              "Converging objective lens",
+              "Concave primary mirror"
+            ],
+            [
+              "Chromatic aberration",
+              "Can occur",
+              "Absent in ideal reflection"
+            ],
+            [
+              "Large-aperture construction",
+              "Heavy transmitting glass",
+              "Back-supported mirror"
+            ],
+            [
+              "Maintenance",
+              "Usually stable at modest size",
+              "Alignment and coating upkeep may matter"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Qualifier",
+          "text": "These are broad optical design trends; real instruments have additional lenses, coatings and correctors."
+        },
+        {
+          "type": "example",
+          "title": "Choose the clearer design",
+          "problem": "You need a large-aperture telescope for white-light imaging without coloured fringes from the primary optics. Should the principal objective be a plain lens or a parabolic mirror?",
+          "steps": [
+            {
+              "title": "Identify issue",
+              "detail": "A single ordinary glass lens refracts colours differently."
+            },
+            {
+              "title": "Choose",
+              "detail": "A mirror redirects wavelengths without the corresponding chromatic focal separation."
+            }
+          ],
+          "answer": "\\(\\text{Choose a suitable reflecting primary.}\\)",
+          "meaning": "The mirror still needs accurate shape and alignment; this does not guarantee a perfect image."
+        }
+      ]
+    }
+  ]
+}

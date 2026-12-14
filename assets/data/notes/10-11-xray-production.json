@@ -1,0 +1,104 @@
+{
+  "id": "10-11-xray-production",
+  "title": "10.11 · Diagnostic X-rays: Production and Spectrum",
+  "subtitle": "Bremsstrahlung, characteristic lines and the rotating-anode tube.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.5.1",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-turn-fast-electrons-into-x-ray-photons",
+      "title": "1. Turn fast electrons into X-ray photons",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a diagnostic X-ray tube, a heated cathode emits electrons by thermionic emission. A large accelerating potential drives them across a vacuum towards a metal target at the anode. Rapid deceleration in the target generates a broad continuous distribution of bremsstrahlung X-ray photons; transitions between electron shells in target atoms can produce sharp characteristic lines superimposed on this spectrum. Most electron energy becomes heat, which motivates a rotating anode."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-31-xray-tube.svg",
+          "caption": "Electrons leave a hot cathode and strike a rotating metal anode in a vacuum.",
+          "alt": "The tube converts electrical energy into photons and heat",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Bremsstrahlung",
+          "text": "A continuous X-ray spectrum generated when energetic electrons are decelerated by the electric fields of target nuclei."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-there-is-a-hard-maximum-photon-energy",
+      "title": "2. Why there is a hard maximum photon energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An accelerated electron gains kinetic energy equal to eV. If it gives all of this energy to one photon in one interaction, the photon has the maximum possible energy. This sets the minimum wavelength, while the number of lower-energy photons varies continuously. Characteristic photon energies depend mainly on the target material because electron transitions between its atomic energy levels have discrete energies."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-32-xray-spectrum.svg",
+          "caption": "A continuous spectrum includes sharp characteristic peaks and has a high-energy limit.",
+          "alt": "The cutoff moves when the accelerating voltage changes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "E_{\\max}=eV=\\frac{hc}{\\lambda_{\\min}}",
+          "label": "Maximum photon energy and minimum wavelength"
+        },
+        {
+          "type": "example",
+          "title": "Maximum photon energy",
+          "problem": "An X-ray tube runs at 80 kV. Find the maximum photon energy in keV.",
+          "steps": [
+            {
+              "title": "Energy gain",
+              "detail": "\\(E_{\\max}=eV\\)."
+            },
+            {
+              "title": "Electronvolt shortcut",
+              "detail": "\\(V=80\\,\\mathrm{kV}\\Rightarrow E_{\\max}=80\\,\\mathrm{keV}\\)."
+            }
+          ],
+          "answer": "E_{\\max}=80\\,\\mathrm{keV}",
+          "meaning": "The maximum equals the tube voltage in keV numerically when the voltage is expressed in kV."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-rotating-anode-handles-heat",
+      "title": "3. The rotating anode handles heat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fixed target would concentrate deposited energy in a small spot, risking damage. Rotation spreads the electron impact around a circular track so more of the target can absorb and dissipate the heat. The useful X-rays exit through a suitable window and pass through filtering and collimation before reaching the patient. The source is inside shielding: the diagnostic beam is not emitted equally in every direction."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-33-xray-heat-track.svg",
+          "caption": "A rotating target distributes heat over a larger area.",
+          "alt": "Spread a hot spot around a track",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "Increasing tube voltage increases the maximum photon energy. Increasing tube current mainly raises the number of photons; they do not have interchangeable effects."
+        }
+      ]
+    }
+  ]
+}

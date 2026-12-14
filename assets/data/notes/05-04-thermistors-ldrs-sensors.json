@@ -1,0 +1,122 @@
+{
+  "id": "05-04-thermistors-ldrs-sensors",
+  "title": "05.4 · Thermistors, LDRs and Temperature Sensors",
+  "subtitle": "Make resistance changes visible and predictable, then measure them sensibly.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.3; 3.5.1.5",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-two-components-that-sense-the-environment",
+      "title": "1. Two components that sense the environment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A negative-temperature-coefficient (NTC) thermistor has lower resistance when its temperature increases over the stated working range. A light-dependent resistor (LDR) typically has lower resistance under brighter illumination. Neither is generally ohmic across changing operating conditions. Both turn a physical change into an electrical resistance change."
+        },
+        {
+          "type": "definition",
+          "term": "NTC thermistor",
+          "text": "A temperature-sensitive resistor for which resistance decreases as temperature rises."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-13.svg",
+          "caption": "NTC thermistor R falls with temperature; metal wire R usually rises.",
+          "alt": "Comparison R-temperature curves for metal and NTC thermistor",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-14.svg",
+          "caption": "LDR resistance falls as light intensity increases; this can control a switching circuit.",
+          "alt": "Light intensity against LDR resistance curve with daylight and shade icons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Specification detail",
+          "text": "For AQA 3.5.1.3, the thermistors considered have a negative temperature coefficient, not a positive one."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-sensors-do-not-provide-a-voltage-alone",
+      "title": "2. Why sensors do not provide a voltage alone",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A thermistor or LDR changes resistance, not directly a voltage. Place it in a potential divider with a fixed resistor and a supply to generate a measurable output pd. The output direction depends on whether the sensor is the upper or lower resistor, and which component you take the output across."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-15.svg",
+          "caption": "Two sensor orientations produce opposite voltage trends using the same NTC thermistor.",
+          "alt": "Top and bottom NTC thermistor in divider showing output polarity trends",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Thermistor resistance ratio",
+          "problem": "At 20 °C a thermistor is 12 kΩ; at 60 °C it is 3.0 kΩ. Calculate its resistance change and factor.",
+          "steps": [
+            {
+              "title": "1. Find the drop",
+              "detail": "\\(12-3.0=9.0\\,\\mathrm{k}\\Omega\\)."
+            },
+            {
+              "title": "2. Find the factor",
+              "detail": "\\(12/3.0=4\\)."
+            }
+          ],
+          "answer": "Resistance falls by 9.0 kΩ, a factor of 4",
+          "meaning": "Do not assume that a factor of four in resistance means a fourfold divider voltage change."
+        }
+      ]
+    },
+    {
+      "id": "section-03-sensor-calibration-and-data-quality",
+      "title": "3. Sensor calibration and data quality",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To investigate an NTC thermistor, immerse the protected sensor in a temperature-controlled water bath, wait for thermal equilibrium and record its resistance across a range of temperatures using a meter. Repeat measurements and let the water cool or heat gradually. A calibrated temperature sensor is preferable to guessing temperature from time."
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Set up a safe low-voltage measurement with the thermistor rated for the environment.",
+            "Use a thermometer to measure actual bath temperature, not hotplate setting.",
+            "Wait for the thermistor and bath to reach thermal equilibrium.",
+            "Measure resistance at regular temperatures and plot R against temperature.",
+            "Repeat and check hysteresis or drift; use the measured curve for calibration."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-16.svg",
+          "caption": "A calibration curve converts a measured resistance into a temperature estimate.",
+          "alt": "Water bath thermistor experiment and nonlinear calibration graph",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Practical limitation",
+          "text": "A thermistor’s resistance–temperature relationship is nonlinear. Interpolation should follow a calibrated curve rather than a one-size-fits-all linear formula."
+        }
+      ]
+    }
+  ]
+}

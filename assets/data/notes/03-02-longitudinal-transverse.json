@@ -1,0 +1,223 @@
+{
+  "id": "03-02-longitudinal-transverse",
+  "title": "03.2 · Longitudinal, Transverse and Polarised Waves",
+  "subtitle": "Use direction, compression and polarisation to identify waves without being fooled by graphs.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.1.2",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-direction-test",
+      "title": "1. The direction test",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Classify a wave by comparing the direction of its oscillation with the direction energy travels. The direction can be expressed using particles of a mechanical medium or oscillating fields for an electromagnetic wave. Do not judge the wave type from whether a graph is drawn as a sine curve."
+        },
+        {
+          "type": "definition",
+          "term": "Transverse wave",
+          "text": "Oscillation is perpendicular to the direction of propagation or energy transfer."
+        },
+        {
+          "type": "definition",
+          "term": "Longitudinal wave",
+          "text": "Oscillation is parallel to the direction of propagation or energy transfer."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-06-transverse-longitudinal.svg",
+          "caption": "Two motion arrows tell the story: across versus along.",
+          "alt": "Transverse string wave and longitudinal slinky each with vibration and propagation arrows",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Transverse",
+            "Longitudinal"
+          ],
+          "rows": [
+            [
+              "Vibration",
+              "Perpendicular to propagation",
+              "Parallel to propagation"
+            ],
+            [
+              "Example",
+              "String wave; electromagnetic wave",
+              "Sound in air; slinky compression wave"
+            ],
+            [
+              "Typical labels",
+              "Crests and troughs",
+              "Compressions and rarefactions"
+            ],
+            [
+              "Can be polarised?",
+              "Yes",
+              "Not in the usual transverse-filter sense"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-transverse-waves-and-electromagnetic-field",
+      "title": "2. Transverse waves and electromagnetic fields",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a stretched string, points of the string oscillate side-to-side or up-and-down while the disturbance propagates along the string. In an electromagnetic wave, the electric field and magnetic field oscillate transversely to the propagation direction and are perpendicular to one another."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-07-em-fields.svg",
+          "caption": "Electric field, magnetic field and propagation direction are mutually perpendicular.",
+          "alt": "Two perpendicular sinusoidal field oscillations along a common propagation axis",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "c\\approx3.00\\times10^8\\,\\mathrm{m\\,s^{-1}}",
+          "label": "Speed of all electromagnetic radiation in vacuum"
+        },
+        {
+          "type": "paragraph",
+          "text": "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays are all electromagnetic waves and have this same vacuum speed. Their frequencies and wavelengths differ. Their speeds in materials are usually less than c, and depend on the material and sometimes wavelength."
+        },
+        {
+          "type": "callout",
+          "title": "Exam phrase",
+          "text": "Do not describe electromagnetic waves as needing vibrating air particles. The quantities that oscillate are electric and magnetic field strengths."
+        }
+      ]
+    },
+    {
+      "id": "section-03-longitudinal-waves-and-pressure-variations",
+      "title": "3. Longitudinal waves and pressure variations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sound wave in air consists of successive compressions (regions of higher pressure/density) and rarefactions (regions of lower pressure/density). Individual air molecules move back and forth approximately parallel to propagation; they do not travel from the source to the listener."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-08-sound-compressions.svg",
+          "caption": "Compression to the next compression is a wavelength. Regions of crowded dots are not separate objects.",
+          "alt": "Longitudinal dot pattern labelled compression and rarefaction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "A sinusoidal pressure–distance graph is not a photograph of the air. Its vertical coordinate is pressure variation. A particle-displacement graph may also be sinusoidal but gives different information; a pressure maximum coincides with a place of maximum compression, not maximum particle displacement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-09-pressure-graph.svg",
+          "caption": "A vertical pressure axis does not imply vertical particle motion.",
+          "alt": "Air particle density strips above a sinusoidal pressure variation graph",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Misconception",
+          "text": "Sound remains longitudinal even if you draw its variation against time as an up-and-down graph."
+        }
+      ]
+    },
+    {
+      "id": "section-04-polarisation-is-a-fingerprint-for-transver",
+      "title": "4. Polarisation is a fingerprint for transverse waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An unpolarised light beam contains electric-field oscillations in many transverse directions. A linear polariser transmits the component along its transmission axis. Two ideal polarisers whose axes are crossed at 90° block the transmitted light in the idealised arrangement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-10-polarisers.svg",
+          "caption": "First filter selects one transverse direction; the perpendicular second filter blocks it.",
+          "alt": "Diagram showing unpolarised light, first vertical polariser and crossed horizontal polariser",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Polarisation",
+          "text": "Restriction of a transverse wave’s oscillation to a particular direction (or plane) perpendicular to propagation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because longitudinal oscillations are parallel to propagation, ordinary sound waves in air cannot be polarised with a transverse polariser. Polarisation therefore supplies experimental evidence that light is a transverse wave."
+        },
+        {
+          "type": "callout",
+          "title": "Syllabus boundary",
+          "text": "You need to describe how the orientation changes transmission, but AQA does not require Malus’s law."
+        }
+      ]
+    },
+    {
+      "id": "section-05-polarised-sunglasses-and-aerial-alignment",
+      "title": "5. Polarised sunglasses and aerial alignment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Glare reflected from a horizontal surface is often partially horizontally polarised. A suitably oriented Polaroid lens reduces the component responsible for glare. This makes reflected glare less intense without implying that all reflected light is completely polarised."
+        },
+        {
+          "type": "paragraph",
+          "text": "Radio transmission uses electromagnetic waves. For linearly polarised signals, a receiving aerial responds most strongly to the appropriate field direction when its orientation matches that of the transmitting aerial. A receiver turned 90° relative to a linearly polarised transmitter normally receives a reduced signal."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-11-aerial-alignment.svg",
+          "caption": "Aerials aligned with the transmitted polarisation couple strongly; crossed alignment couples weakly.",
+          "alt": "Side by side aligned and perpendicular antennas with polarisation direction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Wave direction check",
+          "problem": "A compression wave travels to the right through a spring. At one marked point the coils move to the left and right. Is the wave transverse or longitudinal?",
+          "steps": [
+            {
+              "title": "1. Identify propagation",
+              "detail": "Energy moves to the right."
+            },
+            {
+              "title": "2. Identify oscillation",
+              "detail": "Each coil moves left and right."
+            },
+            {
+              "title": "3. Compare directions",
+              "detail": "The directions are parallel."
+            }
+          ],
+          "answer": "Longitudinal wave.",
+          "meaning": "The instantaneous particle direction can reverse: it remains parallel to propagation throughout the cycle."
+        },
+        {
+          "type": "callout",
+          "title": "Self-check",
+          "text": "All electromagnetic waves have equal speed in *vacuum*, not necessarily in every transparent material."
+        }
+      ]
+    }
+  ]
+}

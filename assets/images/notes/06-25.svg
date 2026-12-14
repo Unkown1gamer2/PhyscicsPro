@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="Natural motion versus driven motion">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Natural motion versus driven motion</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">The driver controls the steady-state frequency; the system controls its response amplitude.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<rect x="130" y="250" width="50" height="130" rx="12" fill="#cbd5e1" stroke="#bfdbfe"/><polyline points="180.00,315.00 196.00,315.00 196.00,328.00 214.31,302.00 232.62,328.00 250.94,302.00 269.25,328.00 287.56,302.00 305.88,328.00 324.19,302.00 342.50,328.00 360.81,302.00 379.12,328.00 397.44,302.00 415.75,328.00 434.06,302.00 452.38,328.00 470.69,302.00 489.00,328.00 505.00,315.00" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="505" y="267" width="120" height="95" rx="10" fill="#2563eb" stroke="#2563eb"/><path d="M645,315 L790,315" fill="none" stroke="#d97706" stroke-width="5" marker-end="url(#arrow-orange)"/><text x="650" y="239" fill="#d97706" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Periodic driver</text><text x="550" y="415" fill="#123b6a" font-size="21" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">Oscillator</text>
+</svg>

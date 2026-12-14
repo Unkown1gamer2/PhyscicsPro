@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quick Learn: bite-sized AQA A-Level Physics videos and active-recall questions on Physics Pro.">
+  <title>Quick Learn | Physics Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+      background: 'var(--background)', foreground: 'var(--foreground)',
+      accent: 'var(--accent)', border: 'var(--border)'
+    } } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/quick-learn.css">
+</head>
+<body>
+  <!-- Reuses Physics Pro's existing header / floating navigation / footer injection. -->
+  <div id="navigation"></div>
+  <main class="ql-page" id="quick-learn">
+    <header class="ql-heading">
+      <div class="ql-eyebrow"><span class="ql-sparkle" aria-hidden="true">✦</span> AQA A-LEVEL PHYSICS</div>
+      <h1>Quick <span>Learn</span></h1>
+      <p>Scroll. Understand. Recall. Short physics lessons with questions that make them stick.</p>
+    </header>
+
+    <section class="ql-filters" aria-label="Filter learning feed">
+      <div class="ql-year-tabs" id="ql-year-tabs" role="group" aria-label="Year filter">
+        <button type="button" data-year="all" class="ql-tab is-selected" aria-pressed="true">All</button>
+        <button type="button" data-year="year1" class="ql-tab" aria-pressed="false">Year 1</button>
+        <button type="button" data-year="year2" class="ql-tab" aria-pressed="false">Year 2</button>
+        <button type="button" data-year="options" class="ql-tab" aria-pressed="false">Options</button>
+      </div>
+      <div class="ql-topic-control">
+        <label for="ql-topic-select">Topic</label>
+        <select id="ql-topic-select" aria-label="Filter by physics topic"><option value="all">All topics</option></select>
+      </div>
+      <button class="ql-reset" id="ql-reset" type="button" title="Reset filters">Reset filters</button>
+    </section>
+
+    <section class="ql-workspace" aria-label="Quick Learn video feed">
+      <aside class="ql-info ql-info-left" aria-label="How Quick Learn works">
+        <div class="ql-info-card">
+          <div class="ql-info-kicker">YOUR LEARNING FEED</div>
+          <h2>Small lessons.<br><span>Big progress.</span></h2>
+          <p>Watch two clips, then answer a quick physics question. Change topics whenever you like.</p>
+          <div class="ql-feature"><span aria-hidden="true">↕</span><span>Swipe or use arrow keys</span></div>
+          <div class="ql-feature"><span aria-hidden="true">✓</span><span>Active-recall checkpoints</span></div>
+          <div class="ql-feature"><span aria-hidden="true">⌁</span><span>AQA topic filters</span></div>
+        </div>
+      </aside>
+
+      <div class="ql-player-layout">
+        <div class="ql-player-frame" id="ql-player-frame" aria-label="Video or question slide">
+          <div class="ql-track" id="ql-track">
+            <div class="ql-loading">Loading your learning feed…</div>
+          </div>
+          <div class="ql-position" id="ql-position" aria-label="Feed position">— / —</div>
+        </div>
+        <nav class="ql-slide-nav" aria-label="Navigate slides">
+          <button type="button" id="ql-prev" class="ql-arrow" aria-label="Previous slide" title="Previous (↑)" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg>
+          </button>
+          <button type="button" id="ql-next" class="ql-arrow ql-arrow-next" aria-label="Next slide" title="Next (↓)" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+          </button>
+          <span class="ql-nav-hint">↑ ↓</span>
+        </nav>
+      </div>
+
+      <aside class="ql-info ql-info-right" aria-label="Current learning details">
+        <div class="ql-info-card ql-current-card">
+          <div class="ql-info-kicker">NOW LEARNING</div>
+          <div id="ql-current-title" class="ql-current-title">Loading…</div>
+          <div id="ql-current-meta" class="ql-current-meta"></div>
+          <div class="ql-divider"></div>
+          <div class="ql-info-kicker">SESSION CHECKPOINTS</div>
+          <div class="ql-stat-line"><span>Questions answered</span><strong id="ql-answered">0</strong></div>
+          <div class="ql-stat-line"><span>Correct answers</span><strong id="ql-correct">0</strong></div>
+          <p class="ql-privacy-note">Videos are loaded from YouTube only after you choose to enable playback.</p>
+        </div>
+      </aside>
+    </section>
+    <p class="ql-status" id="ql-status" role="status" aria-live="polite">Loading videos…</p>
+  </main>
+  <div id="footer"></div>
+  <script src="assets/js/quick-learn.js" defer></script>
+  <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>

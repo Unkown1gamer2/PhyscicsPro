@@ -1,0 +1,124 @@
+{
+  "id": "12-06-newton-huygens",
+  "title": "12.6 · Newton and Huygens: Two Theories of Light",
+  "subtitle": "How evidence, authority and prediction shaped the early debate.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.1",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-two-competing-pictures-of-light",
+      "title": "1. Two competing pictures of light",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Newton proposed that light consists of tiny corpuscles travelling in straight lines. Huygens described light as a wave, with every point on a wavefront acting as a source of secondary wavelets. Both pictures could account for straight-line propagation and reflection in appropriate models, so neither won simply by matching one everyday observation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-16-light-competing-models.svg",
+          "caption": "Compare the conceptual models rather than treating early scientists as simply right or wrong.",
+          "alt": "Pellets versus wavefronts",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Observation",
+            "Newtonian corpuscles",
+            "Huygens waves"
+          ],
+          "rows": [
+            [
+              "Straight-line travel",
+              "Natural particle trajectories",
+              "Approximated for short wavelengths"
+            ],
+            [
+              "Reflection",
+              "Rebounding corpuscles",
+              "Reflected wavefronts"
+            ],
+            [
+              "Diffraction/interference",
+              "Not explained successfully",
+              "Predicted by superposition and wave behaviour"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-the-corpuscular-view-dominated",
+      "title": "2. Why the corpuscular view dominated",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Newton’s status and his successful work in other parts of physics helped make the corpuscular model persuasive. Diffraction and interference were not yet well established experimentally, and the wave theory lacked a widely accepted account of how light could propagate. Historically, scientific acceptance depends on the available evidence and the explanatory power of a model—not on a modern classroom vote."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-17-light-evidence-timeline.svg",
+          "caption": "A timeline from Newton/Huygens to Young, Maxwell and quantum theory.",
+          "alt": "Evidence changes which model survives",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Do not oversimplify",
+          "text": "Young’s interference experiment supported the wave model; later photoelectric results required photon ideas. Modern quantum physics is not simply a return to Newton’s original corpuscles."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-would-count-as-decisive-evidence",
+      "title": "3. What would count as decisive evidence?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A model becomes stronger when it predicts a distinctive result the competing model cannot explain. Two coherent beams creating stable alternating bright and dark fringes strongly support wave superposition. In the next lesson, Young’s experiment makes this prediction visible."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-18-light-evidence-tests.svg",
+          "caption": "An alternating dark fringe is a cancellation outcome, not a region with no path for light.",
+          "alt": "A prediction test beats a preference",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Decide which evidence is stronger",
+          "problem": "Two theories both explain reflection, but only one predicts dark fringes when two illuminated slits overlap. Which observation is more discriminating?",
+          "steps": [
+            {
+              "title": "Compare predictions",
+              "detail": "Reflection does not distinguish the models because both account for it."
+            },
+            {
+              "title": "Identify exclusive prediction",
+              "detail": "Alternating bright and dark fringes arise from coherent superposition and cancellation."
+            }
+          ],
+          "answer": "The stable dark fringes are the stronger test of the wave model.",
+          "meaning": "Prefer experiments that make the models predict different outcomes."
+        },
+        {
+          "type": "callout",
+          "title": "Exam focus",
+          "text": "AQA expects a general historical comparison, not an advanced derivation of Newton’s refraction model."
+        }
+      ]
+    }
+  ]
+}

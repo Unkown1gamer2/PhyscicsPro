@@ -1,0 +1,208 @@
+{
+  "id": "02-11-wave-particle-duality",
+  "title": "02.11 · Wave–Particle Duality and de Broglie Wavelength",
+  "subtitle": "How electrons form diffraction patterns while light ejects electrons one photon at a time.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.2.4",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-two-experiments-forced-one-new-picture",
+      "title": "1. Two experiments forced one new picture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The photoelectric effect shows electromagnetic radiation can exchange energy in discrete packets, behaving particle-like. Electron diffraction shows moving electrons can produce interference patterns associated with waves. Neither a classical point-particle model nor a classical continuous-wave model alone describes all these observations."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-40-duality-two-doors.svg",
+          "caption": "Photoelectric effect establishes photon-like energy exchange; electron diffraction establishes wave-like behaviour of matter.",
+          "alt": "Split-panel comparison of photoelectric effect and electron diffraction rings",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Wave–particle duality",
+          "text": "Quantum objects exhibit wave-associated and particle-associated behaviour; what is observed depends on the experimental arrangement."
+        },
+        {
+          "type": "callout",
+          "title": "Do not claim they literally switch identities",
+          "text": "Quantum objects are described by quantum theory. “Wave-like” and “particle-like” are descriptions of different experimental evidence, not two separate forms toggled by choice."
+        }
+      ]
+    },
+    {
+      "id": "2-de-broglie-links-matter-to-wavelength",
+      "title": "2. de Broglie links matter to wavelength",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Louis de Broglie proposed that a moving particle has a wavelength inversely proportional to its momentum. For ordinary low-speed motion, momentum is \\(p=mv\\), so faster electrons have smaller wavelengths. The formula for momentum \\(p\\) is the more general expression."
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda=\\frac{h}{p}=\\frac{h}{mv}\\qquad\\text{(non-relativistic }p=mv\\text{)}",
+          "label": "de Broglie wavelength"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-41-momentum-wavelength.svg",
+          "caption": "The same particle at greater momentum has more closely spaced wave peaks—a smaller de Broglie wavelength.",
+          "alt": "Two wave trains showing longer wavelength for low momentum and shorter for high momentum",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — electron wavelength",
+          "problem": "Find the de Broglie wavelength of an electron moving at \\(2.0\\times10^6\\,\\mathrm{m\\,s^{-1}}\\). Use \\(m_e=9.11\\times10^{-31}\\,\\mathrm{kg}\\).",
+          "steps": [
+            {
+              "title": "1. Calculate momentum",
+              "detail": "\\(p=mv=(9.11\\times10^{-31})(2.0\\times10^6)=1.822\\times10^{-24}\\,\\mathrm{kg\\,m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Apply de Broglie",
+              "detail": "\\(\\lambda=h/p=6.63\\times10^{-34}/1.822\\times10^{-24}\\)."
+            }
+          ],
+          "answer": "\\(\\lambda\\approx3.6\\times10^{-10}\\,\\mathrm m=0.36\\,\\mathrm{nm}\\).",
+          "meaning": "Atomic spacing is often of this order, making electron diffraction possible."
+        }
+      ]
+    },
+    {
+      "id": "3-electron-diffraction-gives-wave-evidence",
+      "title": "3. Electron diffraction gives wave evidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electron beam passing through a thin crystalline material can produce rings or spots on a detector. The pattern results from diffraction by regularly spaced atomic planes. Although electrons arrive as localised detections, many events build a wave-like diffraction distribution."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-42-electron-rings.svg",
+          "caption": "A crystalline target acts like a tiny grating: electron detections accumulate into diffraction rings.",
+          "alt": "Electron gun thin graphite sample and circular diffraction rings",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The regular atomic spacing is comparable to the electron’s de Broglie wavelength. If electron momentum increases, the wavelength decreases, and the diffraction angles become smaller for fixed crystal structure and diffraction order."
+        },
+        {
+          "type": "callout",
+          "title": "Exam phrase",
+          "text": "“Smaller wavelength gives less diffraction” is acceptable when comparing the same target and geometry, but explain that the angles or ring radii become smaller rather than implying diffraction disappears."
+        }
+      ]
+    },
+    {
+      "id": "4-voltage-changes-the-momentum",
+      "title": "4. Voltage changes the momentum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electron accelerated from rest through a potential difference \\(V\\) gains approximately kinetic energy \\(eV\\), ignoring losses and relativistic effects. Combining \\(\\tfrac12mv^2=eV\\) with de Broglie’s relation shows \\(\\lambda\\propto1/\\sqrt V\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "\\tfrac12mv^2=eV\\quad\\Longrightarrow\\quad \\lambda=\\frac{h}{\\sqrt{2meV}}",
+          "label": "Non-relativistic electron accelerated through V"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-43-voltage-diffraction.svg",
+          "caption": "Raise accelerating voltage → raise electron momentum → shorten wavelength → shrink diffraction angle.",
+          "alt": "Four-step flowchart voltage momentum wavelength ring radius",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — voltage ratio",
+          "problem": "An electron beam accelerates through 100 V. The potential difference increases to 400 V. By what factor does de Broglie wavelength change?",
+          "steps": [
+            {
+              "title": "1. Recognise dependence",
+              "detail": "\\(\\lambda\\propto V^{-1/2}\\)."
+            },
+            {
+              "title": "2. Calculate ratio",
+              "detail": "\\(\\lambda_2/\\lambda_1=\\sqrt{V_1/V_2}=\\sqrt{100/400}\\)."
+            },
+            {
+              "title": "3. Simplify",
+              "detail": "\\(\\lambda_2/\\lambda_1=1/2\\)."
+            }
+          ],
+          "answer": "The wavelength halves.",
+          "meaning": "For the same crystal, diffraction angles generally decrease as voltage rises."
+        }
+      ]
+    },
+    {
+      "id": "5-diffraction-angle-and-observable-rings",
+      "title": "5. Diffraction angle and observable rings",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For fixed spacing between crystal planes and a fixed diffraction order, the diffraction geometry links larger wavelengths to larger angles. A classroom electron-diffraction tube often shows one or more rings on a fluorescent screen; increasing accelerating potential typically decreases their radii."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AQA core specification does not require the details of a particular electron-diffraction apparatus. Focus on why diffraction is wave evidence and why changing momentum changes the observed pattern."
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Electron diffraction tubes involve high voltages and evacuated glass apparatus. They are teacher-supervised demonstrations, not home experiments."
+        }
+      ]
+    },
+    {
+      "id": "6-why-science-changed-its-mind",
+      "title": "6. Why science changed its mind",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "New evidence changed how physicists described light and matter. Neither historical wave evidence for light nor particle-like photoemission can simply be ignored. A successful model must explain all the experiments and make predictions that can be tested."
+        },
+        {
+          "type": "paragraph",
+          "text": "Independent replication, quantitative agreement, peer review and collaborative scrutiny are crucial. Quantum theory is accepted because it repeatedly survives these checks—not because scientists prefer a complicated interpretation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-44-evidence-cycle.svg",
+          "caption": "The evidence loop: observation → model → prediction → experiment → peer review, with revision where needed.",
+          "alt": "Circular science reasoning and peer review diagram",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Photoelectric effect → evidence of photon-like behaviour.",
+            "Electron diffraction → evidence of wave-like behaviour of particles.",
+            "Higher particle momentum → shorter de Broglie wavelength.",
+            "In the same diffraction arrangement, shorter wavelength → smaller diffraction angles.",
+            "Use evidence, not slogans, to justify any claim about duality."
+          ]
+        }
+      ]
+    }
+  ]
+}

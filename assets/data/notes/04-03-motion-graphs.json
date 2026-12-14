@@ -1,0 +1,161 @@
+{
+  "id": "04-03-motion-graphs",
+  "title": "04.3 · Motion, Speed and Graph Interpretation",
+  "subtitle": "Read displacement, velocity and acceleration plots without mixing up slopes and areas.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-positions-distances-and-speeds",
+      "title": "1. Positions, distances and speeds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Distance is the total path length travelled. Displacement is the signed change in position, defined relative to a chosen positive direction. Speed is the rate of distance travelled; velocity is the rate of change of displacement. A negative velocity means motion opposite to the chosen positive direction, not necessarily slowing down."
+        },
+        {
+          "type": "equation",
+          "latex": "v_{\\mathrm{avg}}=\\frac{\\Delta s}{\\Delta t},\\qquad a_{\\mathrm{avg}}=\\frac{\\Delta v}{\\Delta t}",
+          "label": "Average velocity and acceleration"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-10.svg",
+          "caption": "Distance counts every segment; displacement links starting and ending positions.",
+          "alt": "Out and back position route and corresponding signed displacement",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Round trip",
+          "problem": "A runner travels 120 m east in 20 s, then 80 m west in 10 s. Find average velocity and average speed.",
+          "steps": [
+            {
+              "title": "1. Choose east as positive",
+              "detail": "Displacement = \\(+120-80=+40\\) m, distance = 200 m."
+            },
+            {
+              "title": "2. Find total time",
+              "detail": "\\(20+10=30\\,\\mathrm s\\)."
+            },
+            {
+              "title": "3. Divide",
+              "detail": "Average velocity \\(=40/30=+1.33\\,\\mathrm{m\\,s^{-1}}\\); speed \\(=200/30=6.67\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "Velocity 1.33 m s⁻¹ east; speed 6.67 m s⁻¹",
+          "meaning": "Average speed and magnitude of average velocity are not generally equal."
+        }
+      ]
+    },
+    {
+      "id": "section-02-displacement-time-graphs-slopes-are-veloci",
+      "title": "2. Displacement–time graphs: slopes are velocities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The gradient of a displacement–time graph gives velocity. A horizontal section is stationary; a straight non-horizontal section has constant velocity; a curve shows changing velocity. At a chosen instant, draw a tangent to estimate instantaneous velocity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-11.svg",
+          "caption": "Steep slopes mean larger magnitude of velocity; a downward slope means negative velocity.",
+          "alt": "Position time graph with positive slope flat negative slope",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Instantaneous versus average",
+          "text": "Average velocity is the gradient between two points (secant). Instantaneous velocity is the tangent gradient at one point."
+        }
+      ]
+    },
+    {
+      "id": "section-03-velocity-time-graphs-slope-and-area",
+      "title": "3. Velocity–time graphs: slope and area",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The gradient of a velocity–time graph is acceleration. The signed area between the graph and the time axis is displacement. Areas below the time axis count negatively, because the object moves opposite the chosen positive direction."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-12.svg",
+          "caption": "A sloping velocity-time line gives acceleration; shaded signed areas give displacement.",
+          "alt": "Velocity time graph with positive and negative areas",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "a=\\frac{\\Delta v}{\\Delta t},\\qquad \\Delta s=\\text{signed area under }v\\text{–}t",
+          "label": "Graph interpretation"
+        },
+        {
+          "type": "example",
+          "title": "Read an area",
+          "problem": "An object accelerates from 0 to 12 m s⁻¹ uniformly over 4.0 s, then travels at 12 m s⁻¹ for 3.0 s. Find displacement.",
+          "steps": [
+            {
+              "title": "1. Triangle area",
+              "detail": "\\(\\tfrac12\\times4.0\\times12=24\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Rectangle area",
+              "detail": "\\(3.0\\times12=36\\,\\mathrm m\\)."
+            },
+            {
+              "title": "3. Add",
+              "detail": "\\(s=24+36=60\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(60\\,\\mathrm m\\)",
+          "meaning": "You are finding the area, not the slope."
+        }
+      ]
+    },
+    {
+      "id": "section-04-acceleration-time-graphs-and-the-bouncing-",
+      "title": "4. Acceleration–time graphs and the bouncing ball",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Area under an acceleration–time graph gives the change in velocity. A bouncing ball’s velocity typically changes linearly between impacts if air resistance is neglected, then changes rapidly during each collision with the ground."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-13.svg",
+          "caption": "Between impacts, acceleration is approximately −g if up is positive; a collision makes a rapid velocity change.",
+          "alt": "Bouncing ball velocity time graph sawtooth with impacts",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta v=\\int a\\,dt",
+          "label": "Area under acceleration–time graph"
+        },
+        {
+          "type": "paragraph",
+          "text": "For nonuniform acceleration, the instantaneous acceleration is the tangent gradient on the velocity–time graph. Do not use constant-acceleration equations across an interval that includes a collision."
+        },
+        {
+          "type": "callout",
+          "title": "Graph trap",
+          "text": "The gradient of a velocity–time graph is acceleration, even when the velocity itself is negative. Acceleration and velocity can have opposite signs."
+        }
+      ]
+    }
+  ]
+}

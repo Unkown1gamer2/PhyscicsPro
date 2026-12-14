@@ -1,0 +1,108 @@
+{
+  "id": "13-06-analogue-digital",
+  "title": "13.6 · Analogue and Digital Information",
+  "subtitle": "Continuous sensor signals, bits and binary levels.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.2.1",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-continuous-information-versus-two-level-symbols",
+      "title": "1. Continuous information versus two-level symbols",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An analogue signal can take a continuous range of values, such as a microphone voltage following air-pressure variations. A digital signal uses discrete symbols represented electronically by two voltage ranges, called binary 0 and 1. Digital systems may represent sampled analogue data with multiple bits per sample, even though each transmitted bit has only two logic levels."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-17-signal-analogue-digital.svg",
+          "caption": "Analogue information is continuous; digital data is encoded in discrete binary symbols.",
+          "alt": "A smooth sound trace and a two-level bit stream are different encodings",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Bit and byte",
+          "text": "A bit is one binary digit, 0 or 1; a byte is eight bits."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Digital 0 and 1 are voltage ranges, not universally fixed voltages.",
+            "A sensor such as a microphone or thermistor may generate an analogue signal.",
+            "A digital recording encodes a measured value using multiple bits."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-understand-a-short-binary-code",
+      "title": "2. Understand a short binary code",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An n-bit word has \\(2^n\\) possible combinations. For example, three bits represent eight different levels, from 000 through 111. AQA expects familiarity with binary values from 1 to 10, but not binary arithmetic. Conversion can be thought of as selecting one of a finite set of labelled levels."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-18-binary-levels.svg",
+          "caption": "Each binary word labels a single quantised value.",
+          "alt": "Three bits make eight possible codes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "N=2^n",
+          "label": "Number of codes from n bits"
+        },
+        {
+          "type": "example",
+          "title": "Codes from a sample",
+          "problem": "How many distinct sample codes can a 6-bit converter produce?",
+          "steps": [
+            {
+              "title": "Apply the power of two",
+              "detail": "\\(N=2^6=64\\)."
+            }
+          ],
+          "answer": "64\\text{ distinct codes}",
+          "meaning": "More bits improve amplitude resolution; they do not increase the sampling rate."
+        }
+      ]
+    },
+    {
+      "id": "section-03-from-microphone-to-recoverable-message",
+      "title": "3. From microphone to recoverable message",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A typical digitisation chain is: physical sound → microphone voltage → sampling and quantisation → binary encoding → digital transmission/storage. On reception, a digital-to-analogue converter and reconstruction filter can recover an approximation of the waveform. The reconstructed wave cannot contain the exact detail discarded during sampling and quantisation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-19-digitisation-chain.svg",
+          "caption": "Physical vibration becomes a sequence of binary sample codes.",
+          "alt": "Follow the signal through six conceptual stages",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Two different meanings",
+          "text": "Discrete time and discrete amplitude both matter in a sampled digital recording. Digital transmission itself uses binary symbols."
+        }
+      ]
+    }
+  ]
+}

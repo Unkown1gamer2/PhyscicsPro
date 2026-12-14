@@ -1,0 +1,258 @@
+{
+  "id": "01-06-error-bars-gradients",
+  "title": "01.6 · Error Bars, Straight-Line Gradients and Intercepts",
+  "subtitle": "Turn uncertain measurements into an honest straight-line graph.",
+  "topic": "Measurements and Their Errors",
+  "year": "1",
+  "spec": "3.1.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro learning material; curriculum mapping checked against the AQA 7408 specification",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.1",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/measurements-and-their-errors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-why-a-graph-is-more-than-a-line",
+      "title": "1. Why a graph is more than a line",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plotting one variable against another can reveal patterns that are difficult to see in a table. In a straight-line relationship \\(y=mx+c\\), the gradient \\(m\\) describes the change in y per unit change in x, while the y-intercept \\(c\\) is the value of y at x = 0."
+        },
+        {
+          "type": "equation",
+          "latex": "y=mx+c",
+          "label": "Straight-line equation"
+        },
+        {
+          "type": "equation",
+          "latex": "m=\\frac{\\Delta y}{\\Delta x}",
+          "label": "Gradient of a straight line"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the axes have units, the gradient has units of vertical axis divided by horizontal axis. For example, if vertical position is velocity in m s⁻¹ and horizontal position is time in s, the gradient is acceleration in m s⁻²."
+        },
+        {
+          "type": "callout",
+          "title": "Check meaning before maths",
+          "text": "State what physical quantity the gradient or intercept represents. Do not report a numerical gradient without its unit when units apply."
+        }
+      ]
+    },
+    {
+      "id": "2-error-bars-show-uncertainty-ranges",
+      "title": "2. Error bars show uncertainty ranges",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vertical error bar represents an interval \\(y_i\\pm\\Delta y_i\\) for a particular point. A horizontal error bar may be used for \\(x_i\\pm\\Delta x_i\\). Error bars are drawn on *measurements*, not on the fitted line itself."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-18-error-bar-anatomy.svg",
+          "caption": "A measurement is a central estimate surrounded by an uncertainty interval.",
+          "alt": "Data point with vertical uncertainty whisker upper and lower endpoints, annotated with delta y.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "When deciding whether a suggested relationship fits the measurements, consider whether a plausible line passes through the uncertainty bars. A scientifically useful fitted line need not pass through every central data marker."
+        },
+        {
+          "type": "callout",
+          "title": "Data integrity",
+          "text": "Do not silently adjust data to force a straight line. Scatter is information: it helps judge whether a simple model matches the observations."
+        }
+      ]
+    },
+    {
+      "id": "3-construct-the-line-of-best-fit",
+      "title": "3. Construct the line of best fit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Draw axes with clearly labelled quantities and units. Plot the readings to a sensible scale. Draw a single straight line that captures the overall trend; for a best-fit line by eye, points should be reasonably balanced above and below it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use a large gradient triangle spanning a substantial fraction of the line, not two points almost touching each other. A long triangle reduces the relative effect of reading your coordinates incorrectly."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-19-best-fit-triangle.svg",
+          "caption": "The gradient comes from two distant points on the line, not necessarily the original measured markers.",
+          "alt": "Best-fit line with large labelled gradient triangle.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example: gradient with units",
+          "problem": "A velocity–time graph best-fit line passes through (1.0 s, 3.0 m s⁻¹) and (5.0 s, 11.0 m s⁻¹). Determine the gradient and interpret it.",
+          "steps": [
+            {
+              "title": "1. Find the change in velocity",
+              "detail": "\\(\\Delta v=11.0-3.0=8.0\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Find the time interval",
+              "detail": "\\(\\Delta t=5.0-1.0=4.0\\,\\mathrm s\\)."
+            },
+            {
+              "title": "3. Calculate gradient",
+              "detail": "\\(m=8.0/4.0=2.0\\,\\mathrm{m\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "Gradient = 2.0 m s⁻², representing acceleration.",
+          "meaning": "The gradient unit comes from dividing the vertical-axis unit by the horizontal-axis unit."
+        },
+        {
+          "type": "callout",
+          "title": "Remember",
+          "text": "Read coordinates from the fitted line rather than automatically using the two furthest measured points."
+        }
+      ]
+    },
+    {
+      "id": "4-steepest-and-shallowest-acceptable-lines",
+      "title": "4. Steepest and shallowest acceptable lines",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To estimate uncertainty in a straight-line gradient, draw the steepest and shallowest plausible straight lines compatible with the error bars. They represent a range of slopes consistent with the stated measurement uncertainties."
+        },
+        {
+          "type": "paragraph",
+          "text": "A common AQA classroom method is to take half the difference between the steepest and shallowest acceptable gradients. The best-fit gradient is the central estimate. Always use the method appropriate to the plotted uncertainty bars and the task wording."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta m\\approx\\frac{m_{\\max}-m_{\\min}}{2}",
+          "label": "Graphical estimate of gradient uncertainty"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-20-extreme-gradient.svg",
+          "caption": "Three straight lines: best fit, steepest acceptable and shallowest acceptable, each consistent with the error bars.",
+          "alt": "Graph with five data points, y errors of plus or minus 0.4, slopes 1.8, 2.0 and 2.2.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example: uncertainty in gradient",
+          "problem": "Suppose three acceptable lines have gradients 1.8, 2.0 and 2.2 m s⁻², with 2.0 m s⁻² the best-fit estimate. Find the graphical uncertainty.",
+          "steps": [
+            {
+              "title": "1. Identify extremes",
+              "detail": "\\(m_{\\max}=2.2\\), \\(m_{\\min}=1.8\\,\\mathrm{m\\,s^{-2}}\\)."
+            },
+            {
+              "title": "2. Half the spread",
+              "detail": "\\(\\Delta m=(2.2-1.8)/2=0.2\\,\\mathrm{m\\,s^{-2}}\\)."
+            },
+            {
+              "title": "3. Quote result",
+              "detail": "\\(m=(2.0\\pm0.2)\\,\\mathrm{m\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "\\((2.0\\pm0.2)\\,\\mathrm{m\\,s^{-2}}\\)",
+          "meaning": "The full extreme range is 0.4 m s⁻²; the ± uncertainty is half that range."
+        },
+        {
+          "type": "callout",
+          "title": "Nuance",
+          "text": "There is no guarantee that extreme lines must pass exactly through the tops or bottoms of the outermost bars in every real dataset. They must be defensible given all points and their uncertainties."
+        }
+      ]
+    },
+    {
+      "id": "5-uncertainty-in-the-intercept",
+      "title": "5. Uncertainty in the intercept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The y-intercept is where the line crosses the vertical axis at x = 0. Estimate its uncertainty using the range of intercepts of acceptable extreme straight lines."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta c\\approx\\frac{c_{\\max}-c_{\\min}}{2}",
+          "label": "Graphical estimate of intercept uncertainty"
+        },
+        {
+          "type": "paragraph",
+          "text": "For the illustrated dataset, the best-fit line is \\(y=2.0x+1.0\\). The steepest acceptable line is \\(y=2.2x+0.4\\), and the shallowest acceptable line is \\(y=1.8x+1.6\\). The intercept range is 0.4 to 1.6, giving uncertainty \\((1.6-0.4)/2=0.6\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-21-intercept-fan.svg",
+          "caption": "Extending the plausible lines towards x = 0 reveals an intercept range, even though the lines cross within the measurements.",
+          "alt": "Best, steepest and shallowest lines extrapolated to the y axis with three intercept markers.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example: uncertainty in intercept",
+          "problem": "Best-fit intercept is 1.0 units; acceptable extremes give intercepts 0.4 and 1.6 units. Find the intercept with uncertainty.",
+          "steps": [
+            {
+              "title": "1. Read the intercept spread",
+              "detail": "\\(1.6-0.4=1.2\\) units."
+            },
+            {
+              "title": "2. Take half the spread",
+              "detail": "\\(\\Delta c=1.2/2=0.6\\) units."
+            },
+            {
+              "title": "3. Report",
+              "detail": "\\(c=(1.0\\pm0.6)\\) units."
+            }
+          ],
+          "answer": "\\((1.0\\pm0.6)\\) units",
+          "meaning": "Extrapolating far outside the data range makes intercepts sensitive to changes in slope."
+        },
+        {
+          "type": "callout",
+          "title": "Critical limitation",
+          "text": "The units of the intercept are those of the y-axis, whereas gradient units are y-units per x-unit."
+        }
+      ]
+    },
+    {
+      "id": "6-percentage-uncertainty-in-gradient",
+      "title": "6. Percentage uncertainty in gradient",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once the absolute gradient uncertainty is known, its fractional and percentage uncertainty are calculated in the usual way. For example, a slope \\(2.0\\pm0.2\\,\\mathrm{m\\,s^{-2}}\\) has a 10% uncertainty."
+        },
+        {
+          "type": "equation",
+          "latex": "u_{m,\\%}=\\frac{\\Delta m}{|m|}\\times100\\%",
+          "label": "Percentage gradient uncertainty"
+        },
+        {
+          "type": "paragraph",
+          "text": "If x uncertainties are substantial, horizontal as well as vertical error bars may matter. The question or experiment should indicate how uncertainties are represented; do not automatically assume x is exact."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Draw correctly labelled axes with units.",
+            "Plot readings and their relevant error bars.",
+            "Draw a suitable best-fit line.",
+            "Find best-fit gradient using a large triangle.",
+            "Draw steepest/shallowest plausible lines and calculate half their gradient difference.",
+            "Estimate intercept uncertainty from plausible extremes if asked."
+          ]
+        }
+      ]
+    }
+  ]
+}

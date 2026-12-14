@@ -1,0 +1,117 @@
+{
+  "id": "08-01-rutherford-scattering",
+  "title": "08.1 · Rutherford Scattering",
+  "subtitle": "The evidence for a tiny, massive, positively charged nucleus.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.1",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-the-gold-foil-experiment-actually-tes",
+      "title": "1. What the gold-foil experiment actually tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At the start of the twentieth century, the plum-pudding model placed positive charge throughout the atom, with electrons embedded inside it. Rutherford, Geiger and Marsden tested this using a thin gold foil and fast, positively charged alpha particles. A surrounding fluorescent screen revealed where particles arrived. In this geometry the alpha beam probed the atom’s internal distribution of positive charge."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-01-rutherford-apparatus.svg",
+          "caption": "A collimated alpha beam strikes foil; flashes on a movable screen reveal the scattering angles.",
+          "alt": "The detector surrounds the thin metal foil",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Scattering angle",
+          "text": "The angle between the original path of an incident particle and its outgoing direction."
+        },
+        {
+          "type": "callout",
+          "title": "The detective question",
+          "text": "If positive charge filled a whole atom, would a fast alpha particle ever bounce nearly backwards? The observation that some did forced a new model."
+        }
+      ]
+    },
+    {
+      "id": "section-02-three-observations-three-conclusions",
+      "title": "2. Three observations, three conclusions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most alpha particles continued almost straight ahead: atoms are predominantly empty space. Some were deflected through modest angles: a positive projectile experienced repulsion as it passed near positive charge. A very small fraction deflected through large angles, occasionally nearly backwards: the positive charge and most of the atom’s mass must be concentrated in a tiny, dense nucleus."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-02-rutherford-paths.svg",
+          "caption": "Three impact parameters explain forward, small-angle and large-angle outcomes.",
+          "alt": "Most pass; a few swerve; very few return",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A negatively charged electron cannot explain the large repulsion of a relatively massive alpha particle.",
+            "The nucleus is positive and very small compared with atomic dimensions.",
+            "The model did not initially explain stable electronic orbits or discrete line spectra; later quantum theory was needed."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "Describe the *probability* of large-angle scattering as very low. Do not say every alpha that approaches the nucleus bounces straight back."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-the-inverse-square-force-causes-a-curv",
+      "title": "3. Why the inverse-square force causes a curved track",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An alpha particle with charge +2e and a gold nucleus with charge +79e repel. The closer the alpha passes to the nuclear centre, the stronger the electric force; for an ideal outside-nucleus Coulomb field it grows as 1/r². The repulsion changes the alpha’s momentum direction; a near head-on approach can reverse its motion."
+        },
+        {
+          "type": "equation",
+          "latex": "F=\\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r^2}",
+          "label": "Alpha–nucleus electric force magnitude outside the nucleus"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-03-rutherford-impact.svg",
+          "caption": "A smaller offset from the nuclear centre tends to produce a larger deflection.",
+          "alt": "Impact parameter is the hidden control",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Scale of the atom",
+          "problem": "A nucleus has a radius about 7 fm, while an atom has radius about 0.1 nm. How many times larger is the atomic radius?",
+          "steps": [
+            {
+              "title": "Convert units",
+              "detail": "\\(7\\,\\mathrm{fm}=7\\times10^{-15}\\,\\mathrm{m}\\); \\(0.1\\,\\mathrm{nm}=10^{-10}\\,\\mathrm{m}\\)."
+            },
+            {
+              "title": "Divide",
+              "detail": "\\(10^{-10}/(7\\times10^{-15})\\approx1.4\\times10^4\\)."
+            }
+          ],
+          "answer": "About 14 000 times larger in radius",
+          "meaning": "That scale difference explains why most projectiles pass without a large deflection."
+        }
+      ]
+    }
+  ]
+}

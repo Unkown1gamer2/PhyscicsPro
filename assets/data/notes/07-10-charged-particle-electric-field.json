@@ -1,0 +1,116 @@
+{
+  "id": "07-10-charged-particle-electric-field",
+  "title": "07.10 · Charged Particles in Uniform Electric Fields",
+  "subtitle": "Combine force with two-dimensional projectile motion.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.3.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-charged-particle-experiences-constant-sid",
+      "title": "1. A charged particle experiences constant sideways acceleration",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a charged particle enters a uniform electric field at right angles to the field, its electric force \\(F=qE\\) is constant while inside the field. If the initial velocity has no component along the field, the component of acceleration along the field is \\(a=qE/m\\). With negligible gravity, the velocity component perpendicular to the field remains constant."
+        },
+        {
+          "type": "equation",
+          "latex": "F=qE,\\qquad a_y=\\frac{qE}{m}",
+          "label": "Signed acceleration for an appropriately defined y-axis"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-28-electric-deflection.svg",
+          "caption": "Within a uniform field, the trajectory is parabolic when the entry velocity is perpendicular to E.",
+          "alt": "One velocity stays constant; the other changes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Signs matter",
+          "text": "For electrons, q is negative: their acceleration is opposite the electric field arrows."
+        }
+      ]
+    },
+    {
+      "id": "section-02-two-dimensional-motion-gives-a-parabola",
+      "title": "2. Two-dimensional motion gives a parabola",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Take \\(x\\) along the initial velocity and \\(y\\) parallel to the field. If the particle enters with speed \\(u\\) horizontally, then \\(x=ut\\) and \\(y=\\tfrac12(qE/m)t^2\\) while it is between the plates. Substituting \\(t=x/u\\) gives \\(y=qEx^2/(2mu^2)\\), the equation of a parabola. This neglects edge fields and relativistic effects."
+        },
+        {
+          "type": "equation",
+          "latex": "y=\\frac{qEx^2}{2mu^2}",
+          "label": "Uniform field; initial velocity perpendicular to field"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-29-electric-parabolic-axes.svg",
+          "caption": "Horizontal displacement grows with t; vertical displacement grows with t².",
+          "alt": "Turn a trajectory into two separate motions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Deflection of a proton",
+          "problem": "A proton enters a field of \\(2.0\\times10^4\\,\\mathrm{N\\,C^{-1}}\\) at right angles with horizontal speed \\(5.0\\times10^5\\,\\mathrm{m\\,s^{-1}}\\). The field region is 0.10 m long. Find the magnitude of its vertical deflection. Take \\(e=1.60\\times10^{-19}\\,\\mathrm C\\), \\(m_p=1.67\\times10^{-27}\\,\\mathrm{kg}\\).",
+          "steps": [
+            {
+              "title": "Time inside field",
+              "detail": "\\(t=0.10/(5.0\\times10^5)=2.0\\times10^{-7}\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Acceleration",
+              "detail": "\\(a=eE/m_p=1.92\\times10^{12}\\,\\mathrm{m\\,s^{-2}}\\)."
+            },
+            {
+              "title": "Deflection",
+              "detail": "\\(y=\\tfrac12at^2=0.0383\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(3.8\\,\\mathrm{cm}\\) in the field direction",
+          "meaning": "The calculation assumes the proton remains between the plates."
+        }
+      ]
+    },
+    {
+      "id": "section-03-after-the-particle-exits-the-plates",
+      "title": "3. After the particle exits the plates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Outside the ideal uniform-field region, the electric force falls to approximately zero. The particle therefore continues in a straight line with the exit velocity it has acquired. This distinction is important for beam-deflection questions and for tracing the path to a screen."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-30-electric-deflection-exit.svg",
+          "caption": "A charged particle leaves the plates with a tilted velocity and travels along a straight tangent.",
+          "alt": "Curve inside, straight after",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A negative particle bends opposite to a positive particle launched the same way.",
+            "A faster horizontal entry speed gives less deflection for the same plate length.",
+            "A heavier particle with the same charge magnitude deflects less under the same conditions."
+          ]
+        }
+      ]
+    }
+  ]
+}

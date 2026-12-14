@@ -1,0 +1,261 @@
+{
+  "id": "02-08-photoelectric-effect",
+  "title": "02.8 · The Photoelectric Effect",
+  "subtitle": "Why dim blue light can release electrons but intensely bright red light sometimes cannot.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.2.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-the-experiment-that-broke-the-classical-picture",
+      "title": "1. The experiment that broke the classical picture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shine light onto a clean metal surface. If the light frequency is high enough, electrons can escape. Crucially, below a particular threshold frequency, increasing the brightness does not trigger emission. The electron energy depends on light frequency, not the overall light intensity. These observations are explained using photons."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-29-photoelectric-machine.svg",
+          "caption": "A photon provides its energy to a single electron; the electron may escape if the photon energy exceeds the work function.",
+          "alt": "Photon striking metal electron leaving the surface",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Photoelectric effect",
+          "text": "Emission of electrons from a metal surface when it absorbs electromagnetic radiation of sufficiently high frequency."
+        },
+        {
+          "type": "paragraph",
+          "text": "The emission is effectively immediate once suitable photons arrive, whereas a classical picture of energy accumulating gradually from a weak continuous wave struggles to explain the observations."
+        },
+        {
+          "type": "callout",
+          "title": "What brightness means",
+          "text": "At fixed frequency, greater intensity means more incident photons per second, not more energy per individual photon."
+        }
+      ]
+    },
+    {
+      "id": "2-work-function-and-threshold",
+      "title": "2. Work function and threshold",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Work function \\(\\phi\\)",
+          "text": "The minimum energy needed to release an electron from the surface of a particular metal."
+        },
+        {
+          "type": "definition",
+          "term": "Threshold frequency \\(f_0\\)",
+          "text": "The minimum incident frequency that can cause photoelectric emission from that surface."
+        },
+        {
+          "type": "equation",
+          "latex": "\\phi=hf_0",
+          "label": "Threshold condition"
+        },
+        {
+          "type": "paragraph",
+          "text": "A photon with energy below \\(\\phi\\) cannot release a photoelectron from the surface, regardless of how many identical low-energy photons arrive in the standard single-photon photoelectric regime. A photon at threshold can just release an electron with zero maximum kinetic energy."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-30-threshold-gate.svg",
+          "caption": "A photon energy must clear the metal’s work-function barrier; brightness cannot raise one photon’s energy.",
+          "alt": "Threshold turnstile with low and high energy photon comparisons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — threshold frequency",
+          "problem": "A metal has work function \\(3.2\\times10^{-19}\\,\\mathrm J\\). Find the threshold frequency using \\(h=6.63\\times10^{-34}\\,\\mathrm{J\\,s}\\).",
+          "steps": [
+            {
+              "title": "1. Write threshold equation",
+              "detail": "\\(\\phi=hf_0\\)."
+            },
+            {
+              "title": "2. Rearrange",
+              "detail": "\\(f_0=\\phi/h\\)."
+            },
+            {
+              "title": "3. Substitute",
+              "detail": "\\(f_0=3.2\\times10^{-19}/6.63\\times10^{-34}\\)."
+            }
+          ],
+          "answer": "\\(4.8\\times10^{14}\\,\\mathrm{Hz}\\) to two significant figures.",
+          "meaning": "Below this frequency no emitted electron gains positive kinetic energy in this simple model."
+        }
+      ]
+    },
+    {
+      "id": "3-einstein-s-photoelectric-equation",
+      "title": "3. Einstein’s photoelectric equation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Energy supplied by one photon is split between freeing the electron and giving the electron kinetic energy. Electrons from different starting states may leave with different energies; the equation specifies the maximum possible kinetic energy."
+        },
+        {
+          "type": "equation",
+          "latex": "hf=\\phi+E_{k(\\max)}",
+          "label": "Einstein’s photoelectric equation"
+        },
+        {
+          "type": "equation",
+          "latex": "E_{k(\\max)}=hf-hf_0=h(f-f_0)",
+          "label": "Frequency above threshold determines the maximum kinetic energy"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — maximum kinetic energy",
+          "problem": "Light of frequency \\(8.0\\times10^{14}\\,\\mathrm{Hz}\\) shines on metal of work function 2.0 eV. Find the maximum electron kinetic energy in eV.",
+          "steps": [
+            {
+              "title": "1. Photon energy",
+              "detail": "\\(hf=(6.63\\times10^{-34})(8.0\\times10^{14})=5.30\\times10^{-19}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "2. Convert work function",
+              "detail": "\\(\\phi=2.0\\times1.602\\times10^{-19}=3.204\\times10^{-19}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "3. Subtract then convert",
+              "detail": "\\(E_{k(\\max)}=2.10\\times10^{-19}\\,\\mathrm J\\approx1.31\\,\\mathrm{eV}\\)."
+            }
+          ],
+          "answer": "\\(E_{k(\\max)}\\approx1.31\\,\\mathrm{eV}\\).",
+          "meaning": "Always subtract energies expressed in compatible units."
+        }
+      ]
+    },
+    {
+      "id": "4-the-graphs-tell-the-whole-story",
+      "title": "4. The graphs tell the whole story",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A graph of maximum photoelectron kinetic energy against frequency is a straight line above threshold. Its gradient is Planck’s constant \\(h\\), it crosses the frequency axis at \\(f_0\\), and its extrapolated energy-axis intercept is \\(-\\phi\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-31-photoelectric-graph.svg",
+          "caption": "Gradient h, threshold f₀, and negative energy intercept −φ: three concepts on one graph.",
+          "alt": "Kinetic energy versus frequency graph with slope h and threshold marked",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "At fixed frequency above threshold, increased intensity generally raises photoelectron emission rate and therefore photocurrent if the apparatus collects more electrons. It does not raise \\(E_{k(\\max)}\\). Increasing frequency above threshold raises maximum electron kinetic energy."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Change",
+            "Photoelectron rate / photocurrent",
+            "Max kinetic energy"
+          ],
+          "rows": [
+            [
+              "Increase intensity at fixed f > f₀",
+              "Usually increases",
+              "No change"
+            ],
+            [
+              "Increase frequency at fixed photon flux",
+              "Depends on photon flux and yield",
+              "Increases"
+            ],
+            [
+              "Decrease f below threshold",
+              "Zero emission (simple regime)",
+              "No photoelectrons"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "Current does not always rise proportionally with optical power: real surfaces and circuits have collection efficiency, absorption and saturation effects. For exam comparisons, specify which conditions are being held fixed."
+        }
+      ]
+    },
+    {
+      "id": "5-stopping-potential",
+      "title": "5. Stopping potential",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A reverse potential difference can oppose the emitted electrons. The stopping potential is the magnitude of the retarding potential at which even the fastest photoelectrons cannot reach the collector. Their maximum kinetic energy in joules is \\(eV_s\\) where \\(V_s\\) is a positive magnitude."
+        },
+        {
+          "type": "equation",
+          "latex": "E_{k(\\max)}=eV_s",
+          "label": "Stopping potential relationship"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-32-stopping-potential.svg",
+          "caption": "A stronger opposing potential removes even the highest-energy electrons from the measured current.",
+          "alt": "Collector and emitter plates with electron arrows and retarding voltage",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — stopping potential",
+          "problem": "The maximum kinetic energy of photoelectrons is 2.5 eV. What is the stopping potential magnitude?",
+          "steps": [
+            {
+              "title": "1. Use energy–voltage relation",
+              "detail": "\\(E_{k(\\max)}=eV_s\\)."
+            },
+            {
+              "title": "2. Use electronvolt shortcut",
+              "detail": "An energy of 2.5 eV for one electron corresponds to 2.5 V."
+            }
+          ],
+          "answer": "\\(V_s=2.5\\,\\mathrm V\\).",
+          "meaning": "Convert eV into joules only if needed for the calculation."
+        }
+      ]
+    },
+    {
+      "id": "6-demonstrations-and-safe-interpretation",
+      "title": "6. Demonstrations and safe interpretation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A photocell or ultraviolet light on a clean zinc plate attached to an electroscope can demonstrate photoemission. A negatively charged zinc electroscope may discharge when UV light causes electrons to leave; a positively charged plate does not respond in the same simple way."
+        },
+        {
+          "type": "callout",
+          "title": "UV safety",
+          "text": "Use approved educational demonstrations and prevent direct ultraviolet exposure to eyes or skin. The experimental determination of stopping potential is not required by AQA 3.2.2.1."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A bright light below \\(f_0\\) does not produce photoelectrons in the standard model.",
+            "Increase intensity above threshold → more emitted electrons per second.",
+            "Increase frequency above threshold → larger maximum electron kinetic energy.",
+            "Do not confuse threshold frequency with stopping potential."
+          ]
+        }
+      ]
+    }
+  ]
+}

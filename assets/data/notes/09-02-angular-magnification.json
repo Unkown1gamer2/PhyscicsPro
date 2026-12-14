@@ -1,0 +1,138 @@
+{
+  "id": "09-02-angular-magnification",
+  "title": "09.2 · Angular Magnification and the Eye",
+  "subtitle": "Separate angular enlargement from resolution and light-gathering power.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.1.1",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-the-magnification-ratio-actually-compare",
+      "title": "1. What the magnification ratio actually compares",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An object of height h at great distance d subtends a small angle approximately h/d. Through a telescope the final image subtends a greater angle at the eye. Angular magnification is the ratio of the angle through the instrument to the unaided-eye angle. Both angles must be measured from appropriate viewing positions and expressed in the same units."
+        },
+        {
+          "type": "equation",
+          "latex": "M=\\frac{\\theta_{\\mathrm{image}}}{\\theta_{\\mathrm{object}}}",
+          "label": "Definition of angular magnification"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-04-angular-compare.svg",
+          "caption": "An instrument changes the angle seen by the eye, not the actual size of a distant object.",
+          "alt": "Unaided view versus telescopic view",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Typical trap",
+          "text": "Angular magnification is not the same as the ratio of the diameter of two pictures on a computer screen."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-normal-adjustment-gives-the-ratio-of-foca",
+      "title": "2. Why normal adjustment gives the ratio of focal lengths",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The objective forms an intermediate real image of height h. Under the small-angle approximation its height is approximately the objective focal length multiplied by the object angle. The eyepiece then presents this image to the eye under an angle approximately h divided by the eyepiece focal length. Dividing those angles cancels h and gives the focal-length ratio."
+        },
+        {
+          "type": "equation",
+          "latex": "\\theta_{\\mathrm{o}}\\simeq\\frac{h}{f_{\\mathrm{o}}},\\quad |\\theta_{\\mathrm{i}}|\\simeq\\frac{h}{f_{\\mathrm{e}}}\\;\\Rightarrow\\; |M|=\\frac{f_{\\mathrm{o}}}{f_{\\mathrm{e}}}",
+          "label": "Small-angle derivation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider two neighbouring stars that are separated by a very small angle. An eyepiece may make the combined blur appear large, but it cannot reveal a gap that the telescope objective failed to resolve. The objective aperture and wavelength determine the diffraction-limited detail before the eyepiece magnifies it. The correct exam order is therefore to check angular resolution first, then decide how much magnification helps the eye inspect the already-resolved image."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-05-angular-derivation.svg",
+          "caption": "The same intermediate-image height is used in both small-angle triangles.",
+          "alt": "One image height, two focal lengths",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Assumption",
+          "text": "The derivation uses small angles in radians and normal adjustment."
+        }
+      ]
+    },
+    {
+      "id": "section-03-use-sensible-telescope-quantities",
+      "title": "3. Use sensible telescope quantities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A large magnification does not guarantee a bright, sharp image. Aperture determines collecting power and diffraction-limited resolution; the atmosphere and detector also limit detail. At very high magnification the image can become larger without revealing more structure. Calculate angular magnification separately from angular resolution."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-06-angular-resolution-vs-magnification.svg",
+          "caption": "Magnifying a blurred star image does not recover detail lost through diffraction or atmospheric seeing.",
+          "alt": "Bigger is not always sharper",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compute angular enlargement",
+          "problem": "A distant object subtends 0.15° unaided and 3.0° through a telescope. What is its angular magnification?",
+          "steps": [
+            {
+              "title": "Use the angle ratio",
+              "detail": "\\(M=3.0/0.15\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(|M|=20\\)."
+            }
+          ],
+          "answer": "\\(20\\times\\)",
+          "meaning": "Use the same units for both angles; they cancel."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Angle: radians or degrees, provided they match in a ratio.",
+            "Angular resolution: minimum angular separation detectable.",
+            "Collecting power: the amount of incident light gathered by the aperture."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Convert angles and magnification",
+          "problem": "A telescope produces 24× angular magnification. A planet subtends 0.012° unaided. What angle does its image subtend?",
+          "steps": [
+            {
+              "title": "Multiply",
+              "detail": "\\(\\theta_{\\mathrm{image}}=24\\times0.012^\\circ\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(\\theta_{\\mathrm{image}}=0.288^\\circ\\)."
+            }
+          ],
+          "answer": "\\(0.288^\\circ\\)",
+          "meaning": "A magnification ratio is dimensionless; use consistent angular units."
+        }
+      ]
+    }
+  ]
+}

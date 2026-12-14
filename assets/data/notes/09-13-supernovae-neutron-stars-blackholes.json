@@ -1,0 +1,125 @@
+{
+  "id": "09-13-supernovae-neutron-stars-blackholes",
+  "title": "09.13 · Supernovae, Neutron Stars and Black Holes",
+  "subtitle": "Core collapse, compact remnants, gamma-ray bursts and Schwarzschild radius.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.6",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-different-masses-produce-very-different-endin",
+      "title": "1. Different masses produce very different endings",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Massive stars can evolve into supergiants and experience core-collapse supernova explosions after fusion no longer sustains the core. A typical core-collapse supernova rapidly brightens by an enormous amount before fading. The collapsed remnant may be a neutron star or, for sufficiently massive cores, a black hole. The surrounding ejecta enrich interstellar gas with heavy elements."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-37-massive-star-fates.svg",
+          "caption": "A massive star can become a supergiant, explode and leave a compact remnant.",
+          "alt": "Mass drives the final branching point",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Neutron star",
+          "text": "An extremely dense compact remnant whose matter is supported principally by neutron degeneracy pressure and nuclear interactions."
+        },
+        {
+          "type": "callout",
+          "title": "Not all supernovae are the same",
+          "text": "Type Ia supernovae are thermonuclear explosions of white dwarfs, not the same physical mechanism as massive-star core collapse."
+        }
+      ]
+    },
+    {
+      "id": "section-02-escape-speed-and-the-black-hole-horizon",
+      "title": "2. Escape speed and the black-hole horizon",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A black hole has an event horizon: a boundary beyond which future-directed signals cannot escape to distant observers. In the elementary Newtonian argument, setting escape speed equal to the speed of light gives the Schwarzschild radius for a non-rotating, uncharged black hole. Although the idea derives heuristically from escape speed, the event-horizon interpretation is relativistic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neutron stars can have masses comparable to the Sun compressed into radii of order tens of kilometres, leading to extraordinarily large average densities. They may be observed as pulsars when a rotating beam of radiation sweeps across Earth. A black hole, in contrast, is characterised by its event horizon; it can reveal itself through gravitational effects and radiation from hot accretion material. A large mass alone does not prove an observed object is a black hole."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-38-blackhole-horizon.svg",
+          "caption": "Matter can fall through the boundary; light emitted inside cannot reach distant observers.",
+          "alt": "The horizon is not a solid surface",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "R_{\\mathrm s}=\\frac{2GM}{c^2}",
+          "label": "Schwarzschild radius of a non-rotating black hole"
+        },
+        {
+          "type": "example",
+          "title": "Solar-mass horizon",
+          "problem": "Find the Schwarzschild radius for a black hole of mass \\(2.0\times10^{30}\\,\\mathrm{kg}\\). Use \\(G=6.67\times10^{-11}\\) SI and \\(c=3.00\times10^8\\,\\mathrm{m\\,s^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Equation",
+              "detail": "\\(R_s=2GM/c^2\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(R_s=2(6.67\\times10^{-11})(2.0\\times10^{30})/(3.00\\times10^8)^2\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(R_s\\approx2.96\\times10^3\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(R_s\\approx3.0\\,\\mathrm{km}\\)",
+          "meaning": "The event horizon depends on mass; it does not require a black hole to have the physical size of a normal star."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-most-violent-light-in-astronomy",
+      "title": "3. The most violent light in astronomy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some long gamma-ray bursts originate in the collapse of very massive rotating stars and can be associated with the formation of a black hole. They release extraordinarily large amounts of energy in a short time; their peak gamma-ray luminosity can briefly exceed the Sun’s total luminosity by many orders of magnitude. A short burst should be distinguished from total energy emitted over a star’s whole lifetime."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-39-supernova-lightcurve.svg",
+          "caption": "A schematic explosion light curve rises steeply and then declines; not every supernova has an identical curve.",
+          "alt": "Brightness changes dramatically with time",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Neutron stars have densities comparable to nuclear matter.",
+            "Supermassive black holes are found in the centres of many galaxies, including the Milky Way.",
+            "Gamma-ray bursts and supernovae probe extreme compact-object physics."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Important qualifier",
+          "text": "A gamma-ray burst is not the same as every supernova, and total energy is not the same as luminosity in watts."
+        }
+      ]
+    }
+  ]
+}

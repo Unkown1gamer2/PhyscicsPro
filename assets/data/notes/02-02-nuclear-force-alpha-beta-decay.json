@@ -1,0 +1,232 @@
+{
+  "id": "02-02-nuclear-force-alpha-beta-decay",
+  "title": "02.2 · Nuclear Stability, Alpha and Beta Decay",
+  "subtitle": "Understand the force that holds nuclei together—and the equations for unstable nuclei.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.2",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-the-nucleus-has-a-genuine-problem",
+      "title": "1. The nucleus has a genuine problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every proton in a nucleus repels the other protons electromagnetically. Gravity is far too weak on this scale to solve the problem. Another interaction must provide attraction between neighbouring nucleons, strong enough at short distance to overcome electric repulsion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-04-nuclear-tug.svg",
+          "caption": "Protons repel electrically, while the short-range residual strong nuclear force can bind neighbouring nucleons.",
+          "alt": "Nucleons showing competing electric repulsion and strong attraction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Strong nuclear force",
+          "text": "A very short-range force between nucleons that is attractive over most nuclear separations but strongly repulsive if nucleons get extremely close."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the AQA model, attraction operates up to about 3 fm and repulsion dominates below approximately 0.5 fm. Remember \\(1\\,\\mathrm{fm}=10^{-15}\\,\\mathrm m\\). This short range explains why a nucleon interacts most strongly with its immediate neighbours."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-05-force-distance.svg",
+          "caption": "At very short separation the nuclear interaction is repulsive; beyond a few femtometres it becomes negligible.",
+          "alt": "Qualitative graph showing repulsive region below 0.5 fm and attractive region to 3 fm",
+          "width": 1000,
+          "height": 550
+        }
+      ]
+    },
+    {
+      "id": "2-why-some-nuclei-are-unstable",
+      "title": "2. Why some nuclei are unstable",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Neutrons contribute to the strong nuclear attraction without adding electric repulsion. As nuclei grow, more neutrons are generally needed to help bind the increasing number of protons. Too much or too little neutron content can make a nucleus energetically unstable."
+        },
+        {
+          "type": "paragraph",
+          "text": "A radioactive nucleus changes spontaneously to another state, releasing particles or radiation. You cannot predict the instant when an individual nucleus will decay; nuclear decay is a random process. This section focuses on alpha and beta decay, not half-life calculations, which belong later in Nuclear Physics."
+        },
+        {
+          "type": "callout",
+          "title": "Stable does not mean motionless",
+          "text": "The particles within a stable nucleus have energy and participate in interactions. Stable means it does not spontaneously undergo a particular decay in the conditions considered."
+        }
+      ]
+    },
+    {
+      "id": "3-alpha-decay-remove-a-helium-nucleus",
+      "title": "3. Alpha decay: remove a helium nucleus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An alpha particle is the nucleus of helium-4: two protons and two neutrons. When an unstable nucleus emits an alpha particle, its proton number falls by two and its nucleon number falls by four."
+        },
+        {
+          "type": "equation",
+          "latex": "{}^{A}_{Z}\\mathrm X\\rightarrow{}^{A-4}_{Z-2}\\mathrm Y+{}^{4}_{2}\\mathrm{He}",
+          "label": "General alpha-decay equation"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-06-alpha-ledger.svg",
+          "caption": "Think of the left and right sides as a balanced ledger: A and Z must match in total.",
+          "alt": "Alpha decay conserving proton and nucleon numbers",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — alpha emission",
+          "problem": "Complete the alpha decay of \\({}^{238}_{92}\\mathrm U\\).",
+          "steps": [
+            {
+              "title": "1. Subtract nucleons",
+              "detail": "Daughter nucleon number \\(238-4=234\\)."
+            },
+            {
+              "title": "2. Subtract protons",
+              "detail": "Daughter proton number \\(92-2=90\\), which is thorium."
+            },
+            {
+              "title": "3. Balance the equation",
+              "detail": "\\({}^{238}_{92}\\mathrm U\\to{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\)."
+            }
+          ],
+          "answer": "\\({}^{234}_{90}\\mathrm{Th}\\) is the daughter.",
+          "meaning": "Check the totals: \\(234+4=238\\) and \\(90+2=92\\)."
+        }
+      ]
+    },
+    {
+      "id": "4-beta-minus-decay-creates-an-electron-and-antineutrino",
+      "title": "4. Beta-minus decay creates an electron and antineutrino",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In beta-minus decay, a neutron in a nucleus changes into a proton. An electron (the beta-minus particle) and an electron antineutrino are emitted. The nucleon number stays unchanged, but proton number increases by one."
+        },
+        {
+          "type": "equation",
+          "latex": "n\\rightarrow p+e^-+\\bar\\nu_e",
+          "label": "Neutron beta-minus decay"
+        },
+        {
+          "type": "equation",
+          "latex": "{}^{A}_{Z}\\mathrm X\\rightarrow{}^{A}_{Z+1}\\mathrm Y+{}^{0}_{-1}e+\\bar\\nu_e",
+          "label": "General nuclear beta-minus decay"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — carbon-14",
+          "problem": "Complete the beta-minus decay of \\({}^{14}_{6}\\mathrm C\\).",
+          "steps": [
+            {
+              "title": "1. Keep the nucleon number",
+              "detail": "\\(A=14\\)."
+            },
+            {
+              "title": "2. Increase proton number by one",
+              "detail": "\\(Z=7\\), so the daughter is nitrogen."
+            },
+            {
+              "title": "3. Account for all products",
+              "detail": "\\({}^{14}_{6}\\mathrm C\\to{}^{14}_{7}\\mathrm N+e^-+\\bar\\nu_e\\)."
+            }
+          ],
+          "answer": "\\({}^{14}_{7}\\mathrm N\\) plus an electron and electron antineutrino.",
+          "meaning": "Beta-minus is not simply an electron that was sitting inside the nucleus."
+        }
+      ]
+    },
+    {
+      "id": "5-why-the-neutrino-matters",
+      "title": "5. Why the neutrino matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If beta decay emitted only a daughter nucleus and an electron, the electron energy would have a fixed value in the simplest two-body picture. Experiments instead show a continuous range of electron energies. A third emitted particle carries variable energy and momentum."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-07-beta-spectrum.svg",
+          "caption": "The electron can take different shares of the available energy because the antineutrino carries some away.",
+          "alt": "Continuous beta electron energy spectrum compared with a single fixed-energy spike",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The electron antineutrino was proposed to explain the missing energy and momentum while retaining conservation principles. Its very small mass and lack of electric charge make it difficult to detect."
+        },
+        {
+          "type": "callout",
+          "title": "Exam point",
+          "text": "For \\(\\beta^-\\) decay write an electron antineutrino, \\(\\bar\\nu_e\\), not an electron neutrino. The distinction matters for lepton-number conservation."
+        }
+      ]
+    },
+    {
+      "id": "6-beta-plus-and-electron-capture-as-linked-ideas",
+      "title": "6. Beta-plus and electron capture as linked ideas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beta-plus decay turns a proton into a neutron and emits a positron plus an electron neutrino: \\(p\\to n+e^++\\nu_e\\), within a suitable nucleus. Electron capture instead involves a proton in the nucleus capturing an inner electron: \\(p+e^-\\to n+\\nu_e\\). Both lower the proton number by one while leaving nucleon number unchanged."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Alpha: \\(A-4, Z-2\\).",
+            "Beta-minus: \\(A\\) unchanged, \\(Z+1\\).",
+            "Beta-plus: \\(A\\) unchanged, \\(Z-1\\).",
+            "Electron capture: \\(A\\) unchanged, \\(Z-1\\)."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Scope",
+          "text": "AQA 3.2.1.2 particularly requires alpha and beta-minus equations with the neutrino; beta-plus and electron capture are revisited in weak interactions."
+        }
+      ]
+    },
+    {
+      "id": "7-practical-links-and-memory-checks",
+      "title": "7. Practical links and memory checks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cloud chamber can make the paths of ionising particles visible as condensed vapour tracks; alpha particles generally make short, dense tracks. A Geiger–Müller detector can measure count rates, with the detector and source kept in controlled geometries."
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Radioactive sources must only be used under supervised laboratory procedures, with shielding, distance and exposure time managed as appropriate. Do not perform unsupervised source experiments."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "State why the strong nuclear force has both a short range and a repulsive core.",
+            "Balance both nucleon number and proton number in a nuclear equation.",
+            "Explain the continuous beta-energy spectrum using an antineutrino.",
+            "Do not assume every unstable nuclide emits alpha particles."
+          ]
+        }
+      ]
+    }
+  ]
+}

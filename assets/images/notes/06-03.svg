@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="Linear versus angular speed">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Linear versus angular speed</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Points on a disc share ω but not v; the outer marker travels farther each turn.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<circle cx="365" cy="320" r="160" fill="none" stroke="#2563eb" stroke-width="4"/><circle cx="365" cy="320" r="65" fill="none" stroke="#93c5fd" stroke-width="3" stroke-dasharray="8 8"/><line x1="365" y1="320" x2="525" y2="320" stroke="#2563eb" stroke-width="3"/><circle cx="525" cy="320" r="10" fill="#d97706" stroke="none" stroke-width="2"/><circle cx="430" cy="320" r="8" fill="#0d9488" stroke="none" stroke-width="2"/><path d="M525,320 L525,225" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#arrow-orange)"/><path d="M430,320 L430,278" fill="none" stroke="#0d9488" stroke-width="4" marker-end="url(#arrow-green)"/><text x="600" y="232" fill="#d97706" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Outer point: higher v</text><text x="600" y="274" fill="#0d9488" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Inner point: lower v</text><text x="600" y="340" fill="#123b6a" font-size="23" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Both have the same ω</text>
+</svg>

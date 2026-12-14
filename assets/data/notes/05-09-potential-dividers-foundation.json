@@ -1,0 +1,125 @@
+{
+  "id": "05-09-potential-dividers-foundation",
+  "title": "05.9 · Potential Dividers and Variable Outputs",
+  "subtitle": "Choose exactly where Vout is measured and understand why load changes the answer.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.5",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-potential-divider-two-resistors-sharing-one-su",
+      "title": "1. Potential divider = two resistors sharing one supply",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A potential divider is a pair or chain of components connected in series across a source. An output is taken between one connection point and a reference node. With an ideal supply and negligible output loading, the fraction of supply pd across a resistor is the fraction of total series resistance it contributes."
+        },
+        {
+          "type": "equation",
+          "latex": "V_{\\rm out}=V_{\\rm in}\\frac{R_{\\rm bottom}}{R_{\\rm top}+R_{\\rm bottom}}",
+          "label": "Output measured across lower resistor"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-31.svg",
+          "caption": "Measure Vout across the lower resistor: larger bottom resistance means larger Vout.",
+          "alt": "Two resistor divider clear V in V out and current labels",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Assumption",
+          "text": "The simple two-resistor formula requires that little or no current leaves the output node, such as when using an ideal voltmeter or very high-resistance input."
+        }
+      ]
+    },
+    {
+      "id": "section-02-remember-it-as-a-share-of-the-resistance",
+      "title": "2. Remember it as a share of the resistance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because resistors in series carry the same current, \\(V_1=IR_1\\) and \\(V_2=IR_2\\). Thus each share of voltage is proportional to its share of the series resistance. The resistor across which you measure the output controls the numerator. For fixed total supply, \\(V_{\\rm top}+V_{\\rm bottom}=V_{\\rm in}\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-32.svg",
+          "caption": "The two voltage drops behave like splitting a fixed 12-piece bar in a ratio 1:2.",
+          "alt": "Illustrated 4V 8V energy bar split and resistor 2k 4k",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Calculate divider output",
+          "problem": "Two resistors of 2.0 kΩ (top) and 4.0 kΩ (bottom) form a potential divider on a 12 V source. Find the output across the bottom resistor.",
+          "steps": [
+            {
+              "title": "1. Use fraction of total resistance",
+              "detail": "\\(R_{\\rm total}=2.0+4.0=6.0\\,\\mathrm{k}\\Omega\\)."
+            },
+            {
+              "title": "2. Find the fraction",
+              "detail": "\\(V_{\\rm out}=12\\times4.0/6.0\\)."
+            }
+          ],
+          "answer": "\\(V_{\\rm out}=8.0\\,\\mathrm V\\)",
+          "meaning": "The larger series resistor receives the larger voltage drop."
+        }
+      ]
+    },
+    {
+      "id": "section-03-variable-dividers-and-the-effect-of-loading",
+      "title": "3. Variable dividers and the effect of loading",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Changing either resistor changes the output fraction. A variable resistor in a series divider may provide an adjustable output; a three-terminal potentiometer may also be used as a variable divider. If the output powers a low-resistance load, that load is in parallel with the chosen lower resistor, so the effective lower resistance decreases and the actual output usually drops compared with the unloaded prediction."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-33.svg",
+          "caption": "A load across the output creates an extra parallel path, changing the divider ratio.",
+          "alt": "Unloaded divider versus loaded divider circuit comparison",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Loading a divider",
+          "problem": "A 6.0 kΩ top resistor and 6.0 kΩ bottom resistor divide 12 V. A 6.0 kΩ load is then connected across the bottom resistor. Find the new output.",
+          "steps": [
+            {
+              "title": "1. Unloaded output",
+              "detail": "\\(12\\times6/(6+6)=6.0\\,\\mathrm V\\)."
+            },
+            {
+              "title": "2. Combine parallel lower resistances",
+              "detail": "\\(R_{\\rm lower,eff}=6\\parallel6=3.0\\,\\mathrm{k}\\Omega\\)."
+            },
+            {
+              "title": "3. Apply loaded divider formula",
+              "detail": "\\(V_{\\rm out}=12\\times3/(6+3)=4.0\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "Output falls from 6.0 V to 4.0 V",
+          "meaning": "This is why a divider is not a substitute for a regulated power supply under heavy load."
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "A voltage divider does not create energy or amplify voltage. It apportions the source pd by a resistance ratio."
+        }
+      ]
+    }
+  ]
+}

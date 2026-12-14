@@ -1,0 +1,121 @@
+{
+  "id": "13-13-summing-difference",
+  "title": "13.13 · Summing and Difference Amplifiers",
+  "subtitle": "Weighted sums and voltage differences using feedback networks.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.4.3",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-an-op-amp-can-add-different-inputs",
+      "title": "1. An op-amp can add different inputs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A summing amplifier brings multiple signal inputs through separate resistors to a common inverting node, with a single feedback resistor. Ideal input current is zero, so all input currents must be balanced by feedback current. Each input contributes in proportion to its voltage divided by input resistance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-38-summing-circuit.svg",
+          "caption": "The output represents the negative, weighted sum of the input signals.",
+          "alt": "Several currents meet at one virtual earth",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V_{out}=-R_f\\left(\\frac{V_1}{R_1}+\\frac{V_2}{R_2}+\\frac{V_3}{R_3}+\\cdots\\right)",
+          "label": "Inverting summing amplifier"
+        },
+        {
+          "type": "example",
+          "title": "Two inputs, one output",
+          "problem": "An inverting summer has \\(R_f=20\\,\\mathrm{k\\Omega}\\). Input 1 is +0.50 V through 10 kΩ; input 2 is −0.20 V through 20 kΩ. Calculate output.",
+          "steps": [
+            {
+              "title": "Calculate currents terms",
+              "detail": "\\(0.50/10\\,000=50\\,\\mu\\mathrm A\\), \\(-0.20/20\\,000=-10\\,\\mu\\mathrm A\\)."
+            },
+            {
+              "title": "Add and multiply",
+              "detail": "\\(V_{out}=-(20\\,000)(40\\times10^{-6})=-0.80\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(V_{out}=-0.80\\,\\mathrm V\\)",
+          "meaning": "A negative input can offset a positive one."
+        }
+      ]
+    },
+    {
+      "id": "section-02-difference-amplifier-subtract-in-a-controlled-wa",
+      "title": "2. Difference amplifier: subtract in a controlled way",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A difference amplifier responds to the difference between two input signals while rejecting a signal common to both, ideally. For the matched-resistor configuration specified by AQA, the output is a fixed positive gain times the voltage difference of the + and − inputs. In real applications resistor matching controls common-mode rejection."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-39-difference-circuit.svg",
+          "caption": "Matched resistor ratios let the stage amplify one signal relative to another.",
+          "alt": "Subtracting is another form of analogue signal processing",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V_{out}=(V_+-V_-)\\frac{R_f}{R_1}",
+          "label": "AQA matched-ratio difference amplifier"
+        },
+        {
+          "type": "callout",
+          "title": "Do not generalise",
+          "text": "This compact difference-gain equation assumes the particular matched resistor configuration; it is not the open-loop formula for an arbitrary op-amp."
+        }
+      ]
+    },
+    {
+      "id": "section-03-choose-the-right-equation-and-check-supplies",
+      "title": "3. Choose the right equation and check supplies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A summing amplifier combines several independent inputs into one weighted result; a difference amplifier measures one signal against another. When interpreting a schematic, first identify the connections rather than assuming the word “summer” means a non-inverting circuit. Both equations presume operation within the available supply rails."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-40-weighted-inputs.svg",
+          "caption": "The sign and size of each contribution depend on its route through the circuit.",
+          "alt": "A visual reminder: summation versus subtraction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Difference-stage calculation",
+          "problem": "A difference amplifier has resistor ratio \\(R_f/R_1=5\\) and its defined input potentials are \\(V_+=1.2\\,\\mathrm V\\), \\(V_-=0.7\\,\\mathrm V\\). Find \\(V_{out}\\).",
+          "steps": [
+            {
+              "title": "Take difference",
+              "detail": "\\(V_+-V_-=0.5\\,\\mathrm V\\)."
+            },
+            {
+              "title": "Apply matched-ratio gain",
+              "detail": "\\(V_{out}=0.5\\times5=2.5\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(V_{out}=2.5\\,\\mathrm V\\)",
+          "meaning": "Reversing the inputs would reverse the output sign."
+        }
+      ]
+    }
+  ]
+}

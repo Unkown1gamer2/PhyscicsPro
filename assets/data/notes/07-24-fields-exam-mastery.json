@@ -1,0 +1,162 @@
+{
+  "id": "07-24-fields-exam-mastery",
+  "title": "07.24 · Fields and Their Consequences — Exam Mastery",
+  "subtitle": "A connected chapter review plus the three required practicals.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.1–3.7.5",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-quick-map-of-the-five-field-families",
+      "title": "1. A quick map of the five field families",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fields connect mechanics, energy and circuit physics. A gravitational field acts on mass; an electric field acts on charge; a magnetic field exerts a force on moving charges and currents. Gravitational and electric radial field strengths use inverse-square forms, while their corresponding point-source potentials use inverse-distance forms. Capacitors store electrical energy and changing magnetic flux produces induced emf."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-70-fields-master-map.svg",
+          "caption": "Force fields lead to potential, capacitors and electromagnetic induction.",
+          "alt": "One chapter, five connected ideas",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Clue",
+            "Key starting point",
+            "Watch the sign"
+          ],
+          "rows": [
+            [
+              "Point masses",
+              "F = Gm1m2/r²",
+              "Always attractive"
+            ],
+            [
+              "Point charges",
+              "F = k|Q1Q2|/r²",
+              "Attractive or repulsive"
+            ],
+            [
+              "Energy per mass/charge",
+              "Potential V",
+              "Charge sign matters"
+            ],
+            [
+              "Capacitor discharge",
+              "Q = Q0 exp(−t/RC)",
+              "Current direction can reverse"
+            ],
+            [
+              "Moving charge in B",
+              "F = B|q|v sinθ",
+              "Direction depends on q"
+            ],
+            [
+              "Changing flux",
+              "emf = −d(NΦ)/dt",
+              "Opposes change"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-three-calculations-that-often-get-mixed-up",
+      "title": "2. Three calculations that often get mixed up",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Read the physical model before selecting the equation. Orbital speed comes from a force balance and requires centre-to-centre radius; capacitor discharge involves a time constant in seconds; magnetic flux depends on the angle to a surface normal. Each calculation asks different questions about direction, units and what is fixed."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-71-fields-equation-router.svg",
+          "caption": "Radial field, RC curve, orbit, flux and transformer each have their own first step.",
+          "alt": "Choose an equation from a physical clue",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Cross-topic challenge — capacitor",
+          "problem": "A 100 μF capacitor initially at 10 V discharges through 20 kΩ. Find its voltage after 2.0 s.",
+          "steps": [
+            {
+              "title": "Time constant",
+              "detail": "\\(RC=20,000\\times100\\times10^{-6}=2.0\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Decay at one τ",
+              "detail": "\\(V=10e^{-2.0/2.0}=10/e\\)."
+            }
+          ],
+          "answer": "\\(3.68\\,\\mathrm V\\)",
+          "meaning": "One time constant leaves 36.8% of the original voltage."
+        },
+        {
+          "type": "example",
+          "title": "Cross-topic challenge — induction",
+          "problem": "A 500-turn coil changes linked flux per turn by 0.0060 Wb in 0.15 s. Find the average induced emf magnitude.",
+          "steps": [
+            {
+              "title": "Change in flux linkage",
+              "detail": "\\(N|\\Delta\\Phi|=500\\times0.0060=3.0\\,\\mathrm{Wb\\!\\cdot turn}\\)."
+            },
+            {
+              "title": "Divide by time",
+              "detail": "\\(|\\varepsilon|=3.0/0.15=20\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(20\\,\\mathrm V\\)",
+          "meaning": "The sign requires an explicit field and rotation direction."
+        }
+      ]
+    },
+    {
+      "id": "section-03-required-practicals-and-final-error-checks",
+      "title": "3. Required practicals and final error checks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The three field practicals test different relationships: RP9 measures the RC time constant using discharge and logarithmic graphs; RP10 infers magnetic force from the change in a top-pan balance reading; RP11 uses a search coil and oscilloscope to investigate flux linkage and coil angle. For each one, identify the independent variable, dependent measurement, controls, a suitable graph and sources of uncertainty."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-72-fields-practicals-summary.svg",
+          "caption": "RP9: ln V vs t; RP10: force vs current; RP11: flux linkage vs cosθ.",
+          "alt": "Three experiments, three graphs",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Always distinguish radius from altitude.",
+            "Keep negative signs in potentials and force directions, rather than hiding them in a magnitude.",
+            "Use C in farads, R in ohms and time in seconds.",
+            "Use angle to the coil normal for BA cosθ.",
+            "For magnetic force, check whether the direction is perpendicular or parallel to B.",
+            "Verify mains safety and use an isolated low-voltage lab source for oscilloscope experiments."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "End of topic",
+          "text": "This closes AQA 3.7.1–3.7.5 and Required Practicals 9, 10 and 11. Repeat key diagrams from memory until you can redraw them without reading the labels."
+        }
+      ]
+    }
+  ]
+}

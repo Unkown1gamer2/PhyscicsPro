@@ -1,0 +1,257 @@
+{
+  "id": "01-03-measurement-quality-errors",
+  "title": "01.3 · Accuracy, Precision and Sources of Error",
+  "subtitle": "Tell the difference between an instrument that is consistent and one that is correct.",
+  "topic": "Measurements and Their Errors",
+  "year": "1",
+  "spec": "3.1.2",
+  "readingMinutes": 19,
+  "reviewStatus": "Original Physics Pro learning material; curriculum mapping checked against the AQA 7408 specification",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.1",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/measurements-and-their-errors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-a-number-alone-is-not-a-trustworthy-result",
+      "title": "1. A number alone is not a trustworthy result",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Measurements depend on the equipment, the method, the observer and the environment. A reading may be close to an accepted value by coincidence, yet have large uncertainty; or several readings may agree closely while all being biased in the same direction."
+        },
+        {
+          "type": "paragraph",
+          "text": "The key distinction is between closeness to the reference value and consistency across repeated measurements. Those are different properties, so they need different words."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-06-accuracy-precision-targets.svg",
+          "caption": "Target-style diagrams show four combinations of accuracy and precision.",
+          "alt": "Four target plots showing accurate precise, precise inaccurate, accurate imprecise, inaccurate imprecise results.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Accuracy",
+          "text": "How close a measured value is to the true or accepted value."
+        },
+        {
+          "type": "definition",
+          "term": "Precision",
+          "text": "How close repeated readings are to one another; high precision means little scatter."
+        },
+        {
+          "type": "callout",
+          "title": "Key distinction",
+          "text": "High precision does not guarantee high accuracy. A calibration bias can produce a tightly grouped set of incorrect readings."
+        }
+      ]
+    },
+    {
+      "id": "2-random-errors-scatter-readings",
+      "title": "2. Random errors scatter readings",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Random error",
+          "text": "An unpredictable variation between readings that causes measured values to scatter, for example because of fluctuating conditions or human reaction time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Random errors sometimes increase a reading and sometimes decrease it. Taking multiple readings and calculating a mean can reduce the influence of random variation on the estimate, provided the errors are not systematically biased."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Timing a pendulum manually: varying reaction time.",
+            "Reading a scale: small variations in the perceived position of the meniscus.",
+            "Electrical measurement: small fluctuating noise on a sensor."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To reduce the impact of random error: repeat and average appropriate readings, measure a longer total interval, use a more sensitive instrument, stabilise conditions or adopt automatic timing when appropriate."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-07-random-vs-systematic.svg",
+          "caption": "Random error creates scatter. Systematic error shifts the whole distribution.",
+          "alt": "Two dot plots comparing unbiased scatter with a shifted cluster.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Averaging limitation",
+          "text": "Averaging does not remove a systematic error. It may make a biased answer look more precise."
+        }
+      ]
+    },
+    {
+      "id": "3-systematic-errors-bias-measurements",
+      "title": "3. Systematic errors bias measurements",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Systematic error",
+          "text": "An error that consistently shifts measured results away from their true values in one direction, or distorts them in a repeatable way."
+        },
+        {
+          "type": "paragraph",
+          "text": "Examples include an incorrectly calibrated scale, a ruler whose zero mark is damaged, or a thermometer that always reads 1.5 °C too high. Systematic error usually affects accuracy rather than the scatter of repeated readings."
+        },
+        {
+          "type": "paragraph",
+          "text": "A zero error occurs when an instrument reads a non-zero value when the quantity being measured is zero. Correcting the offset, recalibrating the equipment or using a different method can reduce it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Check an instrument against a known reference.",
+            "Record any zero offset before starting and correct readings where appropriate.",
+            "Identify consistent heat losses, friction or misalignment in the method.",
+            "Change the procedure or apparatus if a bias cannot be calibrated out."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Identify the *direction*",
+          "text": "If a balance reads 0.20 g when empty, raw mass readings are systematically 0.20 g too high until corrected."
+        }
+      ]
+    },
+    {
+      "id": "4-resolution-sensitivity-and-consistency",
+      "title": "4. Resolution, sensitivity and consistency",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Resolution",
+          "text": "The smallest change in the measured quantity that an instrument can indicate."
+        },
+        {
+          "type": "definition",
+          "term": "Repeatability",
+          "text": "Agreement of measurements made using the same method, same equipment and same operator under the same conditions over a short interval."
+        },
+        {
+          "type": "definition",
+          "term": "Reproducibility",
+          "text": "Agreement of measurements obtained using a comparable method when relevant conditions change, such as operator, location or equipment."
+        },
+        {
+          "type": "paragraph",
+          "text": "A digital timer displaying 0.01 s has a resolution of 0.01 s. That does not guarantee that a hand-timed experiment is accurate to 0.01 s: human reaction time and procedural errors may dominate."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "What it asks",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Accuracy",
+              "Is the value close to the accepted value?",
+              "A 100.0 g mass reads 100.1 g."
+            ],
+            [
+              "Precision",
+              "Do repeated readings cluster tightly?",
+              "Five readings differ by just 0.02 g."
+            ],
+            [
+              "Resolution",
+              "What is the smallest displayed increment?",
+              "Balance displays to 0.01 g."
+            ],
+            [
+              "Repeatability",
+              "Does the same setup give a similar result?",
+              "Same person remeasures under unchanged conditions."
+            ],
+            [
+              "Reproducibility",
+              "Does the result survive changed conditions?",
+              "Another lab repeats the method using its own equipment."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-08-resolution-ruler.svg",
+          "caption": "A finer scale can distinguish smaller changes, but it is not automatically more accurate.",
+          "alt": "Coarse and fine ruler graduations comparing resolution.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Avoid a hidden assumption",
+          "text": "Better resolution can help reduce uncertainty, but resolution alone does not tell you the total uncertainty of a measurement."
+        }
+      ]
+    },
+    {
+      "id": "5-method-matters-more-than-a-fancy-instrument",
+      "title": "5. Method matters more than a fancy instrument",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Suppose a student times a single 0.6 s pendulum oscillation using a stopwatch. The stopwatch may display hundredths of a second, but the student’s start–stop reaction time is too large relative to the interval. Timing 20 complete oscillations and dividing the measured time by 20 reduces the relative contribution of the start–stop timing uncertainty."
+        },
+        {
+          "type": "example",
+          "title": "Worked example: reducing timing uncertainty",
+          "problem": "A stopwatch timing has an estimated absolute uncertainty of ±0.20 s for each timed interval. Compare the percentage uncertainty in timing a 0.75 s oscillation once with timing 20 oscillations lasting 15.0 s.",
+          "steps": [
+            {
+              "title": "1. Single oscillation",
+              "detail": "\\(0.20/0.75\\times100\\approx27\\%\\)."
+            },
+            {
+              "title": "2. Twenty oscillations",
+              "detail": "\\(0.20/15.0\\times100\\approx1.3\\%\\)."
+            },
+            {
+              "title": "3. Calculate the period",
+              "detail": "\\(T=15.0/20=0.75\\,\\mathrm s\\)."
+            }
+          ],
+          "answer": "Approximately 27% for one oscillation, reduced to 1.3% for twenty.",
+          "meaning": "The total measured interval grows while the assumed start–stop timing uncertainty stays the same."
+        },
+        {
+          "type": "paragraph",
+          "text": "A precise method also defines which event starts and ends the measurement; counting every complete cycle correctly matters."
+        }
+      ]
+    },
+    {
+      "id": "6-common-exam-comparisons",
+      "title": "6. Common exam comparisons",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "A consistent offset is systematic; unpredictable reading scatter is random.",
+            "A smaller spread implies higher precision, but says nothing by itself about accuracy.",
+            "Use repeated measurements to address random errors, and calibration or method corrections to address systematic errors.",
+            "Do not use “human error” as an explanation when a specific mechanism such as reaction time, parallax or a zero offset can be identified.",
+            "A measuring instrument can have fine resolution but poor accuracy."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Better exam wording",
+          "text": "State the *cause*, the *effect on the readings* and a *specific improvement*. “Use better equipment” is normally too vague."
+        }
+      ]
+    }
+  ]
+}

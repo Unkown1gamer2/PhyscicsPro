@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="A restoring acceleration always points inward">
+<defs>
+<marker id="arrow-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#2563eb"/></marker>
+<marker id="arrow-orange" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#d97706"/></marker>
+<marker id="arrow-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#0d9488"/></marker>
+<marker id="arrow-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L8 3.5 L0 7" fill="#dc2626"/></marker>
+</defs>
+<rect width="1000" height="550" rx="28" fill="#f7faff"/><rect x="17" y="15" width="966" height="520" rx="21" fill="white" stroke="#d7e5f5"/>
+<rect x="41" y="38" width="7" height="63" rx="3" fill="#2563eb"/>
+<text x="64" y="70" fill="#123b6a" font-size="26" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="start">A restoring acceleration always points inward</text>
+<text x="64" y="102" fill="#64748b" font-size="16" font-weight="500" font-family="Arial,Helvetica,sans-serif" text-anchor="start">Three positions: left, equilibrium and right; acceleration always towards equilibrium.</text>
+<path d="M42 125 H958" stroke="#e5edf7" stroke-width="2"/>
+<line x1="160" y1="310" x2="850" y2="310" stroke="#64748b" stroke-width="2" stroke-dasharray="7 7"/><circle cx="250" cy="310" r="16" fill="#d97706" stroke="none" stroke-width="2"/><text x="250" y="356" fill="#d97706" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">−A</text><circle cx="500" cy="310" r="16" fill="#0d9488" stroke="none" stroke-width="2"/><text x="500" y="356" fill="#0d9488" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">0</text><circle cx="750" cy="310" r="16" fill="#d97706" stroke="none" stroke-width="2"/><text x="750" y="356" fill="#d97706" font-size="22" font-weight="700" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">+A</text><path d="M245,270 L360,270" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow-blue)"/><path d="M755,270 L640,270" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow-blue)"/><text x="500" y="410" fill="#123b6a" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">Acceleration always returns towards x = 0</text>
+</svg>

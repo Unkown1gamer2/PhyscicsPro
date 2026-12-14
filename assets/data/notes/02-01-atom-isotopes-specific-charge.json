@@ -1,0 +1,239 @@
+{
+  "id": "02-01-atom-isotopes-specific-charge",
+  "title": "02.1 · The Atom, Isotopes and Specific Charge",
+  "subtitle": "Zoom from an atom to its nucleus, then count charge, nucleons and electrons correctly.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.1",
+  "readingMinutes": 20,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-the-three-particle-model",
+      "title": "1. The three-particle model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An atom consists of a tiny positively charged nucleus containing protons and neutrons, surrounded by electrons. Nearly all the mass is concentrated in the nucleus, even though the nucleus occupies a minute fraction of the atom’s volume. A useful scale comparison is an atom with a radius of order 10⁻¹⁰ m and a nucleus of order 10⁻¹⁵ m: their radii differ by about 100,000."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-01-atom-zoom.svg",
+          "caption": "An atom is mostly empty space at the scale of its nucleus. Diagram is schematic, not to scale.",
+          "alt": "Nested circles contrasting atomic radius and tiny nuclear radius",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Nucleon",
+          "text": "A particle in the nucleus: either a proton or a neutron."
+        },
+        {
+          "type": "definition",
+          "term": "Neutral atom",
+          "text": "An atom with the same number of electrons as protons, giving zero net charge."
+        },
+        {
+          "type": "callout",
+          "title": "Model limitation",
+          "text": "Electrons are not little planets on exact circular tracks. The shell-like picture is only a simplified representation; do not interpret the drawing as their true trajectories."
+        }
+      ]
+    },
+    {
+      "id": "2-charges-and-masses-worth-knowing",
+      "title": "2. Charges and masses worth knowing",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Particle",
+            "Charge / C",
+            "Relative charge",
+            "Mass / kg",
+            "Relative mass"
+          ],
+          "rows": [
+            [
+              "Proton",
+              "+1.60 × 10⁻¹⁹",
+              "+1",
+              "1.67 × 10⁻²⁷",
+              "about 1"
+            ],
+            [
+              "Neutron",
+              "0",
+              "0",
+              "1.67 × 10⁻²⁷",
+              "about 1"
+            ],
+            [
+              "Electron",
+              "−1.60 × 10⁻¹⁹",
+              "−1",
+              "9.11 × 10⁻³¹",
+              "about 1/1836"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The elementary charge magnitude is \\(e=1.602\\times10^{-19}\\,\\mathrm C\\). The proton and electron have equal-magnitude, opposite-sign charges. A neutron is uncharged but has almost the same mass as a proton."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-02-constituent-cards.svg",
+          "caption": "A charge comparison immediately explains why a neutral atom must contain matching electron and proton counts.",
+          "alt": "Cards showing charges and masses of proton neutron electron",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Numerical precision",
+          "text": "Use the values or constants given in the examination question or data booklet. Rounded values here are for learning the scale."
+        }
+      ]
+    },
+    {
+      "id": "3-reading-nuclear-notation",
+      "title": "3. Reading nuclear notation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The lower-left number \\(Z\\) is the proton number: it determines the element. The upper-left number \\(A\\) is the nucleon number: the total number of protons and neutrons. Therefore \\(N=A-Z\\). An atom with no overall charge contains \\(Z\\) electrons."
+        },
+        {
+          "type": "equation",
+          "latex": "{}^{A}_{Z}\\mathrm X\\qquad N=A-Z",
+          "label": "Standard nuclide notation"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-03-nuclide-count.svg",
+          "caption": "Reading ¹⁴₆C: six protons, eight neutrons and six electrons if neutral.",
+          "alt": "Large stylised nuclide notation with labels Z A and neutron count",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — chlorine ion",
+          "problem": "How many protons, neutrons and electrons are in \\({}^{37}_{17}\\mathrm{Cl}^{-}\\)?",
+          "steps": [
+            {
+              "title": "1. Read proton number",
+              "detail": "\\(Z=17\\): 17 protons."
+            },
+            {
+              "title": "2. Find neutrons",
+              "detail": "\\(N=A-Z=37-17=20\\)."
+            },
+            {
+              "title": "3. Interpret the negative charge",
+              "detail": "A \\(-1\\) ion has gained one electron, so it has 18 electrons."
+            }
+          ],
+          "answer": "17 protons, 20 neutrons, 18 electrons.",
+          "meaning": "The ion charge changes electron number, not proton number."
+        }
+      ]
+    },
+    {
+      "id": "4-isotopes-and-ions",
+      "title": "4. Isotopes and ions",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Isotopes",
+          "text": "Atoms of the same element with the same proton number but different neutron numbers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carbon-12 and carbon-14 each have six protons; carbon-12 has six neutrons, while carbon-14 has eight. Their electron arrangements are the same when neutral, so their chemical behaviour is similar. Their nuclear properties may differ substantially: carbon-14 is radioactive."
+        },
+        {
+          "type": "paragraph",
+          "text": "An ion is produced by a gain or loss of electrons. Positive ions have lost electrons; negative ions have gained them. Changing the number of protons would change the element, not merely its charge state."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Same \\(Z\\), different \\(A\\) means isotopes.",
+            "Same \\(A\\), different \\(Z\\) does not mean isotopes.",
+            "Removing an electron makes charge more positive by \\(+e\\)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5-specific-charge",
+      "title": "5. Specific charge",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Specific charge",
+          "text": "The electric charge of an object divided by its mass, measured in coulombs per kilogram."
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{specific charge}=\\frac{Q}{m}",
+          "label": "Definition of specific charge"
+        },
+        {
+          "type": "paragraph",
+          "text": "A proton has positive specific charge, while an electron has negative specific charge. Because an electron is so much lighter, the magnitude of its specific charge is roughly 1836 times greater than the proton’s."
+        },
+        {
+          "type": "example",
+          "title": "Worked example — a helium nucleus",
+          "problem": "Calculate the specific charge of \\({}^{4}_{2}\\mathrm{He}\\) using mass \\(6.64\\times10^{-27}\\,\\mathrm{kg}\\) and \\(e=1.60\\times10^{-19}\\,\\mathrm C\\).",
+          "steps": [
+            {
+              "title": "1. Determine charge",
+              "detail": "Two protons give \\(Q=+2e=+3.20\\times10^{-19}\\,\\mathrm C\\)."
+            },
+            {
+              "title": "2. Use the mass supplied",
+              "detail": "\\(m=6.64\\times10^{-27}\\,\\mathrm{kg}\\)."
+            },
+            {
+              "title": "3. Divide",
+              "detail": "\\(Q/m=(3.20\\times10^{-19})/(6.64\\times10^{-27})\\)."
+            }
+          ],
+          "answer": "\\(+4.82\\times10^{7}\\,\\mathrm{C\\,kg^{-1}}\\).",
+          "meaning": "The sign matters. A helium nucleus is positive and much heavier than an electron."
+        }
+      ]
+    },
+    {
+      "id": "6-retrieval-and-exam-precision",
+      "title": "6. Retrieval and exam precision",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Test yourself",
+          "text": "For \\({}^{23}_{11}\\mathrm{Na}^{+}\\), count 11 protons, 12 neutrons and 10 electrons. Check every count independently before looking at this answer."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A and Z describe the nucleus; the ion superscript describes net electric charge.",
+            "Isotopes differ in neutron number, not proton number.",
+            "A single extra electron changes the ion charge by \\(-1.60\\times10^{-19}\\,\\mathrm C\\).",
+            "For specific charge, use the mass of the object specified, not automatically the mass of a proton."
+          ]
+        }
+      ]
+    }
+  ]
+}

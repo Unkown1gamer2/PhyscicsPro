@@ -1,0 +1,128 @@
+{
+  "id": "10-16-radioisotope-tracers",
+  "title": "10.16 · Radionuclide Tracers: Tc-99m, I-131 and In-111",
+  "subtitle": "Emission types, photon energies, targeting and half-lives.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.1",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-make-the-tracer-follow-the-organ",
+      "title": "1. Make the tracer follow the organ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A radiotracer is a radioactive isotope chemically attached to a compound that concentrates in the organ or process under investigation. Gamma photons emitted inside the body can escape and be detected externally, giving information about location and activity. The isotope should emit photons at a suitably detectable energy, have a useful physical half-life and be chosen with radiation dose in mind. Biological targeting is as important as the isotope itself."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-46-isotopes-tracer-path.svg",
+          "caption": "Targeting determines where the activity is concentrated; photons carry information out.",
+          "alt": "A tagged molecule delivers signal to a chosen target",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Tracer",
+          "text": "A substance whose distribution can be followed using detected radiation or another measurable signature."
+        }
+      ]
+    },
+    {
+      "id": "section-02-three-isotopes-with-different-trade-offs",
+      "title": "2. Three isotopes with different trade-offs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Technetium-99m emits approximately 140 keV gamma radiation and has a physical half-life of about 6 h; it is widely used for diagnostic gamma imaging. Iodine-131 has a physical half-life of about 8 days and emits both beta particles and gamma photons, with a prominent gamma line near 364 keV; thyroid uptake makes it useful in thyroid investigations and therapy. Indium-111 has a half-life about 2.8 days and emits gamma lines near 171 and 245 keV; it can label suitable cell- or antibody-associated compounds."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-47-isotopes-energy-chart.svg",
+          "caption": "Radiation type, photon energy, organ targeting and duration all matter.",
+          "alt": "Select the isotope, not just the half-life",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Radionuclide",
+            "Approximate half-life",
+            "Notable radiation",
+            "Common relevance"
+          ],
+          "rows": [
+            [
+              "Tc-99m",
+              "6 h",
+              "γ ~140 keV",
+              "Short diagnostic gamma scans"
+            ],
+            [
+              "I-131",
+              "8 d",
+              "β⁻ and γ ~364 keV",
+              "Thyroid-targeted diagnosis/therapy"
+            ],
+            [
+              "In-111",
+              "2.8 d",
+              "γ ~171 and 245 keV",
+              "Labelled cells / selected tracers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-diagnose-rather-than-overwhelm-the-detector",
+      "title": "3. Diagnose rather than overwhelm the detector",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gamma photons must escape tissue and be recorded with a useful signal-to-noise ratio, so a very low photon energy can be absorbed too strongly before escaping, while an unnecessarily high energy can complicate efficient detection. A shorter half-life reduces the time of residual radioactivity but must still allow preparation, delivery and imaging. These choices have no universally correct single answer without specifying the clinical task."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-48-isotopes-tracer-tradeoffs.svg",
+          "caption": "Image usefulness balances targeting, detectable signal and exposure.",
+          "alt": "Three design priorities that compete",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Remaining tracer activity",
+          "problem": "A Tc-99m dose starts with activity 400 MBq. Ignoring biological removal, estimate activity after 12 h.",
+          "steps": [
+            {
+              "title": "Number of half-lives",
+              "detail": "\\(n=12/6=2\\)."
+            },
+            {
+              "title": "Apply halves",
+              "detail": "\\(A=400(1/2)^2\\)."
+            }
+          ],
+          "answer": "A=100\\,\\mathrm{MBq}",
+          "meaning": "This calculation includes physical radioactive decay only."
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "I-131 should not be described as a gamma-only emitter. Its beta emission is an important reason it is useful for therapy."
+        }
+      ]
+    }
+  ]
+}

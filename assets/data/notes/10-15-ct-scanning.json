@@ -1,0 +1,107 @@
+{
+  "id": "10-15-ct-scanning",
+  "title": "10.15 · Computed Tomography (CT)",
+  "subtitle": "Projection measurements, reconstruction and comparison with radiography.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.5.4",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-rotating-source-gathers-many-projections",
+      "title": "1. A rotating source gathers many projections",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Computed tomography (CT) reconstructs a cross-sectional image using X-ray transmission measurements from many angles. In the simplified AQA model, a narrow monochromatic X-ray beam passes through a chosen slice as the source and array of detectors move around the patient. Real clinical scanners can use fan or cone beams with more complex X-ray spectra. The detectors record transmitted intensity along many paths. A computer combines the readings to infer the distribution of attenuation within the section."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-43-CT-rotating.svg",
+          "caption": "CT combines multiple X-ray projections into a cross-sectional map.",
+          "alt": "Look through the body from many directions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Tomographic image",
+          "text": "A computer-reconstructed view of one plane through an object rather than a simple superimposed projection."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-a-ct-scan-shows-depth-structure",
+      "title": "2. Why a CT scan shows depth structure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a plain X-ray image, structures at different depths overlap along the beam direction. CT uses readings from many angles to separate their contributions and distinguish features within a slice. Varying attenuation becomes varying grey level in the reconstruction. At this level you do not need the detailed design of CT detector elements or the mathematical reconstruction algorithm."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-44-CT-projections.svg",
+          "caption": "Different paths contain complementary information about internal positions.",
+          "alt": "Multiple overlapping shadows make a clean slice",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Source and detectors move relative to the patient.",
+            "Narrow X-ray projections sample different directions.",
+            "Computer reconstructs the attenuation map from the projection data."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-ct-comparisons-detail-expense-and-exposure",
+      "title": "3. CT comparisons: detail, expense and exposure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CT can provide clearer cross-sectional anatomical information and avoid some superposition seen in a plain radiograph. However, CT equipment is expensive and a scan commonly involves more X-ray exposure than a single plain radiograph. The most appropriate technique depends on the diagnostic question: extra cross-sectional detail is not automatically worth the additional radiation, cost or complexity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-45-CT-tradeoff.svg",
+          "caption": "Compare resolution, convenience and safety rather than declaring one method universally best.",
+          "alt": "More views can mean more detail and more exposure",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Estimate projected attenuation",
+          "problem": "For a monoenergetic ray passing through a uniform 4.0 cm slab with μ = 0.20 cm⁻¹, find I/I₀.",
+          "steps": [
+            {
+              "title": "Exponential law",
+              "detail": "\\(I/I_0=\\mathrm e^{-\\mu x}=\\mathrm e^{-0.20\\times4.0}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(\\mathrm e^{-0.80}\\approx0.449\\)."
+            }
+          ],
+          "answer": "I/I_0\\approx0.45",
+          "meaning": "Each path provides one attenuation measurement used in reconstruction."
+        },
+        {
+          "type": "callout",
+          "title": "AQA boundary",
+          "text": "Know the tube motion, narrow beam, detector array and computer reconstruction. Internal detector construction is not required for CT."
+        }
+      ]
+    }
+  ]
+}

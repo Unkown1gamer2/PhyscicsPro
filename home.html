@@ -19,13 +19,13 @@
             theme: {
                 extend: {
                     colors: {
-                        background: 'hsl(var(--background))',
-                        foreground: 'hsl(var(--foreground))',
-                        accent: 'hsl(var(--accent))',
-                        'accent-foreground': 'hsl(var(--accent-foreground))',
-                        muted: 'hsl(var(--muted))',
-                        'muted-foreground': 'hsl(var(--muted-foreground))',
-                        border: 'hsl(var(--border))',
+                        background: 'var(--background)',
+                        foreground: 'var(--foreground)',
+                        accent: 'var(--accent)',
+                        'accent-foreground': 'var(--accent-foreground)',
+                        muted: 'var(--muted)',
+                        'muted-foreground': 'var(--muted-foreground)',
+                        border: 'var(--border)',
                     }
                 }
             }
@@ -44,7 +44,7 @@
         <div class="pt-24 pb-20 px-4 max-w-7xl mx-auto space-y-12">
             
             <!-- Hero / Featured Section -->
-            <section class="relative w-full h-[500px] rounded-3xl overflow-hidden shadow-2xl cursor-pointer group" onclick="handleStartNow()">
+            <section class="relative w-full h-[500px] rounded-3xl overflow-hidden shadow-2xl group">
                 <!-- Background Image Placeholder -->
                 <div class="absolute inset-0 bg-gray-900">
                     <img src="assets/images/front image home page.jpg" 
@@ -58,14 +58,14 @@
                     <h1 class="text-4xl md:text-6xl font-black mb-2 leading-tight">Physics Pro<br>Ultimate</h1>
                     <p class="text-lg text-gray-300 mb-6 max-w-lg">Master A-Level Physics with the most comprehensive revision tool available.</p>
                     
-                    <button onclick="document.getElementById('essential-tools-container').previousElementSibling.scrollIntoView({behavior: 'smooth'})" class="bg-white text-black px-8 py-3 rounded-full font-bold text-sm uppercase tracking-wide hover:bg-gray-100 transition-colors transform hover:scale-105 active:scale-95">
+                    <button onclick="document.getElementById('essential-tools-section').scrollIntoView({behavior: 'smooth'})" class="bg-white text-black px-8 py-3 rounded-full font-bold text-sm uppercase tracking-wide hover:bg-gray-100 transition-colors transform hover:scale-105 active:scale-95 cursor-pointer">
                         Start Learning
                     </button>
                 </div>
             </section>
 
             <!-- Essential Tools Section -->
-            <section>
+            <section id="essential-tools-section">
                 <div class="flex items-center justify-between mb-4 px-2">
                     <h2 class="text-2xl font-bold">Essential Tools</h2>
                     
@@ -273,203 +273,371 @@
                 
                 <div class="glass-card-apple rounded-3xl p-2 divide-y divide-gray-100 dark:divide-white/10">
                     <!-- Topic 1: Measurements & Errors -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 border-2 border-slate-400 rounded-sm"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 border-2 border-slate-400 rounded-sm"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Measurements & Errors</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Units, prefixes, significant figures...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Measurements & Errors" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Measurements & Errors</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Units, prefixes, significant figures...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 2: Particles & Radiation -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 bg-purple-400 rounded-full"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 bg-purple-400 rounded-full"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Particles & Radiation</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Atomic structure, radioactivity...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Particles & Radiation" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Particles & Radiation</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Atomic structure, radioactivity...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 3: Waves -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-2 bg-blue-400 rounded-full"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-2 bg-blue-400 rounded-full"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Waves</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Interference, diffraction, spectrum...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Waves" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Waves</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Interference, diffraction, spectrum...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
-                    </div>
-                    
-                    <!-- Topic 4: Mechanics & Materials -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 border-2 border-green-400 rounded-full"></div>
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Mechanics & Materials</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Forces, motion, energy...</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
-                     <!-- Topic 5: Electricity -->
-                     <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 bg-yellow-400 rounded-sm rotate-45"></div>
+                    <!-- Topic 4: Mechanics & Materials -->
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 border-2 border-green-400 rounded-full"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Mechanics & Materials</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Forces, motion, energy...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Mechanics & Materials" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Electricity</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Circuits, current, voltage...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
+                    </div>
+
+                    <!-- Topic 5: Electricity -->
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 bg-yellow-400 rounded-sm rotate-45"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Electricity</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Circuits, current, voltage...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Electricity" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Topic 6.1: Further Mechanics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 border-2 border-red-400 rounded-full"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 border-2 border-red-400 rounded-full"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Further Mechanics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Circular motion, SHM...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Further Mechanics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Further Mechanics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Circular motion, SHM...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 6.2: Thermal Physics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 bg-orange-400 rounded-full opacity-50"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 bg-orange-400 rounded-full opacity-50"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Thermal Physics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Heat, gases, thermodynamics...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Thermal Physics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Thermal Physics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Heat, gases, thermodynamics...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 7: Fields -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 border-2 border-indigo-400 rounded-full border-dashed"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 border-2 border-indigo-400 rounded-full border-dashed"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Fields & Consequences</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Gravitational, electric, magnetic...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Fields & Consequences" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Fields & Consequences</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Gravitational, electric, magnetic...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 8: Nuclear Physics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-teal-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 bg-teal-400 rounded-full flex items-center justify-center">
-                                <div class="w-2 h-2 bg-white rounded-full"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-teal-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 bg-teal-400 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-white rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Nuclear Physics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Nucleus, binding energy...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Nuclear Physics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
                             </div>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Nuclear Physics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Nucleus, binding energy...</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 9: Astrophysics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-black rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-1 h-1 bg-white rounded-full shadow-[2px_2px_0_white,-3px_4px_0_white]"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-black rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-1 h-1 bg-white rounded-full shadow-[2px_2px_0_white,-3px_4px_0_white]"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Astrophysics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Stars, telescopes, cosmology...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Astrophysics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Astrophysics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Stars, telescopes, cosmology...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 10: Medical Physics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-rose-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 text-rose-500 font-bold flex items-center justify-center text-lg">+</div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-rose-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 text-rose-500 font-bold flex items-center justify-center text-lg">+</div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Medical Physics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Eye, ear, imaging...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Medical Physics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Medical Physics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Eye, ear, imaging...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 11: Engineering Physics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-gray-200 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 border-4 border-gray-500 rounded-full border-t-transparent rotate-45"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-gray-200 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 border-4 border-gray-500 rounded-full border-t-transparent rotate-45"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Engineering Physics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Rotational dynamics, thermodynamics...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Engineering Physics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Engineering Physics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Rotational dynamics, thermodynamics...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 12: Turning Points -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-6 bg-amber-400 rounded-full transform skew-x-12"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-6 bg-amber-400 rounded-full transform skew-x-12"></div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Turning Points</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Electron, relativity, duality...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Turning Points" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Turning Points</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Electron, relativity, duality...</p>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
+                            </div>
                         </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
 
                     <!-- Topic 13: Electronics -->
-                    <div class="flex items-center p-4 hover:bg-gray-50 dark:hover:bg-white/5 rounded-xl transition-colors cursor-pointer group">
-                        <div class="w-12 h-12 bg-cyan-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
-                            <div class="w-6 h-4 border-2 border-cyan-500 flex justify-around items-center">
-                                <div class="w-1 h-full bg-cyan-500"></div>
+                    <div class="topic-item overflow-hidden rounded-2xl transition-all duration-200">
+                        <div class="flex items-center p-4 transition-colors cursor-pointer group">
+                            <div class="w-12 h-12 bg-cyan-100 rounded-xl flex items-center justify-center mr-4 shadow-sm group-hover:scale-105 transition-transform">
+                                <div class="w-6 h-4 border-2 border-cyan-500 flex justify-around items-center">
+                                    <div class="w-1 h-full bg-cyan-500"></div>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-base">Electronics</h3>
+                                <p class="text-xs text-muted-foreground line-clamp-1">Semiconductors, signals...</p>
+                            </div>
+                            <button type="button" class="topic-arrow-btn w-10 h-10 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-300 hover:bg-accent hover:text-white transition-all duration-200 flex items-center justify-center" aria-label="Toggle Electronics" onclick="toggleTopicDropdown(this)">
+                                <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="topic-dropdown hidden px-4 pb-4">
+                            <div class="grid grid-cols-2 gap-2 pt-2">
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video + Note</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Video</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Exam Questions</button>
+                                <button type="button" class="bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 px-3 py-2 rounded-xl text-xs font-semibold hover:bg-accent hover:text-white transition-all duration-200">Notes</button>
                             </div>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-base">Electronics</h3>
-                            <p class="text-xs text-muted-foreground line-clamp-1">Semiconductors, signals...</p>
-                        </div>
-                        <button class="bg-gray-100 dark:bg-white/10 text-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide group-hover:bg-accent group-hover:text-white transition-all">
-                            View
-                        </button>
                     </div>
                 </div>
             </section>
@@ -559,43 +727,5 @@
 
     <!-- JavaScript -->
     <script type="module" src="assets/js/script.js"></script>
-    <script>
-        function handleStartNow() {
-            window.location.href = 'multi-learn-test-hub.html';
-        }
-
-        function handleSampleAnswer(index) {
-            const feedback = document.getElementById('feedback');
-            const options = document.querySelectorAll('.sample-option');
-            
-            // Reset styles
-            options.forEach(opt => {
-                opt.classList.remove('bg-green-100', 'border-green-500', 'bg-red-100', 'border-red-500');
-                opt.querySelector('.w-2.5').classList.remove('opacity-100');
-            });
-            
-            const selected = options[index];
-            selected.querySelector('.w-2.5').classList.add('opacity-100');
-            
-            if (index === 1) { // Correct answer: Decreases
-                selected.classList.add('bg-green-100', 'border-green-500', 'dark:bg-green-900/30');
-                feedback.innerHTML = '<span class="text-green-600 font-bold">Correct!</span> Light slows down in a denser medium, reducing its wavelength.';
-            } else {
-                selected.classList.add('bg-red-100', 'border-red-500', 'dark:bg-red-900/30');
-                feedback.innerHTML = '<span class="text-red-600 font-bold">Incorrect.</span> Try again! Hint: v = fλ.';
-            }
-            feedback.classList.remove('hidden');
-        }
-
-        function scrollSection(containerId, direction) {
-            const container = document.getElementById(containerId);
-            const scrollAmount = 300;
-            if (direction === 'left') {
-                container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-            } else {
-                container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-            }
-        }
-    </script>
 </body>
 </html>

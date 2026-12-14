@@ -1,0 +1,195 @@
+{
+  "id": "02-10-energy-levels-line-spectra",
+  "title": "02.10 · Atomic Energy Levels and Line Spectra",
+  "subtitle": "Read atomic energy diagrams and turn transitions into spectral lines.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.2.3",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-atomic-energies-form-discrete-steps",
+      "title": "1. Atomic energies form discrete steps",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electrons bound to atoms can occupy only specific allowed energy states, not arbitrary values. A stationary level diagram often labels the lowest bound state as the ground state and higher states as excited states. For an isolated atom, the zero of energy is commonly placed at the ionisation limit, so bound-state energies are negative."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-36-level-ladder.svg",
+          "caption": "Bound levels sit below the ionisation limit; the gaps, not the absolute labels, determine photon energies.",
+          "alt": "Energy level ladder with ground excited and ionisation limit",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The vertical position on a drawn level diagram represents energy, not the actual physical height of an electron above the nucleus. The level spacing is frequently non-uniform."
+        },
+        {
+          "type": "callout",
+          "title": "Sign warning",
+          "text": "An energy level of −3.4 eV is higher than a level of −13.6 eV because it is less negative."
+        }
+      ]
+    },
+    {
+      "id": "2-emission-a-downward-transition",
+      "title": "2. Emission: a downward transition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When an electron falls from a higher-energy state \\(E_i\\) to a lower-energy state \\(E_f\\), the atom can emit a photon whose energy equals the difference. Photon frequency and wavelength are determined by that difference."
+        },
+        {
+          "type": "equation",
+          "latex": "hf=E_i-E_f\\qquad(E_i>E_f)",
+          "label": "Energy of an emitted photon"
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda=\\frac{hc}{E_i-E_f}",
+          "label": "Photon wavelength for a downward transition"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-37-emission-arrows.svg",
+          "caption": "The arrow points downward on the energy diagram; the emitted photon carries the missing energy.",
+          "alt": "Downward atomic transition with emitted photon and energy gap",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — a hydrogen-like transition",
+          "problem": "An electron falls from −3.40 eV to −13.60 eV. Find the emitted photon energy in eV and J.",
+          "steps": [
+            {
+              "title": "1. Subtract final from initial",
+              "detail": "\\(\\Delta E=(-3.40)-(-13.60)=10.20\\,\\mathrm{eV}\\)."
+            },
+            {
+              "title": "2. Convert to joules",
+              "detail": "\\(10.20\\times1.602\\times10^{-19}=1.634\\times10^{-18}\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\(10.20\\,\\mathrm{eV}=1.63\\times10^{-18}\\,\\mathrm J\\).",
+          "meaning": "Subtracting two negative energy levels gives a positive photon energy."
+        }
+      ]
+    },
+    {
+      "id": "3-absorption-an-upward-transition",
+      "title": "3. Absorption: an upward transition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An atom absorbs a photon when the photon energy matches an allowed upward transition, subject to relevant transition selection rules. A photon with insufficient energy cannot excite that transition. A sufficiently energetic photon may ionise an atom if its energy exceeds the ionisation energy from the starting level."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-38-absorption-emission.svg",
+          "caption": "Absorption is an upward jump; emission is a downward jump. The same gap corresponds to the same photon energy.",
+          "alt": "Side-by-side upward and downward arrow energy level diagrams",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Atoms can absorb selected wavelengths from continuous light, leaving dark absorption lines. They can also emit particular wavelengths, producing bright emission lines against a dark background."
+        },
+        {
+          "type": "callout",
+          "title": "Avoid a false rule",
+          "text": "Not every arbitrary photon energy is absorbed by a bound-to-bound transition. Photon absorption depends on available levels and permitted transitions."
+        }
+      ]
+    },
+    {
+      "id": "4-what-an-emission-line-spectrum-reveals",
+      "title": "4. What an emission line spectrum reveals",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If atoms were able to emit any energy, they would produce a continuous distribution of wavelengths from electronic transitions. Instead, a low-density excited gas emits discrete bright spectral lines. This is evidence for quantised energy levels."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-39-spectral-barcode.svg",
+          "caption": "A spectrum behaves like an element’s optical barcode: only energy differences allowed by its atomic structure appear.",
+          "alt": "Bright line emission barcode with four labelled wavelengths",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Different elements have different electronic level structures, so their spectral lines differ. Astronomers use this to identify elements in stars and nebulae, subject to effects such as temperature, pressure and Doppler shifts."
+        },
+        {
+          "type": "callout",
+          "title": "Evidence argument",
+          "text": "Discrete lines → discrete photon energies → discrete atomic energy differences. State the full chain in an explanation."
+        }
+      ]
+    },
+    {
+      "id": "5-using-a-diffraction-grating",
+      "title": "5. Using a diffraction grating",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A diffraction grating separates light by wavelength. Looking at light from an excited gas through a grating reveals discrete coloured lines, while white light produces a much more continuous rainbow. You do not need to memorise every hydrogen wavelength for this lesson."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use \\(E=hf=hc/\\lambda\\) with level gaps expressed consistently in joules. If level energies are given in eV, subtract them in eV first and convert the gap once."
+        },
+        {
+          "type": "example",
+          "title": "Worked example — emitted wavelength",
+          "problem": "A transition releases 2.50 eV. Calculate its wavelength in vacuum.",
+          "steps": [
+            {
+              "title": "1. Convert the energy",
+              "detail": "\\(\\Delta E=2.50\\times1.602\\times10^{-19}=4.005\\times10^{-19}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "2. Use photon equation",
+              "detail": "\\(\\lambda=hc/\\Delta E\\)."
+            },
+            {
+              "title": "3. Substitute",
+              "detail": "\\(\\lambda=(6.63\\times10^{-34})(3.00\\times10^8)/(4.005\\times10^{-19})\\)."
+            }
+          ],
+          "answer": "\\(\\lambda\\approx4.97\\times10^{-7}\\,\\mathrm m=497\\,\\mathrm{nm}\\).",
+          "meaning": "This photon is in the visible region, near blue-green light."
+        }
+      ]
+    },
+    {
+      "id": "6-quick-checks",
+      "title": "6. Quick checks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "The difference between levels, not their individual signs, gives photon energy.",
+            "Downward transition → emission. Upward transition → absorption.",
+            "Shorter wavelength corresponds to larger photon energy.",
+            "Discrete spectral lines provide evidence for discrete electronic energy states.",
+            "An atom may reach the ground state in a cascade and emit several photons."
+          ]
+        }
+      ]
+    }
+  ]
+}

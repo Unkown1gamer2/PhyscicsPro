@@ -1,0 +1,121 @@
+{
+  "id": "11-12-pv-diagrams-and-cycles",
+  "title": "11.12 · p–V Diagrams, Work and Cycles",
+  "subtitle": "Estimate work by areas and interpret clockwise engine loops.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-p-v-graph-is-a-mechanical-energy-map",
+      "title": "1. A p–V graph is a mechanical energy map",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plot gas pressure vertically and gas volume horizontally. The area under a quasi-static expansion curve is work done by the gas. AQA expects students to estimate this area by counting grid squares or using an appropriate approximation when the pressure changes, rather than needing an integration formula. One pascal times one cubic metre equals one joule: \\(\\mathrm{Pa\\,m^3}=\\mathrm J\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-34-pv-work-area.svg",
+          "caption": "The shaded p–V area has energy units, not pressure or volume units.",
+          "alt": "Fill the area under the curve with energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "W\\;\\text{is the signed area under the p–V path}",
+          "label": "Area method for boundary work"
+        },
+        {
+          "type": "definition",
+          "term": "Indicator diagram",
+          "text": "A measured pressure–volume plot for an engine cylinder over its operating cycle."
+        }
+      ]
+    },
+    {
+      "id": "section-02-closed-loops-show-net-engine-work",
+      "title": "2. Closed loops show net engine work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After one complete thermodynamic cycle the state of the gas returns to its starting point, so its total change in internal energy is zero. However, the gas may have done positive work during expansion and received negative work during compression. The net work done by the gas per cycle equals the area enclosed by the loop. A clockwise loop gives positive net work by the gas; an anticlockwise loop corresponds to net work done on the gas."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-35-pv-cycle-clockwise.svg",
+          "caption": "Enclosed p–V loop area = net work per cycle.",
+          "alt": "A clockwise loop can deliver shaft work",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Rectangular indicator loop",
+          "problem": "A clockwise rectangular p–V cycle varies from 0.0020 to 0.0060 m³, with top pressure 250 kPa and bottom pressure 100 kPa. Find net work.",
+          "steps": [
+            {
+              "title": "Compute side lengths",
+              "detail": "\\(\\Delta V=0.0040\\,\\mathrm{m^3},\\quad \\Delta p=150\\,000\\,\\mathrm{Pa}\\)."
+            },
+            {
+              "title": "Multiply rectangle area",
+              "detail": "\\(W_{\\mathrm{net}}=\\Delta p\\Delta V=(150\\,000)(0.0040)=600\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "600\\,\\mathrm J\\text{ per cycle}",
+          "meaning": "Loop orientation sets the sign; for clockwise it is positive work output."
+        }
+      ]
+    },
+    {
+      "id": "section-03-estimate-real-curved-cycle-areas",
+      "title": "3. Estimate real curved-cycle areas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Engine indicator loops are usually curved rather than perfect rectangles. To estimate net work from an exam graph, count full enclosed squares, combine partial squares, then multiply by the pressure and volume scales per square. The p–V scale is critical: a graph using pressure in kPa and volume in litres gives one joule per (kPa × L) because 1000 Pa × 0.001 m³ = 1 J."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-36-pv-grid-count.svg",
+          "caption": "Multiply estimated enclosed grid squares by the physical area represented by each square.",
+          "alt": "Counting squares turns a diagram into joules",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Estimate with grid squares",
+          "problem": "An indicator diagram encloses 32 grid squares. Pressure is shown vertically, at 20 kPa per square; volume is horizontal, at 0.10 L per square. Estimate the net work per cycle.",
+          "steps": [
+            {
+              "title": "Work for one square",
+              "detail": "\\((20\\,\\mathrm{kPa})(0.10\\,\\mathrm L)=2.0\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Total loop work",
+              "detail": "\\(W\\approx32\\times2.0=64\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "W\\approx64\\,\\mathrm J\\text{ per cycle}",
+          "meaning": "The area method works even when the curve is irregular; never confuse axis direction."
+        },
+        {
+          "type": "callout",
+          "title": "Cycle identity",
+          "text": "For any complete cycle, \\(\\Delta U=0\\). The first law therefore gives net heating transfer \\(Q_{\\mathrm{net}}=W_{\\mathrm{net}}\\); some heat input must generally leave through the colder sink."
+        }
+      ]
+    }
+  ]
+}

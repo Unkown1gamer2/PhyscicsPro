@@ -1,0 +1,107 @@
+{
+  "id": "10-05-hearing-loss",
+  "title": "10.5 · Hearing Loss and Frequency Response",
+  "subtitle": "Interpret threshold shifts, noise injury and age-related changes.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.2.3",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-what-an-audiogram-represents",
+      "title": "1. What an audiogram represents",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An audiogram plots the hearing threshold for different sound frequencies, usually in hearing level (dB HL). Values below the usual reference threshold indicate that higher sound levels are required for detection. Threshold shifts can vary strongly with frequency. Unlike an equal-loudness contour for typical listeners, an audiogram records an individual listener’s measured threshold relative to reference normal-hearing thresholds."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-13-hearing-audiogram.svg",
+          "caption": "Hearing thresholds are conventionally displayed with larger dB HL values lower on the page.",
+          "alt": "A dip on an audiogram means worse sensitivity",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Hearing loss",
+          "text": "Reduced sensitivity for sound, described by the extra level needed for detection relative to the chosen normal-hearing reference."
+        }
+      ]
+    },
+    {
+      "id": "section-02-noise-exposure-and-age-changes",
+      "title": "2. Noise exposure and age changes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Prolonged or intense noise exposure can leave a permanent rise in detection threshold, commonly affecting high frequencies and sometimes giving a notch near several kilohertz. Age-associated hearing loss often becomes most noticeable at the high-frequency end. On equal-loudness curves, reduced sensitivity means more intensity is required for the same perceived loudness at affected frequencies. AQA does not require the microscopic physiological details of the deterioration."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-14-hearing-shift.svg",
+          "caption": "More intense sounds may be needed to make high frequencies equally loud.",
+          "alt": "Damaged sensitivity shifts the required level upwards",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Specify which frequencies are affected; do not claim hearing loss is always uniform.",
+            "Distinguish a changed threshold from a change in the source sound intensity.",
+            "A hearing aid can amplify selected frequencies but cannot restore destroyed receptor structures."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-interpret-noise-measurements-responsibly",
+      "title": "3. Interpret noise measurements responsibly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An unweighted sound intensity value, a dBA reading and an individual audiogram answer different questions. Use dBA for an approximate frequency-weighted environmental noise measurement, equal-loudness contours for perceived loudness comparisons, and an audiogram for a listener’s measured hearing sensitivity. Measurements are not automatically safe merely because a single number seems moderate: exposure duration and individual circumstances also matter."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-15-hearing-protection.svg",
+          "caption": "Protection reduces the energy reaching the ear, particularly in loud environments.",
+          "alt": "Exposure depends on intensity and duration",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "A threshold increase",
+          "problem": "At a particular frequency, a listener needs an intensity 100 times the reference threshold. Express the threshold change in dB.",
+          "steps": [
+            {
+              "title": "Level difference",
+              "detail": "\\(\\Delta L=10\\log_{10}100\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(\\Delta L=20\\,\\mathrm{dB}\\)."
+            }
+          ],
+          "answer": "20\\,\\mathrm{dB}",
+          "meaning": "This is a change in sensitivity measured at the chosen frequency."
+        },
+        {
+          "type": "callout",
+          "title": "Exam focus",
+          "text": "Describe the changed equal-loudness or hearing-threshold curve; a microscopic explanation of hearing damage is outside this AQA subsection."
+        }
+      ]
+    }
+  ]
+}

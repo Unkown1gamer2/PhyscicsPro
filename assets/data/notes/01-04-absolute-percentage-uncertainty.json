@@ -1,0 +1,263 @@
+{
+  "id": "01-04-absolute-percentage-uncertainty",
+  "title": "01.4 · Absolute, Fractional and Percentage Uncertainty",
+  "subtitle": "Put an honest range around your reading and express how big that range really is.",
+  "topic": "Measurements and Their Errors",
+  "year": "1",
+  "spec": "3.1.2",
+  "readingMinutes": 21,
+  "reviewStatus": "Original Physics Pro learning material; curriculum mapping checked against the AQA 7408 specification",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.1",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/measurements-and-their-errors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-every-measurement-has-a-range-of-plausible-values",
+      "title": "1. Every measurement has a range of plausible values",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A result is never infinitely exact. If a length is reported as \\((125.0\\pm0.5)\\,\\mathrm{mm}\\), the best estimate is 125.0 mm and the stated absolute uncertainty is 0.5 mm. The associated interval is 124.5–125.5 mm; it is not a claim that the true value is guaranteed to be within those limits."
+        },
+        {
+          "type": "definition",
+          "term": "Absolute uncertainty",
+          "text": "The stated uncertainty in the same unit as the measured quantity, written with a ± sign."
+        },
+        {
+          "type": "definition",
+          "term": "Fractional uncertainty",
+          "text": "Absolute uncertainty divided by the magnitude of the measured value; it has no unit."
+        },
+        {
+          "type": "definition",
+          "term": "Percentage uncertainty",
+          "text": "Fractional uncertainty multiplied by 100%, allowing different scales of measurement to be compared."
+        },
+        {
+          "type": "equation",
+          "latex": "u_\\mathrm{fractional}=\\frac{\\Delta x}{|x|}",
+          "label": "Fractional uncertainty"
+        },
+        {
+          "type": "equation",
+          "latex": "u_\\%=\\frac{\\Delta x}{|x|}\\times100\\%",
+          "label": "Percentage uncertainty"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-09-uncertainty-interval.svg",
+          "caption": "The measured value is the centre of a stated interval, not a perfectly exact point.",
+          "alt": "Number line showing best estimate 12.5 centimetres and plus or minus 0.2 cm interval.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Language check",
+          "text": "Uncertainty describes how well a result is known; it is not automatically the same as the actual error. The actual error requires knowledge of the true or reference value."
+        }
+      ]
+    },
+    {
+      "id": "2-reading-uncertainty-from-a-scale",
+      "title": "2. Reading uncertainty from a scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A common introductory estimate for a single analogue scale reading is ±half the smallest scale division, provided the mark can genuinely be interpolated and no bigger effect dominates. For a digital display, ±one unit of the least significant displayed digit is a common initial estimate. These are working conventions, not universal laws: instrument specifications and method effects can justify different values."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-10-analogue-digital.svg",
+          "caption": "Resolution informs the starting uncertainty estimate; method and instrument specification determine whether more is needed.",
+          "alt": "Analogue ruler with 1 mm marks and a digital display with final digit highlighted.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "If a length is measured by subtracting two ruler positions, the uncertainties from *both endpoint readings* may need to be counted. For example, two independent readings each estimated at ±0.5 mm give a worst-case length uncertainty of ±1.0 mm. Measuring directly from a reliable zero mark may use a different estimate, depending on the setup."
+        },
+        {
+          "type": "example",
+          "title": "Worked example: percentage uncertainty in length",
+          "problem": "A measured length is \\((48.0\\pm0.5)\\,\\mathrm{mm}\\). Find the percentage uncertainty.",
+          "steps": [
+            {
+              "title": "1. Use the definition",
+              "detail": "\\(u_\\%=\\Delta x/x\\times100\\%\\)."
+            },
+            {
+              "title": "2. Substitute",
+              "detail": "\\(u_\\%=0.5/48.0\\times100\\%=1.0417\\%\\)."
+            },
+            {
+              "title": "3. Round appropriately",
+              "detail": "\\(u_\\%\\approx1.0\\%\\)."
+            }
+          ],
+          "answer": "Approximately 1.0%",
+          "meaning": "An absolute uncertainty of 0.5 mm is small compared with a 48 mm measurement."
+        },
+        {
+          "type": "callout",
+          "title": "Don’t assume",
+          "text": "A digital display showing 0.01 g does NOT guarantee that the balance’s overall uncertainty is exactly ±0.01 g. Check the instrument and method."
+        }
+      ]
+    },
+    {
+      "id": "3-repeating-a-measurement",
+      "title": "3. Repeating a measurement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Repeated readings help identify random scatter and estimate a representative value. A simple A-level approach is to calculate the mean of sensible repeated readings and use half the range as an estimate of scatter when appropriate."
+        },
+        {
+          "type": "equation",
+          "latex": "\\bar x=\\frac{x_1+x_2+\\cdots+x_n}{n}",
+          "label": "Mean of n repeat readings"
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta x_\\mathrm{scatter}\\approx\\frac{x_\\mathrm{max}-x_\\mathrm{min}}{2}",
+          "label": "Half-range estimate of scatter"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-11-repeated-readings.svg",
+          "caption": "A cluster of results has both a centre (mean) and a spread (range).",
+          "alt": "Dot plot showing five repeated length readings with mean and half range.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example: mean and half-range uncertainty",
+          "problem": "Five readings in mm are 24.8, 24.9, 25.0, 24.9 and 25.1. Calculate their mean and half range.",
+          "steps": [
+            {
+              "title": "1. Calculate the mean",
+              "detail": "\\(\\bar x=(24.8+24.9+25.0+24.9+25.1)/5=24.94\\,\\mathrm{mm}\\)."
+            },
+            {
+              "title": "2. Find the range",
+              "detail": "\\(25.1-24.8=0.3\\,\\mathrm{mm}\\)."
+            },
+            {
+              "title": "3. Take half the range",
+              "detail": "\\(\\Delta x\\approx0.15\\,\\mathrm{mm}\\)."
+            }
+          ],
+          "answer": "Mean 24.94 mm; half-range estimate ±0.15 mm.",
+          "meaning": "This describes the observed scatter only. It does not automatically include systematic bias or all instrument limitations."
+        },
+        {
+          "type": "paragraph",
+          "text": "When reporting the result, also consider the instrument resolution and other recognised uncertainties. If several sources apply, the method of combination must be appropriate; half the range alone is not a guarantee of overall accuracy."
+        },
+        {
+          "type": "callout",
+          "title": "Important qualification",
+          "text": "Half the range is a simple classroom uncertainty estimate, not a universal statistical rule. For some investigations a teacher or instrument specification may require a different approach."
+        }
+      ]
+    },
+    {
+      "id": "4-percentage-uncertainty-explains-significance",
+      "title": "4. Percentage uncertainty explains significance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The same absolute uncertainty has different importance depending on the magnitude of the reading. An uncertainty of ±0.2 cm is 20% of a 1.0 cm object, but only 0.2% of a 100 cm object. This is why measuring a longer total distance can improve relative precision."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Measurement",
+            "Absolute uncertainty",
+            "Percentage uncertainty"
+          ],
+          "rows": [
+            [
+              "1.0 cm",
+              "±0.2 cm",
+              "20%"
+            ],
+            [
+              "10.0 cm",
+              "±0.2 cm",
+              "2%"
+            ],
+            [
+              "100.0 cm",
+              "±0.2 cm",
+              "0.2%"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-12-percentage-uncertainty.svg",
+          "caption": "The same uncertainty bar takes up a smaller fraction of a larger measurement.",
+          "alt": "Three blue length bars with same uncertainty caps and differing magnitudes.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Fractional or percentage uncertainties must be calculated from the *magnitude* of the measured quantity. Be cautious near zero, because relative uncertainty becomes large and may be unhelpful there."
+        }
+      ]
+    },
+    {
+      "id": "5-expressing-uncertainty-on-a-graph",
+      "title": "5. Expressing uncertainty on a graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Error bars are a visual way to show the uncertainty associated with plotted data. A vertical error bar spanning \\(y\\pm\\Delta y\\) is positioned at the corresponding x-value. Horizontal error bars may be used when x also has an uncertainty."
+        },
+        {
+          "type": "paragraph",
+          "text": "Error bars do not prove that the real value is inside them. Their meaning depends on how the uncertainty estimate was obtained. They do, however, make visible whether a proposed straight-line trend is consistent with the plotted uncertainty ranges."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/01-13-error-bars-intro.svg",
+          "caption": "Each vertical bar displays a range of plausible values for y at one measured x.",
+          "alt": "Straight-line graph with vertical error bars drawn on blue data points.",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Axis labelling",
+          "text": "Always include units on graph axes. A point at “5” is meaningless unless we know whether it represents seconds, metres or another quantity."
+        }
+      ]
+    },
+    {
+      "id": "6-exam-ready-checklist",
+      "title": "6. Exam-ready checklist",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Absolute uncertainty: same unit as the measurement, written with ±.",
+            "Fractional uncertainty: absolute uncertainty divided by the value’s magnitude.",
+            "Percentage uncertainty: fractional uncertainty multiplied by 100%.",
+            "Instrument resolution is only one possible component of total uncertainty.",
+            "Repeated measurements reveal scatter, but cannot eliminate systematic error.",
+            "Graph error bars represent stated uncertainty ranges, not guaranteed limits."
+          ]
+        }
+      ]
+    }
+  ]
+}

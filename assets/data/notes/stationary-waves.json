@@ -1,0 +1,391 @@
+{
+  "id": "stationary-waves",
+  "title": "Stationary Waves",
+  "subtitle": "How superposition produces a fixed pattern of nodes and antinodes, and why stretched strings only vibrate in certain modes.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.1.3",
+  "readingMinutes": 18,
+  "sections": [
+    {
+      "id": "formation",
+      "title": "1. How stationary waves form",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A stationary wave is a pattern that oscillates without travelling along the medium as a whole. Its nodes remain at fixed positions, while points between the nodes move up and down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine sending a wave down a stretched string towards a fixed end. The wave reflects and travels back along the string. When the outgoing and reflected waves have the same frequency and similar amplitude, they overlap. At certain frequencies, their superposition produces a stable pattern of nodes and antinodes."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Both component waves have the same frequency and travel in opposite directions.",
+            "The displacement at any position is the sum of the two instantaneous displacements (the principle of superposition).",
+            "The resulting pattern does not move from one end of the string to the other. Instead, the displacement at each point oscillates over time."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/superposition.svg",
+          "caption": "Two equal-frequency waves travelling in opposite directions can add to a stationary pattern. The plot shows one instant; the resultant changes with time while its nodes stay fixed.",
+          "alt": "Graph showing right- and left-moving waves and their resultant at one instant, with fixed nodes.",
+          "width": 760,
+          "height": 290
+        },
+        {
+          "type": "subheading",
+          "text": "Why are the nodes stationary?"
+        },
+        {
+          "type": "paragraph",
+          "text": "At a node, the two travelling waves always arrive in opposite phase: when one would displace the medium upwards, the other would displace it downwards by the same amount. Their displacements cancel at every instant. At an antinode, they reinforce each other and the vibration amplitude is greatest."
+        },
+        {
+          "type": "callout",
+          "title": "AQA explanation tip",
+          "text": "Describe two waves of equal frequency travelling in opposite directions, then explicitly mention superposition and fixed nodes/antinodes. Simply writing “the waves interfere” misses the physical mechanism."
+        }
+      ]
+    },
+    {
+      "id": "nodes",
+      "title": "2. Nodes, antinodes and phase",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "What the terms mean"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Node: a point in a stationary wave where the amplitude of vibration is always zero.",
+            "Antinode: a point where the amplitude of vibration is maximum.",
+            "Adjacent nodes are separated by half a wavelength, \\(\\lambda/2\\).",
+            "A node and the nearest antinode are separated by a quarter of a wavelength, \\(\\lambda/4\\)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Particles between one pair of adjacent nodes oscillate in phase. Particles in neighbouring loops oscillate in antiphase: when one loop moves upwards, the next moves downwards. At a node there is no oscillation, so it is not meaningful to assign a vibration phase there."
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{adjacent nodes: } d=\\frac{\\lambda}{2}",
+          "label": null
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{node to nearest antinode: } d=\\frac{\\lambda}{4}",
+          "label": null
+        },
+        {
+          "type": "callout",
+          "title": "Common mix-up",
+          "text": "The shape drawn above and below the equilibrium line represents two different instants, not two waves moving in opposite directions. A stationary wave is a changing oscillation, not a rigid sine-shaped object."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "3. Progressive waves versus stationary waves",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Property",
+            "Progressive wave",
+            "Stationary wave"
+          ],
+          "rows": [
+            [
+              "Pattern",
+              "Travels through the medium",
+              "Remains in the same position"
+            ],
+            [
+              "Amplitude",
+              "Uniform in an ideal undamped wave",
+              "Changes with position; zero at nodes"
+            ],
+            [
+              "Energy",
+              "Transfers energy along the medium",
+              "No net energy transfer along the standing pattern"
+            ],
+            [
+              "Phase",
+              "Varies continuously with position",
+              "Same within one loop; opposite between adjacent loops"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each travelling wave carries energy, but in a stationary pattern their energy flows in opposite directions and there is no net transfer along the string. Energy is still present: the string alternates between kinetic energy and elastic potential energy as it vibrates."
+        },
+        {
+          "type": "callout",
+          "title": "Important distinction",
+          "text": "“No net energy transfer” does not mean “no energy”. Individual sections of a vibrating string still store and exchange energy."
+        }
+      ]
+    },
+    {
+      "id": "harmonics",
+      "title": "4. Harmonics on a string fixed at both ends",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A string fixed at both ends cannot have a displacement at either end, so both ends must be nodes. Only patterns that fit an exact whole number of half-wavelengths between the ends are possible. These allowed patterns are the harmonics."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/string-harmonics.svg",
+          "caption": "First, second and third harmonics of a string fixed at both ends. Every blue dot is a node. The sketch shows one instant of maximum displacement.",
+          "alt": "Three harmonic patterns of a fixed string: one, two and three loops, with labelled nodes.",
+          "width": 740,
+          "height": 345
+        },
+        {
+          "type": "paragraph",
+          "text": "For the first harmonic, the string contains one half-wavelength. In the second harmonic, it contains two half-wavelengths; in the third, three. The displacement has one antinode per loop."
+        },
+        {
+          "type": "equation",
+          "latex": "L=\\frac{n\\lambda_n}{2}\\qquad (n=1,2,3,\\ldots)",
+          "label": "Allowed wavelengths on a fixed string"
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda_n=\\frac{2L}{n}\\qquad f_n=\\frac{nv}{2L}",
+          "label": "Allowed harmonic frequencies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here, \\(L\\) is the vibrating string length, \\(n\\) is the harmonic number, \\(v\\) is the travelling-wave speed on the string, and \\(f_n\\) is the frequency of the nth harmonic. The first harmonic has the lowest allowed frequency; the second and third harmonics have twice and three times its frequency."
+        },
+        {
+          "type": "callout",
+          "title": "Naming for AQA",
+          "text": "Use “first harmonic”, “second harmonic” and “third harmonic” in your written answers. These are the terms used in the current AQA specification."
+        }
+      ]
+    },
+    {
+      "id": "string-equation",
+      "title": "5. Frequency, tension and mass per unit length",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a stretched string, the speed of transverse waves depends on the tension and the mass per unit length. Increasing the tension makes waves travel faster; making the string heavier per metre makes them travel more slowly."
+        },
+        {
+          "type": "equation",
+          "latex": "v=\\sqrt{\\frac{T}{\\mu}}",
+          "label": "Wave speed on a stretched string"
+        },
+        {
+          "type": "equation",
+          "latex": "f_1=\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}",
+          "label": "First-harmonic frequency"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "\\(T\\): tension in newtons (N).",
+            "\\(\\mu\\): mass per unit length in kilograms per metre (kg m\\(^{-1}\\)).",
+            "\\(L\\): vibrating length between the fixed ends in metres (m).",
+            "\\(f_1\\): frequency of the first harmonic in hertz (Hz)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These relationships predict that the first-harmonic frequency is inversely proportional to string length, proportional to the square root of tension, and inversely proportional to the square root of mass per unit length, provided the other variables stay constant."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Halve the vibrating length: the first-harmonic frequency doubles.",
+            "Multiply the tension by four: the first-harmonic frequency doubles.",
+            "Multiply the mass per unit length by four: the first-harmonic frequency halves."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Units matter",
+          "text": "To calculate \\(\\mu\\), divide string mass in kilograms by its length in metres. Convert grams to kilograms before substituting."
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "title": "6. Stationary waves with sound and microwaves",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Microwaves"
+        },
+        {
+          "type": "paragraph",
+          "text": "A microwave transmitter sends radiation towards a reflecting surface. The reflected radiation overlaps with the incoming microwaves, creating a stationary pattern between the transmitter and reflector. A receiver moved along this line detects alternating strong and weak signals."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/microwave-stationary.svg",
+          "caption": "Schematic of reflected microwaves and a movable detector. Signal maxima and minima repeat with a spacing of half a wavelength in an ideal standing-wave region.",
+          "alt": "Microwave transmitter facing a metal reflector with a movable receiver between them.",
+          "width": 760,
+          "height": 265
+        },
+        {
+          "type": "paragraph",
+          "text": "In ideal conditions, the distance between consecutive maxima, or consecutive minima, is \\(\\lambda/2\\). The detector therefore measures a spacing \\(d\\), giving \\(\\lambda=2d\\). The positions of electric-field maxima and minima depend on the boundary conditions, so describe the measured signal rather than assuming a particular position at the reflecting plate."
+        },
+        {
+          "type": "subheading",
+          "text": "Sound"
+        },
+        {
+          "type": "paragraph",
+          "text": "A loudspeaker and a reflecting surface can produce incident and reflected sound waves. A microphone moved through the air detects positions where the pressure variation is large or small. In a resonance tube, reflections can create stationary waves at certain frequencies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Be careful about the type of node being measured. Sound is longitudinal: a displacement node is a position where air particles hardly move, whereas a pressure node is a position where the pressure variation is minimal. Pressure nodes and displacement antinodes occur at the same locations."
+        },
+        {
+          "type": "callout",
+          "title": "Practical interpretation",
+          "text": "With either microwaves or sound, identify what the detector measures before calling a maximum or minimum a “node”. The relevant amplitude may be displacement, pressure or electric field."
+        }
+      ]
+    },
+    {
+      "id": "practical",
+      "title": "7. Required practical 1 — stretched string",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AQA Required practical 1 investigates how the frequency of a stationary-wave pattern on a stretched string varies with length, tension and mass per unit length. A signal generator and mechanical vibrator are often used to drive the string, with a pulley and hanging masses providing the tension."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "To test length: keep tension and string type constant; adjust the vibrating length and identify the first-harmonic frequency.",
+            "To test tension: keep length and string type constant; adjust the hanging mass, using \\(T\\approx mg\\) where appropriate.",
+            "To test mass per unit length: use strings of different known linear densities while controlling length and tension.",
+            "Look for a clear, stable first-harmonic pattern (nodes at both ends and one antinode) before recording the frequency.",
+            "Take repeated measurements and account for length measurement uncertainty, resonance judgement, and friction at the pulley."
+          ]
+        },
+        {
+          "type": "equation",
+          "latex": "f_1\\propto\\frac{1}{L},\\qquad f_1\\propto\\sqrt{T},\\qquad f_1\\propto\\frac{1}{\\sqrt{\\mu}}",
+          "label": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Useful graph tests include plotting first-harmonic frequency against \\(1/L\\) with fixed \\(T,\\mu\\), or plotting \\(f_1^2\\) against \\(T\\) with fixed \\(L,\\mu\\). If the model holds and systematic effects are small, these plots should be approximately linear."
+        },
+        {
+          "type": "callout",
+          "title": "Accuracy",
+          "text": "A clear source of error is that the true tension may differ slightly from the hanging weight because of pulley friction. A measured node may also have some motion because the resonance is not perfect."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "8. Fully worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Worked example 1 — wave speed on a string",
+          "problem": "A string fixed at both ends has a vibrating length of 1.20 m. It produces a first-harmonic stationary wave at 50.0 Hz. Find the speed of waves travelling along the string.",
+          "steps": [
+            {
+              "title": "Identify the harmonic",
+              "detail": "The first harmonic has one half-wavelength between the fixed ends. Therefore \\(\\lambda=2L\\)."
+            },
+            {
+              "title": "Find the wavelength",
+              "detail": "\\(\\lambda=2\\times1.20=2.40\\ \\mathrm{m}\\)."
+            },
+            {
+              "title": "Apply the wave equation",
+              "detail": "\\(v=f\\lambda=50.0\\times2.40=120\\ \\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(v=120\\ \\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "The wave speed concerns travelling waves on the string. The stationary wave pattern itself does not move along the string."
+        },
+        {
+          "type": "example",
+          "title": "Worked example 2 — tension and first harmonic",
+          "problem": "A string is 0.800 m long and has a mass per unit length of 2.50 × 10⁻³ kg m⁻¹. The tension is 40.0 N. Calculate its first-harmonic frequency.",
+          "steps": [
+            {
+              "title": "Write the relevant relationship",
+              "detail": "\\(f_1=\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}\\)."
+            },
+            {
+              "title": "Substitute in SI units",
+              "detail": "\\(f_1=\\frac{1}{2(0.800)}\\sqrt{\\frac{40.0}{2.50\\times10^{-3}}}\\)."
+            },
+            {
+              "title": "Calculate the wave speed first, if preferred",
+              "detail": "\\(v=\\sqrt{16000}=126.5\\ \\mathrm{m\\,s^{-1}}\\) (to four significant figures)."
+            },
+            {
+              "title": "Calculate the frequency",
+              "detail": "\\(f_1=\\frac{126.49}{1.60}=79.1\\ \\mathrm{Hz}\\) (three significant figures)."
+            }
+          ],
+          "answer": "\\(f_1=79.1\\ \\mathrm{Hz}\\)",
+          "meaning": "Increasing the tension raises the wave speed. Since the first-harmonic wavelength is fixed by the string length, the frequency increases as well."
+        }
+      ]
+    },
+    {
+      "id": "exam-tips",
+      "title": "9. Common mistakes and quick recap",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Do not say stationary waves move along the string. Individual particles oscillate, but the pattern stays in the same place.",
+            "Do not confuse the node-to-node distance with a full wavelength; it equals \\(\\lambda/2\\).",
+            "Do not use the distance from a node to the nearest antinode as \\(\\lambda/2\\); it equals \\(\\lambda/4\\).",
+            "Remember that neighbouring loops vibrate in antiphase, while points within one loop vibrate in phase.",
+            "Only use the stretched-string frequency equation for the appropriate string model; sound columns have different boundary conditions.",
+            "In the first-harmonic equation, \\(\\mu\\) means mass per unit length, not total string mass."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The essential chain of reasoning is: two opposite-travelling waves superpose → some positions always cancel → fixed nodes and antinodes form → the boundary conditions on a string restrict the allowed wavelengths → the allowed wavelengths and wave speed determine the harmonic frequencies."
+        },
+        {
+          "type": "callout",
+          "title": "Next step",
+          "text": "When this explanation feels clear, practise the subject using the Exam Questions or MultiLearn sections already in Physics Pro. This Notes page is intended for learning, not another question bank."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "AQA A-level Physics (7408), Waves, section 3.3.1.3",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    },
+    {
+      "name": "AQA Required practical 1 overview",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/practical-assessment"
+    }
+  ],
+  "reviewStatus": "Draft — requires final educational and UI review before public release",
+  "build": "v10"
+}

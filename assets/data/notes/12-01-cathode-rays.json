@@ -1,0 +1,112 @@
+{
+  "id": "12-01-cathode-rays",
+  "title": "12.1 · Cathode Rays and Discharge Tubes",
+  "subtitle": "The low-pressure beam that made the electron discoverable.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.1.1",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-evidence-that-atoms-contain-smaller-parts",
+      "title": "1. The evidence that atoms contain smaller parts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine a glass discharge tube in which most of the air has been removed. Apply a high potential difference between a cathode and an anode: the small amount of gas left becomes ionised, and electrons emitted from the negative cathode produce a beam called cathode rays. The cathode-ray beam can make a fluorescent screen glow and cast sharp shadows of obstacles. The important historical result was that the beam behaves as moving particles rather than an ordinary ray of light."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-01-cathode-tube.svg",
+          "caption": "Electrons leave the cathode, pass through the apparatus, and make a phosphor screen fluoresce.",
+          "alt": "A beam born inside a low-pressure tube",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Cathode rays",
+          "text": "A stream of electrons emitted from the cathode in an evacuated or low-pressure discharge tube."
+        },
+        {
+          "type": "callout",
+          "title": "Keep the history precise",
+          "text": "The rays were first investigated before the electron was established as a subatomic particle. Their subsequent deflection in fields helped settle their identity."
+        }
+      ]
+    },
+    {
+      "id": "section-02-three-observations-that-identify-the-beam",
+      "title": "2. Three observations that identify the beam",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fluorescent screen locates where the beam arrives. The shadow of a metal object shows that the beam approximately travels in straight lines between interactions. Most decisively, the beam is deflected towards the positively charged plate in an electric field, showing that it is negatively charged; a magnetic field also changes its direction."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-02-cathode-deflection.svg",
+          "caption": "Electric-force direction differs for a negative electron and a positive particle.",
+          "alt": "Deflect the beam, reveal the charge",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The beam originates at the cathode and is not a flow of positive ions to the cathode.",
+            "A magnetic field can bend the beam but does no work on the electrons.",
+            "The screen tells you where electrons land; it does not mean the glowing pattern itself is travelling."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-from-curious-glow-to-electrical-measurement",
+      "title": "3. From curious glow to electrical measurement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cathode-ray investigations made it possible to measure the ratio of electric charge to mass and compare particles produced from different cathode materials. Thomson found a similar negative particle regardless of source, suggesting a universal constituent of atoms. The next lesson explains how a hot cathode can provide a more controlled electron beam."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-03-cathode-evidence.svg",
+          "caption": "Straight tracks, electric deflection, then reproducible charge-to-mass measurements.",
+          "alt": "An evidence ladder: from glow to electron",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Direction of an electric deflection",
+          "problem": "An electron travels horizontally midway between a top plate at +200 V and a bottom plate at 0 V. Predict the initial direction of the electric force.",
+          "steps": [
+            {
+              "title": "Find field direction",
+              "detail": "The electric field points from the positive top plate towards the bottom plate."
+            },
+            {
+              "title": "Use electron charge",
+              "detail": "The force on a negative charge is opposite to the field direction."
+            }
+          ],
+          "answer": "Upwards, towards the positive top plate.",
+          "meaning": "Do not say a negative charge moves along the electric-field arrow."
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "An electron is negatively charged; conventional current points opposite to electron drift."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "13-01-mosfet-switch",
+  "title": "13.1 · MOSFET Structure and Electronic Switching",
+  "subtitle": "A tiny gate signal controls a larger load current.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.1.1",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-gate-that-controls-a-drain-to-source-channel",
+      "title": "1. A gate that controls a drain-to-source channel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An n-channel enhancement MOSFET acts like an electronic valve. Its gate is insulated from the conducting channel; a sufficiently positive gate-to-source voltage creates a channel that allows current to flow from drain to source. The very high gate input resistance means only a tiny steady gate current is needed. The simplified device has three terminals: gate (G), drain (D) and source (S)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-01-mosfet-structure.svg",
+          "caption": "The electric field from the gate changes the conducting channel without a significant steady gate current.",
+          "alt": "MOSFET: three terminals and an insulated control gate",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Threshold voltage \\(V_{th}\\)",
+          "text": "The gate-to-source voltage at which appreciable channel conduction begins; it is not a perfect on/off boundary."
+        },
+        {
+          "type": "equation",
+          "latex": "V_{GS}=V_G-V_S",
+          "label": "Gate voltage measured relative to source"
+        }
+      ]
+    },
+    {
+      "id": "section-02-how-a-low-side-electronic-switch-behaves",
+      "title": "2. How a low-side electronic switch behaves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Connect the load between the positive supply and the drain, with the source at the circuit 0 V reference. Pulling the gate to a suitable positive voltage relative to the source can make the MOSFET conduct, completing the circuit through the load. Returning the gate close to source potential switches it off. In a real circuit the gate drive must be high enough for the intended drain current and dissipation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-02-mosfet-switch.svg",
+          "caption": "A gate signal controls the larger drain–source current through a separate load.",
+          "alt": "The load is controlled without running its current through the gate",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "OFF: \\(V_{GS}\\) below threshold gives negligible drain current under the simplified model.",
+            "ON: \\(V_{GS}\\) sufficiently above threshold produces a conducting channel.",
+            "An enhancement-mode MOSFET is normally off at \\(V_{GS}=0\\)."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "A MOSFET is voltage controlled; do not describe it as needing a large continuous input current."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-mosfet-switching-is-useful",
+      "title": "3. Why MOSFET switching is useful",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electronic controls can switch lamps, motors and other loads rapidly using a low-power control signal. The gate needs charging and discharging when switching, even though its steady-state DC current is extremely small. For a motor, a flyback-protection diode may be needed to prevent a damaging inductive voltage spike when current is interrupted."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-03-mosfet-load.svg",
+          "caption": "The transistor provides electronic switching while protecting low-power controls from load current.",
+          "alt": "Gate-voltage control separates a small signal from a larger load",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Check the gate threshold",
+          "problem": "A MOSFET has \\(V_{th}=2.5\\,\\mathrm V\\). Its source is at 0 V. Predict qualitatively what happens with gate voltages of 0 V and 5 V.",
+          "steps": [
+            {
+              "title": "At 0 V",
+              "detail": "\\(V_{GS}=0\\), so the enhancement device is off."
+            },
+            {
+              "title": "At 5 V",
+              "detail": "\\(V_{GS}=5\\,\\mathrm V>V_{th}\\), so the channel can conduct; the precise current depends on the device and circuit."
+            }
+          ],
+          "answer": "Off at 0 V; potentially on at 5 V.",
+          "meaning": "Crossing threshold indicates conduction, not a guaranteed zero-resistance switch."
+        }
+      ]
+    }
+  ]
+}

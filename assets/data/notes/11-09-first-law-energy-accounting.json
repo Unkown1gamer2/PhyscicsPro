@@ -1,0 +1,151 @@
+{
+  "id": "11-09-first-law-energy-accounting",
+  "title": "11.9 · The First Law of Thermodynamics",
+  "subtitle": "A consistent sign convention for heat, work and internal energy.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.1",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-heat-is-an-energy-transfer-not-a-type-of-stored-",
+      "title": "1. Heat is an energy transfer, not a type of stored stuff",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Treat the gas inside a cylinder as a system. Its internal energy can rise when energy is transferred into it by heating, but it can also do mechanical work on a piston. Under AQA’s stated convention, \\(Q\\) is energy transferred to the system by heating, \\(\\Delta U\\) is its change in internal energy, and \\(W\\) is work done by the system on its surroundings. The first law accounts for the destination of supplied energy; it does not tell us which conversions can occur spontaneously."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-25-thermo-energy-ledger.svg",
+          "caption": "The first-law balance is heating supplied = increase in internal energy + work done by the system.",
+          "alt": "Energy enters, energy stores, energy leaves",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "Q=\\Delta U+W",
+          "label": "First law: W is work done by the system"
+        },
+        {
+          "type": "definition",
+          "term": "Internal energy",
+          "text": "The total microscopic kinetic and potential energies of particles in a system. For an ideal gas the intermolecular potential energy is neglected, so internal energy depends only on absolute temperature."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-positive-work-example",
+      "title": "2. A positive-work example",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A heated gas expands against an external load. It may gain thermal energy and perform useful mechanical work simultaneously. If the gas gains 500 J through heating but transfers 180 J to the surroundings by work, then its internal energy increases by 320 J. Clearly name the system and the sign convention before using the equation: changing the convention for \\(W\\) changes the equation’s written form."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-26-thermo-piston-ledger.svg",
+          "caption": "Work is positive when the system expands against an external force.",
+          "alt": "The piston receives some of the supplied energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Heating and expansion",
+          "problem": "A gas receives 700 J of energy through heating and does 260 J of work on a piston. Find the change in internal energy.",
+          "steps": [
+            {
+              "title": "Write the first law",
+              "detail": "\\(Q=\\Delta U+W\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(\\Delta U=700-260=440\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\Delta U=+440\\,\\mathrm J",
+          "meaning": "The gas warms in this example; heating and work should not be double-counted."
+        },
+        {
+          "type": "example",
+          "title": "Adiabatic compression",
+          "problem": "A gas is compressed while effectively insulated. The surroundings do 150 J of work on the gas. What is \\(\\Delta U\\)?",
+          "steps": [
+            {
+              "title": "Identify signs",
+              "detail": "\\(Q=0\\); work done by the gas is \\(W=-150\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Apply first law",
+              "detail": "\\(0=\\Delta U-150\\), so \\(\\Delta U=+150\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "\\Delta U=+150\\,\\mathrm J",
+          "meaning": "Compression can raise temperature without any heating transfer."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-four-basic-gas-paths",
+      "title": "3. The four basic gas paths",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a closed, non-flow system, four idealised processes recur in exam questions: constant temperature (isothermal), no heating transfer (adiabatic), constant pressure (isobaric), and constant volume (isochoric). The process name tells you which term or state variable is fixed. Do not infer that the gas is insulated just because a process is fast unless the question justifies the approximation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-27-thermo-process-map.svg",
+          "caption": "The process name tells you what to hold fixed.",
+          "alt": "Four named processes; four different constraints",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Process",
+            "Fixed / absent quantity",
+            "First-law consequence"
+          ],
+          "rows": [
+            [
+              "Isothermal ideal gas",
+              "\\(T\\) constant",
+              "\\(\\Delta U=0\\), hence \\(Q=W\\)"
+            ],
+            [
+              "Adiabatic",
+              "\\(Q=0\\)",
+              "\\(\\Delta U=-W\\)"
+            ],
+            [
+              "Constant volume",
+              "\\(\\Delta V=0\\)",
+              "\\(W=0\\), hence \\(Q=\\Delta U\\)"
+            ],
+            [
+              "Constant pressure",
+              "\\(p\\) constant",
+              "\\(W=p\\Delta V\\)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Signs not slogans",
+          "text": "\\(Q>0\\) means heating supplied to the gas. \\(W>0\\) means the gas does work on its surroundings. A compression normally gives negative \\(W\\) under this convention."
+        }
+      ]
+    }
+  ]
+}

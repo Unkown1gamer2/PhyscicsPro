@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": 3,
+  "description": "V3 trial: 14 short A-Level Physics videos, each followed by 4 sequential original topic-aligned MCQs. Questions are not transcript-verified. Browser autoplay with sound may require a click.",
+  "videos": [
+    {
+      "id": "si-units",
+      "videoId": "gOhEa0lovdI",
+      "title": "SI units, prefixes and conversions",
+      "creator": "InkPhysics",
+      "sourceTitle": "SI units, prefixes and conversions",
+      "sourceUrl": "https://www.youtube.com/watch?v=gOhEa0lovdI",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 265,
+      "durationSec": 265,
+      "year": "year1",
+      "topicId": "measurements",
+      "spec": "3.1",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "Which SI base unit measures electric current?",
+        "options": [
+          "Ampere",
+          "Coulomb",
+          "Volt",
+          "Ohm"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ampere (A) is the SI base unit of electric current."
+      },
+      "quizzes": [
+        {
+          "question": "Which SI base unit measures electric current?",
+          "options": [
+            "Ampere",
+            "Coulomb",
+            "Volt",
+            "Ohm"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ampere (A) is the SI base unit of electric current."
+        },
+        {
+          "question": "What power of ten does the prefix micro (µ) represent?",
+          "options": [
+            "10⁻³",
+            "10⁻⁶",
+            "10³",
+            "10⁻⁹"
+          ],
+          "correctIndex": 1,
+          "explanation": "Micro means one millionth: 1 µm = 10⁻⁶ m."
+        },
+        {
+          "question": "Convert 0.045 km into metres.",
+          "options": [
+            "0.45 m",
+            "4.5 m",
+            "45 m",
+            "450 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "Multiply kilometres by 1000: 0.045 × 1000 = 45 m."
+        },
+        {
+          "question": "Which expression gives one newton in SI base units?",
+          "options": [
+            "kg m s⁻¹",
+            "kg m s⁻²",
+            "kg m² s⁻²",
+            "kg s⁻²"
+          ],
+          "correctIndex": 1,
+          "explanation": "From F = ma, a newton is kg × m s⁻² = kg m s⁻²."
+        }
+      ]
+    },
+    {
+      "id": "scalar-vectors",
+      "videoId": "5EDPhDAxlGk",
+      "title": "Scalars and vectors",
+      "creator": "InkPhysics",
+      "sourceTitle": "Scalars and vectors",
+      "sourceUrl": "https://www.youtube.com/watch?v=5EDPhDAxlGk",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 271,
+      "durationSec": 271,
+      "year": "year1",
+      "topicId": "mechanics",
+      "spec": "3.4.1",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "Which of these quantities is a vector?",
+        "options": [
+          "Mass",
+          "Distance",
+          "Displacement",
+          "Speed"
+        ],
+        "correctIndex": 2,
+        "explanation": "Displacement has both magnitude and direction, so it is a vector."
+      },
+      "quizzes": [
+        {
+          "question": "Which of these quantities is a vector?",
+          "options": [
+            "Mass",
+            "Distance",
+            "Displacement",
+            "Speed"
+          ],
+          "correctIndex": 2,
+          "explanation": "Displacement has both magnitude and direction, so it is a vector."
+        },
+        {
+          "question": "Which statement correctly distinguishes velocity from speed?",
+          "options": [
+            "Velocity has magnitude and direction; speed has magnitude only",
+            "Speed has direction; velocity does not",
+            "Both are always vectors",
+            "Neither can be negative"
+          ],
+          "correctIndex": 0,
+          "explanation": "Velocity is a vector; speed is a scalar."
+        },
+        {
+          "question": "Two perpendicular forces of 3 N east and 4 N north act on a body. What is the resultant magnitude?",
+          "options": [
+            "1 N",
+            "7 N",
+            "12 N",
+            "5 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "For perpendicular components, R = √(3² + 4²) = 5 N."
+        },
+        {
+          "question": "A displacement of 6 m east is followed by 2 m west. What is the resultant displacement?",
+          "options": [
+            "8 m east",
+            "4 m west",
+            "4 m east",
+            "8 m west"
+          ],
+          "correctIndex": 2,
+          "explanation": "Take east as positive: 6 − 2 = 4 m east."
+        }
+      ]
+    },
+    {
+      "id": "progressive-waves",
+      "videoId": "rlj7uzVw0Kc",
+      "title": "Progressive waves",
+      "creator": "InkPhysics",
+      "sourceTitle": "Progressive waves",
+      "sourceUrl": "https://www.youtube.com/watch?v=rlj7uzVw0Kc",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 301,
+      "durationSec": 301,
+      "year": "year1",
+      "topicId": "waves",
+      "spec": "3.3.1",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What does a progressive wave transfer through a medium?",
+        "options": [
+          "Matter permanently",
+          "Energy",
+          "Only mass",
+          "Electric charge"
+        ],
+        "correctIndex": 1,
+        "explanation": "A progressive wave transfers energy without net transfer of matter."
+      },
+      "quizzes": [
+        {
+          "question": "What does a progressive wave transfer through a medium?",
+          "options": [
+            "Matter permanently",
+            "Energy",
+            "Only mass",
+            "Electric charge"
+          ],
+          "correctIndex": 1,
+          "explanation": "A progressive wave transfers energy without net transfer of matter."
+        },
+        {
+          "question": "In a transverse wave, the oscillations are…",
+          "options": [
+            "Parallel to the direction of travel",
+            "Perpendicular to the direction of travel",
+            "Always in the direction of gravity",
+            "Absent from the medium"
+          ],
+          "correctIndex": 1,
+          "explanation": "Transverse oscillations are perpendicular to the direction of energy transfer."
+        },
+        {
+          "question": "A wave has frequency 50 Hz and wavelength 0.40 m. What is its speed?",
+          "options": [
+            "125 m s⁻¹",
+            "20 m s⁻¹",
+            "0.008 m s⁻¹",
+            "50.4 m s⁻¹"
+          ],
+          "correctIndex": 1,
+          "explanation": "Use v = fλ = 50 × 0.40 = 20 m s⁻¹."
+        },
+        {
+          "question": "What is the phase difference between two points separated by half a wavelength on a progressive wave?",
+          "options": [
+            "0 rad",
+            "π/2 rad",
+            "π rad",
+            "2π rad"
+          ],
+          "correctIndex": 2,
+          "explanation": "A full wavelength corresponds to 2π rad; half corresponds to π rad."
+        }
+      ]
+    },
+    {
+      "id": "excitation-ionisation",
+      "videoId": "XFKho4_LXfE",
+      "title": "Excitation and ionisation",
+      "creator": "InkPhysics",
+      "sourceTitle": "Excitation and ionisation",
+      "sourceUrl": "https://www.youtube.com/watch?v=XFKho4_LXfE",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 309,
+      "durationSec": 309,
+      "year": "year1",
+      "topicId": "particles",
+      "spec": "3.2.2",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What is ionisation of an atom?",
+        "options": [
+          "Moving an electron to a higher bound energy level",
+          "Removing an electron from the atom",
+          "Changing the number of neutrons",
+          "Reducing the atom’s mass number"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ionisation removes an electron from the atom; excitation promotes a bound electron to a higher energy level."
+      },
+      "quizzes": [
+        {
+          "question": "What is ionisation of an atom?",
+          "options": [
+            "Moving an electron to a higher bound energy level",
+            "Removing an electron from the atom",
+            "Changing the number of neutrons",
+            "Reducing the atom’s mass number"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ionisation removes an electron from the atom; excitation promotes a bound electron to a higher energy level."
+        },
+        {
+          "question": "During excitation, an electron…",
+          "options": [
+            "Leaves the atom completely",
+            "Moves to a higher bound energy level",
+            "Becomes a proton",
+            "Moves to the nucleus"
+          ],
+          "correctIndex": 1,
+          "explanation": "Excitation raises a bound electron to a higher energy level without removing it."
+        },
+        {
+          "question": "An electron drops between two atomic energy levels. What is emitted?",
+          "options": [
+            "A photon with energy equal to the level difference",
+            "A neutron with zero energy",
+            "An electron with no kinetic energy",
+            "A photon of arbitrary energy"
+          ],
+          "correctIndex": 0,
+          "explanation": "The emitted photon has energy hf equal to the difference between the levels."
+        },
+        {
+          "question": "An atom has energy levels at −5 eV and −2 eV. What photon energy can excite an electron between them?",
+          "options": [
+            "7 eV",
+            "2 eV",
+            "3 eV",
+            "10 eV"
+          ],
+          "correctIndex": 2,
+          "explanation": "The required energy is −2 − (−5) = 3 eV."
+        }
+      ]
+    },
+    {
+      "id": "stationary-waves",
+      "videoId": "iAb44JiSEBA",
+      "title": "Stationary waves",
+      "creator": "InkPhysics",
+      "sourceTitle": "Stationary waves",
+      "sourceUrl": "https://www.youtube.com/watch?v=iAb44JiSEBA",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 309,
+      "durationSec": 309,
+      "year": "year1",
+      "topicId": "waves",
+      "spec": "3.3.1.3",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What is always true at a node in a stationary wave?",
+        "options": [
+          "Maximum amplitude",
+          "Zero displacement",
+          "Maximum wave speed",
+          "Zero frequency"
+        ],
+        "correctIndex": 1,
+        "explanation": "A node remains at zero displacement because the interfering waves cancel there."
+      },
+      "quizzes": [
+        {
+          "question": "What is always true at a node in a stationary wave?",
+          "options": [
+            "Maximum amplitude",
+            "Zero displacement",
+            "Maximum wave speed",
+            "Zero frequency"
+          ],
+          "correctIndex": 1,
+          "explanation": "A node remains at zero displacement because the interfering waves cancel there."
+        },
+        {
+          "question": "What is the separation between adjacent nodes in a stationary wave?",
+          "options": [
+            "λ/4",
+            "λ/2",
+            "λ",
+            "2λ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adjacent nodes are separated by half a wavelength."
+        },
+        {
+          "question": "A stationary wave can form when two waves…",
+          "options": [
+            "Travel in the same direction at different frequencies",
+            "Travel in opposite directions with the same frequency and similar amplitude",
+            "Have different frequencies and never overlap",
+            "Are both longitudinal only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Two coherent counter-propagating waves of the same frequency and comparable amplitude superpose to produce a stationary pattern."
+        },
+        {
+          "question": "At an antinode of a stationary wave, the displacement amplitude is…",
+          "options": [
+            "Always zero",
+            "Always negative",
+            "A maximum",
+            "Equal to the wavelength"
+          ],
+          "correctIndex": 2,
+          "explanation": "Antinodes are positions of maximum oscillation amplitude."
+        }
+      ]
+    },
+    {
+      "id": "newtons-laws",
+      "videoId": "wpc8sMvn_Fo",
+      "title": "Newton’s laws and resultant force",
+      "creator": "InkPhysics",
+      "sourceTitle": "Newton’s laws and resultant force",
+      "sourceUrl": "https://www.youtube.com/watch?v=wpc8sMvn_Fo",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 301,
+      "durationSec": 301,
+      "year": "year1",
+      "topicId": "mechanics",
+      "spec": "3.4.2",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What is the resultant force on an object moving at constant velocity?",
+        "options": [
+          "Equal to its mass",
+          "Zero",
+          "Always increasing",
+          "Equal to its momentum"
+        ],
+        "correctIndex": 1,
+        "explanation": "Constant velocity means zero acceleration, so the resultant force is zero."
+      },
+      "quizzes": [
+        {
+          "question": "What is the resultant force on an object moving at constant velocity?",
+          "options": [
+            "Equal to its mass",
+            "Zero",
+            "Always increasing",
+            "Equal to its momentum"
+          ],
+          "correctIndex": 1,
+          "explanation": "Constant velocity means zero acceleration, so the resultant force is zero."
+        },
+        {
+          "question": "A 2 kg object accelerates at 3 m s⁻². What is the resultant force?",
+          "options": [
+            "1.5 N",
+            "5 N",
+            "6 N",
+            "9 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = ma = 2 × 3 = 6 N."
+        },
+        {
+          "question": "Newton’s third-law force pairs act on…",
+          "options": [
+            "The same body in opposite directions",
+            "Different interacting bodies",
+            "Only stationary bodies",
+            "Objects with equal mass only"
+          ],
+          "correctIndex": 1,
+          "explanation": "An interaction produces equal and opposite forces acting on different bodies."
+        },
+        {
+          "question": "If the same resultant force acts on twice the mass, what happens to the acceleration?",
+          "options": [
+            "It doubles",
+            "It stays constant",
+            "It becomes four times larger",
+            "It halves"
+          ],
+          "correctIndex": 3,
+          "explanation": "From a = F/m, doubling m halves a when F is unchanged."
+        }
+      ]
+    },
+    {
+      "id": "diffraction",
+      "videoId": "NooTmz4BUeU",
+      "title": "Single-slit diffraction",
+      "creator": "InkPhysics",
+      "sourceTitle": "Single-slit diffraction",
+      "sourceUrl": "https://www.youtube.com/watch?v=NooTmz4BUeU",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 279,
+      "durationSec": 279,
+      "year": "year1",
+      "topicId": "waves",
+      "spec": "3.3.2",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "When is diffraction most pronounced?",
+        "options": [
+          "When the gap is much larger than the wavelength",
+          "When the gap is comparable to the wavelength",
+          "Only when frequency is zero",
+          "Only in a vacuum"
+        ],
+        "correctIndex": 1,
+        "explanation": "Diffraction is significant when the aperture width is comparable to the wavelength."
+      },
+      "quizzes": [
+        {
+          "question": "When is diffraction most pronounced?",
+          "options": [
+            "When the gap is much larger than the wavelength",
+            "When the gap is comparable to the wavelength",
+            "Only when frequency is zero",
+            "Only in a vacuum"
+          ],
+          "correctIndex": 1,
+          "explanation": "Diffraction is significant when the aperture width is comparable to the wavelength."
+        },
+        {
+          "question": "What happens to diffraction when a single slit becomes narrower, with wavelength unchanged?",
+          "options": [
+            "The spreading generally increases",
+            "The spreading decreases to zero",
+            "The frequency doubles",
+            "The wave stops travelling"
+          ],
+          "correctIndex": 0,
+          "explanation": "A smaller aperture relative to wavelength produces more spreading."
+        },
+        {
+          "question": "With slit width fixed, which change generally increases diffraction?",
+          "options": [
+            "Decreasing wavelength",
+            "Increasing wavelength",
+            "Increasing amplitude only",
+            "Changing the source colour without changing wavelength"
+          ],
+          "correctIndex": 1,
+          "explanation": "Larger wavelength relative to aperture width increases diffraction."
+        },
+        {
+          "question": "Diffraction is best described as…",
+          "options": [
+            "The change in frequency at a boundary",
+            "The complete absorption of a wave",
+            "The spreading of waves around edges or through openings",
+            "The reversal of wave direction from a mirror"
+          ],
+          "correctIndex": 2,
+          "explanation": "Diffraction is the spreading of waves around obstacles or through apertures."
+        }
+      ]
+    },
+    {
+      "id": "potential-divider",
+      "videoId": "IoCNft0Ra9M",
+      "title": "Potential dividers and output voltage",
+      "creator": "InkPhysics",
+      "sourceTitle": "Potential dividers and output voltage",
+      "sourceUrl": "https://www.youtube.com/watch?v=IoCNft0Ra9M",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 369,
+      "durationSec": 369,
+      "year": "year1",
+      "topicId": "electricity",
+      "spec": "3.5.1",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "In a series potential divider, how is the supply voltage shared?",
+        "options": [
+          "Equally regardless of resistance",
+          "In proportion to resistance",
+          "In proportion to capacitance",
+          "In inverse proportion to current"
+        ],
+        "correctIndex": 1,
+        "explanation": "In series the same current flows through each resistor, so V = IR gives a voltage proportional to resistance."
+      },
+      "quizzes": [
+        {
+          "question": "In a series potential divider, how is the supply voltage shared?",
+          "options": [
+            "Equally regardless of resistance",
+            "In proportion to resistance",
+            "In proportion to capacitance",
+            "In inverse proportion to current"
+          ],
+          "correctIndex": 1,
+          "explanation": "In series the same current flows through each resistor, so V = IR gives a voltage proportional to resistance."
+        },
+        {
+          "question": "Two equal resistors are connected in series across 12 V. What is the p.d. across either resistor?",
+          "options": [
+            "3 V",
+            "6 V",
+            "9 V",
+            "12 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "Equal resistances in series share the supply voltage equally."
+        },
+        {
+          "question": "A 2 kΩ resistor and 1 kΩ resistor are in series across 9 V. What is the p.d. across the 1 kΩ resistor?",
+          "options": [
+            "1 V",
+            "3 V",
+            "6 V",
+            "9 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vout = 9 × 1/(2+1) = 3 V."
+        },
+        {
+          "question": "A 4 Ω resistor is in series with an 8 Ω resistor across 12 V. What is the p.d. across the 4 Ω resistor?",
+          "options": [
+            "4 V",
+            "6 V",
+            "8 V",
+            "12 V"
+          ],
+          "correctIndex": 0,
+          "explanation": "The total resistance is 12 Ω, so I = 1 A and V = IR = 4 V."
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "videoId": "talN8nFXzEo",
+      "title": "Resonance and natural frequency explained",
+      "creator": "ZPhysics",
+      "sourceTitle": "Resonance and natural frequency explained",
+      "sourceUrl": "https://www.youtube.com/watch?v=talN8nFXzEo",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 220,
+      "durationSec": 220,
+      "year": "year2",
+      "topicId": "further-mechanics",
+      "spec": "3.6.1",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "When does resonance occur?",
+        "options": [
+          "When the driving frequency equals the natural frequency",
+          "When the amplitude is always zero",
+          "Only when there is no damping",
+          "When the frequency becomes zero"
+        ],
+        "correctIndex": 0,
+        "explanation": "Resonance occurs when the driving frequency matches the natural frequency, producing a large amplitude response."
+      },
+      "quizzes": [
+        {
+          "question": "When does resonance occur?",
+          "options": [
+            "When the driving frequency equals the natural frequency",
+            "When the amplitude is always zero",
+            "Only when there is no damping",
+            "When the frequency becomes zero"
+          ],
+          "correctIndex": 0,
+          "explanation": "Resonance occurs when the driving frequency matches the natural frequency, producing a large amplitude response."
+        },
+        {
+          "question": "What is the main effect of increased damping near resonance?",
+          "options": [
+            "It makes the resonant peak larger",
+            "It reduces the maximum amplitude",
+            "It removes the need for a driving force",
+            "It makes the natural frequency infinite"
+          ],
+          "correctIndex": 1,
+          "explanation": "Damping dissipates energy and reduces the peak response."
+        },
+        {
+          "question": "A forced oscillation is maintained by…",
+          "options": [
+            "A periodic external driving force",
+            "An isolated oscillator with no energy input",
+            "A constant displacement",
+            "Gravity alone in every case"
+          ],
+          "correctIndex": 0,
+          "explanation": "A periodic external force transfers energy to a driven oscillator."
+        },
+        {
+          "question": "An oscillator has a frequency of 2 Hz. What is its period?",
+          "options": [
+            "2 s",
+            "4 s",
+            "0.25 s",
+            "0.50 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 1/f = 1/2 = 0.50 s."
+        }
+      ]
+    },
+    {
+      "id": "thermal-gas-temperature",
+      "videoId": "4LkrgYYpwIo",
+      "title": "What temperature means for a gas",
+      "creator": "InkPhysics",
+      "sourceTitle": "What temperature means for a gas",
+      "sourceUrl": "https://www.youtube.com/watch?v=4LkrgYYpwIo",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 333,
+      "durationSec": 333,
+      "year": "year2",
+      "topicId": "further-mechanics",
+      "spec": "3.6.2",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "For an ideal gas, absolute temperature is proportional to what?",
+        "options": [
+          "Mean kinetic energy of molecules",
+          "Number of molecules only",
+          "Mass of the container",
+          "Total volume only"
+        ],
+        "correctIndex": 0,
+        "explanation": "The mean translational kinetic energy of ideal-gas molecules is proportional to absolute temperature."
+      },
+      "quizzes": [
+        {
+          "question": "For an ideal gas, absolute temperature is proportional to what?",
+          "options": [
+            "Mean kinetic energy of molecules",
+            "Number of molecules only",
+            "Mass of the container",
+            "Total volume only"
+          ],
+          "correctIndex": 0,
+          "explanation": "The mean translational kinetic energy of ideal-gas molecules is proportional to absolute temperature."
+        },
+        {
+          "question": "Approximately what is 27 °C in kelvin?",
+          "options": [
+            "27 K",
+            "246 K",
+            "300 K",
+            "327 K"
+          ],
+          "correctIndex": 2,
+          "explanation": "T/K = θ/°C + 273.15, so 27 °C is about 300 K."
+        },
+        {
+          "question": "If the absolute temperature of an ideal gas doubles, its mean translational molecular kinetic energy…",
+          "options": [
+            "Halves",
+            "Doubles",
+            "Stays constant",
+            "Quadruples"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mean translational kinetic energy is (3/2)kT, proportional to T."
+        },
+        {
+          "question": "What causes the pressure exerted by an ideal gas on a container wall?",
+          "options": [
+            "Molecules colliding with the wall and changing momentum",
+            "Molecules losing all their energy",
+            "Attraction between ideal-gas molecules",
+            "The mass of the container alone"
+          ],
+          "correctIndex": 0,
+          "explanation": "Collisions transfer momentum to the walls, producing force per unit area."
+        }
+      ]
+    },
+    {
+      "id": "gravitational-field",
+      "videoId": "aMXKg0ZcN3o",
+      "title": "The gravitational field concept",
+      "creator": "InkPhysics",
+      "sourceTitle": "The gravitational field concept",
+      "sourceUrl": "https://www.youtube.com/watch?v=aMXKg0ZcN3o",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 308,
+      "durationSec": 308,
+      "year": "year2",
+      "topicId": "fields",
+      "spec": "3.7.2",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What is gravitational field strength?",
+        "options": [
+          "Force per unit mass",
+          "Energy per unit charge",
+          "Force per unit charge",
+          "Mass per unit volume"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gravitational field strength is the gravitational force experienced per unit mass, g = F/m."
+      },
+      "quizzes": [
+        {
+          "question": "What is gravitational field strength?",
+          "options": [
+            "Force per unit mass",
+            "Energy per unit charge",
+            "Force per unit charge",
+            "Mass per unit volume"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gravitational field strength is the gravitational force experienced per unit mass, g = F/m."
+        },
+        {
+          "question": "Which is a valid unit of gravitational field strength?",
+          "options": [
+            "N kg⁻¹",
+            "N m",
+            "J C⁻¹",
+            "kg m⁻³"
+          ],
+          "correctIndex": 0,
+          "explanation": "g = F/m, so its unit is N kg⁻¹ (equivalent to m s⁻²)."
+        },
+        {
+          "question": "For a point mass, what happens to gravitational field strength if distance from the centre doubles?",
+          "options": [
+            "It doubles",
+            "It halves",
+            "It becomes one quarter",
+            "It becomes four times larger"
+          ],
+          "correctIndex": 2,
+          "explanation": "g = GM/r², so doubling r makes g one quarter as large."
+        },
+        {
+          "question": "In which direction does the gravitational field of an isolated spherical mass point?",
+          "options": [
+            "Tangentially around the mass",
+            "Radially away from the mass",
+            "In a random direction",
+            "Radially towards the mass"
+          ],
+          "correctIndex": 3,
+          "explanation": "Gravity is attractive; field direction is towards the attracting mass."
+        }
+      ]
+    },
+    {
+      "id": "nuclear-radius",
+      "videoId": "iTZ3uNiw26A",
+      "title": "Nuclear radius and density",
+      "creator": "InkPhysics",
+      "sourceTitle": "Nuclear radius and density",
+      "sourceUrl": "https://www.youtube.com/watch?v=iTZ3uNiw26A",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 419,
+      "durationSec": 419,
+      "year": "year2",
+      "topicId": "nuclear",
+      "spec": "3.8.1",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "Approximately how does nuclear radius depend on nucleon number A?",
+        "options": [
+          "Proportional to A",
+          "Proportional to A squared",
+          "Proportional to the cube root of A",
+          "Independent of A"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nuclear radius approximately follows r = r₀ A^(1/3), implying roughly constant nuclear density."
+      },
+      "quizzes": [
+        {
+          "question": "Approximately how does nuclear radius depend on nucleon number A?",
+          "options": [
+            "Proportional to A",
+            "Proportional to A squared",
+            "Proportional to the cube root of A",
+            "Independent of A"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nuclear radius approximately follows r = r₀ A^(1/3), implying roughly constant nuclear density."
+        },
+        {
+          "question": "What does the nucleon number A count?",
+          "options": [
+            "Protons only",
+            "Electrons only",
+            "Protons plus neutrons",
+            "Neutrons minus protons"
+          ],
+          "correctIndex": 2,
+          "explanation": "A is the total number of nucleons: protons + neutrons."
+        },
+        {
+          "question": "If nucleon number A increases by a factor of 8, nuclear radius increases by approximately…",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "64"
+          ],
+          "correctIndex": 0,
+          "explanation": "Since r ∝ A^(1/3), the cube root of 8 is 2."
+        },
+        {
+          "question": "What does r ∝ A^(1/3) suggest about the density of most nuclei?",
+          "options": [
+            "It rises linearly with A",
+            "It is approximately constant",
+            "It falls as A²",
+            "It is zero for light nuclei"
+          ],
+          "correctIndex": 1,
+          "explanation": "Volume ∝ r³ ∝ A while nuclear mass ∝ A, so density is roughly constant."
+        }
+      ]
+    },
+    {
+      "id": "astrophysics-telescopes",
+      "videoId": "2nxUsJl_Yk8",
+      "title": "Reflecting telescopes and aberrations",
+      "creator": "InkPhysics",
+      "sourceTitle": "Reflecting telescopes and aberrations",
+      "sourceUrl": "https://www.youtube.com/watch?v=2nxUsJl_Yk8",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 409,
+      "durationSec": 409,
+      "year": "options",
+      "topicId": "astrophysics",
+      "spec": "3.9",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What is one major advantage of reflecting telescopes?",
+        "options": [
+          "They completely remove diffraction",
+          "They avoid chromatic aberration caused by lenses",
+          "They require no focusing",
+          "They cannot use large apertures"
+        ],
+        "correctIndex": 1,
+        "explanation": "A mirror reflects different wavelengths without the chromatic dispersion caused by refracting lenses."
+      },
+      "quizzes": [
+        {
+          "question": "What is one major advantage of reflecting telescopes?",
+          "options": [
+            "They completely remove diffraction",
+            "They avoid chromatic aberration caused by lenses",
+            "They require no focusing",
+            "They cannot use large apertures"
+          ],
+          "correctIndex": 1,
+          "explanation": "A mirror reflects different wavelengths without the chromatic dispersion caused by refracting lenses."
+        },
+        {
+          "question": "What causes chromatic aberration in a refracting telescope?",
+          "options": [
+            "Different wavelengths refracting by different amounts in a lens",
+            "A mirror reflecting too much light",
+            "The telescope being too long",
+            "A lens having no curvature"
+          ],
+          "correctIndex": 0,
+          "explanation": "Refractive index varies with wavelength, so colours focus at different positions."
+        },
+        {
+          "question": "What is a key benefit of a larger telescope aperture?",
+          "options": [
+            "It removes the need for an eyepiece",
+            "It reduces the speed of light",
+            "It gathers more light and can improve angular resolution",
+            "It changes the frequency of incoming light"
+          ],
+          "correctIndex": 2,
+          "explanation": "A larger aperture collects more light and has a smaller diffraction-limited angle."
+        },
+        {
+          "question": "For the same wavelength, increasing the diameter of a circular telescope aperture makes the diffraction-limited angular resolution angle…",
+          "options": [
+            "Larger",
+            "Smaller",
+            "Unchanged",
+            "Exactly zero"
+          ],
+          "correctIndex": 1,
+          "explanation": "The minimum resolvable angle is approximately 1.22λ/D, so larger D gives a smaller angle."
+        }
+      ]
+    },
+    {
+      "id": "motion-experiments",
+      "videoId": "TGQ5YdSXSxE",
+      "title": "A-Level Physics motion experiments in 4 minutes",
+      "creator": "ZPhysics",
+      "sourceTitle": "A-Level Physics motion experiments in 4 minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=TGQ5YdSXSxE",
+      "sourceType": "short-video",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 240,
+      "durationSec": 240,
+      "year": "year1",
+      "topicId": "mechanics",
+      "spec": "3.4",
+      "published": true,
+      "reviewStatus": "curated-from-public-video-index; embed-and-content-review-pending",
+      "playbackVerified": false,
+      "quizEvidence": "4 original AQA-topic-aligned draft MCQs; not transcript-verified; check before public release",
+      "quiz": {
+        "question": "What is the SI unit of acceleration?",
+        "options": [
+          "m s⁻¹",
+          "m s⁻²",
+          "N m",
+          "kg m⁻³"
+        ],
+        "correctIndex": 1,
+        "explanation": "Acceleration is the rate of change of velocity, so its unit is metres per second squared."
+      },
+      "quizzes": [
+        {
+          "question": "What is the SI unit of acceleration?",
+          "options": [
+            "m s⁻¹",
+            "m s⁻²",
+            "N m",
+            "kg m⁻³"
+          ],
+          "correctIndex": 1,
+          "explanation": "Acceleration is the rate of change of velocity, so its unit is metres per second squared."
+        },
+        {
+          "question": "What does the gradient of a velocity–time graph represent?",
+          "options": [
+            "Displacement",
+            "Acceleration",
+            "Momentum",
+            "Distance"
+          ],
+          "correctIndex": 1,
+          "explanation": "Acceleration is the rate of change of velocity, equal to the graph gradient."
+        },
+        {
+          "question": "What does the signed area under a velocity–time graph represent?",
+          "options": [
+            "Displacement",
+            "Acceleration",
+            "Force",
+            "Mass"
+          ],
+          "correctIndex": 0,
+          "explanation": "Integrating velocity with respect to time gives displacement."
+        },
+        {
+          "question": "A light gate records a 0.050 m interrupt card passing in 0.020 s. What speed does this indicate?",
+          "options": [
+            "0.40 m s⁻¹",
+            "1.0 m s⁻¹",
+            "2.5 m s⁻¹",
+            "25 m s⁻¹"
+          ],
+          "correctIndex": 2,
+          "explanation": "Speed = card length / interruption time = 0.050/0.020 = 2.5 m s⁻¹."
+        }
+      ]
+    }
+  ]
+}

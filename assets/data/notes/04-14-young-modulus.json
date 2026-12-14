@@ -1,0 +1,155 @@
+{
+  "id": "04-14-young-modulus",
+  "title": "04.14 · Young Modulus and Stress–Strain Graphs",
+  "subtitle": "Measure material stiffness through the initial stress–strain slope and wire geometry.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.2.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-young-modulus-stiffness-of-the-material-no",
+      "title": "1. Young modulus: stiffness of the material, not its sample",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Young modulus E measures resistance of a material to elastic tensile strain. It is the ratio of tensile stress to tensile strain in the initial linear elastic region, and has SI units pascals (Pa). The spring constant k describes the stiffness of a particular object and depends on its length and cross-sectional area."
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\frac{\\sigma}{\\varepsilon}=\\frac{FL_0}{A\\Delta L}",
+          "label": "Young modulus in linear elastic region"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-49.svg",
+          "caption": "A steeper stress–strain slope means a larger Young modulus in the linear elastic range.",
+          "alt": "Two stress strain straight lines stiff and less stiff materials",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Concept trap",
+          "text": "Young modulus is not the stress value at the fracture point, and it must not be calculated from arbitrary points on a nonlinear/plastic region."
+        }
+      ]
+    },
+    {
+      "id": "section-02-reading-a-stress-strain-graph",
+      "title": "2. Reading a stress–strain graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a graph with stress on the vertical axis and strain on the horizontal axis, the gradient of the initial straight-line section equals E. Choose two widely separated points on the best-fit line rather than closely neighbouring noisy readings."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-50.svg",
+          "caption": "Calculate Young modulus from the gradient only over the initial straight-line region.",
+          "alt": "Stress strain graph with gradient triangle and plastic region",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\frac{\\Delta\\sigma}{\\Delta\\varepsilon}",
+          "label": "Gradient of the initial linear stress–strain plot"
+        },
+        {
+          "type": "example",
+          "title": "Young modulus by gradient",
+          "problem": "Stress rises from 0 to 160 MPa as strain rises from 0 to 0.0010 in the linear region. Calculate E.",
+          "steps": [
+            {
+              "title": "1. Convert stress to pascals",
+              "detail": "\\(160\\,\\mathrm{MPa}=160\\times10^6\\,\\mathrm{Pa}\\)."
+            },
+            {
+              "title": "2. Divide by strain",
+              "detail": "\\(E=(160\\times10^6)/0.0010\\)."
+            }
+          ],
+          "answer": "\\(1.6\\times10^{11}\\,\\mathrm{Pa}\\)",
+          "meaning": "Strain is dimensionless; the gradient retains stress units."
+        }
+      ]
+    },
+    {
+      "id": "section-03-wire-geometry-changes-extension",
+      "title": "3. Wire geometry changes extension",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a uniform wire in elastic tensile loading, \\(\\Delta L=FL_0/(AE)\\). Doubling the original length doubles extension for the same force, area and material. Doubling the diameter quadruples cross-sectional area and quarters extension because \\(A=\\pi d^2/4\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "A=\\frac{\\pi d^2}{4},\\qquad \\Delta L=\\frac{FL_0}{AE}",
+          "label": "Circular wire area and elastic extension"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-51.svg",
+          "caption": "Doubling wire diameter multiplies area by four and reduces extension to one-quarter.",
+          "alt": "Side-by-side thin and thick wire under equal load",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Extension of a steel wire",
+          "problem": "A 2.0 m long wire has cross-sectional area \\(1.0\\times10^{-6}\\,\\mathrm{m^2}\\) and E = 2.0 × 10¹¹ Pa. Find extension under 100 N.",
+          "steps": [
+            {
+              "title": "1. Use extension expression",
+              "detail": "\\(\\Delta L=FL/(AE)\\)."
+            },
+            {
+              "title": "2. Substitute",
+              "detail": "\\(\\Delta L=100\\times2.0/[(1.0\\times10^{-6})(2.0\\times10^{11})]\\)."
+            }
+          ],
+          "answer": "\\(1.0\\times10^{-3}\\,\\mathrm m\\), or 1.0 mm",
+          "meaning": "You can check the result by computing stress and strain separately."
+        }
+      ]
+    },
+    {
+      "id": "section-04-young-modulus-spring-constant-and-graph-se",
+      "title": "4. Young modulus, spring constant and graph selection",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a uniform wire within its linear range, comparing \\(F=k\\Delta L\\) and \\(F=(AE/L_0)\\Delta L\\) gives \\(k=AE/L_0\\). This explains why a longer wire is less stiff as an object even when the material itself has the same E."
+        },
+        {
+          "type": "equation",
+          "latex": "k=\\frac{AE}{L_0}",
+          "label": "Stiffness of a uniform elastic wire"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Force–extension gradient gives the object spring constant k in N m⁻¹.",
+            "Stress–strain initial gradient gives the material Young modulus E in Pa.",
+            "A long thin wire produces a more measurable extension but may be more fragile.",
+            "For a circular wire, diameter uncertainty matters strongly because area depends on diameter squared."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam choice",
+          "text": "Read the horizontal axis before using the slope: force–extension ≠ stress–strain."
+        }
+      ]
+    }
+  ]
+}

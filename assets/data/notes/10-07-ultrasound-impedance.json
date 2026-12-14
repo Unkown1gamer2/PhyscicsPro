@@ -1,0 +1,121 @@
+{
+  "id": "10-07-ultrasound-impedance",
+  "title": "10.7 · Ultrasound: Impedance, Reflection and Attenuation",
+  "subtitle": "Understand tissue echoes and calculate reflected intensities.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.4.1",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-an-echo-appears-when-impedance-changes",
+      "title": "1. An echo appears when impedance changes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ultrasound is a longitudinal mechanical wave with frequency above the audible range. In diagnostic imaging, short bursts travel through soft tissue and are partially reflected when acoustic impedance changes at an interface. Acoustic impedance depends on the density of the tissue and the speed of sound in it. Large impedance differences can give strong reflections; this is why ultrasound gel helps replace an air gap between transducer and skin."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-19-ultrasound-interface.svg",
+          "caption": "Reflection is controlled by acoustic impedance contrast, not simply tissue depth.",
+          "alt": "A boundary splits energy into reflected and transmitted waves",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "Z=\\rho c",
+          "label": "Specific acoustic impedance of a medium"
+        },
+        {
+          "type": "definition",
+          "term": "Acoustic impedance",
+          "text": "A property of the propagation medium, \\(Z=\\rho c\\), with units kg m⁻² s⁻¹."
+        }
+      ]
+    },
+    {
+      "id": "section-02-calculate-the-reflected-intensity-fraction",
+      "title": "2. Calculate the reflected intensity fraction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At normal incidence on a plane interface between ideal media, the ratio of reflected to incident intensities is the square of the difference-over-sum of the acoustic impedances. If the impedances match, the reflected fraction is zero. If one is enormously different, almost all energy is reflected. The expression assumes normal incidence and the usual idealised boundary conditions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-20-ultrasound-impedance-bars.svg",
+          "caption": "A large mismatch increases the reflected intensity fraction.",
+          "alt": "Matching materials send sound across a boundary",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{I_r}{I_i}=\\left(\\frac{Z_2-Z_1}{Z_2+Z_1}\\right)^2",
+          "label": "Normal-incidence reflected intensity fraction"
+        },
+        {
+          "type": "example",
+          "title": "Tissue boundary reflection",
+          "problem": "Ultrasound meets a boundary with Z₁ = 1.5 × 10⁶ and Z₂ = 1.7 × 10⁶ kg m⁻² s⁻¹. Find the reflected intensity percentage.",
+          "steps": [
+            {
+              "title": "Set up the ratio",
+              "detail": "\\(I_r/I_i=((1.7-1.5)/(1.7+1.5))^2\\)."
+            },
+            {
+              "title": "Simplify",
+              "detail": "\\((0.2/3.2)^2=0.003906\\)."
+            },
+            {
+              "title": "Convert to percent",
+              "detail": "\\(0.003906\\times100=0.391\\%\\)."
+            }
+          ],
+          "answer": "\\approx0.39\\%",
+          "meaning": "A small impedance mismatch gives a weak echo, but it may still be detectable."
+        }
+      ]
+    },
+    {
+      "id": "section-03-attenuation-and-resolution-form-a-trade-off",
+      "title": "3. Attenuation and resolution form a trade-off",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ultrasound amplitude and intensity diminish as the wave penetrates tissue because energy is absorbed and scattered. A higher frequency generally provides shorter wavelength and finer spatial resolution but greater attenuation and shallower useful penetration. A lower frequency typically penetrates deeper with less fine detail. Ultrasound avoids ionising radiation, is portable and offers real-time imaging, but air-filled and highly reflective bone regions can block views."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-21-ultrasound-attenuation.svg",
+          "caption": "Higher frequency improves potential resolution while usually increasing attenuation.",
+          "alt": "Sharper images can come at the cost of depth",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Choose higher ultrasound frequency for shallow structures when fine detail is needed.",
+            "Choose a lower frequency to image deep structures at the cost of some resolution.",
+            "Do not claim ultrasound can image equally clearly through every material."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Safety wording",
+          "text": "Ultrasound is non-ionising, but exposure settings and duration should still be appropriate; non-ionising does not mean unlimited exposure is automatically safe."
+        }
+      ]
+    }
+  ]
+}

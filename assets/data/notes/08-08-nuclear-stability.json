@@ -1,0 +1,143 @@
+{
+  "id": "08-08-nuclear-stability",
+  "title": "08.8 · Nuclear Stability and the N–Z Diagram",
+  "subtitle": "Read stability bands and predict nuclear changes.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.4",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-plot-neutrons-against-protons-not-mass-num",
+      "title": "1. Plot neutrons against protons, not mass number against protons",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A nuclide is specified by proton number Z and neutron number N=A−Z. The graph of N against Z for stable nuclei forms a stability band. Light stable nuclei have N close to Z; heavy stable nuclei generally need N>Z because extra neutrons strengthen nuclear attraction without increasing electrical repulsion between protons."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-22-stability-band.svg",
+          "caption": "The neutron excess increases as the proton number grows.",
+          "alt": "The band of stability bends above N = Z",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Nuclide",
+          "text": "A species of nucleus specified by its numbers of protons and neutrons."
+        },
+        {
+          "type": "callout",
+          "title": "Graph axes",
+          "text": "Horizontal Z = protons. Vertical N = neutrons. A = N + Z is not usually the vertical axis in a stability-band plot."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-unstable-nuclei-can-move-toward-the-ba",
+      "title": "2. Why unstable nuclei can move toward the band",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A nucleus with too many neutrons relative to protons may undergo beta-minus decay, converting one neutron into a proton. A proton-rich nucleus may undergo beta-plus emission or electron capture, converting a proton into a neutron. Very heavy nuclei can reduce proton number and mass number through alpha decay. The route depends on energy availability and nuclear structure, not just a simple arrow toward the band."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-23-stability-decay-arrows.svg",
+          "caption": "β⁻ shifts one step down-right; β⁺/capture up-left; α moves two down-left.",
+          "alt": "Different decays move different directions on N–Z axes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Decay mode",
+            "Change in Z",
+            "Change in N",
+            "Change in A"
+          ],
+          "rows": [
+            [
+              "Alpha, α",
+              "−2",
+              "−2",
+              "−4"
+            ],
+            [
+              "Beta-minus, β⁻",
+              "+1",
+              "−1",
+              "0"
+            ],
+            [
+              "Beta-plus, β⁺",
+              "−1",
+              "+1",
+              "0"
+            ],
+            [
+              "Electron capture",
+              "−1",
+              "+1",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Subtlety",
+          "text": "These shifts describe nuclear composition, not the path of the emitted particle."
+        }
+      ]
+    },
+    {
+      "id": "section-03-nuclide-notation-is-a-conservation-ledger",
+      "title": "3. Nuclide notation is a conservation ledger",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An isotope is a nuclide with the same Z but different N. In a nuclear equation, total nucleon number and net electric charge must balance. Alpha particles are written \\({}^{4}_{2}\\mathrm{He}\\); emitted beta-minus electrons as \\({}^{0}_{-1}\\mathrm e\\); positrons as \\({}^{0}_{+1}\\mathrm e\\). Neutrinos/antineutrinos carry lepton number and energy, but zero charge and zero nucleon number."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-24-nuclear-notation.svg",
+          "caption": "Conservation equations behave like a two-column account: nucleon number and charge.",
+          "alt": "A at the top, Z at the bottom",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Complete an alpha equation",
+          "problem": "Fill the daughter in \\({}^{238}_{92}\\mathrm U\\to ? +{}^{4}_{2}\\mathrm{He}\\).",
+          "steps": [
+            {
+              "title": "Conserve A",
+              "detail": "\\(238-4=234\\)."
+            },
+            {
+              "title": "Conserve Z",
+              "detail": "\\(92-2=90\\)."
+            },
+            {
+              "title": "Identify Z = 90",
+              "detail": "The daughter is thorium, Th."
+            }
+          ],
+          "answer": "\\({}^{234}_{90}\\mathrm{Th}\\)",
+          "meaning": "Always check both the upper and lower nuclear numbers."
+        }
+      ]
+    }
+  ]
+}

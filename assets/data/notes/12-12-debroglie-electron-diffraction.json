@@ -1,0 +1,122 @@
+{
+  "id": "12-12-debroglie-electron-diffraction",
+  "title": "12.12 · de Broglie Waves and Electron Diffraction",
+  "subtitle": "How an electron leaves a wave-pattern fingerprint.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.5",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-matter-behaves-as-a-wave-too",
+      "title": "1. Matter behaves as a wave too",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Louis de Broglie proposed that a particle with momentum \\(p\\) has a wavelength \\(\\lambda=h/p\\). This is not a claim that an electron is a tiny water wave in a fluid: quantum mechanics predicts wave-like probability amplitudes, and particles are detected in localised interactions. Wavelength becomes smaller as particle momentum increases."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-34-debroglie-dual-picture.svg",
+          "caption": "A localised detection can emerge from a spread-out wave-like probability pattern.",
+          "alt": "One electron, two experimental signatures",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda=\\frac hp",
+          "label": "de Broglie wavelength"
+        },
+        {
+          "type": "callout",
+          "title": "Do not mix concepts",
+          "text": "Momentum p is measured in kg m s⁻¹; wavelength λ is in metres. An electron is not physically stretched into a rope of length λ."
+        }
+      ]
+    },
+    {
+      "id": "section-02-electron-diffraction-gives-visible-evidence",
+      "title": "2. Electron diffraction gives visible evidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Accelerate electrons towards a thin crystalline target. The regularly spaced atomic planes scatter electron waves, producing rings or spots of high intensity due to constructive interference. Change the electron energy and the diffraction angles change. This is strong evidence of wave behaviour for matter."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-35-electron-diffraction-rings.svg",
+          "caption": "Electron diffraction rings arise from scattering off regularly spaced crystal structures.",
+          "alt": "A crystal makes electrons interfere",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\lambda=\\frac{h}{\\sqrt{2m_e eV}}",
+          "label": "Electron accelerated from rest through V, non-relativistic"
+        },
+        {
+          "type": "example",
+          "title": "Wavelength of 150 V electrons",
+          "problem": "Electrons accelerated from rest through 150 V. Calculate their de Broglie wavelength with \\(h=6.63\\times10^{-34}\\,\\mathrm{J\\,s}\\), \\(m_e=9.11\\times10^{-31}\\,\\mathrm{kg}\\) and \\(e=1.60\\times10^{-19}\\,\\mathrm C\\).",
+          "steps": [
+            {
+              "title": "Determine momentum",
+              "detail": "\\(p=\\sqrt{2m_e eV}\\)."
+            },
+            {
+              "title": "Divide Planck’s constant by momentum",
+              "detail": "\\(\\lambda=6.63\\times10^{-34}/\\sqrt{2(9.11\\times10^{-31})(1.60\\times10^{-19})(150)}\\)."
+            }
+          ],
+          "answer": "\\(\\lambda\\approx1.00\\times10^{-10}\\,\\mathrm m\\)",
+          "meaning": "The wavelength is comparable to atomic spacing in a crystal."
+        }
+      ]
+    },
+    {
+      "id": "section-03-predict-the-effect-of-increasing-voltage",
+      "title": "3. Predict the effect of increasing voltage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a fixed electron mass, \\(\\lambda\\propto1/\\sqrt V\\) in the non-relativistic regime. A higher accelerating voltage gives higher momentum and shorter wavelength; for a given crystal spacing the diffraction angle becomes smaller, so the ring pattern contracts."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-36-diffraction-voltage-compare.svg",
+          "caption": "Higher electron momentum produces a smaller de Broglie wavelength and diffraction angle.",
+          "alt": "Turn up voltage: rings draw inwards",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Four times the voltage",
+          "problem": "How does the wavelength change when acceleration voltage rises from 100 V to 400 V?",
+          "steps": [
+            {
+              "title": "Use proportionality",
+              "detail": "\\(\\lambda_2/\\lambda_1=\\sqrt{V_1/V_2}=\\sqrt{100/400}=1/2\\)."
+            }
+          ],
+          "answer": "The wavelength halves.",
+          "meaning": "The smaller wavelength means smaller diffraction angles for the same lattice."
+        },
+        {
+          "type": "callout",
+          "title": "Speed and formula limits",
+          "text": "At very high accelerating voltages, use relativistic energy–momentum relations instead of the non-relativistic square-root expression."
+        }
+      ]
+    }
+  ]
+}

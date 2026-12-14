@@ -1,0 +1,135 @@
+{
+  "id": "04-09-momentum-impulse",
+  "title": "04.9 · Momentum, Force–Time Graphs and Impulse",
+  "subtitle": "Use signs, areas and contact time to explain collision forces.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.6",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-momentum-is-motion-with-mass-and-direction",
+      "title": "1. Momentum is motion with mass and direction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Linear momentum is the product of mass and velocity, so it is a vector. A 1500 kg vehicle at 10 m s⁻¹ has much more momentum than a 0.15 kg ball at the same speed. State a positive direction in one-dimensional collision problems; opposite velocity signs produce opposite momenta."
+        },
+        {
+          "type": "equation",
+          "latex": "\\vec p=m\\vec v",
+          "label": "Linear momentum, kg m s⁻¹"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-30.svg",
+          "caption": "Momentum combines mass, speed and direction, so equal speed need not mean equal momentum.",
+          "alt": "Small ball and large vehicle with equal speed but different momentum",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Conservation of momentum applies to a system with zero resultant external force (or negligible external impulse during the interaction). In one dimension, sum of momenta before equals sum after, with signs."
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum p_{\\mathrm{before}}=\\sum p_{\\mathrm{after}}",
+          "label": "Isolated system, signed one-dimensional momentum"
+        }
+      ]
+    },
+    {
+      "id": "section-02-impulse-is-an-area-not-a-single-force",
+      "title": "2. Impulse is an area, not a single force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Newton’s second law in general is \\(F_{\\mathrm{net}}=\\Delta p/\\Delta t\\) for average force over a finite interval, or the time derivative of momentum at an instant. Impulse is change in momentum and equals the signed area under a resultant-force–time graph. The graph may have varying force: the area still gives impulse."
+        },
+        {
+          "type": "equation",
+          "latex": "J=\\Delta p=\\int F_{\\mathrm{net}}\\,dt",
+          "label": "Impulse, N s, signed area under resultant F–t graph"
+        },
+        {
+          "type": "equation",
+          "latex": "F_{\\mathrm{avg}}=\\frac{\\Delta p}{\\Delta t}",
+          "label": "Average resultant force during an impact"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-31.svg",
+          "caption": "Equal impulse can come from a tall short pulse or a smaller force acting longer.",
+          "alt": "Two force time pulses with equal areas",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Kick and impulse",
+          "problem": "A stationary 0.45 kg football leaves the foot at 18 m s⁻¹ after a contact lasting 0.015 s. Estimate average net force, neglect other impulses.",
+          "steps": [
+            {
+              "title": "1. Change in momentum",
+              "detail": "\\(\\Delta p=0.45\\times18=8.1\\,\\mathrm{kg\\,m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Average force",
+              "detail": "\\(F_{\\mathrm{avg}}=8.1/0.015=540\\,\\mathrm N\\)."
+            }
+          ],
+          "answer": "\\(540\\,\\mathrm N\\)",
+          "meaning": "A shorter contact time causes a larger average force for the same impulse."
+        }
+      ]
+    },
+    {
+      "id": "section-03-read-nonrectangular-force-time-areas",
+      "title": "3. Read nonrectangular force–time areas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A triangular force pulse has impulse equal to half its base multiplied by peak height. The peak force is not necessarily the average force; for a triangle that starts and returns to zero, the average over its base is half the peak."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-32.svg",
+          "caption": "Triangular impact pulse: the triangle’s area equals change of momentum.",
+          "alt": "Force time triangle with half base times peak annotated",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Triangular pulse",
+          "problem": "A collision force increases uniformly from 0 to 800 N then decreases uniformly to 0 over a total of 0.040 s. Find the impulse.",
+          "steps": [
+            {
+              "title": "1. Use triangular area",
+              "detail": "\\(J=\\tfrac12\\times0.040\\times800\\)."
+            },
+            {
+              "title": "2. Compute",
+              "detail": "\\(J=16.0\\,\\mathrm{N\\,s}\\)."
+            }
+          ],
+          "answer": "\\(16.0\\,\\mathrm{N\\,s}\\)",
+          "meaning": "The average force during the pulse is 400 N, not 800 N."
+        },
+        {
+          "type": "callout",
+          "title": "Newton link",
+          "text": "Impulse uses the resultant force on the specified object. For equal-and-opposite contact forces, both interacting bodies receive equal-and-opposite impulses."
+        }
+      ]
+    }
+  ]
+}

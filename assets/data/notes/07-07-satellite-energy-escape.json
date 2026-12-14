@@ -1,0 +1,117 @@
+{
+  "id": "07-07-satellite-energy-escape",
+  "title": "07.7 · Satellite Energy, Escape Speed and Geostationary Orbits",
+  "subtitle": "Separate orbital energy, escape and satellite applications.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.2.4",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-circular-orbit-contains-two-energies",
+      "title": "1. A circular orbit contains two energies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The orbital kinetic energy is \\(E_k=\\tfrac12mv^2=GMm/(2r)\\), while gravitational potential energy is \\(E_p=-GMm/r\\). The total mechanical energy in the ideal circular orbit is therefore \\(E=E_k+E_p=-GMm/(2r)\\). A higher circular orbit has total energy closer to zero and therefore greater (less negative) total energy."
+        },
+        {
+          "type": "equation",
+          "latex": "E_k=\\frac{GMm}{2r},\\quad E_p=-\\frac{GMm}{r},\\quad E=-\\frac{GMm}{2r}",
+          "label": "Circular orbit around mass M"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-19-orbit-energy-bars.svg",
+          "caption": "The magnitude of gravitational potential energy is twice the orbital kinetic energy.",
+          "alt": "Bound orbits have negative total energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Subtle but important",
+          "text": "Moving a satellite to a higher circular orbit requires adding energy even though its new circular-orbit speed is lower."
+        }
+      ]
+    },
+    {
+      "id": "section-02-escape-speed-not-orbit-speed",
+      "title": "2. Escape speed, not orbit speed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Escape speed is the minimum speed needed at radius \\(r\\) to reach infinite separation with zero remaining kinetic energy, assuming no air resistance or propulsion after launch. Equate initial total energy to zero: \\(\\tfrac12mv_e^2-GMm/r=0\\). This gives \\(v_e=\\sqrt{2GM/r}\\), a factor of \\(\\sqrt2\\) larger than circular speed at the same radius."
+        },
+        {
+          "type": "equation",
+          "latex": "v_{\\rm escape}=\\sqrt{\\frac{2GM}{r}}",
+          "label": "Unpowered escape, ignoring atmospheric drag"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-20-orbit-escape.svg",
+          "caption": "The same initial radius requires greater speed for escape than for circular orbit.",
+          "alt": "Orbiting and escaping are different goals",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare launch speeds",
+          "problem": "At radius r a spacecraft has circular speed 7.8 km s⁻¹. Find the local escape speed.",
+          "steps": [
+            {
+              "title": "Use the ratio",
+              "detail": "\\(v_e=\\sqrt2\\,v_{\\rm circular}\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(v_e=1.414\\times7.8=11.0\\,\\mathrm{km\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(11.0\\,\\mathrm{km\\,s^{-1}}\\)",
+          "meaning": "This calculation ignores the atmosphere and Earth’s rotation."
+        }
+      ]
+    },
+    {
+      "id": "section-03-geostationary-and-low-earth-satellites",
+      "title": "3. Geostationary and low-Earth satellites",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A geostationary satellite has an orbital period matching Earth’s sidereal rotation (approximately 23 h 56 min), moves eastwards in a circular equatorial orbit and stays over one longitude. The orbit radius is approximately \\(4.22\\times10^7\\,\\mathrm m\\) from Earth’s centre; its altitude is about \\(3.58\\times10^7\\,\\mathrm m\\). Low-Earth satellites are much closer, have shorter periods and can image Earth at higher spatial resolution but cover smaller areas at once."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-21-orbit-geo-leo.svg",
+          "caption": "Geostationary orbit is equatorial and much farther from Earth than typical low Earth orbit.",
+          "alt": "LEO and geostationary are not interchangeable",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A geostationary satellite is useful for continuous communication to fixed ground antennas.",
+            "Low-Earth satellites are useful for Earth observation but need tracking or a constellation for ongoing coverage.",
+            "Geostationary is a special synchronous orbit; not every synchronous orbit is geostationary."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "A geostationary satellite does not remain above an arbitrary latitude. It must be above the equator."
+        }
+      ]
+    }
+  ]
+}

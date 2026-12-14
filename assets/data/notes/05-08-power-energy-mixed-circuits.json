@@ -1,0 +1,141 @@
+{
+  "id": "05-08-power-energy-mixed-circuits",
+  "title": "05.8 · Electrical Power, Heating and Mixed Circuits",
+  "subtitle": "Turn a tangled network into a sequence of simple steps.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.4",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-three-power-formulas-are-the-same-physics",
+      "title": "1. The three power formulas are the same physics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electrical power is the rate of energy transfer. A component with pd V and current I converts electrical energy at rate VI. For a resistance, using V=IR gives \\(P=I^2R\\) or \\(P=V^2/R\\). These substitutions assume the component can be represented by a resistance at the stated operating point."
+        },
+        {
+          "type": "equation",
+          "latex": "P=VI=I^2R=\\frac{V^2}{R}",
+          "label": "Power in watts (W)"
+        },
+        {
+          "type": "equation",
+          "latex": "E=Pt=VIt",
+          "label": "Energy transferred over constant power interval"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-28.svg",
+          "caption": "Three routes to the same resistive power and their useful known quantities.",
+          "alt": "Formula triangle network linking P equals VI, I squared R, V squared over R",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Heating power",
+          "problem": "A 12 Ω heater is connected across a constant 24 V supply. Find its power and the energy transferred in 5.0 minutes.",
+          "steps": [
+            {
+              "title": "1. Power",
+              "detail": "\\(P=V^2/R=24^2/12=48\\,\\mathrm W\\)."
+            },
+            {
+              "title": "2. Convert time",
+              "detail": "\\(t=5.0\\times60=300\\,\\mathrm s\\)."
+            },
+            {
+              "title": "3. Energy",
+              "detail": "\\(E=Pt=48\\times300=1.44\\times10^4\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "48 W; 14.4 kJ",
+          "meaning": "A watt is a joule per second. Convert minutes before using E=Pt."
+        }
+      ]
+    },
+    {
+      "id": "section-02-solve-mixed-circuits-as-an-organised-sequence",
+      "title": "2. Solve mixed circuits as an organised sequence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a network containing series and parallel subcircuits, identify the two nodes across each parallel group. Replace groups step by step with equivalent resistances, then use the source voltage to find total current. Expand back out, using equal pd across parallel branches and equal current through series components."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-29.svg",
+          "caption": "Reduce a series–parallel circuit in stages, then expand its currents and voltages.",
+          "alt": "Worked network reduction with 2 plus parallel 6 and 3 ohms",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Mixed network",
+          "problem": "A 2.0 Ω resistor is in series with a parallel pair of 6.0 Ω and 3.0 Ω across an ideal 12 V supply. Calculate the total current and the current in the 3.0 Ω branch.",
+          "steps": [
+            {
+              "title": "1. Parallel equivalent",
+              "detail": "\\(R_p=(6.0\\times3.0)/(6.0+3.0)=2.0\\,\\Omega\\)."
+            },
+            {
+              "title": "2. Total",
+              "detail": "\\(R_T=2.0+2.0=4.0\\,\\Omega\\), so \\(I_T=12/4=3.0\\,\\mathrm A\\)."
+            },
+            {
+              "title": "3. Voltage across parallel pair",
+              "detail": "\\(V_p=I_TR_p=3.0\\times2.0=6.0\\,\\mathrm V\\)."
+            },
+            {
+              "title": "4. Branch current",
+              "detail": "\\(I_{3\\Omega}=6.0/3.0=2.0\\,\\mathrm A\\)."
+            }
+          ],
+          "answer": "Total 3.0 A; 3.0 Ω branch 2.0 A",
+          "meaning": "Do not send 3 A through every parallel branch: currents split at junctions."
+        }
+      ]
+    },
+    {
+      "id": "section-03-two-loop-thinking-and-multiple-sources",
+      "title": "3. Two-loop thinking and multiple sources",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kirchhoff’s loop law can be applied to any closed path if voltage rises and drops have consistent signs. Across a resistor, travelling with conventional current is a potential drop \\(IR\\). Across a cell, travelling from negative to positive terminal is a rise equal to emf in the ideal model. In more complex examples, negative calculated branch current means the actual direction is opposite to your assumption."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-30.svg",
+          "caption": "Choose a loop direction and label emf rises and IR drops before writing the equation.",
+          "alt": "Two loop mixed resistance network arrows and emf rise drop",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Calculation hygiene",
+          "text": "Write a named equation for each independent loop and junction rather than using a memorised rule for a network whose geometry you have not checked."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Energy conservation applies whether a resistor heats, a motor works or a cell is charged.",
+            "Ohmic conductors satisfy V=IR with constant R only if physical conditions stay constant.",
+            "A component can be powered on a parallel branch even if another branch breaks."
+          ]
+        }
+      ]
+    }
+  ]
+}

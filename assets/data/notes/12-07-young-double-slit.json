@@ -1,0 +1,112 @@
+{
+  "id": "12-07-young-double-slit",
+  "title": "12.7 · Young’s Experiment: The Case for Waves",
+  "subtitle": "Why the pattern of dark and bright fringes changed physics.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-one-source-two-slits-alternating-fringes",
+      "title": "1. One source, two slits, alternating fringes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young used light passing through two nearby slits to create overlapping waves with a stable phase relationship. A point on the screen is bright where the two waves reinforce and dark where their oscillations cancel. This interference pattern is hard to account for with straightforward independent streams of classical particles; it is a characteristic prediction of coherent waves."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-19-young-double-slit.svg",
+          "caption": "At the central maximum the paths are equal; off-axis paths can reinforce or cancel.",
+          "alt": "Two paths, one organised fringe pattern",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Coherent sources",
+          "text": "Sources with the same frequency and a fixed phase difference, allowing a stable interference pattern."
+        },
+        {
+          "type": "callout",
+          "title": "Specification scope",
+          "text": "For Turning Points 3.12.2.2 the significance of the fringes is required in general terms; the option does not demand a detailed fringe-spacing calculation here."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-darkness-is-the-unforgettable-result",
+      "title": "2. Why darkness is the unforgettable result",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At a dark fringe the light waves both arrive, but their electric fields have opposing phases and superpose to zero resultant field in the ideal case. The experiment demonstrates that light intensity depends on amplitude superposition. More slits are not automatically brighter everywhere: interference redistributes the intensity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-20-young-fringe-logic.svg",
+          "caption": "Constructive and destructive interference depend on path difference.",
+          "alt": "Two contributions can make zero light",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Constructive interference: path difference \\(m\\lambda\\).",
+            "Destructive interference: path difference \\((m+\\tfrac12)\\lambda\\).",
+            "A single coherent source split into two is a practical way to maintain stable relative phase."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-the-wave-picture-took-time-to-win",
+      "title": "3. Why the wave picture took time to win",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young’s results supported Huygens’ wave account, but established views and the absence of a fully developed electromagnetic theory delayed widespread acceptance. Subsequent experiments and Maxwell’s theory strengthened the case for waves. A useful historical habit is to distinguish experimental observation, theoretical interpretation and later confirmation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-21-young-history-shift.svg",
+          "caption": "A fringe pattern provided evidence, but acceptance also required a coherent broader theory.",
+          "alt": "From experiment to accepted explanation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Spot the interference condition",
+          "problem": "Two slit waves reach a point with a path difference of \\(1.5\\lambda\\). Predict the ideal intensity relative to a bright maximum.",
+          "steps": [
+            {
+              "title": "Interpret the fraction",
+              "detail": "\\(1.5\\lambda=(1+\\tfrac12)\\lambda\\)."
+            },
+            {
+              "title": "Apply superposition",
+              "detail": "This is a half-integer multiple of wavelength, so the waves arrive in antiphase."
+            }
+          ],
+          "answer": "A dark minimum (ideally zero intensity for equal amplitudes).",
+          "meaning": "Path difference, not simply the number of slits, determines local reinforcement."
+        },
+        {
+          "type": "callout",
+          "title": "Conceptual takeaway",
+          "text": "A dark fringe is positive evidence for cancellation, not a failure of light to reach that location by any path."
+        }
+      ]
+    }
+  ]
+}

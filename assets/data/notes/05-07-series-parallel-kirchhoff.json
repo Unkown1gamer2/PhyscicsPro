@@ -1,0 +1,172 @@
+{
+  "id": "05-07-series-parallel-kirchhoff",
+  "title": "05.7 · Series, Parallel and Circuit Conservation",
+  "subtitle": "Use charge at junctions and energy around loops to tame complicated networks.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.4",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-two-conservation-rules-govern-all-dc-circuits",
+      "title": "1. Two conservation rules govern all dc circuits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Charge does not accumulate at a junction in a steady dc circuit, so the current entering a junction equals the current leaving it. Energy is conserved around every complete loop: the total potential rises from sources equal the total potential drops across components, with a consistent sign convention."
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum I_{\\rm in}=\\sum I_{\\rm out}",
+          "label": "Kirchhoff junction law; conservation of charge"
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum \\mathcal E=\\sum V_{\\rm drops}",
+          "label": "Loop energy balance for a chosen closed path"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-24.svg",
+          "caption": "A junction works like a traffic interchange: current in equals current out.",
+          "alt": "Current arrows with 0.70 A entering and 0.2 A 0.5 A leaving",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Conservation is not an optional trick",
+          "text": "You may divide voltages or split currents, but you can never create charge at a junction or get a larger total drop than the energy provided by sources around a closed loop."
+        }
+      ]
+    },
+    {
+      "id": "section-02-series-one-route-shared-potential-difference",
+      "title": "2. Series: one route, shared potential difference",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In series, all components carry the same current and the supply pd is shared among them. Resistors add because each requires its own drop for the same current. In a series circuit, removing one component breaks the only conduction path."
+        },
+        {
+          "type": "equation",
+          "latex": "R_{\\rm series}=R_1+R_2+\\cdots",
+          "label": "Series combination"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-25.svg",
+          "caption": "Two resistors in series see the same I; the larger resistance takes the larger pd.",
+          "alt": "Two series resistors and annotated voltage shares",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Series voltage division",
+          "problem": "A 4.0 Ω resistor and an 8.0 Ω resistor are connected in series across 12 V. Find the current and each pd.",
+          "steps": [
+            {
+              "title": "1. Find total resistance",
+              "detail": "\\(R_{\\rm total}=4.0+8.0=12\\,\\Omega\\)."
+            },
+            {
+              "title": "2. Find common current",
+              "detail": "\\(I=12/12=1.0\\,\\mathrm A\\)."
+            },
+            {
+              "title": "3. Apply V = IR separately",
+              "detail": "Drops are 4.0 V and 8.0 V; sum = 12 V."
+            }
+          ],
+          "answer": "\\(I=1.0\\,\\mathrm A;\\ V_1=4.0\\,\\mathrm V;\\ V_2=8.0\\,\\mathrm V\\)",
+          "meaning": "Higher series resistance gets the greater voltage drop."
+        }
+      ]
+    },
+    {
+      "id": "section-03-parallel-shared-potential-difference-split-cur",
+      "title": "3. Parallel: shared potential difference, split current",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Across parallel branches, the pd is the same because the components connect to the same two nodes. Total current equals the sum of branch currents. Adding a parallel branch decreases the combined resistance because it adds another conduction path."
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac1{R_{\\rm parallel}}=\\frac1{R_1}+\\frac1{R_2}+\\cdots",
+          "label": "Parallel combination"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-26.svg",
+          "caption": "Parallel branches share V; the branch with lower resistance takes more current.",
+          "alt": "Parallel 6 ohm 3 ohm branches with current split",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Two parallel branches",
+          "problem": "Resistors of 6.0 Ω and 3.0 Ω are connected in parallel across 12 V. Find each branch current and the equivalent resistance.",
+          "steps": [
+            {
+              "title": "1. Currents",
+              "detail": "\\(I_1=12/6.0=2.0\\,\\mathrm A\\); \\(I_2=12/3.0=4.0\\,\\mathrm A\\)."
+            },
+            {
+              "title": "2. Total current",
+              "detail": "\\(I=2.0+4.0=6.0\\,\\mathrm A\\)."
+            },
+            {
+              "title": "3. Equivalent resistance",
+              "detail": "\\(R=V/I=12/6.0=2.0\\,\\Omega\\)."
+            }
+          ],
+          "answer": "2.0 A and 4.0 A; equivalent resistance 2.0 Ω",
+          "meaning": "The parallel equivalent is less than either resistor."
+        }
+      ]
+    },
+    {
+      "id": "section-04-cells-in-series-or-identical-cells-in-parallel",
+      "title": "4. Cells in series or identical cells in parallel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For identical ideal cells arranged the same way, connecting N cells in series adds their emfs to give \\(N\\mathcal E\\). Their internal resistances also add if non-negligible. Identical cells connected in parallel with matching polarity have the emf of one cell, not the sum. Their equivalent internal resistance is \\(r/N\\), provided the cells are identical and symmetrically connected."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-27.svg",
+          "caption": "Two cells series: double emf. Two identical cells parallel: same emf, lower source resistance.",
+          "alt": "Cells series and parallel schematics with voltage statements",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathcal E_{\\rm series}=N\\mathcal E,\\quad r_{\\rm series}=Nr",
+          "label": "N identical cells in series"
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathcal E_{\\rm parallel}=\\mathcal E,\\quad r_{\\rm parallel}=\\frac rN",
+          "label": "N identical matched cells in parallel"
+        },
+        {
+          "type": "callout",
+          "title": "Important",
+          "text": "Do not directly parallel unequal cells in a practical circuit: unwanted circulating currents may flow. AQA’s simple parallel-cell result applies to identical cells."
+        }
+      ]
+    }
+  ]
+}

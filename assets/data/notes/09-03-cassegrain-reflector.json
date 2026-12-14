@@ -1,0 +1,120 @@
+{
+  "id": "09-03-cassegrain-reflector",
+  "title": "09.3 · Cassegrain Reflecting Telescope",
+  "subtitle": "Trace a folded light path through a parabolic primary and convex secondary.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.1.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-folded-light-path",
+      "title": "1. A folded light path",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Cassegrain reflecting telescope uses a large concave parabolic primary mirror to collect light and bring incoming parallel rays towards a focus. Before the rays reach that focus, they strike a smaller convex secondary mirror, which redirects them back through a hole in the primary to an eyepiece or detector. The optical path is folded into a shorter physical tube."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-07-cassegrain-rays.svg",
+          "caption": "Light reaches the concave primary, then the convex secondary, then passes through the primary opening.",
+          "alt": "Follow the two reflections",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Cassegrain arrangement",
+          "text": "A reflector with a concave primary mirror and convex secondary mirror that folds the optical path back towards a focus behind the primary."
+        },
+        {
+          "type": "callout",
+          "title": "Keep the mirror types straight",
+          "text": "Primary: large, concave, parabolic. Secondary: small, convex. Do not draw the rays going straight through an ordinary opaque primary mirror."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-a-mirror-can-make-an-excellent-telescope",
+      "title": "2. Why a mirror can make an excellent telescope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Reflection is not separated into colours by refractive index in the way a glass lens is. A parabolic primary mirror focuses incoming light parallel to its optical axis to a common geometric focus, reducing on-axis spherical aberration compared with a spherical mirror. Large primary mirrors can be supported from behind, an advantage when building enormous apertures."
+        },
+        {
+          "type": "paragraph",
+          "text": "The key teaching trick for a Cassegrain diagram is to follow a single ray in time. It enters from the front and crosses the open mouth of the tube, strikes the rear primary mirror, reverses towards the small convex secondary and finally returns through the primary’s central opening. Drawing arrowheads on each leg prevents the common mistake of tracing an unphysical straight path through a solid mirror. A real instrument may have extra lenses for field correction."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-08-cassegrain-mirror-shapes.svg",
+          "caption": "Parallel incoming rays converge at one on-axis point for an ideal parabola.",
+          "alt": "Parabolic versus spherical reflections",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "No chromatic aberration from the reflective primary optics.",
+            "A secondary mirror introduces central obstruction and can reduce contrast.",
+            "Real reflecting telescopes may have other aberrations and alignment errors; no design is perfect."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-compare-the-observational-geometry",
+      "title": "3. Compare the observational geometry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A long-focus refractor can be mechanically awkward because the main objective lens is near the front end of a long tube. The Cassegrain folds an equivalent long optical path into a compact body, making instrument mounting easier. The best configuration depends on wavelength, intended field of view, collecting area, cost and maintenance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-09-cassegrain-compact.svg",
+          "caption": "The optical path travels forward and back while the physical telescope stays relatively short.",
+          "alt": "The folded ruler trick",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Area from aperture diameter",
+          "problem": "Two telescopes have diameters 0.20 m and 0.80 m. Compare the geometrical collecting areas.",
+          "steps": [
+            {
+              "title": "Area relation",
+              "detail": "\\(A=\\pi D^2/4\\)."
+            },
+            {
+              "title": "Ratio",
+              "detail": "\\(A_2/A_1=(0.80/0.20)^2\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(A_2/A_1=16\\)."
+            }
+          ],
+          "answer": "\\(16:1\\)",
+          "meaning": "This ideal ratio ignores central obstruction, coatings and other losses."
+        },
+        {
+          "type": "callout",
+          "title": "Ray diagram priority",
+          "text": "AQA expects the Cassegrain light path up to the eyepiece; use the arrows to distinguish first and second reflections."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "07-03-gravitational-field-strength",
+  "title": "07.3 · Gravitational Field Strength",
+  "subtitle": "Find g at the surface, at height and in a radial field.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.2.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-field-strength-measures-force-per-kilogram",
+      "title": "1. Field strength measures force per kilogram",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gravitational field strength \\(g\\) is the gravitational force per unit mass on a small test mass placed at that point. It is a vector directed towards the attracting mass. Near Earth’s surface, \\(g\\approx9.81\\,\\mathrm{N\\,kg^{-1}}\\), equivalent to \\(9.81\\,\\mathrm{m\\,s^{-2}}\\) because \\(F=ma\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "g=\\frac{F}{m}=\\frac{GM}{r^2}",
+          "label": "Outside a spherically symmetric mass \\(M\\)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-07-g-radial-field.svg",
+          "caption": "Arrows point to the centre of a planet, while magnitude decreases with radius.",
+          "alt": "Gravitational field points inward",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Gravitational field strength",
+          "text": "The gravitational force per unit mass on a small test mass."
+        }
+      ]
+    },
+    {
+      "id": "section-02-altitude-is-measured-from-the-centre",
+      "title": "2. Altitude is measured from the centre",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At height \\(h\\) above the surface of a planet of radius \\(R\\), the distance from the planet’s centre is \\(r=R+h\\). The gravitational field is therefore \\(g(h)=GM/(R+h)^2\\). Increasing altitude decreases \\(g\\), but it does not make gravity vanish in low Earth orbit."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-08-g-altitude.svg",
+          "caption": "For an object above the surface, substitute R + h into the radial field expression.",
+          "alt": "Surface radius plus height",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Gravity at twice Earth’s radius",
+          "problem": "A satellite is at a distance \\(2R\\) from Earth’s centre. Determine its gravitational field strength as a fraction of the surface value.",
+          "steps": [
+            {
+              "title": "Compare expressions",
+              "detail": "\\(g_{2R}/g_R=(R/2R)^2\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(g_{2R}=\\tfrac14g_R\\approx2.45\\,\\mathrm{N\\,kg^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(2.45\\,\\mathrm{N\\,kg^{-1}}\\)",
+          "meaning": "At twice Earth’s radius from the centre, it is still under substantial gravitational acceleration."
+        }
+      ]
+    },
+    {
+      "id": "section-03-read-the-field-strength-graph",
+      "title": "3. Read the field-strength graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Outside a spherical planet, \\(g\\) versus radius falls as \\(r^{-2}\\). It is not a straight line. Taking the source’s centre as the origin, the ideal outside-field relation starts at the surface radius, not at \\(r=0\\). Gravitational strength does not depend on the test mass; the test mass cancels when \\(F\\) is divided by \\(m\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-09-g-radius-graph.svg",
+          "caption": "At 2R the field is one quarter; at 3R it is one ninth of the surface value.",
+          "alt": "A curve, not a straight line",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "One sentence to remember",
+          "text": "An astronaut in orbit feels weightless because they and their spacecraft are in continuous free fall, not because gravity is zero."
+        }
+      ]
+    }
+  ]
+}

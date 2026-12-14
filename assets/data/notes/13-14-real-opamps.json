@@ -1,0 +1,103 @@
+{
+  "id": "13-14-real-opamps",
+  "title": "13.14 · Real Op-Amps and Gain–Bandwidth Limits",
+  "subtitle": "Know where the ideal amplifier approximation fails.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.4.4",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-ideal-models-meet-real-physical-limits",
+      "title": "1. Ideal models meet real physical limits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real op-amps have finite open-loop gain, finite input resistance and non-zero output resistance. Their output cannot generally reach exactly the supply rails; maximum output current, offset voltage and slew rate can limit performance. At high frequencies the available closed-loop gain typically decreases because internal frequency compensation maintains stable operation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-41-real-opamp-limits.svg",
+          "caption": "Frequency, voltage swing and input imperfections restrict performance.",
+          "alt": "Infinite gain is a useful model, not a real component",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gain reduces with frequency.",
+            "Output voltage is bounded by the power supply and output design.",
+            "Input offsets and bias currents produce deviations from ideal predictions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-gain-bandwidth-trade-off",
+      "title": "2. The gain–bandwidth trade-off",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a given simple compensated op-amp operating within its specified regime, closed-loop voltage gain multiplied by its corresponding bandwidth is approximately constant. Choosing a larger amplifier gain narrows the range of signal frequencies for which that gain can be maintained."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-42-gain-bandwidth-curve.svg",
+          "caption": "Two closed-loop gain curves share an approximate gain–bandwidth product.",
+          "alt": "Higher gain comes with less high-frequency reach",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "G\\times f_B\\approx\\text{constant}",
+          "label": "Gain–bandwidth product for a given device"
+        },
+        {
+          "type": "example",
+          "title": "Find the new bandwidth",
+          "problem": "An op-amp has a gain–bandwidth product of 1.0 MHz. Estimate bandwidth when the closed-loop gain is 50.",
+          "steps": [
+            {
+              "title": "Rearrange",
+              "detail": "\\(f_B\\approx(1.0\\times10^6)/50\\)."
+            }
+          ],
+          "answer": "\\(f_B\\approx20\\,\\mathrm{kHz}\\)",
+          "meaning": "Use a consistent gain magnitude and bandwidth convention."
+        }
+      ]
+    },
+    {
+      "id": "section-03-frequency-response-graphs-and-design-choices",
+      "title": "3. Frequency-response graphs and design choices",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a graph of gain against frequency, there may be a relatively flat low-frequency region followed by a falling response above a cutoff. A signal near the bandwidth limit suffers reduced amplitude gain and often phase shift. For a high-frequency sensor, a lower-gain stage or multiple stages may perform better than one stage demanding an unrealistically large gain."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-43-amplifier-frequency.svg",
+          "caption": "Gain is not constant across every input frequency.",
+          "alt": "A roll-off graph explains why fast signals look smaller",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "AQA scope",
+          "text": "Know the frequency response curve and approximate gain × bandwidth relationship; detailed internal compensation circuits are unnecessary."
+        }
+      ]
+    }
+  ]
+}

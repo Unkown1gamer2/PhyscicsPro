@@ -1,0 +1,108 @@
+{
+  "id": "10-10-magnetic-resonance",
+  "title": "10.10 · Magnetic Resonance Imaging",
+  "subtitle": "Proton precession, RF pulses, gradient encoding and image formation.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.4.3",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-hydrogen-nuclei-respond-to-a-strong-magnetic-",
+      "title": "1. Hydrogen nuclei respond to a strong magnetic field",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hydrogen nuclei have spin and behave like tiny magnetic dipoles. In the strong static magnetic field of an MR scanner there is a small net alignment of their magnetic moments along the field. The nuclei precess about the magnetic-field direction. A radio-frequency pulse at the appropriate resonance frequency transfers energy and perturbs the net magnetisation, producing an excited state."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-28-MRI-precession.svg",
+          "caption": "Spinning nuclear magnetic moments precess around the external magnetic field.",
+          "alt": "Precession is like an axis circling around a direction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Resonance",
+          "text": "Strong energy transfer occurs when the RF frequency matches the relevant precession or transition frequency."
+        }
+      ]
+    },
+    {
+      "id": "section-02-gradient-coils-select-locations",
+      "title": "2. Gradient coils select locations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A gradient magnetic field makes the net field strength depend slightly on position, so the resonance frequency varies across the chosen cross-section. Appropriate radio-frequency pulses can excite a selected region, and changing gradients provides spatial information. After excitation, the nuclear magnetisation produces detectable RF signals as it evolves towards equilibrium. A computer analyses these signals to reconstruct a cross-sectional image."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-29-MRI-gradient.svg",
+          "caption": "Magnetic-field gradients allow spatial selection and encoding.",
+          "alt": "Give every location a different magnetic signature",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Superconducting magnet: strong main field.",
+            "Gradient coils: spatial encoding within the scanned section.",
+            "RF system: excitation and detection of nuclear signals.",
+            "Computer: signal processing and image reconstruction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-interpret-capability-and-safety-sensibly",
+      "title": "3. Interpret capability and safety sensibly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "MR uses magnetic fields and radio waves rather than ionising X-rays. It can provide strong soft-tissue contrast, though scanning is relatively slow and requires expensive equipment. Ferromagnetic objects and some implants create important safety concerns, and scan noise can be considerable. The AQA course requires basic operating principles; detailed magnet construction and numerical relaxation-time calculations are not required."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-30-MRI-scanner-flow.svg",
+          "caption": "RF response is processed into an image using information from field gradients.",
+          "alt": "From proton signal to cross-sectional pixels",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Estimate an RF photon energy",
+          "problem": "A radio-frequency excitation has frequency 64 MHz. Calculate photon energy using h = 6.63 × 10⁻³⁴ J s.",
+          "steps": [
+            {
+              "title": "Frequency",
+              "detail": "\\(f=64\\times10^6\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "Photon relation",
+              "detail": "\\(E=hf=6.63\\times10^{-34}\\times64\\times10^6\\)."
+            }
+          ],
+          "answer": "E\\simeq4.24\\times10^{-26}\\,\\mathrm J",
+          "meaning": "MRI RF photons carry far less energy individually than ionising X-ray photons."
+        },
+        {
+          "type": "callout",
+          "title": "Specification boundary",
+          "text": "Do not spend revision time deriving relaxation times or the construction of the superconducting magnet; those details are outside AQA 3.10.4.3."
+        }
+      ]
+    }
+  ]
+}

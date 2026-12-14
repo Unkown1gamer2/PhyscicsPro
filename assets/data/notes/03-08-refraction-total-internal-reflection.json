@@ -1,0 +1,244 @@
+{
+  "id": "03-08-refraction-total-internal-reflection",
+  "title": "03.8 · Refraction, Snell’s Law and Total Internal Reflection",
+  "subtitle": "Use wavefronts to understand bending, then calculate angles, speeds and critical conditions.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.2.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-rays-bend-at-boundaries",
+      "title": "1. Why rays bend at boundaries",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a wave crosses a boundary into a medium with a different propagation speed, its direction generally changes except when incident normally. Frequency does not change at a stationary boundary; wavelength changes because \\(v=f\\lambda\\). For light from air into glass, the speed decreases and the refracted ray bends towards the normal."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-38-snells-boundary.svg",
+          "caption": "Angles are measured to the *normal*, not to the surface.",
+          "alt": "Incident, reflected and refracted rays labelled normal and angles",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Refractive index n",
+          "text": "The ratio of vacuum speed of light c to speed in a substance v: n = c/v."
+        },
+        {
+          "type": "equation",
+          "latex": "n=\\frac{c}{v}",
+          "label": "Absolute refractive index; dimensionless"
+        },
+        {
+          "type": "paragraph",
+          "text": "Refractive index of air is approximately 1. Ordinary transparent media have n > 1. For two media, the speed ratio can be expressed as n1/n2 depending on which is numerator; write the governing equation before substituting numbers."
+        }
+      ]
+    },
+    {
+      "id": "section-02-snell-s-law-is-about-sines-not-angles",
+      "title": "2. Snell’s law is about sines, not angles",
+      "blocks": [
+        {
+          "type": "equation",
+          "latex": "n_1\\sin\\theta_1=n_2\\sin\\theta_2",
+          "label": "Snell’s law: angles to the normal"
+        },
+        {
+          "type": "paragraph",
+          "text": "For a ray moving from air (n ≈ 1) to glass (n = 1.5), a 30° incident angle gives \\(\\sin\\theta_2=(1/1.5)\\sin30^\\circ=1/3\\), so the refracted angle is about 19.5°. A larger refractive index corresponds to a smaller angle to the normal for a ray entering from a less optically dense medium."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-39-snell-wavefronts.svg",
+          "caption": "The lower part of an incident wavefront enters the slower medium first, changing the wavefront orientation.",
+          "alt": "Refraction wavefronts spaced farther apart in fast medium and closer in slow medium",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Air to glass",
+          "problem": "Light enters glass (n = 1.50) from air (n = 1.00) at 45° to the normal. Find the refraction angle.",
+          "steps": [
+            {
+              "title": "1. Snell",
+              "detail": "\\(1.00\\sin45^\\circ=1.50\\sin r\\)."
+            },
+            {
+              "title": "2. Rearrange",
+              "detail": "\\(\\sin r=\\sin45^\\circ/1.50=0.4714\\)."
+            },
+            {
+              "title": "3. Calculate",
+              "detail": "\\(r=\\sin^{-1}(0.4714)=28.1^\\circ\\)."
+            }
+          ],
+          "answer": "\\(r\\approx28.1^\\circ\\).",
+          "meaning": "The ray bends towards the normal in the higher-index medium."
+        },
+        {
+          "type": "callout",
+          "title": "Common trap",
+          "text": "Angles to the *surface* are complementary to the required angles. A sketch with a normal line prevents this error."
+        }
+      ]
+    },
+    {
+      "id": "section-03-which-quantities-change-across-the-boundar",
+      "title": "3. Which quantities change across the boundary?",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Quantity",
+            "At a stationary refraction boundary"
+          ],
+          "rows": [
+            [
+              "Frequency",
+              "Unchanged"
+            ],
+            [
+              "Period",
+              "Unchanged"
+            ],
+            [
+              "Speed",
+              "Usually changes"
+            ],
+            [
+              "Wavelength",
+              "Changes in same ratio as speed"
+            ],
+            [
+              "Direction",
+              "Changes except at normal incidence"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-40-wavelength-refraction.svg",
+          "caption": "Spacing between successive wavefronts shortens in the slower medium while frequency stays constant.",
+          "alt": "Wavefront spacings before and after a refracting boundary",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find speed and wavelength in glass",
+          "problem": "Light of vacuum wavelength 600 nm enters glass with refractive index 1.50. Find its speed and wavelength in glass.",
+          "steps": [
+            {
+              "title": "1. Speed",
+              "detail": "\\(v=c/n=3.00\\times10^8/1.50=2.00\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Frequency unchanged",
+              "detail": "\\(f=c/\\lambda_0=(3.00\\times10^8)/(600\\times10^{-9})=5.00\\times10^{14}\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "3. Wavelength",
+              "detail": "\\(\\lambda=v/f=4.00\\times10^{-7}\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(v=2.00\\times10^8\\,\\mathrm{m\\,s^{-1}};\\;\\lambda=400\\,\\mathrm{nm}\\).",
+          "meaning": "The 600 nm value was the wavelength *in vacuum*, not in glass."
+        },
+        {
+          "type": "paragraph",
+          "text": "A physical slab with parallel faces produces a ray that emerges parallel to its incident direction (when the outside medium is the same on both sides), but shifted sideways. This does not mean the ray was not refracted at the individual surfaces."
+        }
+      ]
+    },
+    {
+      "id": "section-04-total-internal-reflection",
+      "title": "4. Total internal reflection",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Total internal reflection can occur only when light travels from a medium with higher refractive index to lower refractive index. Increasing the incident angle reaches a critical angle at which the refracted ray would travel along the boundary (90° to the normal). At larger incident angles there is no transmitted refracted ray in the basic ray model: light is totally reflected."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-41-critical-angle.svg",
+          "caption": "Below critical angle there is refraction; at critical angle the refracted ray grazes the surface; above it there is total internal reflection.",
+          "alt": "Three ray diagrams for below, at and above critical angle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\sin\\theta_c=\\frac{n_2}{n_1}\\quad(n_1>n_2)",
+          "label": "Critical angle from higher index n1 to lower index n2"
+        },
+        {
+          "type": "example",
+          "title": "Critical angle of glass–air",
+          "problem": "Light travels from glass n = 1.50 into air n = 1.00. Calculate the critical angle.",
+          "steps": [
+            {
+              "title": "1. Select indices",
+              "detail": "\\(n_1=1.50,\\;n_2=1.00\\)."
+            },
+            {
+              "title": "2. Use relation",
+              "detail": "\\(\\sin\\theta_c=1/1.50=0.6667\\)."
+            },
+            {
+              "title": "3. Evaluate",
+              "detail": "\\(\\theta_c=41.8^\\circ\\)."
+            }
+          ],
+          "answer": "\\(\\theta_c\\approx41.8^\\circ\\).",
+          "meaning": "Total internal reflection occurs only for incident angles greater than this, measured from the normal."
+        },
+        {
+          "type": "callout",
+          "title": "Cannot happen in reverse",
+          "text": "Air to glass cannot show total internal reflection from the air side because n1 < n2."
+        }
+      ]
+    },
+    {
+      "id": "section-05-experiment-logic-and-retrieval",
+      "title": "5. Experiment logic and retrieval",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A semicircular glass block can simplify measuring refractive index. Aim light through the curved face towards the centre so that it strikes the curved face approximately normally, then measure angles at the plane face. Repeat angles and use a graph of sin i against sin r. State precisely which side is incident and which is refracted."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Snell’s law, plotting \\(\\sin i\\) on the y-axis against \\(\\sin r\\) on the x-axis gives gradient \\(n_2/n_1\\), provided i is in medium 1 and r in medium 2. This avoids interpreting a raw angle–angle graph as linear."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Write the normal on every boundary diagram.",
+            "Frequency stays constant when light enters stationary glass.",
+            "Total internal reflection requires propagation from higher n to lower n and angle above critical.",
+            "A higher refractive index means a lower light speed in that substance."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Next lesson",
+          "text": "Optical fibres exploit total internal reflection, and introduce practical limits such as pulse broadening and absorption."
+        }
+      ]
+    }
+  ]
+}

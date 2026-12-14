@@ -1,0 +1,154 @@
+{
+  "id": "04-08-newtons-laws-forces",
+  "title": "04.8 · Newton’s Laws, Forces and Free-body Diagrams",
+  "subtitle": "Build an accurate free-body diagram, then solve the physics with net force.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.5",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-three-laws-one-force-balance-language",
+      "title": "1. Three laws, one force-balance language",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Newton’s first law states that an object continues at rest or moves with constant velocity unless acted on by a nonzero resultant external force. The second law relates net force to rate of change of momentum; for constant mass this becomes \\(\\sum F=ma\\). The third law states that if A exerts a force on B, B exerts an equal and opposite force of the same type on A."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-26.svg",
+          "caption": "Newton’s third-law pair acts on different objects, so the pair does not cancel on one free-body diagram.",
+          "alt": "Pair of skaters each pushing other and arrows on different skaters",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum\\vec F=m\\vec a\\quad\\text{(constant mass)}",
+          "label": "Newton’s second law"
+        },
+        {
+          "type": "callout",
+          "title": "What an action–reaction pair is not",
+          "text": "Weight and normal reaction on the same resting block can balance, but are *not* a Newton’s third-law pair: they act on the same body."
+        }
+      ]
+    },
+    {
+      "id": "section-02-draw-a-free-body-diagram-before-calculatin",
+      "title": "2. Draw a free-body diagram before calculating",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A free-body diagram isolates one object and displays every external force acting on it. Draw weight vertically down; normal contact force perpendicular to the surface; tension along a taut string; friction along the surface opposing relevant motion or tendency to move."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-27.svg",
+          "caption": "Free-body diagrams isolate one object; they do not include forces it exerts on other objects.",
+          "alt": "Block on inclined plane with weight reaction tension and friction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Choose the object and draw it simply.",
+            "List only external forces **on** that object.",
+            "Choose axes along convenient directions; use the slope for inclined-plane problems.",
+            "Resolve angled forces and add signed components.",
+            "Apply \\(\\sum F=ma\\) separately along each axis."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Horizontal net force",
+          "problem": "A 12 kg trolley experiences 70 N forward and 22 N resistive force backward. Find acceleration.",
+          "steps": [
+            {
+              "title": "1. Calculate signed resultant",
+              "detail": "\\(F_{\\mathrm{net}}=70-22=48\\,\\mathrm N\\)."
+            },
+            {
+              "title": "2. Use F = ma",
+              "detail": "\\(a=48/12\\)."
+            }
+          ],
+          "answer": "\\(4.0\\,\\mathrm{m\\,s^{-2}}\\) forward",
+          "meaning": "You must use the *resultant*, not the largest individual force."
+        }
+      ]
+    },
+    {
+      "id": "section-03-mass-weight-and-connected-bodies",
+      "title": "3. Mass, weight and connected bodies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mass is the amount of inertia, measured in kg; weight is gravitational force \\(W=mg\\), measured in N. A given mass is the same on Earth and the Moon, but its weight changes with gravitational field strength."
+        },
+        {
+          "type": "equation",
+          "latex": "W=mg",
+          "label": "Weight"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-28.svg",
+          "caption": "Connected bodies share acceleration if the connecting string is light, taut and inextensible.",
+          "alt": "Two masses on pulley with tension and weight arrows",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "A frictionless connected pair",
+          "problem": "A 3.0 kg block on a smooth horizontal surface is connected by a light string and frictionless pulley to a hanging 2.0 kg mass. Find acceleration and string tension.",
+          "steps": [
+            {
+              "title": "1. System net driving force",
+              "detail": "\\(2.0g=(3.0+2.0)a\\Rightarrow a=3.924\\,\\mathrm{m\\,s^{-2}}\\)."
+            },
+            {
+              "title": "2. Calculate tension from the table block",
+              "detail": "\\(T=3.0a=11.77\\,\\mathrm N\\)."
+            }
+          ],
+          "answer": "\\(a=3.92\\,\\mathrm{m\\,s^{-2}};\\ T=11.8\\,\\mathrm N\\)",
+          "meaning": "Equal tension assumes a light string and ideal pulley; both bodies share one acceleration."
+        }
+      ]
+    },
+    {
+      "id": "section-04-experimental-check-of-the-second-law",
+      "title": "4. Experimental check of the second law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With a trolley on a low-friction runway and an electronic motion sensor, vary resultant pulling force while holding the total accelerating mass constant. A graph of acceleration against force should be linear through the origin, with gradient \\(1/m\\), if systematic effects are negligible. Alternatively vary total mass at fixed resultant force."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-29.svg",
+          "caption": "Force–acceleration graph reveals the inverse of total mass.",
+          "alt": "Acceleration against resultant force straight graph slope 1 over m",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Good practical reporting",
+          "text": "Record how friction was compensated, how acceleration was measured, which variables were held fixed, and why a nonzero intercept may indicate systematic resistance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "sources": [
+    {
+      "name": "InkPhysics short lessons",
+      "url": "https://www.youtube.com/@inkphysics/videos",
+      "type": "channel",
+      "notes": "Topic-based short videos. Independently check embed availability and syllabus relevance."
+    },
+    {
+      "name": "ZPhysics lessons",
+      "url": "https://www.youtube.com/@zhelyo_physics/videos",
+      "type": "channel",
+      "notes": "Mix of short and long videos; importer filters by duration."
+    },
+    {
+      "name": "Physics Online lessons",
+      "url": "https://www.youtube.com/@PhysicsOnline/videos",
+      "type": "channel",
+      "notes": "Mix of short and long videos; importer filters by duration."
+    },
+    {
+      "name": "Science Shorts channel",
+      "url": "https://www.youtube.com/@ScienceShorts/videos",
+      "type": "channel",
+      "notes": "A-Level videos often longer; importer filters by duration."
+    }
+  ]
+}

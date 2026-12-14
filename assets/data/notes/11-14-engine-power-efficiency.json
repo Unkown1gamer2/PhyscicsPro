@@ -1,0 +1,139 @@
+{
+  "id": "11-14-engine-power-efficiency",
+  "title": "11.14 · Engine Power and Three Efficiencies",
+  "subtitle": "Indicated, brake and friction power; fuel-flow calculations.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.4",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-follow-power-from-fuel-to-crankshaft",
+      "title": "1. Follow power from fuel to crankshaft",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An engine starts with chemical-energy input from fuel. The gas-cycle work rate is called indicated power. Some indicated power is consumed overcoming mechanical friction and pumping losses, so useful mechanical output at the shaft is called brake power. Their difference is friction power. Keep the three quantities separate rather than using the vague word “engine power” in a calculation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-40-engine-power-sankey.svg",
+          "caption": "An energy-flow view separates fuel input, indicated work and brake power.",
+          "alt": "Fuel → cylinder work → shaft output",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P_{\\mathrm{input}}=\\text{calorific value}\\times\\text{fuel mass flow rate}",
+          "label": "Chemical-energy input power"
+        },
+        {
+          "type": "equation",
+          "latex": "P_{\\mathrm{brake}}=\\tau\\omega\\qquad P_{\\mathrm{friction}}=P_{\\mathrm{indicated}}-P_{\\mathrm{brake}}",
+          "label": "Shaft and friction power"
+        }
+      ]
+    },
+    {
+      "id": "section-02-indicated-power-comes-from-the-p-v-loop",
+      "title": "2. Indicated power comes from the p–V loop",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Multiply the enclosed p–V loop area (joules per cycle per cylinder) by the number of complete cycles per second and by the cylinder count. For a four-stroke motor, one cylinder has one full cycle every two crankshaft revolutions. All cylinders are often assumed identical unless data say otherwise. Use the correct unit for calorific value, commonly MJ per kg; convert to joules per kg before multiplying by kg/s."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-41-engine-cycles-power.svg",
+          "caption": "A four-stroke cylinder completes one thermodynamic cycle per two revolutions.",
+          "alt": "Convert rpm → cycles/s → watts",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "P_{\\mathrm{indicated}}=W_{\\mathrm{cycle}}f_{\\mathrm{cycle}}N_{\\mathrm{cylinders}}",
+          "label": "Indicated power"
+        },
+        {
+          "type": "example",
+          "title": "Four-cylinder indicated power",
+          "problem": "Four identical cylinders each produce 600 J indicated work per cycle. The four-stroke engine runs at 2400 rpm. Find indicated power.",
+          "steps": [
+            {
+              "title": "Rotational speed",
+              "detail": "\\(2400/60=40\\,\\mathrm{rev\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Cycle rate for one cylinder",
+              "detail": "\\(40/2=20\\,\\mathrm{cycles\\,s^{-1}}\\)."
+            },
+            {
+              "title": "All four cylinders",
+              "detail": "\\(P_i=600(20)(4)=48\\,000\\,\\mathrm W\\)."
+            }
+          ],
+          "answer": "48\\,\\mathrm{kW}",
+          "meaning": "The number of cylinders multiplies the work-rate; do not halve the cylinder count instead of cycles per second."
+        }
+      ]
+    },
+    {
+      "id": "section-03-three-efficiencies-measure-three-different-losse",
+      "title": "3. Three efficiencies measure three different losses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thermal efficiency compares indicated gas-cycle power with fuel power. Mechanical efficiency compares brake power with indicated power, capturing internal mechanical losses. Overall efficiency compares brake power with fuel power. This gives a useful identity: overall efficiency = thermal efficiency × mechanical efficiency when all three definitions use the same consistent powers."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-42-engine-efficiency-bars.svg",
+          "caption": "Overall efficiency contains both thermal and mechanical conversion losses.",
+          "alt": "The three efficiencies fit like nested gates",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\eta_{\\mathrm{thermal}}=\\frac{P_i}{P_{\\mathrm{input}}},\\quad\\eta_{\\mathrm{mechanical}}=\\frac{P_b}{P_i},\\quad\\eta_{\\mathrm{overall}}=\\frac{P_b}{P_{\\mathrm{input}}}",
+          "label": "AQA engine-efficiency definitions"
+        },
+        {
+          "type": "example",
+          "title": "Check all efficiencies",
+          "problem": "Fuel input is 100 kW, indicated power is 40 kW and brake power 32 kW. Find the three efficiencies and friction power.",
+          "steps": [
+            {
+              "title": "Thermal",
+              "detail": "\\(\\eta_t=40/100=0.40=40\\%\\)."
+            },
+            {
+              "title": "Mechanical",
+              "detail": "\\(\\eta_m=32/40=0.80=80\\%\\)."
+            },
+            {
+              "title": "Overall and friction",
+              "detail": "\\(\\eta_o=32/100=0.32=32\\%,\\;P_f=40-32=8.0\\,\\mathrm{kW}\\)."
+            }
+          ],
+          "answer": "40\\%,\\ 80\\%,\\ 32\\%\\text{ and }8.0\\,\\mathrm{kW}",
+          "meaning": "The product 0.40 × 0.80 = 0.32 checks the overall efficiency."
+        },
+        {
+          "type": "callout",
+          "title": "Exam choice",
+          "text": "Use indicated work per cycle for the p–V loop; use brake power \\(\\tau\\omega\\) for output at the shaft; use calorific value × fuel flow for input."
+        }
+      ]
+    }
+  ]
+}

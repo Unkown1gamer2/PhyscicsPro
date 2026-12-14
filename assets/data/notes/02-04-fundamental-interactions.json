@@ -1,0 +1,227 @@
+{
+  "id": "02-04-fundamental-interactions",
+  "title": "02.4 · Fundamental Interactions and Exchange Particles",
+  "subtitle": "Four fundamental interactions, virtual photons, W bosons and how to read collision diagrams.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.4",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-four-interactions-not-four-different-kinds-of-particle",
+      "title": "1. Four interactions, not four different kinds of particle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every known interaction in introductory particle physics can be traced to four fundamental forces: gravitational, electromagnetic, strong and weak. The electromagnetic interaction acts on electrically charged particles; gravity acts on mass-energy; the strong interaction binds quarks and contributes to nuclear binding; the weak interaction allows certain particles to change type."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-12-four-interactions.svg",
+          "caption": "A family portrait of the four interactions with their characteristic roles and scale.",
+          "alt": "Four distinct cards for gravity electromagnetism strong and weak interactions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Interaction",
+            "Typical role",
+            "Important AQA point"
+          ],
+          "rows": [
+            [
+              "Gravity",
+              "Attraction between masses",
+              "Very weak at particle scale"
+            ],
+            [
+              "Electromagnetic",
+              "Attraction/repulsion of charge",
+              "Virtual photon exchange"
+            ],
+            [
+              "Strong",
+              "Keeps hadrons bound; residual force between nucleons",
+              "Hadrons experience it"
+            ],
+            [
+              "Weak",
+              "Beta decay and electron capture",
+              "W⁺ and W⁻ exchange"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Different meanings of strong",
+          "text": "The underlying quark interaction is mediated by gluons, but AQA does not test gluon knowledge here. Between nucleons, the residual strong nuclear force is commonly modelled using pion exchange."
+        }
+      ]
+    },
+    {
+      "id": "2-an-exchange-particle-is-an-interaction-model",
+      "title": "2. An exchange particle is an interaction model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quantum field theory describes interactions through exchange of mediator particles. For the electromagnetic force, this is a virtual photon; virtual exchange is not the same as an ordinary real photon of visible light. A simple diagram shows how particles enter and leave an interaction, and a connecting line indicates the exchanged quantum."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-13-exchange-sketch.svg",
+          "caption": "An exchange diagram tracks incoming and outgoing charged particles; the central line represents a virtual photon.",
+          "alt": "Two charged-particle paths linked by a wavy virtual photon line",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The analogy of two people throwing a ball illustrates momentum transfer, but it cannot account for every force direction or all quantum behaviour. Use analogies as memory aids, not literal microscopic photographs."
+        },
+        {
+          "type": "definition",
+          "term": "Virtual particle",
+          "text": "An internal intermediary in an interaction calculation; it is not a directly observed, freely travelling particle of the same kind as a detected photon."
+        },
+        {
+          "type": "callout",
+          "title": "Specification boundary",
+          "text": "Knowledge of the gluon, Z⁰ and hypothetical graviton is not tested in this AQA subsection."
+        }
+      ]
+    },
+    {
+      "id": "3-weak-interactions-can-change-flavour",
+      "title": "3. Weak interactions can change flavour",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The weak interaction is responsible for beta decay. In beta-minus decay, a down quark changes into an up quark while a \\(W^-\\) is emitted; the \\(W^-\\) then produces an electron and an electron antineutrino. In beta-plus decay, an up quark changes into a down quark with a \\(W^+\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "d\\rightarrow u+W^-\\qquad W^-\\rightarrow e^-+\\bar\\nu_e",
+          "label": "Beta-minus in a quark-level picture"
+        },
+        {
+          "type": "equation",
+          "latex": "u\\rightarrow d+W^+\\qquad W^+\\rightarrow e^++\\nu_e",
+          "label": "Beta-plus in a quark-level picture"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-14-weak-vertices.svg",
+          "caption": "Charge conservation at each vertex fixes the W boson sign.",
+          "alt": "Two charge-accounting weak interaction vertices for beta minus and beta plus",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "For \\(d\\to u+W^-\\), charge balances as \\(-1/3=+2/3-1\\). For \\(u\\to d+W^+\\), charge balances as \\(+2/3=-1/3+1\\). This is a quick way to check an exchange diagram."
+        },
+        {
+          "type": "callout",
+          "title": "Critical distinction",
+          "text": "A proton does not freely turn into a neutron and a positron in empty space without enough energy. Beta-plus decay occurs for suitable nuclei where the overall energy balance permits it."
+        }
+      ]
+    },
+    {
+      "id": "4-electron-capture-and-electron-proton-collisions",
+      "title": "4. Electron capture and electron–proton collisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In electron capture, a proton inside a nucleus absorbs an electron and changes into a neutron with emission of an electron neutrino: \\(p+e^-\\to n+\\nu_e\\). The proton number falls by one. The same particle-level rearrangement can occur in an electron–proton collision if the incident electron has suitable energy."
+        },
+        {
+          "type": "equation",
+          "latex": "p+e^-\\rightarrow n+\\nu_e",
+          "label": "Electron capture / suitable electron–proton collision"
+        },
+        {
+          "type": "paragraph",
+          "text": "At the quark level an up quark absorbs \\(W^-\\) and becomes down. Charge and electron lepton number remain conserved: the incoming electron carries \\(L_e=+1\\), as does the outgoing electron neutrino."
+        },
+        {
+          "type": "example",
+          "title": "Worked example — check electron capture",
+          "problem": "Check electric charge and electron lepton number in \\(p+e^-\\to n+\\nu_e\\).",
+          "steps": [
+            {
+              "title": "1. Electric charge before",
+              "detail": "\\(+1-1=0\\)."
+            },
+            {
+              "title": "2. Electric charge after",
+              "detail": "Neutron and neutrino are both uncharged, total 0."
+            },
+            {
+              "title": "3. Electron lepton number",
+              "detail": "Before \\(e^-\\) gives \\(+1\\); after \\(\\nu_e\\) gives \\(+1\\)."
+            }
+          ],
+          "answer": "Both quantities are conserved.",
+          "meaning": "The neutral neutrino is essential for lepton-number accounting."
+        }
+      ]
+    },
+    {
+      "id": "5-how-to-read-a-simple-interaction-diagram",
+      "title": "5. How to read a simple interaction diagram",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Identify the incoming and outgoing external particles first. Then ask whether each vertex conserves electric charge. Look for a wavy mediator line for a photon or a marked \\(W^+\\) or \\(W^-\\) for a weak interaction. Particle lines often carry arrows indicating particle or antiparticle flow; these are not always arrows for spatial motion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-15-feynman-checklist.svg",
+          "caption": "Read an interaction diagram by counting inputs, outputs, mediator and conserved charges.",
+          "alt": "Annotated generic Feynman-style diagram with labelled incoming and outgoing particles",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Photon exchange ↔ electromagnetic interaction.",
+            "W exchange ↔ weak interaction in the processes specified.",
+            "Always check charge at each interaction vertex.",
+            "Use conservation laws to test whether an apparently plausible diagram is allowed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-exam-precision",
+      "title": "6. Exam precision",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Retrieval",
+          "text": "Name the force and exchange particle for beta-minus decay: weak interaction and a \\(W^-\\) at the quark change. For electromagnetic interaction: virtual photon."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Four interactions have different roles; do not confuse strong and weak.",
+            "Real gamma photons from decay are not the same as virtual photons mediating electromagnetic force.",
+            "Use the electron antineutrino in beta-minus decay and the electron neutrino in beta-plus decay.",
+            "Charge must balance at every vertex, not only across the entire drawing."
+          ]
+        }
+      ]
+    }
+  ]
+}

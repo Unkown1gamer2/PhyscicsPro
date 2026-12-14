@@ -1,0 +1,119 @@
+{
+  "id": "13-03-zener-diode",
+  "title": "13.3 · Zener Diodes and Voltage References",
+  "subtitle": "Use reverse breakdown safely to obtain a reference voltage.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.1.2",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-reverse-breakdown-can-be-useful",
+      "title": "1. Reverse breakdown can be useful",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Zener diode is deliberately designed to operate in reverse breakdown. With the cathode more positive than the anode, very little current flows until the reverse voltage reaches approximately the Zener voltage \\(V_Z\\). After that, increasing reverse current causes comparatively little change in voltage over a specified operating range. In forward bias it resembles an ordinary diode."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-07-zener-curve.svg",
+          "caption": "The current rises strongly in breakdown while reverse voltage changes only a little.",
+          "alt": "A reverse-bias knee becomes a voltage reference",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Zener breakdown voltage",
+          "text": "The reverse voltage near which the diode enters its intended breakdown operating region."
+        },
+        {
+          "type": "callout",
+          "title": "Important",
+          "text": "A Zener diode must not be connected directly across an ideal voltage supply without current limiting."
+        }
+      ]
+    },
+    {
+      "id": "section-02-build-a-reference-circuit-with-one-resistor",
+      "title": "2. Build a reference circuit with one resistor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Connect a resistor in series with the DC supply and a reverse-biased Zener to the reference ground. The resistor drops the excess voltage and limits current; the output is taken across the Zener. Within its operating range the reference is approximately \\(V_Z\\). This is a constant-voltage reference, not an ideal unlimited-power source."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-08-zener-reference.svg",
+          "caption": "The reverse-biased Zener maintains an approximately constant reference voltage.",
+          "alt": "The resistor absorbs the spare supply voltage",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "I_R\\approx\\frac{V_{in}-V_Z}{R}",
+          "label": "Series-resistor current (no additional load)"
+        },
+        {
+          "type": "example",
+          "title": "Choose the series resistor",
+          "problem": "A 12.0 V supply drives a 5.1 V Zener at a desired operating current of 10 mA. Find the series resistance with no external load.",
+          "steps": [
+            {
+              "title": "Voltage across resistor",
+              "detail": "\\(V_R=12.0-5.1=6.9\\,\\mathrm V\\)."
+            },
+            {
+              "title": "Ohm’s law",
+              "detail": "\\(R=6.9/0.010=690\\,\\Omega\\)."
+            }
+          ],
+          "answer": "\\(R\\approx690\\,\\Omega\\)",
+          "meaning": "Resistor power and Zener power ratings must also be checked."
+        }
+      ]
+    },
+    {
+      "id": "section-03-minimum-current-and-power-rating",
+      "title": "3. Minimum current and power rating",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The diode needs at least its specified minimum operating current to sit in the nearly horizontal-voltage region. The supply resistor must be sized to ensure this without exceeding the Zener’s maximum safe current. If current flows into an additional load, the resistor current splits between the load and the diode."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-09-zener-current.svg",
+          "caption": "Series current divides between reference diode and the load.",
+          "alt": "Follow the current split before applying Ohm’s law",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "I_R=I_Z+I_{load}",
+          "label": "Current balance at the reference node"
+        },
+        {
+          "type": "equation",
+          "latex": "P_Z\\approx V_ZI_Z",
+          "label": "Zener power dissipation"
+        },
+        {
+          "type": "callout",
+          "title": "AQA scope",
+          "text": "The specification requires a constant-voltage source and reference voltage; detailed Zener stabiliser design is not required."
+        }
+      ]
+    }
+  ]
+}

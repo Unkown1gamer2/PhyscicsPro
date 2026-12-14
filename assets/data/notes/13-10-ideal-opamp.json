@@ -1,0 +1,104 @@
+{
+  "id": "13-10-ideal-opamp",
+  "title": "13.10 · Operational Amplifiers and Comparators",
+  "subtitle": "The ideal input rules, open-loop gain and output saturation.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.3.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-an-op-amp-compares-two-input-voltages",
+      "title": "1. An op-amp compares two input voltages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An operational amplifier has a non-inverting input (+), an inverting input (−), an output and power-supply connections. The open-loop relation is \\(V_{out}=A_{OL}(V_+-V_-)\\), where \\(A_{OL}\\) is the open-loop differential gain. Idealised op-amps have infinite open-loop gain and infinite input resistance, so negligible input currents flow into either input terminal."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-29-opamp-symbol.svg",
+          "caption": "Input difference is amplified at the output, bounded by real supply rails.",
+          "alt": "The triangle is a building block, not a mystery circuit",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V_{out}=A_{OL}(V_+-V_-)",
+          "label": "Open-loop transfer relation before output saturation"
+        },
+        {
+          "type": "definition",
+          "term": "Infinite input resistance",
+          "text": "An ideal op-amp draws zero current from either input."
+        }
+      ]
+    },
+    {
+      "id": "section-02-comparator-turn-a-voltage-comparison-into-a-stat",
+      "title": "2. Comparator: turn a voltage comparison into a state",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In open-loop comparator operation, even a small positive difference \\(V_+-V_-\\) drives the output towards the positive saturation level; a negative difference drives it towards the negative saturation level. Real output voltages depend on supply rails and circuit design; they are not generally exactly equal to the supply voltage."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-30-comparator-threshold.svg",
+          "caption": "The output flips between high and low states as the input crosses a reference.",
+          "alt": "One threshold divides the analogue input into two decisions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Predict the comparator output",
+          "problem": "An op-amp used as a comparator has \\(V_+=2.8\\,\\mathrm V\\) and \\(V_-=3.0\\,\\mathrm V\\). Which saturation state is expected?",
+          "steps": [
+            {
+              "title": "Subtract inputs",
+              "detail": "\\(V_+-V_-=-0.2\\,\\mathrm V\\)."
+            },
+            {
+              "title": "Interpret sign",
+              "detail": "The open-loop output is driven negative."
+            }
+          ],
+          "answer": "Near the negative output saturation level.",
+          "meaning": "The sign of the differential input matters, not which terminal is drawn higher."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-negative-feedback-changes-the-game",
+      "title": "3. Why negative feedback changes the game",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Feeding part of an op-amp output back to its inverting input can keep the input voltage difference extremely small and produce a predictable linear closed-loop gain. Under negative feedback, when the output is not saturated, the idealised op-amp inputs are approximately at equal potential: \\(V_+\\approx V_-\\). This is the foundation of the amplifier configurations in the next lessons."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-31-opamp-feedback.svg",
+          "caption": "Output feedback reduces input difference so a stable gain is set by resistors.",
+          "alt": "Negative feedback makes huge open-loop gain controllable",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "The two ideal rules",
+          "text": "Input currents are approximately zero. Under negative feedback in the linear region, \\(V_+\\approx V_-\\). The second rule does not apply to an open-loop saturated comparator."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "03-01-progressive-waves",
+  "title": "03.1 · Progressive Waves, Phase and Wave Speed",
+  "subtitle": "A wave transfers energy, not matter: master the quantities, graphs and phase calculations.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.1.1",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-travelling-disturbance",
+      "title": "1. The travelling disturbance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A progressive wave is a travelling disturbance that transfers energy from one region to another without overall transport of the medium. A water-surface wave moves across a pond although the water mostly oscillates about its position; a sound wave travels through air while each small parcel of air vibrates around equilibrium."
+        },
+        {
+          "type": "definition",
+          "term": "Progressive wave",
+          "text": "A disturbance that travels through a medium or, for electromagnetic waves, through space, transferring energy without net transfer of matter."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-01-stadium-wave.svg",
+          "caption": "Stadium-wave memory trick: the pattern travels, each spectator rises and sits in their own position.",
+          "alt": "Row of spectators at fixed x positions with a wave-shaped displacement pattern",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "What moves?",
+          "text": "Distinguish the speed at which the *shape or phase* travels from the speed of one oscillating particle. These are different velocities."
+        },
+        {
+          "type": "paragraph",
+          "text": "In a mechanical wave, energy passes through interactions between neighbouring parts of a medium. In an electromagnetic wave, changing electric and magnetic fields propagate; no material medium is required. Both can be described with wavelength, frequency and propagation speed."
+        }
+      ]
+    },
+    {
+      "id": "section-02-amplitude-wavelength-period-and-frequency",
+      "title": "2. Amplitude, wavelength, period and frequency",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Amplitude, A",
+          "text": "The maximum magnitude of displacement from equilibrium of an oscillating point; measured in metres for a displacement wave."
+        },
+        {
+          "type": "definition",
+          "term": "Wavelength, λ",
+          "text": "The distance between adjacent points that are in phase, for example consecutive crests of a sinusoidal travelling wave."
+        },
+        {
+          "type": "definition",
+          "term": "Period, T",
+          "text": "Time taken by a particular oscillating point to complete one full cycle; measured in seconds."
+        },
+        {
+          "type": "definition",
+          "term": "Frequency, f",
+          "text": "Number of complete cycles per second; measured in hertz, Hz."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-02-wave-quantities.svg",
+          "caption": "Amplitude is measured from equilibrium to a crest; the crest-to-trough height is twice the amplitude.",
+          "alt": "A labelled wave with amplitude and wavelength arrows",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "f=\\frac{1}{T}",
+          "label": "Frequency and period"
+        },
+        {
+          "type": "equation",
+          "latex": "v=f\\lambda=\\frac{\\lambda}{T}",
+          "label": "Progressive-wave speed"
+        },
+        {
+          "type": "paragraph",
+          "text": "The wave equation applies to progressive waves of all types. Convert centimetres to metres and milliseconds to seconds before evaluating it. Wave speed depends on properties of the medium; frequency is set by the source, unless there are special effects such as Doppler shift."
+        }
+      ]
+    },
+    {
+      "id": "section-03-know-which-graph-you-are-reading",
+      "title": "3. Know which graph you are reading",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A displacement–distance graph is a snapshot of the wave at one instant. The horizontal axis is position, so a whole repeat of the pattern measures one wavelength. A displacement–time graph follows *one point* as time passes; the horizontal repeat measures one period. Their sinusoidal shapes may look identical, but the axes completely change their physical meaning."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-03-distance-time-graphs.svg",
+          "caption": "The left graph gives wavelength from the x-axis; the right gives period from the x-axis.",
+          "alt": "Side by side sinusoidal displacement versus distance and versus time graphs",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Reading two experiments",
+          "problem": "A displacement–distance graph shows successive crests separated by 0.64 m. A displacement–time graph for one point gives a crest-to-crest time of 0.16 s. Find f and v.",
+          "steps": [
+            {
+              "title": "1. Extract data",
+              "detail": "\\(\\lambda=0.64\\,\\mathrm m\\), \\(T=0.16\\,\\mathrm s\\)."
+            },
+            {
+              "title": "2. Calculate f",
+              "detail": "\\(f=1/T=6.25\\,\\mathrm{Hz}\\)."
+            },
+            {
+              "title": "3. Find speed",
+              "detail": "\\(v=f\\lambda=6.25\\times0.64=4.0\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(f=6.25\\,\\mathrm{Hz};\\;v=4.0\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "Do not take 0.16 s as a wavelength or 0.64 m as a period."
+        },
+        {
+          "type": "callout",
+          "title": "Practical extension",
+          "text": "To find the speed of sound in air, measure a known distance and a travel-time delay using two microphones and an oscilloscope, or obtain wavelength from an air-column stationary wave and combine it with f. Explain and reduce timing uncertainties."
+        }
+      ]
+    },
+    {
+      "id": "section-04-phase-and-phase-difference",
+      "title": "4. Phase and phase difference",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Phase indicates where an oscillator is within its cycle. Particles in phase have the same displacement and are moving in the same direction at the instant considered. A crest and the next crest represent the same phase, while a crest and adjacent trough differ by half a cycle."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta\\phi=2\\pi\\frac{\\Delta x}{\\lambda}",
+          "label": "Spatial separation for a sinusoidal travelling wave at one instant"
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta\\phi=2\\pi\\frac{\\Delta t}{T}",
+          "label": "Time separation for one oscillator"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-04-phase-clock.svg",
+          "caption": "A quarter cycle is 90° or π/2 radians; a full cycle is 360° or 2π radians.",
+          "alt": "A sinusoidal wave with marked phase positions and a clock-like phase wheel",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Separation",
+            "Fraction of cycle",
+            "Radians",
+            "Degrees"
+          ],
+          "rows": [
+            [
+              "\\(\\lambda/4\\)",
+              "1/4",
+              "\\(\\pi/2\\)",
+              "90°"
+            ],
+            [
+              "\\(\\lambda/2\\)",
+              "1/2",
+              "\\(\\pi\\)",
+              "180°"
+            ],
+            [
+              "\\(\\lambda\\)",
+              "1",
+              "\\(2\\pi\\)",
+              "360°"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Phase from separation",
+          "problem": "Two points on the same sinusoidal wave, compared at one instant, are separated by 0.45 m. The wavelength is 1.20 m. Find their phase difference.",
+          "steps": [
+            {
+              "title": "1. Fraction",
+              "detail": "\\(\\Delta x/\\lambda=0.45/1.20=0.375\\)."
+            },
+            {
+              "title": "2. Multiply by cycle angle",
+              "detail": "\\(\\Delta\\phi=2\\pi(0.375)=0.75\\pi\\,\\mathrm{rad}\\)."
+            },
+            {
+              "title": "3. Convert",
+              "detail": "\\(0.375\\times360^\\circ=135^\\circ\\)."
+            }
+          ],
+          "answer": "\\(3\\pi/4\\,\\mathrm{rad}=135^\\circ\\)",
+          "meaning": "Phase differences can also be stated modulo 2π."
+        },
+        {
+          "type": "callout",
+          "title": "Common trap",
+          "text": "Equal displacement does not necessarily mean equal phase: particles at the same height may be moving in opposite directions."
+        }
+      ]
+    },
+    {
+      "id": "section-05-where-the-wave-goes-versus-where-a-particl",
+      "title": "5. Where the wave goes versus where a particle goes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transverse wave drawn moving to the right is a snapshot of a shifting pattern. At a fixed x-coordinate, a particle on an upward slope in the picture moves down as the profile translates right; a particle on a downward slope moves up. At crests and troughs, instantaneous particle velocity is zero for simple harmonic motion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-05-moving-profile.svg",
+          "caption": "The profile moves right but a marked medium particle changes only its vertical displacement.",
+          "alt": "Two successive wave snapshots with a fixed x marker",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "In a uniform material, points across a plane wavefront are in phase; the propagation direction is normal to the wavefront in an isotropic medium. The phase difference between neighbouring points comes from where they are in the travelling pattern."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Energy moves with the disturbance; the material oscillates about equilibrium.",
+            "For a distance graph, spatial phase differences come from horizontal separation.",
+            "For a time graph, phase differences come from time delays of the same oscillator."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Self-check",
+          "text": "If \\(T=2.5\\,\\mathrm{ms}\\), then \\(f=400\\,\\mathrm{Hz}\\). If \\(v=320\\,\\mathrm{m\\,s^{-1}}\\), then \\(\\lambda=0.800\\,\\mathrm m\\)."
+        }
+      ]
+    }
+  ]
+}

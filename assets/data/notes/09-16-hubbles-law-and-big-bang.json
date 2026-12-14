@@ -1,0 +1,142 @@
+{
+  "id": "09-16-hubbles-law-and-big-bang",
+  "title": "09.16 · Hubble’s Law and Big Bang Evidence",
+  "subtitle": "Estimate the Hubble time and explain the CMB and primordial abundances.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.3.2",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-galaxies-form-an-expansion-pattern",
+      "title": "1. Galaxies form an expansion pattern",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hubble–Lemaître law states that, for relatively nearby galaxies in the large-scale expansion, recession speed is approximately proportional to proper distance. The constant H has units of inverse time, often quoted as kilometres per second per megaparsec. The relation is empirical and is interpreted within the expanding-Universe model; local gravitationally bound systems do not follow a simple recession law."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-46-hubble-graph.svg",
+          "caption": "The graph gradient is the Hubble constant when speed is plotted against distance.",
+          "alt": "Further galaxies generally recede faster",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "v\\approx H_0d",
+          "label": "Hubble–Lemaître law at low redshift"
+        },
+        {
+          "type": "callout",
+          "title": "Units",
+          "text": "\\(70\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}\\) means an extra 70 km/s of recession speed per extra Mpc of distance, not 70 kilometres of distance."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-first-estimate-of-cosmic-age",
+      "title": "2. A first estimate of cosmic age",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the expansion rate had stayed constant in the simplest model, the characteristic time scale of the Universe would be the reciprocal of H. Convert the common units of km s⁻¹ Mpc⁻¹ into s⁻¹ before taking the reciprocal. A realistic cosmic age depends on the expansion history and matter/dark-energy content, so 1/H is an approximate Hubble time, not an exact age theorem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hubble’s relation applies statistically to the large-scale flow, not to every object at every distance. Nearby galaxies have peculiar gravitational motions that can distort the simple proportionality. The cosmic microwave background comes from a much earlier hot phase, after the plasma became transparent enough for photons to travel freely. The light-element abundances refer to primordial material, not the chemical mix of a typical present-day planet or star."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-47-hubble-time.svg",
+          "caption": "Extrapolating a straight recession relation suggests a characteristic time of order 1/H.",
+          "alt": "Run a simple expansion clock backwards",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "t_{\\mathrm H}\\approx\\frac{1}{H_0}",
+          "label": "Hubble-time estimate"
+        },
+        {
+          "type": "example",
+          "title": "Estimate the Hubble time",
+          "problem": "Estimate the Hubble time for \\(H_0=70\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}\\). Use \\(1\\,\\mathrm{Mpc}=3.086\times10^{19}\\,\\mathrm{km}\\).",
+          "steps": [
+            {
+              "title": "SI time unit",
+              "detail": "\\(H_0=70/(3.086\\times10^{19})=2.27\\times10^{-18}\\,\\mathrm{s^{-1}}\\)."
+            },
+            {
+              "title": "Reciprocal",
+              "detail": "\\(t_H=4.41\\times10^{17}\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Years",
+              "detail": "\\(t_H/(3.156\\times10^7)\\approx1.40\\times10^{10}\\,\\mathrm{yr}\\)."
+            }
+          ],
+          "answer": "\\(\\text{About }14\\text{ billion years (characteristic Hubble time)}\\)",
+          "meaning": "This is an age scale under a simplified expansion assumption, not a precise measurement of actual cosmic age."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-hot-early-universe-leaves-two-clues",
+      "title": "3. The hot early Universe leaves two clues",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The cosmic microwave background is nearly isotropic radiation with a thermal spectrum corresponding to a temperature of about 2.7 K. As the Universe expanded, ancient radiation was stretched into microwave wavelengths. Big Bang nucleosynthesis also predicts primordial light-element abundances, especially hydrogen and helium; these broadly agree with astronomical observations. These provide independent lines of evidence for a hot, dense early phase."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-48-cmb-evidence.svg",
+          "caption": "Microwave background radiation and the primordial hydrogen–helium mixture support the hot Big Bang model.",
+          "alt": "Two fossils of the early Universe",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The CMB is a black-body-like microwave background at about 2.7 K today.",
+            "Primordial matter is mainly hydrogen and helium: approximately 75% H and 25% He by mass, with small amounts of light isotopes.",
+            "The simple Hubble relation describes low-redshift recession; it is not a licence to use \\(v=cz\\) at any redshift."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Conceptual distinction",
+          "text": "Cosmological redshift is explained by the expansion of space; the ordinary small-speed Doppler approximation is only a limited mathematical analogy."
+        },
+        {
+          "type": "example",
+          "title": "Hubble recession speed",
+          "problem": "Use H₀=70 km s⁻¹ Mpc⁻¹ to estimate the recession speed of a galaxy at 100 Mpc.",
+          "steps": [
+            {
+              "title": "Use proportionality",
+              "detail": "\\(v=H_0d\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(v=70\\times100=7000\\,\\mathrm{km\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(7000\\,\\mathrm{km\\,s^{-1}}\\)",
+          "meaning": "This low-redshift estimate neglects the galaxy’s peculiar velocity."
+        }
+      ]
+    }
+  ]
+}

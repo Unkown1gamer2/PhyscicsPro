@@ -1,0 +1,130 @@
+{
+  "id": "08-09-decay-modes-nuclear-levels",
+  "title": "08.9 · α, β, Electron Capture and γ Levels",
+  "subtitle": "Conserve particles and charge; understand beta spectra and excited nuclei.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.4",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-four-decay-modes-track-each-nuclear-transf",
+      "title": "1. Four decay modes: track each nuclear transformation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In alpha decay a heavy parent nucleus emits a tightly bound helium-4 nucleus. In beta-minus decay a neutron changes into a proton with emission of an electron and electron antineutrino. In beta-plus decay a proton changes into a neutron with a positron and electron neutrino. In electron capture, a proton absorbs an inner-shell electron to make a neutron and electron neutrino."
+        },
+        {
+          "type": "equation",
+          "latex": "n\\to p+e^-+\\bar\\nu_e\\qquad p\\to n+e^++\\nu_e",
+          "label": "Beta-minus and beta-plus processes (schematic particle balances)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-25-decay-transformations.svg",
+          "caption": "Charge and nucleon number are conserved in each decay.",
+          "alt": "Four routes through the nuclear chart",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "How beta particles appear",
+          "text": "The beta electron or positron is created in the nuclear process; it is not an orbital electron that was sitting inside the nucleus beforehand."
+        }
+      ]
+    },
+    {
+      "id": "section-02-worked-nuclear-equations-and-branching",
+      "title": "2. Worked nuclear equations and branching",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The neutrino or antineutrino in beta decay accounts for energy, momentum and lepton-number conservation. This is why beta particles from the same nuclide have a spread of kinetic energies rather than a single fixed value. Electron capture leaves a vacancy in an atomic electron shell and can be followed by characteristic X-rays or Auger electrons."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-26-beta-spectrum.svg",
+          "caption": "Energy is shared with the (anti)neutrino; a simple two-body fixed-energy prediction is wrong.",
+          "alt": "Beta decay emits a range of electron energies",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Complete a beta-minus equation",
+          "problem": "Complete \\({}^{14}_{6}\\mathrm C\\rightarrow ?+{}^{0}_{-1}\\mathrm e+\\bar\\nu_e\\).",
+          "steps": [
+            {
+              "title": "Mass number",
+              "detail": "\\(A\\) remains 14."
+            },
+            {
+              "title": "Proton number",
+              "detail": "\\(6=Z_{daughter}-1\\), so \\(Z_{daughter}=7\\)."
+            },
+            {
+              "title": "Identify nuclide",
+              "detail": "Atomic number 7 is nitrogen."
+            }
+          ],
+          "answer": "\\({}^{14}_{7}\\mathrm N\\)",
+          "meaning": "The mass number is unchanged during beta-minus decay."
+        },
+        {
+          "type": "example",
+          "title": "Electron capture accounting",
+          "problem": "An isotope has \\(Z=27\\), \\(A=57\\) and undergoes electron capture. What are the daughter nuclear numbers?",
+          "steps": [
+            {
+              "title": "Proton becomes neutron",
+              "detail": "\\(Z\\to Z-1=26\\)."
+            },
+            {
+              "title": "Total nucleons unchanged",
+              "detail": "\\(A=57\\)."
+            }
+          ],
+          "answer": "\\(Z=26,\\ A=57\\)",
+          "meaning": "One bound electron is captured by a nuclear proton."
+        }
+      ]
+    },
+    {
+      "id": "section-03-excited-nuclear-states-and-gamma-photons",
+      "title": "3. Excited nuclear states and gamma photons",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nuclei can be left in higher-energy excited states after other nuclear changes. Dropping to a lower nuclear energy level produces a gamma photon with energy equal to the level separation. The nucleus does not change A or Z when it emits gamma radiation. Technetium-99m is a useful medical gamma-emitting isomer: the m denotes a metastable excited nuclear state."
+        },
+        {
+          "type": "equation",
+          "latex": "E_{\\gamma}=\\Delta E=hf",
+          "label": "Photon energy equals nuclear level separation"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-27-gamma-levels.svg",
+          "caption": "Nuclear energy levels are distinct; each transition produces a photon.",
+          "alt": "Gamma emission is a downward energy step",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Medical context",
+          "text": "An isotope used in diagnostic imaging should provide detectable radiation with an appropriate half-life and manageable patient exposure."
+        }
+      ]
+    }
+  ]
+}

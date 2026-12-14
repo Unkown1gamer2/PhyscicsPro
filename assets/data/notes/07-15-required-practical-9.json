@@ -1,0 +1,116 @@
+{
+  "id": "07-15-required-practical-9",
+  "title": "07.15 · Required Practical 9 — Capacitor Charge and Discharge",
+  "subtitle": "Plan, measure, graph and evaluate an RC investigation.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.4.4 · Required practical 9",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-set-up-a-controlled-rc-investigation",
+      "title": "1. Set up a controlled RC investigation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Required Practical 9 investigates capacitor charging and discharging. Connect a known capacitor and resistor, a switch that lets the capacitor charge and then discharge safely through the resistance, and a high-input-resistance voltage measurement device or data logger across the capacitor. Record voltage against time after switching to discharge. Use suitably rated low-voltage components and discharge capacitors before changing the circuit."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-43-rp9-circuit.svg",
+          "caption": "The voltmeter measures the capacitor voltage, not the voltage across the resistor during discharge.",
+          "alt": "Voltage logger across the capacitor",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Measure resistor resistance using a meter and record the capacitor’s stated or measured capacitance.",
+            "Fully charge the capacitor, then start a discharge through the known resistor.",
+            "Record V at regular times until it becomes small; repeat to improve confidence.",
+            "Repeat with a different R or C to test whether the time constant scales as RC."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Practical safety",
+          "text": "Observe capacitor polarity for polarised components and do not exceed voltage ratings."
+        }
+      ]
+    },
+    {
+      "id": "section-02-analyse-the-curve-twice",
+      "title": "2. Analyse the curve twice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "First use the voltage–time curve to find the time at which \\(V\\) falls to \\(V_0/e\\approx0.368V_0\\). Second, calculate \\(\\ln(V/V_0)\\) for each positive voltage and plot it against time. The gradient should be \\(-1/(RC)\\). A log of the dimensionless ratio avoids taking the logarithm of a quantity with units."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-44-rp9-ln-graph.svg",
+          "caption": "Plot ln(V/V0) against time; its gradient is −1/RC.",
+          "alt": "The straight-line test for RC discharge",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Calculate RC from measured slope",
+          "problem": "A log-linear discharge graph has gradient −0.125 s⁻¹. Determine the time constant.",
+          "steps": [
+            {
+              "title": "Use gradient relation",
+              "detail": "\\(m=-1/(RC)\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(RC=-1/m=-1/(-0.125)=8.00\\,\\mathrm s\\)."
+            }
+          ],
+          "answer": "\\(RC=8.0\\,\\mathrm s\\)",
+          "meaning": "Check that the fitted line is reasonably straight before trusting the model."
+        }
+      ]
+    },
+    {
+      "id": "section-03-evaluate-uncertainty-and-systematic-effects",
+      "title": "3. Evaluate uncertainty and systematic effects",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At short times, manual stopwatches introduce substantial reaction-time uncertainty; automated logging reduces this. A voltmeter with non-negligible resistance provides an unwanted parallel leakage path, lowering the effective resistance during discharge. Real capacitors may have tolerance, leakage and non-ideal behaviour. Fit a straight line using multiple points, not just two, and report an appropriate gradient uncertainty."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-45-rp9-error-budget.svg",
+          "caption": "Timing offset, meter loading and component tolerance can all affect a discharge experiment.",
+          "alt": "Three ways the measured time constant can shift",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hold capacitor and resistor values constant for each run.",
+            "Check the initial voltage and polarity every time.",
+            "Use more than one way to estimate RC, then compare with measured R × C."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Written exam",
+          "text": "Be ready to explain why a ln V versus t graph has a negative gradient and why a larger resistance gives a slower discharge."
+        }
+      ]
+    }
+  ]
+}

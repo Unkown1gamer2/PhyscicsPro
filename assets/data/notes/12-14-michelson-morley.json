@@ -1,0 +1,99 @@
+{
+  "id": "12-14-michelson-morley",
+  "title": "12.14 · Michelson–Morley and the Aether Test",
+  "subtitle": "How a null fringe shift undermined absolute motion.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.3.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-aether-wind-prediction",
+      "title": "1. The aether-wind prediction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the nineteenth century, many physicists assumed light waves needed a stationary medium called the luminiferous aether. If Earth moved through it, light travelling in different directions relative to the motion was expected to show slightly different travel times. The Michelson–Morley experiment tested this by splitting one beam along two perpendicular paths and recombining it as interference fringes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-40-michelson-interferometer.svg",
+          "caption": "Two perpendicular optical arms can reveal a difference in round-trip travel time.",
+          "alt": "Split, reflect, recombine",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Interferometer",
+          "text": "An optical instrument that compares wave phase along different paths to detect very small path/time differences."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-rotating-the-apparatus-mattered",
+      "title": "2. Why rotating the apparatus mattered",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The interferometer was rotated so that each arm changed its orientation relative to the hypothesised aether wind. In the classical aether picture, this should change the relative return times and move the interference fringes. The observed result was effectively null: the predicted systematic fringe shift was not found."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-41-michelson-rotation.svg",
+          "caption": "A genuine directional aether effect should change fringe position as the arms turn.",
+          "alt": "Rotate the experiment; test the prediction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Historical precision",
+          "text": "The experiment ruled against the tested stationary-aether model; it did not by itself derive all of special relativity or prove logically that no imaginable aether model could exist."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-null-result-can-be-revolutionary",
+      "title": "3. A null result can be revolutionary",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Michelson and Morley’s failure to detect an aether wind helped motivate a deeper reconsideration of space and time. Special relativity explains why light in vacuum has the same speed for inertial observers without invoking an experimentally detectable absolute rest frame."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-42-michelson-evidence.svg",
+          "caption": "Expected rotating fringes in an aether model; measured no such shift.",
+          "alt": "Prediction and observation do not match",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "A travel-time estimate",
+          "problem": "Light travels down and back along an interferometer arm 11.0 m long. Estimate the round-trip travel time if \\(c=3.00\\times10^8\\,\\mathrm{m\\,s^{-1}}\\).",
+          "steps": [
+            {
+              "title": "Find full path",
+              "detail": "Distance = \\(2L=22.0\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Divide by c",
+              "detail": "\\(t=22.0/(3.00\\times10^8)\\)."
+            }
+          ],
+          "answer": "\\(t=7.33\\times10^{-8}\\,\\mathrm s\\)",
+          "meaning": "Interference can detect much smaller differences than direct mechanical timing."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "10-14-xray-attenuation",
+  "title": "10.14 · X-ray Attenuation and Half-value Thickness",
+  "subtitle": "Exponential transmission, coefficients, tissue contrast and HVT.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.5.3",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-exponential-attenuation-of-a-narrow-beam",
+      "title": "1. Exponential attenuation of a narrow beam",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a narrow, approximately monoenergetic X-ray beam passing through a uniform absorber, the transmitted primary intensity falls exponentially with thickness. The linear attenuation coefficient μ measures the fraction lost per unit thickness and depends on photon energy and absorber composition. When μ and thickness use reciprocal units, the exponent is dimensionless."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-40-attenuation-curve.svg",
+          "caption": "An exponential curve never loses a fixed amount per centimetre.",
+          "alt": "Each equal thickness removes the same fraction",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "I=I_0\\mathrm e^{-\\mu x}",
+          "label": "Exponential attenuation of primary X-ray intensity"
+        },
+        {
+          "type": "definition",
+          "term": "Linear attenuation coefficient",
+          "text": "The constant μ in a uniform medium for a specified photon energy, with units m⁻¹."
+        }
+      ]
+    },
+    {
+      "id": "section-02-half-value-thickness-follows-directly-from-th",
+      "title": "2. Half-value thickness follows directly from the exponential",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The half-value thickness (HVT) is the thickness that reduces transmitted primary intensity to half its initial value. Substituting I = I₀/2 into the exponential equation gives HVT = ln 2/μ. Repeating equal half-value thicknesses halves the intensity each time. Real broad-spectrum X-ray beams can become harder as low-energy photons are removed, so a single constant μ model is an approximation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-41-attenuation-half-values.svg",
+          "caption": "Each successive half-value thickness transmits half of the preceding intensity.",
+          "alt": "The staircase is multiplicative: 1, 1/2, 1/4, 1/8",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "x_{1/2}=\\frac{\\ln 2}{\\mu}",
+          "label": "Half-value thickness"
+        },
+        {
+          "type": "example",
+          "title": "Calculate a half-value thickness",
+          "problem": "An absorber has μ = 0.35 cm⁻¹. Find its HVT.",
+          "steps": [
+            {
+              "title": "Equation",
+              "detail": "\\(x_{1/2}=\\ln2/\\mu\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(x_{1/2}=0.693/0.35\\)."
+            }
+          ],
+          "answer": "x_{1/2}=1.98\\,\\mathrm{cm}",
+          "meaning": "Using centimetres throughout gives a half-value thickness in centimetres."
+        }
+      ]
+    },
+    {
+      "id": "section-03-mass-attenuation-removes-the-direct-density-f",
+      "title": "3. Mass attenuation removes the direct density factor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The mass attenuation coefficient μₘ is defined as μ divided by density ρ. Its units are m² kg⁻¹ and it is useful when comparing substances with different densities. Dense bone generally attenuates diagnostic X-rays more strongly than surrounding soft tissue, producing image contrast. The exam emphasis is on attenuation coefficients, thicknesses and comparative absorption, not the detailed microscopic absorption processes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-42-attenuation-tissues.svg",
+          "caption": "Differences in X-ray attenuation create contrasting detector signals.",
+          "alt": "Different tissues dim the same beam by different amounts",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\mu_m=\\frac{\\mu}{\\rho}",
+          "label": "Mass attenuation coefficient"
+        },
+        {
+          "type": "example",
+          "title": "Find a mass attenuation coefficient",
+          "problem": "A material has μ = 18 m⁻¹ and density 1200 kg m⁻³. Find μₘ.",
+          "steps": [
+            {
+              "title": "Divide by density",
+              "detail": "\\(\\mu_m=18/1200\\)."
+            }
+          ],
+          "answer": "\\mu_m=0.015\\,\\mathrm{m^2\\,kg^{-1}}",
+          "meaning": "The area-per-mass unit is different from the reciprocal-length unit of μ."
+        }
+      ]
+    }
+  ]
+}

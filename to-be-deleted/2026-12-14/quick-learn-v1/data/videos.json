@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "description": "Pilot uses short segments of verified A-Level Science Shorts long-form videos, NOT native portrait Shorts. The automated importer is designed to find and stage real Shorts later.",
+  "reviewNote": "Published for UI demonstration. Playback and exact transcript-to-quiz alignment require browser/content review.",
+  "videos": [
+    {
+      "id": "wave-equation",
+      "videoId": "s1qAuVVocc0",
+      "title": "Wave speed, frequency and wavelength",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of WAVES in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=s1qAuVVocc0&t=0s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 90,
+      "durationSec": 90,
+      "year": "year1",
+      "topicId": "waves",
+      "spec": "3.3.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "Which equation relates wave speed, frequency and wavelength?",
+        "options": [
+          "v = fλ",
+          "v = f/λ",
+          "v = λ/f",
+          "v = f + λ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wave speed equals frequency multiplied by wavelength: v = fλ."
+      }
+    },
+    {
+      "id": "nuclear-decay",
+      "videoId": "fECYJghwv6Q",
+      "title": "Nuclear decay and N–Z plots",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of NUCLEAR in 10 mins - A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=fECYJghwv6Q&t=0s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 100,
+      "durationSec": 100,
+      "year": "year2",
+      "topicId": "nuclear",
+      "spec": "3.8.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "What happens to proton number in beta-minus decay?",
+        "options": [
+          "It decreases by one",
+          "It stays the same",
+          "It increases by one",
+          "It doubles"
+        ],
+        "correctIndex": 2,
+        "explanation": "In beta-minus decay, a neutron becomes a proton, electron and electron antineutrino, so proton number rises by one."
+      }
+    },
+    {
+      "id": "vectors-scalars",
+      "videoId": "ZK5D6iANkyA",
+      "title": "Scalars and vectors",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of MECHANICS & MATERIALS in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZK5D6iANkyA&t=0s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 53,
+      "durationSec": 53,
+      "year": "year1",
+      "topicId": "mechanics",
+      "spec": "3.4.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "Which quantity is a vector?",
+        "options": [
+          "Distance",
+          "Speed",
+          "Mass",
+          "Displacement"
+        ],
+        "correctIndex": 3,
+        "explanation": "Displacement has magnitude and direction, so it is a vector. Distance, speed and mass are scalars."
+      }
+    },
+    {
+      "id": "kelvin-scale",
+      "videoId": "nXj3VS0iM-c",
+      "title": "The Kelvin temperature scale",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of THERMAL PHYSICS in 10 mins - A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=nXj3VS0iM-c&t=91s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 91,
+      "endSec": 158,
+      "durationSec": 67,
+      "year": "year2",
+      "topicId": "further-mechanics",
+      "spec": "3.6.2",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "What is 20 °C expressed in kelvin to the nearest whole kelvin?",
+        "options": [
+          "20 K",
+          "253 K",
+          "293 K",
+          "313 K"
+        ],
+        "correctIndex": 2,
+        "explanation": "Convert Celsius to kelvin by adding 273.15: 20 + 273.15 = 293.15 K, or 293 K."
+      }
+    },
+    {
+      "id": "charge-current",
+      "videoId": "c8rdI6CkVww",
+      "title": "Charge, current and potential difference",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of ELECTRICITY in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=c8rdI6CkVww&t=0s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 0,
+      "endSec": 133,
+      "durationSec": 133,
+      "year": "year1",
+      "topicId": "electricity",
+      "spec": "3.5.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "A current of 2.0 A flows for 5.0 s. What charge passes?",
+        "options": [
+          "0.4 C",
+          "2.5 C",
+          "7.0 C",
+          "10 C"
+        ],
+        "correctIndex": 3,
+        "explanation": "Q = It = 2.0 × 5.0 = 10 C."
+      }
+    },
+    {
+      "id": "inverse-square",
+      "videoId": "fECYJghwv6Q",
+      "title": "Inverse-square law for radiation",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of NUCLEAR in 10 mins - A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=fECYJghwv6Q&t=443s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 443,
+      "endSec": 488,
+      "durationSec": 45,
+      "year": "year2",
+      "topicId": "nuclear",
+      "spec": "3.8.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "If your distance from a point source doubles, what happens to intensity?",
+        "options": [
+          "It doubles",
+          "It halves",
+          "It becomes one quarter",
+          "It becomes four times larger"
+        ],
+        "correctIndex": 2,
+        "explanation": "For an ideal point source, intensity is proportional to 1/r². Doubling r reduces intensity to 1/4."
+      }
+    },
+    {
+      "id": "polarisation",
+      "videoId": "s1qAuVVocc0",
+      "title": "Polarisation of waves",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of WAVES in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=s1qAuVVocc0&t=414s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 414,
+      "endSec": 472,
+      "durationSec": 58,
+      "year": "year1",
+      "topicId": "waves",
+      "spec": "3.3.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "Which type of wave can be polarised?",
+        "options": [
+          "Only longitudinal waves",
+          "Transverse waves",
+          "All waves equally",
+          "Neither transverse nor longitudinal waves"
+        ],
+        "correctIndex": 1,
+        "explanation": "Polarisation restricts the direction of oscillation, which is a property of transverse waves."
+      }
+    },
+    {
+      "id": "gas-laws",
+      "videoId": "nXj3VS0iM-c",
+      "title": "Gas laws",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of THERMAL PHYSICS in 10 mins - A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=nXj3VS0iM-c&t=158s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 158,
+      "endSec": 210,
+      "durationSec": 52,
+      "year": "year2",
+      "topicId": "further-mechanics",
+      "spec": "3.6.2",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "For a fixed mass of ideal gas, which expression stays constant?",
+        "options": [
+          "pV/T",
+          "pT/V",
+          "p/(VT)",
+          "pVT"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ideal gas law pV = nRT gives pV/T = nR, constant for a fixed amount of gas."
+      }
+    },
+    {
+      "id": "hookes-law",
+      "videoId": "ZK5D6iANkyA",
+      "title": "Springs and Hooke’s law",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of MECHANICS & MATERIALS in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZK5D6iANkyA&t=764s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 764,
+      "endSec": 814,
+      "durationSec": 50,
+      "year": "year1",
+      "topicId": "mechanics",
+      "spec": "3.4.2",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "Within the limit of proportionality, what is the spring force magnitude?",
+        "options": [
+          "F = k/x",
+          "F = kx",
+          "F = x/k",
+          "F = kx²"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hooke’s law states that force magnitude is proportional to extension: F = kx."
+      }
+    },
+    {
+      "id": "binding-energy",
+      "videoId": "fECYJghwv6Q",
+      "title": "Nuclear binding energy",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of NUCLEAR in 10 mins - A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=fECYJghwv6Q&t=100s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 100,
+      "endSec": 263,
+      "durationSec": 163,
+      "year": "year2",
+      "topicId": "nuclear",
+      "spec": "3.8.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "What equation converts a nuclear mass defect into binding energy?",
+        "options": [
+          "E = hf",
+          "E = mc",
+          "E = Δmc²",
+          "E = pV"
+        ],
+        "correctIndex": 2,
+        "explanation": "Binding energy equals the mass defect multiplied by the speed of light squared: E = Δmc²."
+      }
+    },
+    {
+      "id": "internal-resistance",
+      "videoId": "c8rdI6CkVww",
+      "title": "EMF and internal resistance",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of ELECTRICITY in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=c8rdI6CkVww&t=683s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 683,
+      "endSec": 770,
+      "durationSec": 87,
+      "year": "year1",
+      "topicId": "electricity",
+      "spec": "3.5.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "For a cell delivering current I, what is its terminal potential difference?",
+        "options": [
+          "V = ε + Ir",
+          "V = ε − Ir",
+          "V = Ir − ε",
+          "V = ε/I"
+        ],
+        "correctIndex": 1,
+        "explanation": "When a cell supplies current, the terminal pd is the emf minus the lost volts across internal resistance: V = ε − Ir."
+      }
+    },
+    {
+      "id": "stationary-waves",
+      "videoId": "s1qAuVVocc0",
+      "title": "Stationary waves and harmonics",
+      "creator": "Science Shorts",
+      "sourceTitle": "All of WAVES in 15 mins - AS & A-level Physics",
+      "sourceUrl": "https://www.youtube.com/watch?v=s1qAuVVocc0&t=552s",
+      "sourceType": "chapter-clip",
+      "portrait": false,
+      "startSec": 552,
+      "endSec": 690,
+      "durationSec": 138,
+      "year": "year1",
+      "topicId": "waves",
+      "spec": "3.3.1",
+      "published": true,
+      "reviewStatus": "chapter-timestamps-and-topic-checked",
+      "playbackVerified": false,
+      "quizEvidence": "topic-aligned; not transcript-verified",
+      "quiz": {
+        "question": "At a node in an ideal stationary wave, what is the displacement?",
+        "options": [
+          "Always zero",
+          "Always maximum",
+          "Always half the amplitude",
+          "Constantly increasing"
+        ],
+        "correctIndex": 0,
+        "explanation": "A node is a position where the resultant displacement remains zero due to destructive interference."
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "13-09-lc-resonance",
+  "title": "13.9 · LC Resonance Filters and Quality Factor",
+  "subtitle": "Select a carrier frequency using resonance and bandwidth.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.3.1",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-lc-circuits-exchange-energy-like-a-mass-on-a-spr",
+      "title": "1. LC circuits exchange energy like a mass on a spring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In an LC circuit energy alternates between the electric field of a capacitor and the magnetic field of an inductor. The capacitor is analogous to a spring (potential-energy storage); the inductor is analogous to a mass (opposition to changing current). The natural resonant frequency depends on both inductance and capacitance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-26-lc-energy.svg",
+          "caption": "Parallel LC resonance is analogous to energy exchange in an oscillating mass–spring system.",
+          "alt": "Energy sloshes between capacitor and inductor",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "f_0=\\frac{1}{2\\pi\\sqrt{LC}}",
+          "label": "Resonant frequency of an ideal LC circuit"
+        },
+        {
+          "type": "callout",
+          "title": "Scope",
+          "text": "AQA requires parallel resonance. Deriving the resonant-frequency formula is not required."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-tuned-circuit-selects-a-band-of-frequencies",
+      "title": "2. A tuned circuit selects a band of frequencies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When driven near its resonant frequency, a parallel tuned circuit can produce a large voltage response for a suitable excitation arrangement. Plotting output energy or voltage response against frequency gives a peak. The bandwidth \\(f_B\\) is measured between the two frequencies where stored energy is 50% of its peak value. For a voltage amplitude graph, 50% energy corresponds to amplitude reduced to \\(1/\\sqrt2\\) of its peak."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-27-lc-response.svg",
+          "caption": "Bandwidth is measured between the half-energy positions, not half the peak voltage.",
+          "alt": "The resonance peak acts like a frequency spotlight",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "Q=\\frac{f_0}{f_B}",
+          "label": "Quality factor of the resonant response"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Large \\(Q\\) means narrow bandwidth and high selectivity.",
+            "Small \\(Q\\) means broader response.",
+            "On a voltage-amplitude plot the half-energy point is about 0.707 of maximum voltage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-tuning-and-quality-factor-calculations",
+      "title": "3. Tuning and quality-factor calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To tune a receiver, adjust the capacitance or inductance so the parallel LC frequency matches the desired carrier. Decreasing either L or C raises the resonance frequency. The bandwidth and Q determine how sharply a receiver discriminates between neighbouring channels."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-28-lc-tuning.svg",
+          "caption": "One component controls where the resonance peak sits.",
+          "alt": "Change C and the tuned frequency moves",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find a radio resonance",
+          "problem": "Calculate the resonant frequency of an ideal circuit with \\(L=100\\,\\mu\\mathrm H\\) and \\(C=100\\,\\mathrm{pF}\\).",
+          "steps": [
+            {
+              "title": "Convert units",
+              "detail": "\\(L=1.00\\times10^{-4}\\,\\mathrm H\\), \\(C=1.00\\times10^{-10}\\,\\mathrm F\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(f_0=1/(2\\pi\\sqrt{10^{-14}})\\)."
+            }
+          ],
+          "answer": "\\(f_0\\approx1.59\\,\\mathrm{MHz}\\)",
+          "meaning": "Micro is \\(10^{-6}\\); pico is \\(10^{-12}\\)."
+        },
+        {
+          "type": "example",
+          "title": "Find filter quality factor",
+          "problem": "A resonance peaks at 800 kHz and has half-energy points at 780 kHz and 820 kHz. Find Q.",
+          "steps": [
+            {
+              "title": "Bandwidth",
+              "detail": "\\(f_B=820-780=40\\,\\mathrm{kHz}\\)."
+            },
+            {
+              "title": "Ratio",
+              "detail": "\\(Q=800/40=20\\)."
+            }
+          ],
+          "answer": "Q=20",
+          "meaning": "Half-energy points are not half of the frequency."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "08-02-radiation-properties",
+  "title": "08.2 · Properties of α, β and γ Radiation",
+  "subtitle": "Identify radiation experimentally, interpret absorption and manage hazards.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.2",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-three-emissions-what-leaves-the-nucleus",
+      "title": "1. Three emissions: what leaves the nucleus?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Alpha radiation is a stream of helium-4 nuclei, each containing two protons and two neutrons. Beta-minus radiation consists of fast electrons created during a neutron-to-proton conversion inside an unstable nucleus. Gamma radiation is high-energy electromagnetic radiation emitted as an excited nucleus loses energy. A beta-plus emission is a positron; it is studied further in nuclear-instability diagrams."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-04-radiation-identities.svg",
+          "caption": "Alpha is a heavy charged nucleus, beta-minus is a charged lepton, and gamma is a photon.",
+          "alt": "Three different kinds of nuclear radiation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Radiation",
+            "Charge",
+            "Relative mass",
+            "Typical ionising / penetrating ability"
+          ],
+          "rows": [
+            [
+              "α",
+              "+2e",
+              "About 4 u",
+              "Strong ionisation; low penetration"
+            ],
+            [
+              "β⁻",
+              "−e",
+              "1/1836 of proton mass",
+              "Intermediate ionisation and penetration"
+            ],
+            [
+              "γ",
+              "0",
+              "Zero rest mass",
+              "Weak ionisation per path; high penetration"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Important distinction",
+          "text": "Gamma radiation does not consist of charged particles. It is electromagnetic radiation: photons have no electric charge or rest mass."
+        }
+      ]
+    },
+    {
+      "id": "section-02-how-an-absorption-experiment-distinguishes",
+      "title": "2. How an absorption experiment distinguishes them",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Place an appropriate detector at a fixed distance from a shielded radioactive source and record a count rate. Insert thin paper, then a few millimetres of aluminium, then substantial lead and compare the *background-corrected* rates. Alpha is stopped by paper or short air distances; beta typically penetrates paper but is largely stopped by a few millimetres of aluminium; gamma is attenuated progressively and is not completely stopped by an ordinary finite thickness of lead."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-05-radiation-barriers.svg",
+          "caption": "Radiation is identified by its change in detected count rate behind absorbers.",
+          "alt": "Paper, aluminium, lead: a diagnostic sequence",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Measure background counts over a long enough interval.",
+            "Keep source and detector geometry unchanged while changing absorbers.",
+            "Compare corrected counts under equivalent measurement intervals; repeat for reliability."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Correcting a detected count",
+          "problem": "A detector records 540 counts in 60 s with a source present and 60 background counts in 60 s. Calculate the corrected count rate.",
+          "steps": [
+            {
+              "title": "Source rate",
+              "detail": "\\(540/60=9.0\\,\\mathrm{s^{-1}}\\)."
+            },
+            {
+              "title": "Background rate",
+              "detail": "\\(60/60=1.0\\,\\mathrm{s^{-1}}\\)."
+            },
+            {
+              "title": "Subtract",
+              "detail": "\\(9.0-1.0=8.0\\,\\mathrm{s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(8.0\\,\\mathrm{counts\\,s^{-1}}\\)",
+          "meaning": "The background contribution is removed before testing an inverse-square relationship."
+        }
+      ]
+    },
+    {
+      "id": "section-03-ionisation-hazards-and-medical-uses",
+      "title": "3. Ionisation, hazards and medical uses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ionising radiation can knock electrons off atoms and damage biological molecules including DNA. The hazard depends on the radiation type, exposure route, energy, activity, absorption and time. An external alpha source is often a low penetration risk, but inhaling or swallowing an alpha-emitting substance can be dangerous because energy is deposited within tissue."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-06-radiation-hazard.svg",
+          "caption": "A paper barrier may stop external alpha, but an internal emitter deposits energy in tissue.",
+          "alt": "External exposure and internal contamination differ",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Minimise exposure time, maximise distance and use suitable shielding.",
+            "Avoid contamination: handle sealed sources correctly and follow school radiation procedures.",
+            "Gamma radiotracers can be detected outside the body; choice of isotope, half-life and dose is essential."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam phrasing",
+          "text": "Irradiation means exposure to radiation. Contamination means radioactive material is deposited on or inside an object or person."
+        }
+      ]
+    }
+  ]
+}

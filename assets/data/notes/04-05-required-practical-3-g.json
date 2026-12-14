@@ -1,0 +1,139 @@
+{
+  "id": "04-05-required-practical-3-g",
+  "title": "04.5 · Required Practical 3 — Measuring g by Freefall",
+  "subtitle": "Plan, measure, graph and evaluate an experimental value for gravitational acceleration.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.3 · Required practical 3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-required-practical-3-what-to-measure",
+      "title": "1. Required Practical 3: what to measure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The aim is to determine the acceleration due to gravity using a freely falling object, ideally a small dense ball and electronic timing. A suitable method uses an electromagnet release, an electronic timer triggered at release and a contact or light gate at a known fall distance h. Another suitable freefall method can also meet the requirement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-16.svg",
+          "caption": "Freefall apparatus: release, vertical distance and electronic detection.",
+          "alt": "Electromagnet release a ball to timer trigger plate",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "h=\\frac12gt^2\\quad\\text{for release from rest}",
+          "label": "Assuming negligible air resistance"
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Secure the drop apparatus, keep feet clear of the impact area and use a catch tray so the ball cannot rebound into someone."
+        }
+      ]
+    },
+    {
+      "id": "section-02-collect-usable-measurements",
+      "title": "2. Collect usable measurements",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Align the release directly above the detector and measure the vertical distance h from a consistent release point to the detection position.",
+            "Release the ball without giving it a push; trigger timing at the same physical event as release.",
+            "Measure t for a chosen h and repeat several times to obtain a mean.",
+            "Vary h over a wide safe range; record at least five pairs of h and mean t.",
+            "Calculate t² for each height; plot h against t² with correct units and error bars when justified."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-17.svg",
+          "caption": "Plot height h against time squared: gradient should be g/2.",
+          "alt": "Linear graph h versus t squared with gradient g over 2",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "h=\\frac g2 t^2\\;\\Longrightarrow\\; g=2\\times\\mathrm{gradient}",
+          "label": "Graph-based determination of g"
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-worked-analysis-with-plausible-data",
+      "title": "3. A worked analysis with plausible data",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A straight-line graph of height h against t² is theoretically expected to pass through the origin if timing and height offsets are absent. A nonzero intercept may reveal a constant timing offset, detector geometry problem or another systematic error; investigate rather than forcibly adjusting the graph."
+        },
+        {
+          "type": "example",
+          "title": "Derive g from a gradient",
+          "problem": "The best-fit h versus t² graph has gradient 4.86 m s⁻². Calculate g.",
+          "steps": [
+            {
+              "title": "1. Link model to graph",
+              "detail": "\\(h=(g/2)t^2\\)."
+            },
+            {
+              "title": "2. Compare coefficient with gradient",
+              "detail": "\\(\\mathrm{gradient}=g/2\\)."
+            },
+            {
+              "title": "3. Double gradient",
+              "detail": "\\(g=2\\times4.86=9.72\\,\\mathrm{m\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "\\(9.72\\,\\mathrm{m\\,s^{-2}}\\)",
+          "meaning": "The gradient has acceleration units because the horizontal axis is s²."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-18.svg",
+          "caption": "Three sources of error: timing delay, uncertain release position and air drag.",
+          "alt": "Practical error callouts on freefall setup",
+          "width": 1000,
+          "height": 550
+        }
+      ]
+    },
+    {
+      "id": "section-04-reliability-accuracy-and-uncertainty",
+      "title": "4. Reliability, accuracy and uncertainty",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Electronic triggering generally reduces human reaction-time error compared with a handheld stopwatch.",
+            "Repeat at every height and calculate a mean; repeats reduce random scatter but not a fixed calibration offset.",
+            "A dense, compact ball reduces relative drag effects; larger fall distances reduce some fractional distance errors but increase impact energy.",
+            "Measure the same geometric reference points for h on every run; detector position and ball size matter.",
+            "Check the plot for a nonzero intercept, curved trend and anomalous points before reporting g."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Assessment language",
+          "text": "Random errors produce variation among repeats; systematic errors shift results consistently. Distinguish them in your evaluation."
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph method uses all measured heights and times. Quote a realistic uncertainty based on gradient uncertainty and measured range rather than reporting more decimals than the apparatus can justify."
+        }
+      ]
+    }
+  ]
+}

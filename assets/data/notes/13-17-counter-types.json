@@ -1,0 +1,120 @@
+{
+  "id": "13-17-counter-types",
+  "title": "13.17 · Binary, BCD and Johnson Counters",
+  "subtitle": "Counting with memory, clock signals, reset and output states.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.5.2",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-counter-remembers-what-happened-before",
+      "title": "1. A counter remembers what happened before",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinational outputs depend only on current inputs. Sequential circuits also depend on stored state, usually updated at clock transitions. A binary counter cycles through a sequence of binary states. With three output bits its standard sequence includes 000, 001, 010, …, 111 and then wraps to 000. Reset returns the circuit to a defined initial state."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-50-counter-binary.svg",
+          "caption": "Three output bits allow eight distinct binary count states.",
+          "alt": "Clock pulses push a counter through numbered states",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Sequential logic",
+          "text": "Logic whose present output depends on input and remembered past state."
+        },
+        {
+          "type": "example",
+          "title": "Count states",
+          "problem": "How many distinct states can a four-bit binary counter represent before it repeats?",
+          "steps": [
+            {
+              "title": "Count bit combinations",
+              "detail": "\\(2^4=16\\)."
+            }
+          ],
+          "answer": "16\\text{ states}",
+          "meaning": "The sequence can be modified with reset logic."
+        }
+      ]
+    },
+    {
+      "id": "section-02-binary-coded-decimal-and-johnson-counters",
+      "title": "2. Binary-coded decimal and Johnson counters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A BCD counter uses four bits to represent decimal digits 0–9, then returns to 0000 rather than continuing to the binary values for 10–15. A Johnson counter is a shift-register-style sequence that feeds an inverted end bit back to the start, producing 2n distinct states from n stages in the normal design."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-51-counter-compare.svg",
+          "caption": "Binary counts all codes; BCD stops at nine; Johnson cycles through an inverted feedback pattern.",
+          "alt": "Three counters, three different state sequences",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Counter",
+            "Example",
+            "Number of states"
+          ],
+          "rows": [
+            [
+              "3-bit binary",
+              "000 to 111",
+              "8"
+            ],
+            [
+              "4-bit BCD",
+              "0000 to 1001",
+              "10"
+            ],
+            [
+              "4-stage Johnson",
+              "0000 → 1000 → 1100 → 1110 → 1111…",
+              "8"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-inputs-and-outputs-of-a-counter-module",
+      "title": "3. Inputs and outputs of a counter module",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A typical counter has a clock input that advances its state, a reset input that returns it to a known value and sometimes an up/down input selecting the direction. Its multi-bit outputs represent the present state. The clock edge and reset polarity should be determined from the diagram rather than guessed."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-52-counter-pins.svg",
+          "caption": "State outputs change in response to a defined control input.",
+          "alt": "Recognise clock, reset and up/down at a glance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "AQA scope",
+          "text": "The required focus is using counting-circuit blocks, not building transistor-level flip-flops."
+        }
+      ]
+    }
+  ]
+}

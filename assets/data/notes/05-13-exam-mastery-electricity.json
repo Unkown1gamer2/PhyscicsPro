@@ -1,0 +1,216 @@
+{
+  "id": "05-13-exam-mastery-electricity",
+  "title": "05.13 · Electricity Exam Mastery and Connected Problems",
+  "subtitle": "Bring circuits, sensors and internal resistance into one consistent problem-solving method.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.1–3.5.1.6",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-four-thinking-tools-that-solve-most-electricit",
+      "title": "1. Four thinking tools that solve most electricity questions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start with conservation of charge at junctions; conserve energy around loops; combine series and parallel resistors only when the topology really allows it; and treat sensor or nonlinear components at their stated operating point. Use these as a checklist before writing equations."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-44.svg",
+          "caption": "Circuit-solving checklist: paths → current → voltage → power → reality check.",
+          "alt": "Four-step exam circuit reasoning map",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Identify distinct nodes and branches, label the direction of assumed current.",
+            "State whether the instruments and supply are ideal; include r if specified.",
+            "Reduce valid series and parallel groups; otherwise write junction and loop equations.",
+            "Calculate currents and pd, then check conservation and units.",
+            "For changing conditions, ask if resistance is constant or the component is nonlinear."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Memory hook",
+          "text": "Charge chooses paths. Energy pays for drops. Resistance decides the split."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-complete-source-and-load-problem",
+      "title": "2. A complete source-and-load problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Suppose a cell with emf 9.0 V and internal resistance 1.0 Ω is connected to a 5.0 Ω external resistor. The external voltage is not 9.0 V, because the cell delivers energy to its own internal resistance as well as the load."
+        },
+        {
+          "type": "example",
+          "title": "Full energy audit",
+          "problem": "For that 9.0 V cell, find current, terminal pd, load power and internal power loss.",
+          "steps": [
+            {
+              "title": "1. Current",
+              "detail": "\\(I=9.0/(5.0+1.0)=1.5\\,\\mathrm A\\)."
+            },
+            {
+              "title": "2. Terminal pd",
+              "detail": "\\(V=IR=1.5\\times5.0=7.5\\,\\mathrm V\\)."
+            },
+            {
+              "title": "3. Load power",
+              "detail": "\\(P_{\\rm load}=IV=1.5\\times7.5=11.25\\,\\mathrm W\\)."
+            },
+            {
+              "title": "4. Internal power",
+              "detail": "\\(P_{\\rm loss}=I^2r=1.5^2\\times1.0=2.25\\,\\mathrm W\\)."
+            },
+            {
+              "title": "5. Check",
+              "detail": "Source power \\(=I\\mathcal E=1.5\\times9.0=13.5\\,\\mathrm W\\), which equals \\(11.25+2.25\\)."
+            }
+          ],
+          "answer": "1.5 A; 7.5 V; 11.25 W external; 2.25 W internal",
+          "meaning": "The power audit is an independent check that you have not lost or invented energy."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-aqa-examiners-commonly-test",
+      "title": "3. What AQA examiners commonly test",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Mistake",
+            "Correct reasoning"
+          ],
+          "rows": [
+            [
+              "Treating V/I as always constant",
+              "R = V/I always defines R at that point; Ohm’s law needs constant physical conditions."
+            ],
+            [
+              "Using tangent gradient as R on I–V graph",
+              "For an ohmic conductor on I vertical, gradient is 1/R."
+            ],
+            [
+              "Adding parallel resistors directly",
+              "Add reciprocals, or use R1R2/(R1+R2) for two."
+            ],
+            [
+              "Forgetting diameter squared",
+              "Wire area is πd²/4; doubling diameter multiplies area by four."
+            ],
+            [
+              "Assuming a sensor always raises output",
+              "Dependence changes with sensor placement and chosen output nodes."
+            ],
+            [
+              "Equating loaded terminal pd with emf",
+              "A discharging cell has V = emf − Ir."
+            ],
+            [
+              "Taking graph gradient as positive r",
+              "On V against I, gradient = −r; resistance is its magnitude."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-45.svg",
+          "caption": "The seven most common wrong turns can be avoided with a single physical question for each.",
+          "alt": "Misconceptions board linking seven AQA electricity pitfalls",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Retrieval challenge",
+          "text": "A divider on 12 V has Rtop = 3 kΩ and Rbottom = 6 kΩ. Output across bottom = 8 V. If Rbottom decreases to 3 kΩ, output decreases to 6 V (unloaded)."
+        }
+      ]
+    },
+    {
+      "id": "section-04-equations-meanings-and-the-next-chapter",
+      "title": "4. Equations, meanings and the next chapter",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Quantity",
+            "Relationship",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Charge/current",
+              "I = ΔQ/Δt",
+              "A"
+            ],
+            [
+              "Energy per charge",
+              "V = W/Q; emf = E/Q",
+              "V"
+            ],
+            [
+              "Resistance",
+              "R = V/I",
+              "Ω"
+            ],
+            [
+              "Wire resistivity",
+              "ρ = RA/L",
+              "Ω m"
+            ],
+            [
+              "Resistive power",
+              "P = VI = I²R = V²/R",
+              "W"
+            ],
+            [
+              "Series",
+              "Rtotal = ΣR",
+              "Ω"
+            ],
+            [
+              "Parallel",
+              "1/Rtotal = Σ(1/R)",
+              "Ω"
+            ],
+            [
+              "Divider across bottom",
+              "Vout = Vin Rb/(Rt + Rb)",
+              "V"
+            ],
+            [
+              "Cell terminal pd",
+              "V = emf − Ir",
+              "V"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Electricity links directly to further magnetic-field topics, electric fields and electromagnetic induction. The same charge, energy and potential rules are reused throughout the A-level course."
+        },
+        {
+          "type": "callout",
+          "title": "Before moving on",
+          "text": "If you can explain why series shares voltage, parallel shares current, and a loaded cell has less terminal pd than emf, you understand the foundations rather than only memorising equations."
+        }
+      ]
+    }
+  ]
+}

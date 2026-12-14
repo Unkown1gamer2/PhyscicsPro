@@ -1,0 +1,118 @@
+{
+  "id": "07-14-capacitor-charging-discharging",
+  "title": "07.14 · Capacitor Charge, Discharge and Time Constants",
+  "subtitle": "Read exponential curves, current and the 0.69RC half-life.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.4.4",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-capacitor-discharge-is-exponential",
+      "title": "1. Capacitor discharge is exponential",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A capacitor discharging through a resistor has current that becomes smaller as the capacitor loses charge and potential difference. The rate of decrease is proportional to the amount still stored, producing an exponential decay. For an ideal series RC circuit, \\(Q(t)=Q_0e^{-t/(RC)}\\) and \\(V(t)=V_0e^{-t/(RC)}\\); the discharge-current magnitude also decays exponentially."
+        },
+        {
+          "type": "equation",
+          "latex": "Q(t)=Q_0e^{-t/(RC)},\\qquad V(t)=V_0e^{-t/(RC)}",
+          "label": "Ideal discharge; R in Ω, C in F"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-40-rc-discharge-graphs.svg",
+          "caption": "At t = RC, each remaining positive magnitude is about 36.8% of its starting value.",
+          "alt": "Discharge: Q, V and |I| all shrink",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Current signs",
+          "text": "Conventional current during discharge points opposite to charging current; many teaching graphs show the discharge-current magnitude as a positive decaying curve."
+        }
+      ]
+    },
+    {
+      "id": "section-02-time-constant-is-the-63-2-percent-rule",
+      "title": "2. Time constant is the 63.2 percent rule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The time constant \\(\\tau=RC\\) determines how quickly charge and voltage change. In discharge, after one time constant about 36.8% remains and 63.2% has been lost. The half-life is \\(t_{1/2}=RC\\ln2\\approx0.69RC\\). For charging from an uncharged capacitor through a resistor from a constant source, \\(Q=Q_0(1-e^{-t/RC})\\) and \\(V_C=V_0(1-e^{-t/RC})\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "\\tau=RC,\\quad t_{1/2}=0.69RC,\\quad Q_{\\rm charge}=Q_0(1-e^{-t/RC})",
+          "label": "Q0 is the final charging charge"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-41-rc-charge-graphs.svg",
+          "caption": "Charging reaches 63.2% of its final charge/voltage after one time constant.",
+          "alt": "Charge: Q and V climb; |I| falls",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Work out the time constant",
+          "problem": "A 220 μF capacitor discharges through a 47 kΩ resistor. Calculate the time constant and half-life.",
+          "steps": [
+            {
+              "title": "Convert values",
+              "detail": "\\(R=4.7\\times10^4\\,\\Omega,\\ C=2.2\\times10^{-4}\\,\\mathrm F\\)."
+            },
+            {
+              "title": "Time constant",
+              "detail": "\\(RC=47,000\\times220\\times10^{-6}=10.34\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Half-life",
+              "detail": "\\(t_{1/2}=0.69\\times10.34=7.13\\,\\mathrm s\\)."
+            }
+          ],
+          "answer": "\\(\\tau=10.34\\,\\mathrm s;\\ t_{1/2}\\approx7.1\\,\\mathrm s\\)",
+          "meaning": "A half-life is shorter than a time constant."
+        }
+      ]
+    },
+    {
+      "id": "section-03-graphs-reveal-gradients-and-charge-flow",
+      "title": "3. Graphs reveal gradients and charge flow",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The signed gradient of a Q–t graph gives current \\(I=dQ/dt\\); for discharge it is negative if Q is defined as charge remaining. The area under the magnitude of an I–t graph gives the charge transferred. A plot of \\(\\ln V\\) against \\(t\\) for discharge is a straight line with gradient \\(-1/(RC)\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "\\ln V=\\ln V_0-\\frac{t}{RC}",
+          "label": "Only take logs of a positive voltage magnitude"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-42-rc-semilog.svg",
+          "caption": "The more negative its gradient, the shorter the RC time constant.",
+          "alt": "A log plot turns a curve into a line",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Graph skill",
+          "text": "When using log-linear plots, state whether you used natural log ln or common log log10. Their gradients have different factors."
+        }
+      ]
+    }
+  ]
+}

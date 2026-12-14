@@ -1,0 +1,163 @@
+{
+  "id": "04-12-conservation-energy",
+  "title": "04.12 · Conservation of Energy and Resistive Work",
+  "subtitle": "Make energy balance sheets for falling, sliding and braking systems.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.8",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-accounting-rule-for-energy",
+      "title": "1. The accounting rule for energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Energy cannot be created or destroyed; it can be transferred between stores and dissipated into less useful forms. In mechanics, gravitational potential energy, kinetic energy and elastic strain energy often exchange. Include work done against friction or drag when comparing initial and final states."
+        },
+        {
+          "type": "equation",
+          "latex": "E_{\\mathrm{initial}}+W_{\\mathrm{input}}=E_{\\mathrm{final}}+E_{\\mathrm{dissipated}}",
+          "label": "Energy accounting"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-41.svg",
+          "caption": "An energy Sankey diagram makes the useful path and dissipated path visible.",
+          "alt": "Flow diagram 100 joules in 65 useful 35 thermal",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "Energy is *conserved* even when the mechanical energy of a subsystem decreases: energy has been transferred to thermal stores, sound or deformation."
+        }
+      ]
+    },
+    {
+      "id": "section-02-gravitational-to-kinetic-energy",
+      "title": "2. Gravitational to kinetic energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a falling or descending object with negligible drag and no other external work, the loss of gravitational potential energy equals the gain in kinetic energy. For a roller-coaster car, each descent converts part of its potential energy into motion; braking converts mechanical energy to thermal energy."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-42.svg",
+          "caption": "As height decreases, gravitational energy decreases while kinetic energy increases.",
+          "alt": "Two positions on frictionless roller coaster with energy bar stacks",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "mg\\Delta h=\\frac12m(v^2-u^2)",
+          "label": "No dissipative work and uniform g"
+        },
+        {
+          "type": "example",
+          "title": "Speed at the bottom",
+          "problem": "A cart starts from rest and descends a vertical height of 4.0 m without energy losses. Find its speed.",
+          "steps": [
+            {
+              "title": "1. Equal energy changes",
+              "detail": "\\(mg\\Delta h=\\tfrac12mv^2\\)."
+            },
+            {
+              "title": "2. Cancel mass",
+              "detail": "\\(v=\\sqrt{2g\\Delta h}\\)."
+            },
+            {
+              "title": "3. Evaluate",
+              "detail": "\\(v=\\sqrt{2\\times9.81\\times4.0}\\)."
+            }
+          ],
+          "answer": "\\(v=8.86\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "Mass cancels for this simplified model."
+        }
+      ]
+    },
+    {
+      "id": "section-03-include-resistance-not-imaginary-disappear",
+      "title": "3. Include resistance, not imaginary disappearing energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a vehicle brakes, kinetic energy is transferred mainly to thermal energy in brakes, tyres and surroundings. If a body slides down a slope with resistance, the decrease in gravitational potential energy is shared between kinetic energy gained and energy transferred against the resistive force."
+        },
+        {
+          "type": "equation",
+          "latex": "mg\\Delta h=\\frac12m(v^2-u^2)+F_{\\mathrm{res}}s",
+          "label": "Constant resistive force over path length s"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-43.svg",
+          "caption": "Energy loss against resistance depends on distance travelled, not just vertical drop.",
+          "alt": "Block down slope with vertical height and path length separately labelled",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Slide with friction",
+          "problem": "A 2.0 kg block starts from rest at a height of 2.0 m above a horizontal floor. On its descent, 8.0 J is transferred by friction. Find speed at the bottom.",
+          "steps": [
+            {
+              "title": "1. Loss of GPE",
+              "detail": "\\(mg\\Delta h=2.0\\times9.81\\times2.0=39.24\\,\\mathrm J\\)."
+            },
+            {
+              "title": "2. Subtract dissipated energy",
+              "detail": "\\(E_k=39.24-8.0=31.24\\,\\mathrm J\\)."
+            },
+            {
+              "title": "3. Solve",
+              "detail": "\\(v=\\sqrt{2E_k/m}=\\sqrt{31.24}\\)."
+            }
+          ],
+          "answer": "\\(v=5.59\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "All 39.24 J is accounted for: 31.24 J kinetic, 8.0 J dissipated."
+        }
+      ]
+    },
+    {
+      "id": "section-04-efficiency-and-everyday-food-energy",
+      "title": "4. Efficiency and everyday food energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A person converts chemical energy from food into mechanical work and heating. To estimate food energy available, convert food labels from kilojoules or kilocalories to joules, then compare with the mechanical work required. The human body is not 100% efficient at converting chemical energy into external mechanical work."
+        },
+        {
+          "type": "equation",
+          "latex": "1\\,\\mathrm{kcal}\\approx4.184\\,\\mathrm{kJ}",
+          "label": "Energy-label conversion"
+        },
+        {
+          "type": "callout",
+          "title": "Exam check",
+          "text": "Before invoking conservation, define which bodies and energy stores form your system. A change in mechanical energy is not automatically a violation of energy conservation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "GPE depends on vertical displacement; resistive work depends on path length.",
+            "Kinetic energy is proportional to speed squared.",
+            "Dissipation reduces useful mechanical energy but does not destroy energy.",
+            "For spring energy questions, include elastic strain energy in the same energy balance."
+          ]
+        }
+      ]
+    }
+  ]
+}

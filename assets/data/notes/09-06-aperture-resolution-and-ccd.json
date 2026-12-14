@@ -1,0 +1,142 @@
+{
+  "id": "09-06-aperture-resolution-and-ccd",
+  "title": "09.6 · Aperture, Resolution and CCD Detectors",
+  "subtitle": "Rayleigh resolution, collecting power and detector quantum efficiency.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.1.4",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-diffraction-sets-a-fundamental-resolving-limi",
+      "title": "1. Diffraction sets a fundamental resolving limit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two stars seen through a circular aperture form overlapping diffraction patterns. According to the Rayleigh criterion, two point images are just resolved when the central bright maximum of one Airy pattern aligns with the first minimum of the other. The limiting angle is approximately 1.22 times wavelength divided by aperture diameter, measured in radians."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-16-rayleigh-discs.svg",
+          "caption": "A larger aperture narrows the diffraction pattern and allows closer sources to be distinguished.",
+          "alt": "Two star images: merged or resolved?",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\theta_{\\min}=1.22\\frac{\\lambda}{D}\\quad(\\mathrm{rad})",
+          "label": "Rayleigh criterion: circular aperture"
+        },
+        {
+          "type": "callout",
+          "title": "Angles and units",
+          "text": "Use wavelength and diameter in metres. The angle is in radians, even if an exam later asks you to convert it into degrees or arcseconds."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-larger-apertures-collect-more-light",
+      "title": "2. Why larger apertures collect more light",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a circular aperture of diameter D, geometrical collecting area is \\(A=\\pi D^2/4\\). Doubling D increases the ideal collecting area by a factor of four and halves the diffraction-limited minimum angle. The collecting area determines how many photons arrive; optical throughput, exposure length, background and detectors determine how many useful photons are actually measured."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rayleigh resolution is a limit for two ideal point sources viewed through a circular unobstructed aperture. It is not a prediction that a real image always reaches that sharpness. Turbulent air constantly changes incoming wavefronts, giving atmospheric seeing that can dominate ground observations. Adaptive optics partially corrects this. A CCD then converts part of the light into a measurable image, but its pixel size and detector noise set additional practical limits."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-17-aperture-area.svg",
+          "caption": "Radius and diameter are different quantities; the area grows with the diameter squared.",
+          "alt": "Double the diameter, quadruple the area",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "A=\\frac{\\pi D^2}{4}\\;\\Rightarrow\\; A\\propto D^2",
+          "label": "Light-gathering area for an unobstructed circular aperture"
+        },
+        {
+          "type": "example",
+          "title": "Resolution versus aperture",
+          "problem": "A 2.0 m telescope observes light of wavelength 550 nm. Find its ideal Rayleigh resolution.",
+          "steps": [
+            {
+              "title": "Equation",
+              "detail": "\\(\\theta=1.22\\lambda/D\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(\\theta=1.22(550\\times10^{-9})/2.0\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(\\theta=3.36\\times10^{-7}\\,\\mathrm{rad}\\)."
+            }
+          ],
+          "answer": "\\(3.36\\times10^{-7}\\,\\mathrm{rad}\\)",
+          "meaning": "Actual ground-based resolution may be worse because of atmospheric turbulence."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-eye-versus-a-ccd",
+      "title": "3. The eye versus a CCD",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A charge-coupled device (CCD) records photons through accumulated electronic signals from pixels. Compared with the unaided eye it can integrate a long exposure, store quantitative images and typically achieve high quantum efficiency. Pixel scale and sensor dimensions also matter: having many pixels does not overcome diffraction or poor atmospheric seeing. Astronomical cameras can stack and calibrate frames to improve signal reliability."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-18-ccd-vs-eye.svg",
+          "caption": "Long exposure and data storage help reveal faint structures that the eye cannot accumulate.",
+          "alt": "A detector can count photons over time",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Quantum efficiency",
+          "text": "The fraction of incident photons at a stated wavelength that produce a detectable signal."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "CCD: recordable, measurable, reusable digital image.",
+            "Eye: convenient live viewing but limited accumulation in low light.",
+            "Resolution involves both optics and pixel sampling; more pixels alone do not guarantee a sharper image."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Compare collecting powers",
+          "problem": "An observatory replaces a 0.40 m instrument with a 1.20 m telescope. What is the ideal collecting-area ratio?",
+          "steps": [
+            {
+              "title": "Diameter ratio",
+              "detail": "\\(D_2/D_1=1.20/0.40=3\\)."
+            },
+            {
+              "title": "Square",
+              "detail": "\\(A_2/A_1=3^2=9\\)."
+            }
+          ],
+          "answer": "\\(9:1\\)",
+          "meaning": "The new aperture also improves the ideal Rayleigh angle by a factor of three at fixed wavelength."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "13-15-combinational-logic",
+  "title": "13.15 · Logic Gates and Truth Tables",
+  "subtitle": "Six gates, their output rules, and Boolean algebra.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.5.1",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-logic-gates-make-decisions-with-binary-inputs",
+      "title": "1. Logic gates make decisions with binary inputs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Logic gates take high/low inputs and produce high/low outputs according to a truth table. AND is high only when all inputs are high; OR is high when at least one input is high; NOT reverses one input. NAND and NOR are inverted AND and OR; exclusive OR (EOR, or XOR) is high when its inputs differ."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-44-logic-gates.svg",
+          "caption": "Read symbol and output rule together, not by appearance alone.",
+          "alt": "Six standard gates are enough to build complex decisions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Truth table",
+          "text": "A table listing the output for every possible binary input combination."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "A",
+            "B",
+            "AND",
+            "OR",
+            "NAND",
+            "NOR",
+            "EOR"
+          ],
+          "rows": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "1",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-translate-the-decision-into-boolean-algebra",
+      "title": "2. Translate the decision into Boolean algebra",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For AQA notation, an overbar means NOT; multiplication (or a dot) means AND; and a plus sign means OR. These symbols are logical operations rather than ordinary numerical arithmetic. For example \\(Y=A\\overline B\\) is high when A is high and B is low."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-45-logic-boolean.svg",
+          "caption": "The algebra names the required combination of input states.",
+          "alt": "A truth-table row can be written as a Boolean product",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\overline A=\\mathrm{NOT}\\ A\\,;\\qquad A\\cdot B=A\\ \\mathrm{AND}\\ B\\,;\\qquad A+B=A\\ \\mathrm{OR}\\ B",
+          "label": "Boolean notation"
+        },
+        {
+          "type": "example",
+          "title": "Evaluate a logic expression",
+          "problem": "Find \\(Y=(A\\cdot\\overline B)+C\\) for A=1, B=1 and C=0.",
+          "steps": [
+            {
+              "title": "Invert B",
+              "detail": "\\(\\overline B=0\\)."
+            },
+            {
+              "title": "AND",
+              "detail": "\\(A\\cdot\\overline B=1\\cdot0=0\\)."
+            },
+            {
+              "title": "OR with C",
+              "detail": "\\(Y=0+0=0\\) in Boolean notation."
+            }
+          ],
+          "answer": "Y=0",
+          "meaning": "Boolean + means logical OR, not ordinary addition."
+        }
+      ]
+    },
+    {
+      "id": "section-03-gates-are-building-blocks-not-special-physics",
+      "title": "3. Gates are building blocks, not special physics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A logic system may combine several gates to control an output, for example switching a warning light only when two safety conditions are met. Draw the circuit from left (inputs) to right (output), label each intermediate signal, and verify every row of the final truth table. You do not need to memorise transistor-level gate internals."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-46-logic-cascade.svg",
+          "caption": "A simple chain of gates creates a more selective logical condition.",
+          "alt": "Follow an intermediate signal through a two-stage circuit",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "NAND = NOT(AND); NOR = NOT(OR).",
+            "EOR (exclusive OR) is high for different inputs, not both high.",
+            "For two inputs there are \\(2^2=4\\) truth-table rows."
+          ]
+        }
+      ]
+    }
+  ]
+}

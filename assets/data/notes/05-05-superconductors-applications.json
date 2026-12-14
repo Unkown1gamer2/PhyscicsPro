@@ -1,0 +1,113 @@
+{
+  "id": "05-05-superconductors-applications",
+  "title": "05.5 · Superconductivity and Its Applications",
+  "subtitle": "Understand the zero-resistivity transition and what it actually saves.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.3",
+  "readingMinutes": 19,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-surprising-limit-zero-resistivity",
+      "title": "1. The surprising limit: zero resistivity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A superconductor is a material that has effectively zero dc electrical resistivity at or below a critical temperature, provided other conditions needed for superconductivity are maintained. In its superconducting state, it can support persistent currents without resistive heating. The precise critical temperature depends on the material."
+        },
+        {
+          "type": "equation",
+          "latex": "\\rho=0\\quad\\text{for a superconductor in its superconducting state}",
+          "label": "Ideal dc-resistivity model"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-17.svg",
+          "caption": "A superconductor’s resistivity drops sharply to zero below its critical temperature Tc.",
+          "alt": "Normal metal and superconductor resistivity-temperature graphs",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Physics nuance",
+          "text": "Superconductors are not simply 'perfect wires at all temperatures'. Cooling, suitable operating conditions and practical engineering still matter. Critical magnetic field detail is not assessed in AQA 3.5.1.3."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-huge-magnetic-fields-become-practical",
+      "title": "2. Why huge magnetic fields become practical",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A superconducting coil can carry a large current with negligible resistive dissipation in its winding once superconducting. That makes strong, stable magnetic fields feasible, for example in MRI magnets and research equipment. The refrigeration system itself still requires energy."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-18.svg",
+          "caption": "A superconducting loop avoids the I²R loss in its coil, but the fridge still consumes energy.",
+          "alt": "MRI superconducting coil with coolant energy arrows",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The resistive heating equation \\(P=I^2R\\) shows why zero R suppresses electrical heat loss in a superconducting path. It does not eliminate all losses everywhere in a complete real system."
+        },
+        {
+          "type": "equation",
+          "latex": "P_{\\rm heat}=I^2R",
+          "label": "Resistive heating in the conductor"
+        },
+        {
+          "type": "example",
+          "title": "Resistive heating comparison",
+          "problem": "A normal coil has resistance 0.80 Ω and carries 15 A. Calculate its resistive power loss. What is the ideal loss in a superconducting coil at the same current?",
+          "steps": [
+            {
+              "title": "1. Normal coil",
+              "detail": "\\(P=I^2R=15^2\\times0.80=180\\,\\mathrm W\\)."
+            },
+            {
+              "title": "2. Ideal superconducting winding",
+              "detail": "\\(R=0\\), so its dc resistive loss is zero."
+            }
+          ],
+          "answer": "Normal coil 180 W; ideal superconducting winding 0 W",
+          "meaning": "Cooling and other equipment losses are not included in the second result."
+        }
+      ]
+    },
+    {
+      "id": "section-03-power-transmission-distinguish-possibility-fro",
+      "title": "3. Power transmission: distinguish possibility from practicality",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The second AQA application is reducing energy loss in electric power transmission. In ordinary wires, electrical power is dissipated as \\(I^2R\\). A superconducting cable can sharply reduce the dc resistive loss, but building cryogenic infrastructure is expensive and keeping a long cable cold has its own energy cost."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-19.svg",
+          "caption": "Compare energy lost as I²R in conventional transmission with cryogenic overheads in superconducting transmission.",
+          "alt": "Energy budget diagram for ordinary versus superconducting cable",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam answer",
+          "text": "For why superconductivity is useful: cite zero resistivity below Tc, negligible Joule heating, strong electromagnets or reduced transmission losses. Do not claim the full facility uses zero energy."
+        }
+      ]
+    }
+  ]
+}

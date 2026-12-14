@@ -1,0 +1,159 @@
+{
+  "id": "06-04-shm-time-graphs-phase",
+  "title": "06.4 · SHM Graphs, Phase and Speed at Displacement",
+  "subtitle": "Three synchronized graphs plus the ± velocity equation.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.2",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-read-the-three-graphs-as-one-story",
+      "title": "1. Read the three graphs as one story",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If \\(x=A\\cos\\omega t\\), differentiating gives \\(v=-\\omega A\\sin\\omega t\\) and differentiating again gives \\(a=-\\omega^2A\\cos\\omega t\\). The velocity graph is shifted by one-quarter cycle relative to displacement, and acceleration is exactly in antiphase with displacement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-10.svg",
+          "caption": "At t = 0 the particle starts at +A with zero v and maximum negative a.",
+          "alt": "Displacement, velocity and acceleration in time",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "v=\\frac{dx}{dt}=-\\omega A\\sin(\\omega t)",
+          "label": "Gradient of x–t graph"
+        },
+        {
+          "type": "equation",
+          "latex": "a=\\frac{dv}{dt}=-\\omega^2A\\cos(\\omega t)",
+          "label": "Gradient of v–t graph"
+        },
+        {
+          "type": "callout",
+          "title": "Gradient method",
+          "text": "The sign of the slope on an x–t graph tells you the sign of velocity. The sign of the slope on v–t tells you the sign of acceleration."
+        }
+      ]
+    },
+    {
+      "id": "section-02-eliminate-time-to-connect-speed-and-positio",
+      "title": "2. Eliminate time to connect speed and position",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Using \\(\\sin^2u+\\cos^2u=1\\), the SHM equations give \\(v^2=\\omega^2(A^2-x^2)\\). The two signs of v show that an oscillator may pass the same position moving in either direction."
+        },
+        {
+          "type": "equation",
+          "latex": "v=\\pm\\omega\\sqrt{A^2-x^2}",
+          "label": "Speed as a function of displacement"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-11.svg",
+          "caption": "Two branches of v against x represent the two directions of motion.",
+          "alt": "Speed is maximum at equilibrium",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Speed away from the middle",
+          "problem": "A mass oscillates at 4.0 Hz with amplitude 0.060 m. Find its speed at displacement +0.036 m.",
+          "steps": [
+            {
+              "title": "Angular frequency",
+              "detail": "\\(\\omega=2\\pi\\times4.0=25.13\\,\\mathrm{rad\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Position equation",
+              "detail": "\\(|v|=25.13\\sqrt{0.060^2-0.036^2}\\)."
+            },
+            {
+              "title": "Finish",
+              "detail": "\\(|v|=25.13\\times0.048=1.21\\,\\mathrm{m\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(1.21\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "A sign cannot be assigned without knowing the direction of travel."
+        }
+      ]
+    },
+    {
+      "id": "section-03-phase-cycles-and-exam-sketching",
+      "title": "3. Phase, cycles and exam sketching",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a sinusoidal oscillation the phase angle increases by \\(2\\pi\\) every period. One quarter-period after the +A extreme, the displacement is zero and velocity is at its largest negative value. A half-period later the mass reaches −A. Graph axes should carry units and key amplitudes, not just a decorative wave shape."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-12.svg",
+          "caption": "Compare t = 0, T/4, T/2, 3T/4 and T across x, v and a.",
+          "alt": "One cycle at four checkpoints",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Time",
+            "Displacement x",
+            "Velocity v",
+            "Acceleration a"
+          ],
+          "rows": [
+            [
+              "0",
+              "+A",
+              "0",
+              "−ω²A"
+            ],
+            [
+              "T/4",
+              "0",
+              "−ωA",
+              "0"
+            ],
+            [
+              "T/2",
+              "−A",
+              "0",
+              "+ω²A"
+            ],
+            [
+              "3T/4",
+              "0",
+              "+ωA",
+              "0"
+            ],
+            [
+              "T",
+              "+A",
+              "0",
+              "−ω²A"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Misconception",
+          "text": "At equilibrium, a = 0 does not mean the object is stationary. Its speed is greatest there."
+        }
+      ]
+    }
+  ]
+}

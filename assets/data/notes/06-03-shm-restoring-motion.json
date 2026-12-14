@@ -1,0 +1,122 @@
+{
+  "id": "06-03-shm-restoring-motion",
+  "title": "06.3 · Simple Harmonic Motion — The Restoring Rule",
+  "subtitle": "Learn the minus sign, rotating-shadow picture and extreme positions.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-restoring-acceleration-points-home",
+      "title": "1. The restoring acceleration points home",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Simple harmonic motion is oscillation in which acceleration is proportional to displacement from equilibrium and always opposite in direction. The minus sign in \\(a=-\\omega^2x\\) is essential: if the mass lies to the right of equilibrium, its acceleration is leftwards; if left, its acceleration is rightwards."
+        },
+        {
+          "type": "definition",
+          "term": "Simple harmonic motion",
+          "text": "Oscillation with acceleration directly proportional to the displacement from equilibrium and in the opposite direction."
+        },
+        {
+          "type": "equation",
+          "latex": "a=-\\omega^2x",
+          "label": "Defining condition for SHM"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-07.svg",
+          "caption": "Three positions: left, equilibrium and right; acceleration always towards equilibrium.",
+          "alt": "A restoring acceleration always points inward",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "SHM diagnostic",
+          "text": "A force merely “pointing towards equilibrium” is not sufficient by itself. It must also be proportional to displacement to give exact SHM."
+        }
+      ]
+    },
+    {
+      "id": "section-02-from-a-circle-to-a-cosine-motion",
+      "title": "2. From a circle to a cosine motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine a point moving uniformly around a circle while you watch only its horizontal shadow. The shadow moves backwards and forwards in SHM. If it begins at maximum positive displacement, \\(x=A\\cos\\omega t\\). Different starting points require a phase shift, but AQA uses this reference form."
+        },
+        {
+          "type": "equation",
+          "latex": "x=A\\cos(\\omega t)\\qquad T=\\frac{2\\pi}{\\omega}",
+          "label": "Displacement from a positive extreme at t = 0"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-08.svg",
+          "caption": "Project circular motion onto one diameter to remember why a cosine appears.",
+          "alt": "SHM as the shadow of a rotating marker",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Amplitude \\(A\\) is the maximum magnitude of displacement, not the total distance between the two extreme positions; that total span is \\(2A\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-is-fastest-at-the-middle",
+      "title": "3. What is fastest at the middle?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The acceleration magnitude is greatest at the turning points and zero at equilibrium. Speed behaves oppositely: it is zero at the turning points and maximum at equilibrium. A useful physical picture is a trolley on a frictionless bowl: gravity pulls towards the lowest point, while the trolley coasts through the middle fastest."
+        },
+        {
+          "type": "equation",
+          "latex": "v_{\\max}=\\omega A\\qquad a_{\\max}=\\omega^2A",
+          "label": "Maximum speed and maximum acceleration"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-09.svg",
+          "caption": "Displacement, speed and acceleration have different values at these three positions.",
+          "alt": "Extreme, centre, extreme",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Spring oscillator extremes",
+          "problem": "An oscillator has amplitude 0.045 m and frequency 2.5 Hz. Find its maximum speed and acceleration.",
+          "steps": [
+            {
+              "title": "Angular frequency",
+              "detail": "\\(\\omega=2\\pi f=15.7\\,\\mathrm{rad\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Maximum speed",
+              "detail": "\\(v_{\\max}=\\omega A=15.7\\times0.045=0.707\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Maximum acceleration",
+              "detail": "\\(a_{\\max}=\\omega^2A=(15.7)^2\\times0.045=11.1\\,\\mathrm{m\\,s^{-2}}\\)."
+            }
+          ],
+          "answer": "\\(0.707\\,\\mathrm{m\\,s^{-1}}\\); \\(11.1\\,\\mathrm{m\\,s^{-2}}\\)",
+          "meaning": "Maximum speed and acceleration occur at different positions."
+        }
+      ]
+    }
+  ]
+}

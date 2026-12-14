@@ -1,0 +1,162 @@
+{
+  "id": "04-02-moments-couples-centre-mass",
+  "title": "04.2 · Moments, Couples and Centre of Mass",
+  "subtitle": "Why doors turn, balances work and tall objects tip.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.2",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-moments-measure-turning-effect",
+      "title": "1. Moments measure turning effect",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A force can accelerate an object without necessarily turning it. The turning effect about a pivot is called a moment. It depends on how much force acts and on the perpendicular distance from the pivot to the force’s *line of action*. A longer spanner makes the same turning moment with a smaller applied force."
+        },
+        {
+          "type": "definition",
+          "term": "Moment",
+          "text": "The product of the force and the perpendicular distance from the pivot to the force’s line of action."
+        },
+        {
+          "type": "equation",
+          "latex": "M=F d_\\perp",
+          "label": "Moment magnitude, unit N m"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-06.svg",
+          "caption": "The correct lever arm is perpendicular to the force’s line of action.",
+          "alt": "Spanner with diagonal force and perpendicular moment arm",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Do not guess the distance",
+          "text": "A slanted handle’s full length is not automatically the moment arm; always draw the perpendicular to the force line."
+        }
+      ]
+    },
+    {
+      "id": "section-02-equilibrium-means-two-kinds-of-balance",
+      "title": "2. Equilibrium means two kinds of balance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For an object to be in full mechanical equilibrium, resultant force must be zero *and* resultant moment about every point must be zero. Translational balance alone does not prevent rotation."
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum M_{\\mathrm{clockwise}}=\\sum M_{\\mathrm{anticlockwise}}",
+          "label": "Principle of moments in equilibrium"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-07.svg",
+          "caption": "A balanced beam has equal clockwise and anticlockwise moments, even when masses differ.",
+          "alt": "Beam balance with two masses at different distances",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "The unequal seesaw",
+          "problem": "A 240 N child sits 1.5 m left of a pivot. Where must a 180 N child sit on the right for equilibrium, ignoring the beam’s weight?",
+          "steps": [
+            {
+              "title": "1. Calculate the first moment",
+              "detail": "\\(M=240\\times1.5=360\\,\\mathrm{N\\,m}\\)."
+            },
+            {
+              "title": "2. Balance moments",
+              "detail": "\\(180d=360\\)."
+            },
+            {
+              "title": "3. Solve for distance",
+              "detail": "\\(d=2.0\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(2.0\\,\\mathrm m\\) to the right",
+          "meaning": "Compare turning effects, not just the sizes of the forces."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-couple-spinning-without-translating",
+      "title": "3. A couple: spinning without translating",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A couple consists of two equal and opposite coplanar forces acting along different, parallel lines. The net force is zero but their turning moments combine, producing pure rotation. Steering wheels and jar lids often involve couples."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-08.svg",
+          "caption": "A couple turns an object without giving a net force.",
+          "alt": "Two equal opposite forces on a steering wheel",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "M_{\\mathrm{couple}}=F\\,s",
+          "label": "s = perpendicular separation between the two force lines"
+        },
+        {
+          "type": "example",
+          "title": "The steering-wheel couple",
+          "problem": "Opposite 25 N tangential forces act on opposite sides of a wheel, their lines of action 0.32 m apart. Find the couple.",
+          "steps": [
+            {
+              "title": "1. Find the correct distance",
+              "detail": "The distance between the force lines is 0.32 m."
+            },
+            {
+              "title": "2. Use couple moment",
+              "detail": "\\(M=Fs=25\\times0.32\\)."
+            }
+          ],
+          "answer": "\\(8.0\\,\\mathrm{N\\,m}\\)",
+          "meaning": "Do not multiply by two again: the separation already accounts for both forces."
+        }
+      ]
+    },
+    {
+      "id": "section-04-centre-of-mass-and-tipping",
+      "title": "4. Centre of mass and tipping",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The centre of mass is the single point at which a distributed mass can be treated as concentrated when analysing uniform gravity. For a uniform regular solid, it is at the geometrical centre. An irregular lamina’s centre of mass can be found by hanging it from different points and drawing vertical plumb lines."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-09.svg",
+          "caption": "A line through the centre of mass must fall within the base of support for stable static support.",
+          "alt": "Block on level ground then tilted near tipping edge",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "A body starts to tip when the vertical line of action of its weight passes outside the base of support. A wider base and lower centre of mass make tipping less likely, all else equal."
+        },
+        {
+          "type": "callout",
+          "title": "Tricky point",
+          "text": "Do not equate centre of mass with centre of an irregular shape. The uniform regular solid rule is a special case."
+        }
+      ]
+    }
+  ]
+}

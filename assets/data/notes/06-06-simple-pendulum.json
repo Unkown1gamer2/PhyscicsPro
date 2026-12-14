@@ -1,0 +1,126 @@
+{
+  "id": "06-06-simple-pendulum",
+  "title": "06.6 · The Simple Pendulum and Its Time Period",
+  "subtitle": "Understand the small-angle approximation and find g experimentally.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-pendulum-has-a-restoring-component-of-wei",
+      "title": "1. A pendulum has a restoring component of weight",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a small-angle simple pendulum, the tangential component of gravitational force is \\(-mg\\sin\\theta\\). When θ is small and in radians, \\(\\sin\\theta\\approx\\theta=x/l\\). Therefore tangential acceleration is approximately \\(a=-(g/l)x\\), satisfying the SHM condition."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-16.svg",
+          "caption": "Tension points along the string; the tangential component of weight drives the swing.",
+          "alt": "The tangential restoring force",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "a\\approx-\\frac{g}{l}x\\quad\\text{(small angles)}",
+          "label": "Approximate SHM about the lowest point"
+        },
+        {
+          "type": "callout",
+          "title": "AQA precision",
+          "text": "The period formula is an approximation valid for small angular amplitudes. For large angles the pendulum is not exactly SHM."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-amplitude-and-bob-mass-disappear",
+      "title": "2. Why amplitude and bob mass disappear",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The approximate period is \\(T=2\\pi\\sqrt{l/g}\\). It depends on pendulum length and gravitational field strength, not bob mass, and is nearly independent of amplitude while the angle stays small. Measure length from pivot to the centre of mass of the bob."
+        },
+        {
+          "type": "equation",
+          "latex": "T=2\\pi\\sqrt{\\frac{l}{g}}",
+          "label": "Simple pendulum period"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-17.svg",
+          "caption": "Use the correct physical length, including the radius of the bob.",
+          "alt": "Length means pivot to bob centre",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Pendulum timing",
+          "problem": "A simple pendulum has length 0.81 m. Find its expected period using g = 9.81 m s⁻².",
+          "steps": [
+            {
+              "title": "Substitute",
+              "detail": "\\(T=2\\pi\\sqrt{0.81/9.81}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(T\\approx1.81\\,\\mathrm s\\)."
+            }
+          ],
+          "answer": "\\(1.81\\,\\mathrm s\\)",
+          "meaning": "Four times the length gives twice the period."
+        }
+      ]
+    },
+    {
+      "id": "section-03-linearisation-reveals-g",
+      "title": "3. Linearisation reveals g",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Squaring the period equation gives \\(T^2=(4\\pi^2/g)l\\). Therefore T² plotted against length is a straight line with expected intercept zero; its gradient allows an estimate of g. Experimental intercepts may differ because of timing or length zero errors."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-18.svg",
+          "caption": "A T²–l graph gives slope 4π²/g.",
+          "alt": "Find g from the gradient",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "g=\\frac{4\\pi^2}{\\text{gradient of }T^2\\text{ against }l}",
+          "label": "Use a gradient with units s² m⁻¹"
+        },
+        {
+          "type": "example",
+          "title": "Estimate g from data",
+          "problem": "A best-fit graph of T² versus l has gradient 4.02 s² m⁻¹. Calculate g.",
+          "steps": [
+            {
+              "title": "Rearrange",
+              "detail": "\\(g=4\\pi^2/G\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(g=39.478/4.02\\)."
+            }
+          ],
+          "answer": "\\(9.82\\,\\mathrm{m\\,s^{-2}}\\)",
+          "meaning": "The slope must be taken from the best-fit line, not two arbitrary data points."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "06-12-gas-laws-ideal-gas",
+  "title": "06.12 · Gas Laws, Kelvin Temperature and Ideal Gas Equation",
+  "subtitle": "Unify Boyle, Charles and the molecule count under pV = nRT.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.2.2",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-kelvin-is-the-gas-law-temperature",
+      "title": "1. Kelvin is the gas-law temperature",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The kelvin scale begins at absolute zero, the zero point of the thermodynamic temperature scale. Convert a temperature in degrees Celsius using \\(T(\\mathrm K)=\\theta(^\\circ\\mathrm C)+273.15\\). Gas-law equations require kelvin rather than Celsius because their proportional relationships use absolute temperature."
+        },
+        {
+          "type": "equation",
+          "latex": "T=\\theta+273.15",
+          "label": "Kelvin temperature conversion"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-34.svg",
+          "caption": "0 K corresponds to −273.15 °C; a 20 °C increase is 20 K.",
+          "alt": "Zero does not mean 0 °C",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Avoid a trap",
+          "text": "A change of 15 °C is a change of 15 K, but an absolute temperature of 15 °C is 288.15 K."
+        }
+      ]
+    },
+    {
+      "id": "section-02-boyle-and-charles-in-one-model",
+      "title": "2. Boyle and Charles in one model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a fixed amount of gas, Boyle’s law states pressure is inversely proportional to volume at constant temperature: pV = constant. Charles’s law states volume is proportional to absolute temperature at constant pressure: V/T = constant. The ideal-gas model unifies these relationships."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-35.svg",
+          "caption": "At constant T, p against V is a curve; at constant p, V against kelvin T is a line.",
+          "alt": "The two must-know gas-law graphs",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "pV=nRT=NkT",
+          "label": "n in mol; N molecules; p in Pa; V in m³; T in K"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "\\(R\u0007pprox8.31\\,\\mathrm{J\\,mol^{-1}\\,K^{-1}}\\) is the molar gas constant.",
+            "\\(k\u0007pprox1.38\times10^{-23}\\,\\mathrm{J\\,K^{-1}}\\) is Boltzmann’s constant.",
+            "\\(N=nN_A\\), with \\(N_A\u0007pprox6.02\times10^{23}\\,\\mathrm{mol^{-1}}\\)."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Unit rule",
+          "text": "If pressure is kPa and volume is cm³, convert them consistently to Pa and m³ before using nRT."
+        }
+      ]
+    },
+    {
+      "id": "section-03-moles-molecules-and-work-by-a-gas",
+      "title": "3. Moles, molecules and work by a gas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A mole counts \\(N_A\\) particles. Molar mass M (kg mol⁻¹) connects amount of substance to sample mass through n = m/M; molecular mass is the mass of a single molecule, equal to M/N_A. If a gas expands against constant external pressure, the mechanical work it performs is \\(W=p\\Delta V\\). In general, changing-pressure work equals area under the p–V graph; the simple product pΔV applies when pressure is constant."
+        },
+        {
+          "type": "equation",
+          "latex": "n=\\frac{m}{M},\\quad N=nN_A,\\quad W=p\\Delta V\\text{ (constant p)}",
+          "label": "Mass, particle counting and boundary work"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-36.svg",
+          "caption": "A rectangular constant-pressure expansion transfers work equal to its area.",
+          "alt": "Gas work is an area on a p–V diagram",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find number of moles",
+          "problem": "A gas occupies 0.012 m³ at 1.5 × 10⁵ Pa and 300 K. Determine n, using R = 8.31.",
+          "steps": [
+            {
+              "title": "Use pV=nRT",
+              "detail": "\\(n=pV/(RT)\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(n=(1.5\\times10^5\\times0.012)/(8.31\\times300)\\)."
+            }
+          ],
+          "answer": "\\(0.722\\,\\mathrm{mol}\\)",
+          "meaning": "The volume must be in cubic metres."
+        },
+        {
+          "type": "example",
+          "title": "Constant pressure expansion",
+          "problem": "A gas expands by 2.5 × 10⁻³ m³ while exerting constant pressure 1.2 × 10⁵ Pa. Find its work done.",
+          "steps": [
+            {
+              "title": "Calculate",
+              "detail": "\\(W=p\\Delta V=1.2\\times10^5\\times2.5\\times10^{-3}\\)."
+            }
+          ],
+          "answer": "\\(300\\,\\mathrm J\\)",
+          "meaning": "This is energy transferred by the gas to its surroundings."
+        }
+      ]
+    }
+  ]
+}

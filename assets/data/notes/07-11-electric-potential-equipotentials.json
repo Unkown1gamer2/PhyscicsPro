@@ -1,0 +1,114 @@
+{
+  "id": "07-11-electric-potential-equipotentials",
+  "title": "07.11 · Electric Potential, Equipotentials and Graphs",
+  "subtitle": "Use voltage, signed energy changes and field gradients.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.3.3",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-electric-potential-is-energy-per-coulomb",
+      "title": "1. Electric potential is energy per coulomb",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric potential \\(V\\) is electric potential energy per unit charge, with zero taken at infinity for an isolated point charge. For a positive source charge, potential is positive; for a negative source charge, potential is negative. Electric potential is a scalar even though electric field strength is a vector."
+        },
+        {
+          "type": "equation",
+          "latex": "V=\\frac{Q}{4\\pi\\varepsilon_0r},\\qquad E_p=qV",
+          "label": "Point-source potential with signed Q"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-31-electric-potential-sign.svg",
+          "caption": "Positive Q creates a positive V curve; negative Q creates a negative potential well.",
+          "alt": "Positive and negative potential hills",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Electric potential",
+          "text": "The work done per unit positive charge by an external agent in bringing a small positive test charge from infinity to a point without changing its kinetic energy."
+        }
+      ]
+    },
+    {
+      "id": "section-02-potential-difference-is-the-energy-transfer",
+      "title": "2. Potential difference is the energy-transfer equation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Moving charge \\(q\\) through a potential difference changes electric potential energy by \\(\\Delta E_p=q\\Delta V\\). For electrons, the sign of q reverses the sign of the energy change. The energy gained by a charge accelerated through a potential difference of magnitude \\(V\\) can be \\(|q|V\\), provided other energy transfers are negligible."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta E_p=q(V_B-V_A)",
+          "label": "Keep q and potential difference signed"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-32-electric-potential-steps.svg",
+          "caption": "A charge moving between two equipotentials changes energy by qΔV.",
+          "alt": "Voltage is energy per unit charge",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Energy for an accelerated electron",
+          "problem": "An electron moves through a potential difference of magnitude 300 V and gains kinetic energy. Determine the energy gained in joules and electronvolts.",
+          "steps": [
+            {
+              "title": "Multiply by elementary charge",
+              "detail": "\\(\\Delta E_k=eV=(1.60\\times10^{-19})\\times300\\)."
+            },
+            {
+              "title": "Convert to electronvolts",
+              "detail": "\\(300\\,\\mathrm{eV}\\) by definition."
+            }
+          ],
+          "answer": "\\(4.80\\times10^{-17}\\,\\mathrm J=300\\,\\mathrm{eV}\\)",
+          "meaning": "An electronvolt is energy, not a unit of potential difference."
+        }
+      ]
+    },
+    {
+      "id": "section-03-potential-gradients-and-equipotentials",
+      "title": "3. Potential gradients and equipotentials",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric field lines are everywhere perpendicular to equipotential surfaces. The signed field in one dimension obeys \\(E_x=-dV/dx\\). In a uniform plate field with linear potential variation, the magnitude is \\(E=V/d\\). For a positive point charge, potential falls as 1/r while field magnitude falls as 1/r²."
+        },
+        {
+          "type": "equation",
+          "latex": "E_r=-\\frac{\\mathrm dV}{\\mathrm dr}",
+          "label": "Signed radial electric field; outward r positive"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-33-electric-equipotential.svg",
+          "caption": "Moving around a circle centred on an isolated point charge changes no electric potential.",
+          "alt": "Field lines cut equipotentials at 90°",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Compare to gravity",
+          "text": "Gravitational potential is negative around a positive mass; electric potential can be positive or negative depending on the source charge."
+        }
+      ]
+    }
+  ]
+}

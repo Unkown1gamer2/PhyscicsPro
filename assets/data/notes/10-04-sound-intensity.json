@@ -1,0 +1,124 @@
+{
+  "id": "10-04-sound-intensity",
+  "title": "10.4 · Sound Intensity, dB and Equal-Loudness Curves",
+  "subtitle": "Logarithmic levels, frequency response and dBA.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.2.2",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-loudness-uses-a-logarithm",
+      "title": "1. Why loudness uses a logarithm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sound intensity is the power crossing unit area perpendicular to energy flow, measured in W m⁻². The ear operates over an enormous intensity range, so a logarithmic decibel scale is more convenient than recording the raw intensities. The conventional reference intensity for sound in air is I₀ = 1.0 × 10⁻¹² W m⁻², approximately the threshold of hearing near the most sensitive frequencies."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-10-dB-log-ladder.svg",
+          "caption": "The dB scale compresses huge intensity ratios into manageable numbers.",
+          "alt": "Ten times the intensity = ten extra decibels",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "L=10\\log_{10}\\!\\left(\\frac{I}{I_0}\\right),\\quad I_0=10^{-12}\\,\\mathrm{W\\,m^{-2}}",
+          "label": "Sound intensity level in decibels"
+        },
+        {
+          "type": "example",
+          "title": "Convert intensity to decibels",
+          "problem": "Calculate the sound intensity level for I = 1.0 × 10⁻⁶ W m⁻².",
+          "steps": [
+            {
+              "title": "Form the dimensionless ratio",
+              "detail": "\\(I/I_0=10^{-6}/10^{-12}=10^6\\)."
+            },
+            {
+              "title": "Take the logarithm",
+              "detail": "\\(L=10\\log_{10}(10^6)=60\\,\\mathrm{dB}\\)."
+            }
+          ],
+          "answer": "60\\,\\mathrm{dB}",
+          "meaning": "The decibel value is a ratio, not an absolute energy unit."
+        }
+      ]
+    },
+    {
+      "id": "section-02-equal-loudness-curves-and-human-frequency-sen",
+      "title": "2. Equal-loudness curves and human frequency sensitivity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A pure 1 kHz tone is used as the reference when judging loudness in phons. An equal-loudness contour joins frequency/intensity-level combinations perceived as equally loud by typical listeners. The ear is generally especially sensitive in the few-kilohertz region; low-frequency tones often require a higher intensity level to sound equally loud. Equal-loudness contours must be read using both axes and should not be mistaken for graphs of the intensity produced by a loudspeaker."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-11-dB-equal-loudness.svg",
+          "caption": "Low notes often need more dB to match the loudness of middle frequencies.",
+          "alt": "The hearing threshold is not flat with frequency",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The phon value equals the dB sound level of an equally loud 1 kHz reference tone.",
+            "Intensity level in dB is based on physical intensity; perceived loudness is a human response.",
+            "At different frequencies, equal dB does not imply equal perceived loudness."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-dba-weighting-and-relative-levels",
+      "title": "3. dBA weighting and relative levels",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A-weighting adjusts the instrument response to approximate human frequency sensitivity at moderate sound levels, giving a reading in dBA. It typically reduces the contribution from very low frequencies relative to the unweighted dB value. A doubling of acoustic intensity increases the level by approximately 3.0 dB; a tenfold increase adds 10 dB. Doubling a distance from a point-like source in a free field reduces intensity to roughly a quarter, corresponding to about −6.0 dB."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-12-dB-weighting.svg",
+          "caption": "A-weighting applies a frequency-dependent adjustment to measured sound.",
+          "alt": "Decibels and A-weighted decibels are not identical",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare two machines",
+          "problem": "Machine B produces four times the sound intensity of machine A. Find the increase in intensity level.",
+          "steps": [
+            {
+              "title": "Relative difference",
+              "detail": "\\(\\Delta L=10\\log_{10}(I_B/I_A)\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(\\Delta L=10\\log_{10}4=6.02\\,\\mathrm{dB}\\)."
+            }
+          ],
+          "answer": "\\Delta L\\simeq6.0\\,\\mathrm{dB}",
+          "meaning": "A fourfold intensity is a +6 dB change, not a fourfold dB value."
+        },
+        {
+          "type": "callout",
+          "title": "Common mistake",
+          "text": "Two independent sources each producing 60 dB together give about 63 dB at a point, not 120 dB, if their intensities add."
+        }
+      ]
+    }
+  ]
+}

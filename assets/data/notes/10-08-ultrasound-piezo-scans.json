@@ -1,0 +1,111 @@
+{
+  "id": "10-08-ultrasound-piezo-scans",
+  "title": "10.8 · Ultrasound: Piezoelectric Transducers, A- and B-scans",
+  "subtitle": "Generate pulses, calculate depths and reconstruct echoes.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.4.1",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-one-crystal-makes-and-receives-the-pulse",
+      "title": "1. One crystal makes and receives the pulse",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The piezoelectric effect links mechanical strain with electrical potential. An alternating electrical drive makes a piezoelectric crystal expand and contract rapidly, producing ultrasound; a returning pressure pulse strains the crystal and generates a voltage. During pulse–echo imaging the transducer alternates between sending and listening. The return time gives the round-trip travel time, so target depth is half of speed multiplied by elapsed time."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-22-ultrasound-piezo.svg",
+          "caption": "The piezoelectric transducer converts energy in both directions.",
+          "alt": "Electrical pulse out, echo voltage back",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "d=\\frac{ct}{2}",
+          "label": "Depth from pulse–echo time"
+        },
+        {
+          "type": "example",
+          "title": "Find echo depth",
+          "problem": "An ultrasound echo returns after 120 μs. Use speed 1540 m s⁻¹ in tissue.",
+          "steps": [
+            {
+              "title": "Convert time",
+              "detail": "\\(t=120\\times10^{-6}\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Halve the round trip",
+              "detail": "\\(d=1540\\times120\\times10^{-6}/2\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(d=0.0924\\,\\mathrm m=9.24\\,\\mathrm{cm}\\)."
+            }
+          ],
+          "answer": "d=9.24\\,\\mathrm{cm}",
+          "meaning": "Forgetting the factor 2 is the classic pulse–echo mistake."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-scan-spikes-give-boundaries-and-depth",
+      "title": "2. A-scan: spikes give boundaries and depth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An A-scan (amplitude scan) plots returned signal amplitude against echo time or a calibrated depth axis. A tall spike represents a strong echo; horizontal separation between spikes reveals the distance between reflecting interfaces when sound speed is known. The spike height is not automatically the physical thickness of the tissue. Attenuation and beam shape can change echo amplitudes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-23-ultrasound-ascan.svg",
+          "caption": "A-scan shows echo amplitude against travel time or calibrated depth.",
+          "alt": "Peaks on a time axis tell you where reflectors are",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Graph tip",
+          "text": "A strong peak at 80 μs is not located 80 μs into the patient: use the sound speed and divide by two to obtain depth."
+        }
+      ]
+    },
+    {
+      "id": "section-03-b-scan-position-plus-brightness-makes-a-pictu",
+      "title": "3. B-scan: position plus brightness makes a picture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a B-scan (brightness scan), echo strength controls the brightness of a displayed spot. Repeated A-scans along different beam directions or positions build a two-dimensional cross-sectional image. The coordinates indicate where echoes originate and bright pixels identify strong reflectors. Examples include obstetric imaging and viewing soft tissue; B-scans display anatomy, not a literal photograph made with visible light."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-24-ultrasound-bscan.svg",
+          "caption": "A-scans become brightness-coded dots in a two-dimensional cross-section.",
+          "alt": "Turn many echo traces into a spatial image",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A-scan: one beam, amplitude versus time/depth.",
+            "B-scan: many beams, echo amplitude represented as brightness.",
+            "An image boundary depends on reflection and reconstruction, so a dark region need not be empty space."
+          ]
+        }
+      ]
+    }
+  ]
+}

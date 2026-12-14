@@ -1,0 +1,96 @@
+{
+  "id": "06-14-brownian-motion-ideal-gas-model",
+  "title": "06.14 · Brownian Motion and the Ideal-Gas Model",
+  "subtitle": "Turn a jagged microscopic path into a convincing kinetic theory.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.2.3",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-brownian-motion-makes-invisible-collisions-",
+      "title": "1. Brownian motion makes invisible collisions visible",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brownian motion is the random, irregular motion of tiny particles suspended in a fluid, caused by continual unequal impacts from much smaller, rapidly moving fluid molecules. It is evidence that matter is composed of microscopic particles in random motion; the visible speck does not reveal individual molecules."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-40.svg",
+          "caption": "Unequal microscopic impacts change the direction of a visible suspended particle.",
+          "alt": "A pollen grain follows a jagged path",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "Brownian motion is not the random motion of the gas molecules seen directly through a microscope. The larger suspended particles are what is observed."
+        }
+      ]
+    },
+    {
+      "id": "section-02-ideal-gas-assumptions-before-doing-algebra",
+      "title": "2. Ideal-gas assumptions before doing algebra",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The simple kinetic-theory model treats molecules as point particles with negligible total volume, moving randomly in straight lines between collisions. Their motion obeys Newtonian mechanics; collisions with each other and the container walls are elastic; intermolecular forces are negligible except during collision; and collision duration is negligible compared with time between collisions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-41.svg",
+          "caption": "Random flight between short, elastic collisions with smooth walls.",
+          "alt": "A simplified molecular billiards model",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Many molecules, randomly directed velocities and isotropic motion.",
+            "Negligible molecular volume relative to the container volume.",
+            "No long-range intermolecular forces between collisions.",
+            "Elastic collisions conserve total kinetic energy in collisions."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Limits of idealisation",
+          "text": "Real gases deviate from ideal behaviour especially at high pressure and low temperature, when molecular volume and interactions matter."
+        }
+      ]
+    },
+    {
+      "id": "section-03-empirical-laws-versus-a-microscopic-explana",
+      "title": "3. Empirical laws versus a microscopic explanation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Boyle’s and Charles’s laws were established experimentally. Kinetic theory explains why an ideal gas obeys them: pressure comes from molecular momentum transfer to walls; raising absolute temperature raises the average molecular kinetic energy. Lower volume at the same molecular energy raises collision rate with the walls and therefore pressure."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-42.svg",
+          "caption": "Collisions link pressure and temperature to motion, rather than to tiny springs in the gas.",
+          "alt": "Macro observations explained microscopically",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Historical understanding",
+          "text": "Macroscopic gas laws preceded an accepted molecular interpretation. Evidence such as Brownian motion strengthened confidence in the atomic picture."
+        }
+      ]
+    }
+  ]
+}

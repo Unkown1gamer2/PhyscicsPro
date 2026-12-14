@@ -1,0 +1,149 @@
+{
+  "id": "11-13-petrol-diesel-engine-cycles",
+  "title": "11.13 · Petrol and Diesel Engine Cycles",
+  "subtitle": "Four-stroke mechanisms and idealised Otto/Diesel indicator cycles.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.4",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-four-strokes-make-one-complete-petrol-engine-cyc",
+      "title": "1. Four strokes make one complete petrol-engine cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A four-stroke petrol engine typically goes through intake (piston down, inlet open), compression (piston up), power/expansion after ignition (piston down), and exhaust (piston up). In a four-stroke engine there is one complete operating cycle per two crankshaft revolutions. The ideal Otto cycle is a simpler thermodynamic model: heat is added approximately at constant volume, with ideal adiabatic compression and expansion paths. Real indicator diagrams include pumping and combustion effects."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-37-engine-four-strokes.svg",
+          "caption": "Four piston strokes occupy two revolutions of the crankshaft.",
+          "alt": "Intake → compression → power → exhaust",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Intake: fresh charge drawn in through an open inlet valve.",
+            "Compression: valves closed while the mixture is compressed.",
+            "Power: combustion raises pressure and the expanding gas drives the piston.",
+            "Exhaust: products leave via the exhaust valve."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-petrol-and-diesel-cycles-same-mechanical-goal",
+      "title": "2. Petrol and diesel cycles: same mechanical goal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a diesel engine the air is compressed strongly, and fuel injected near the end of compression ignites in the hot compressed air. An idealised diesel thermodynamic model supplies heat at approximately constant pressure, unlike ideal Otto constant-volume heat input. Real petrol and diesel indicator diagrams do not follow their ideal models perfectly. AQA questions may give unfamiliar cycles; interpret the supplied process labels and p–V shapes rather than memorising machine construction details."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-38-engine-otto-diesel.svg",
+          "caption": "Otto: vertical constant-volume heat addition; Diesel: horizontal constant-pressure addition.",
+          "alt": "Different idealised heat-addition paths",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cycle feature",
+            "Ideal Otto (petrol model)",
+            "Ideal Diesel"
+          ],
+          "rows": [
+            [
+              "Heat added",
+              "At constant volume",
+              "At constant pressure"
+            ],
+            [
+              "Compression / expansion",
+              "Idealised adiabatic",
+              "Idealised adiabatic"
+            ],
+            [
+              "Typical ignition",
+              "Spark-ignition mixture",
+              "Compression ignition with fuel injection"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-how-an-indicator-plot-reveals-useful-work",
+      "title": "3. How an indicator plot reveals useful work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The indicator diagram describes gas pressure through a cycle. The expansion stroke normally delivers positive work; compression consumes work; the net enclosed area of the cycle measures indicated work per cycle. The engine still has losses in bearings, valve drive, pumping and other mechanisms, so the crankshaft output is less than the indicated power. Never equate one stroke to one complete four-stroke cycle."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-39-engine-indicator-model.svg",
+          "caption": "An idealised high-pressure expansion path must exceed compression losses.",
+          "alt": "From combustion pressure to useful work",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Cycles per second",
+          "problem": "A four-stroke engine runs at 3000 revolutions per minute. How many complete power cycles does one cylinder perform per second?",
+          "steps": [
+            {
+              "title": "Convert crankshaft speed",
+              "detail": "\\(3000/60=50\\,\\mathrm{rev\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Two revolutions per cycle",
+              "detail": "\\(50/2=25\\,\\mathrm{cycles\\,s^{-1}}\\)."
+            }
+          ],
+          "answer": "25\\,\\mathrm{cycles\\,s^{-1}}\\text{ per cylinder}",
+          "meaning": "This factor of two is easy to miss in indicated-power questions."
+        },
+        {
+          "type": "example",
+          "title": "Work from a given cycle diagram",
+          "problem": "An idealised indicator loop encloses 900 J per cycle. Estimate indicated power for a single-cylinder four-stroke engine at 2400 rpm.",
+          "steps": [
+            {
+              "title": "Convert speed",
+              "detail": "\\(2400/60=40\\,\\mathrm{rev\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Cycles each second",
+              "detail": "\\(40/2=20\\,\\mathrm{cycles\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Power",
+              "detail": "\\(P_{\\mathrm i}=900(20)=18\\,000\\,\\mathrm W\\)."
+            }
+          ],
+          "answer": "18\\,\\mathrm{kW}",
+          "meaning": "Indicated work at the gas is not the same as useful brake output power."
+        },
+        {
+          "type": "callout",
+          "title": "Scope of AQA",
+          "text": "A detailed knowledge of engine construction is not required. Focus on the stroke sequence, ideal-versus-actual diagrams, and power/efficiency interpretation."
+        }
+      ]
+    }
+  ]
+}

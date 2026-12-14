@@ -1,0 +1,109 @@
+{
+  "id": "07-09-electric-field-strength",
+  "title": "07.9 · Electric Field Strength — Radial and Uniform",
+  "subtitle": "Read field lines and calculate E between charged plates.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.3.2",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-an-electric-field-measures-force-per-coulom",
+      "title": "1. An electric field measures force per coulomb",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric field strength \\(E\\) is the force per unit positive test charge. It points in the direction of the force on a positive test charge. For an isolated positive source, field arrows point outward; for a negative source, inward. A negative test charge feels a force opposite to the field direction."
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\frac{F}{q},\\qquad E=\\frac{|Q|}{4\\pi\\varepsilon_0r^2}",
+          "label": "Force per unit charge; point-source magnitude"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-25-electric-radial.svg",
+          "caption": "Reverse the arrows for a negative source; the direction is defined by a positive test charge.",
+          "alt": "Positive sources push field arrows outward",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Electric field strength",
+          "text": "Force per unit positive test charge at a point, measured in N C⁻¹ or V m⁻¹."
+        }
+      ]
+    },
+    {
+      "id": "section-02-between-large-parallel-plates",
+      "title": "2. Between large parallel plates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The electric field between broad, oppositely charged parallel plates is approximately uniform away from the edges. Parallel equally spaced field lines represent nearly constant strength and direction. If the potential difference is \\(V\\) and plate separation is \\(d\\), then \\(E=V/d\\). This is a magnitude: electric field points from higher potential to lower potential."
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\frac{V}{d}",
+          "label": "Uniform parallel-plate field; V in volts, d in metres"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-26-electric-plates.svg",
+          "caption": "Near the centre of the plates, arrows are parallel; fringe effects become important near the edges.",
+          "alt": "Uniform field: same arrow everywhere",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Field in a capacitor gap",
+          "problem": "Two plates are 5.0 mm apart with a potential difference of 120 V. Find the uniform field strength.",
+          "steps": [
+            {
+              "title": "Convert distance",
+              "detail": "\\(d=5.0\\times10^{-3}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Divide",
+              "detail": "\\(E=120/(5.0\\times10^{-3})=2.4\\times10^4\\,\\mathrm{V\\,m^{-1}}\\)."
+            }
+          ],
+          "answer": "\\(2.4\\times10^4\\,\\mathrm{N\\,C^{-1}}\\)",
+          "meaning": "A positive charge accelerates in the field direction."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-field-around-conductors-is-not-everywhe",
+      "title": "3. The field around conductors is not everywhere uniform",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Charge distribution and conductor shape affect electric fields. The field at the surface of a conductor in electrostatic equilibrium is normal to the surface, and the field inside an ideal conductor is zero. A field diagram with curved, crowded lines near a sharp conductor indicates a stronger local field. These are visual models, not literal threads."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-27-electric-nonuniform.svg",
+          "caption": "Uniform fields use parallel arrows; radial fields change strength with distance.",
+          "alt": "Curved lines reveal nonuniform fields",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Field-unit link",
+          "text": "\\(1\\,\\mathrm{N\\,C^{-1}}=1\\,\\mathrm{V\\,m^{-1}}\\). Be able to explain both units."
+        }
+      ]
+    }
+  ]
+}

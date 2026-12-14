@@ -1,0 +1,125 @@
+{
+  "id": "12-19-bertozzi-experiment",
+  "title": "12.19 · Bertozzi’s Experiment and the Speed Limit",
+  "subtitle": "Direct experimental evidence that relativistic electrons stay below c.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.3.5",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-bertozzi-asks-a-deceptively-simple-question",
+      "title": "1. Bertozzi asks a deceptively simple question",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "William Bertozzi accelerated electrons using successively larger electric potential differences and compared their gained energy with their measured speeds. At relatively low energies, electron speed rose consistently with the classical approximation. At higher energies the measured speed approached c rather than continuing beyond it."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-56-bertozzi-apparatus.svg",
+          "caption": "High-voltage acceleration followed by a flight-time measurement of electron speed.",
+          "alt": "Acceleration and time of flight",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Key evidence",
+          "text": "Electron kinetic energy keeps increasing while speed approaches an upper limit. The energy does not simply stop being transferred."
+        }
+      ]
+    },
+    {
+      "id": "section-02-how-the-experiment-reveals-relativistic-energ",
+      "title": "2. How the experiment reveals relativistic energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For each beam, electrical work \\(eV\\) supplies kinetic energy (allowing for real apparatus losses). An electron starting approximately from rest has \\(E_k=(\\gamma-1)m_ec^2\\). The classical equation \\(\\tfrac12m_ev^2=eV\\) works at low voltage but would eventually predict impossible speeds above c. The relativistic equation instead predicts an asymptotic approach towards c."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-57-bertozzi-speed-graph.svg",
+          "caption": "Classical speed eventually crosses c; the relativistic curve approaches c without reaching it.",
+          "alt": "More energy, less extra speed",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "eV=(\\gamma-1)m_ec^2",
+          "label": "Energy balance for an accelerated electron"
+        },
+        {
+          "type": "example",
+          "title": "An electron with 1.0 MeV kinetic energy",
+          "problem": "Electron rest energy is approximately 0.511 MeV. Find \\(\\gamma\\) and speed as a fraction of c when its kinetic energy is 1.0 MeV.",
+          "steps": [
+            {
+              "title": "Total energy ratio",
+              "detail": "\\(\\gamma=1+E_k/(m_ec^2)=1+1.0/0.511=2.96\\)."
+            },
+            {
+              "title": "Rearrange γ",
+              "detail": "\\(v/c=\\sqrt{1-1/\\gamma^2}=\\sqrt{1-1/(2.96)^2}\\)."
+            }
+          ],
+          "answer": "\\(v\\approx0.941c\\)",
+          "meaning": "The electron gains substantial kinetic energy while its speed remains below c."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-real-significance-of-the-turning-point",
+      "title": "3. The real significance of the turning point",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bertozzi’s data supported the relativistic energy–speed relationship and undermined using classical kinetic energy for very fast electrons. Together with time dilation, length contraction and the invariance of light speed, this provides a coherent experimental picture of special relativity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-58-bertozzi-energy-ledger.svg",
+          "caption": "Relativistic energy allows continued input without faster-than-light motion.",
+          "alt": "Energy rises; speed approaches a ceiling",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Classical prediction warning",
+          "problem": "Using the classical approximation, estimate the speed of a 1.0 MeV electron and explain the problem.",
+          "steps": [
+            {
+              "title": "Convert energy",
+              "detail": "\\(1.0\\,\\mathrm{MeV}=1.0\\times10^6(1.602\\times10^{-19})=1.602\\times10^{-13}\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Calculate classically",
+              "detail": "\\(v=\\sqrt{2E_k/m_e}=\\sqrt{2(1.602\\times10^{-13})/(9.11\\times10^{-31})}\\approx5.93\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Interpret",
+              "detail": "This is about 1.98c, so the classical calculation has been used outside its domain."
+            }
+          ],
+          "answer": "Classical estimate ≈ 1.98c is unphysical; use relativity.",
+          "meaning": "An impossible classical answer reveals that the approximation, not relativity, has failed."
+        },
+        {
+          "type": "callout",
+          "title": "Exam conclusion",
+          "text": "The experiment supports the increase of kinetic energy predicted by relativity as electron speed tends towards c."
+        }
+      ]
+    }
+  ]
+}

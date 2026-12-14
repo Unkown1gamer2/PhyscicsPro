@@ -1,0 +1,28 @@
+PHYSICS PRO — QUICK LEARN V3 INCREMENTAL PATCH
+
+Apply ONLY the two updated website files included in this patch:
+  1. assets/js/quick-learn.js
+  2. assets/data/quick-learn/videos.json
+
+The existing Quick Learn V2 16:9 design is APPROVED. Do not redesign it. Do not modify quick-learn.html, quick-learn.css, global CSS, navigation, footer, routes, homepage, accounts or any unrelated files.
+
+Before applying, inspect the current live copies and compare them to these patch files. If I or another AI have already made sound fixes or added videos, MERGE the changes carefully instead of blindly overwriting them. Preserve any additional videos and unrelated improvements.
+
+REQUIRED BEHAVIOUR:
+- Keep the same video player, cards, arrows, filters and layout.
+- After EACH of the 14 existing videos, show ONE quiz card with FOUR multiple-choice questions, displayed one at a time (56 total).
+- Each answer reveals correct/incorrect feedback and the explanation. The Next Question button and down arrow advance to the next question only after answering; after question 4, continue to the next video. The up arrow can revisit previous questions. Prevent skipping unanswered questions using Next.
+- Track Questions Answered and Correct Answers per individual MCQ, not per quiz card. Preserve responses when navigating back.
+- Keep the existing YouTube consent flow.
+- Stop forcing every video to mute. Default to sound ON, remember the user's choice to mute/unmute while navigating, and allow YouTube playback with sound. Browser policies may block unmuted autoplay; in that case the user can click Play inside the YouTube iframe. Do NOT bypass browser policies or force mute to make autoplay work.
+- The 56 questions are ORIGINAL AQA-topic-aligned DRAFTS, not transcript-verified. Do not claim they exactly match the videos. The old singular `quiz` field remains for compatibility; the new `quizzes` array of 4 is authoritative.
+
+VALIDATION:
+- Check JSON validity and JavaScript syntax.
+- Verify 14 existing videos, 4 MCQs each, 56 total, 28 slides in the unfiltered feed (14 videos + 14 quiz cards).
+- Test navigation, feedback, 4-question progression, Year 1/Year 2/topic filters, progress counts and backward navigation.
+- Test sound choice across multiple videos; if autoplay with sound is blocked, ensure manual Play works.
+- If existing frontend tests assume the old 21-slide feed or 1-question cards, update those TEST assertions only (do not modify production HTML/CSS to satisfy outdated tests). For a CommonJS test in a project with package.json `type: module`, run a temporary `.cjs` copy.
+- Test in the browser if available. Do not claim embedded YouTube playback is verified unless actually tested.
+
+Report exactly what changed and any browser limitations. No need to re-import V2 or empty Temp.

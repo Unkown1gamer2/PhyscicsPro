@@ -1,0 +1,180 @@
+{
+  "id": "05-11-emf-internal-resistance",
+  "title": "05.11 · EMF, Lost Volts and Internal Resistance",
+  "subtitle": "Follow every joule per coulomb from the source to the load.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.6",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-emf-is-the-energy-a-source-supplies-per-coulom",
+      "title": "1. EMF is the energy a source supplies per coulomb",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electromotive force (emf), written \\(\\mathcal E\\) or \\(\\varepsilon\\), is the energy supplied by a source per unit charge. Despite its name, it is measured in volts and is not a mechanical force. Real cells have internal resistance, so some energy is transferred inside the source when current flows."
+        },
+        {
+          "type": "definition",
+          "term": "EMF",
+          "text": "Energy supplied by the source per unit charge delivered around the entire circuit."
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathcal E=\\frac EQ",
+          "label": "Source energy per unit charge"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-37.svg",
+          "caption": "The source provides the full energy budget; the load receives less when current causes internal heating.",
+          "alt": "Energy per coulomb diagram emf terminal and lost volts",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "One sentence to remember",
+          "text": "EMF is the *total* energy per coulomb supplied; terminal pd is the energy per coulomb available at the terminals under load."
+        }
+      ]
+    },
+    {
+      "id": "section-02-source-resistance-eats-some-of-the-terminal-pd",
+      "title": "2. Source resistance eats some of the terminal pd",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Model a cell as ideal emf in series with internal resistance r. If the external load has resistance R, the same current passes through r and R. Conservation of energy gives \\(\\mathcal E=IR+Ir\\). The terminal pd across the external resistor is \\(V=IR\\), so it decreases when current increases."
+        },
+        {
+          "type": "equation",
+          "latex": "\\mathcal E=I(R+r)",
+          "label": "Complete loop including internal resistance"
+        },
+        {
+          "type": "equation",
+          "latex": "V=\\mathcal E-Ir",
+          "label": "Terminal pd while a cell supplies current"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-38.svg",
+          "caption": "Draw internal r in series inside the source; label terminal V across the external load.",
+          "alt": "Equivalent circuit cell ideal emf internal resistor and external load",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Current and terminal pd",
+          "problem": "A cell has emf 1.50 V and internal resistance 0.20 Ω. It is connected to a 2.80 Ω load. Find the current and terminal pd.",
+          "steps": [
+            {
+              "title": "1. Total resistance",
+              "detail": "\\(R+r=2.80+0.20=3.00\\,\\Omega\\)."
+            },
+            {
+              "title": "2. Current",
+              "detail": "\\(I=1.50/3.00=0.500\\,\\mathrm A\\)."
+            },
+            {
+              "title": "3. Terminal pd",
+              "detail": "\\(V=IR=0.500\\times2.80=1.40\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(I=0.500\\,\\mathrm A;\\ V=1.40\\,\\mathrm V\\)",
+          "meaning": "Lost volts is \\(Ir=0.10\\,\\mathrm V\\), giving \\(1.50-0.10=1.40\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-03-three-states-open-circuit-loaded-dangerous-sho",
+      "title": "3. Three states: open circuit, loaded, dangerous short circuit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With no current drawn, \\(I\\approx0\\) and terminal pd equals emf in the ideal model. When a load draws current, terminal pd is smaller. An ideal short circuit would give \\(I=\\mathcal E/r\\), often dangerously high, so this is only a modelling limit—not something to attempt in a lab."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-39.svg",
+          "caption": "Open-circuit V≈emf; load lowers V; avoid a short circuit with a real cell.",
+          "alt": "Three cell load scenarios voltage and current",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Power lost inside the cell",
+          "problem": "For a cell supplying 2.0 A with internal resistance 0.30 Ω, calculate the thermal power loss inside it.",
+          "steps": [
+            {
+              "title": "1. Use internal resistance",
+              "detail": "\\(P_{\\rm internal}=I^2r\\)."
+            },
+            {
+              "title": "2. Substitute",
+              "detail": "\\(P=2.0^2\\times0.30=1.2\\,\\mathrm W\\)."
+            }
+          ],
+          "answer": "\\(1.2\\,\\mathrm W\\)",
+          "meaning": "Not all the source power reaches the external circuit."
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Never deliberately short a cell or battery for a school practical. Cells can heat and become damaged."
+        }
+      ]
+    },
+    {
+      "id": "section-04-read-v-against-i-as-the-fingerprint-of-a-real-",
+      "title": "4. Read V against I as the fingerprint of a real cell",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A plot of terminal pd V (vertical) against current I (horizontal) follows a straight line \\(V=\\mathcal E-rI\\) for a cell with approximately constant emf and internal resistance. The vertical intercept gives emf; the negative gradient has magnitude r. Extrapolating to V = 0 gives a theoretical short-circuit current, but that point should not be measured."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-40.svg",
+          "caption": "Emf is the V-axis intercept; internal resistance is the magnitude of the negative gradient.",
+          "alt": "V against I terminal voltage straight line annotated emf intercept slope minus r",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{gradient}_{V\\rm\\ vs\\ I}=-r,\\qquad \\text{intercept}_V=\\mathcal E",
+          "label": "Linear plot features"
+        },
+        {
+          "type": "example",
+          "title": "Find source properties from a graph",
+          "problem": "A cell plot has V-axis intercept 1.56 V and gradient −0.42 V A⁻¹. Find emf and internal resistance.",
+          "steps": [
+            {
+              "title": "1. Read emf",
+              "detail": "\\(\\mathcal E=1.56\\,\\mathrm V\\)."
+            },
+            {
+              "title": "2. Use the gradient magnitude",
+              "detail": "\\(r=0.42\\,\\Omega\\)."
+            }
+          ],
+          "answer": "\\(\\mathcal E=1.56\\,\\mathrm V;\\ r=0.42\\,\\Omega\\)",
+          "meaning": "Voltage per ampere has units of ohms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "07-22-alternating-current-oscilloscope",
+  "title": "07.22 · Alternating Current, RMS and Oscilloscopes",
+  "subtitle": "Read AC traces and convert rms to peak and peak-to-peak.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.5",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-sinusoidal-voltage-alternates-sign",
+      "title": "1. A sinusoidal voltage alternates sign",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An alternating voltage varies with time, often approximately sinusoidally. For a sinusoidal source with peak voltage \\(V_0\\), \\(V(t)=V_0\\sin\\omega t\\). The peak-to-peak value is twice the peak. The period \\(T\\) is the time for one complete cycle and frequency is \\(f=1/T\\). AQA’s rms formulae here are for sinusoidal waveforms only."
+        },
+        {
+          "type": "equation",
+          "latex": "V(t)=V_0\\sin\\omega t,\\quad V_{\\rm pp}=2V_0,\\quad \\omega=2\\pi f",
+          "label": "Sinusoidal alternating voltage"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-64-ac-sine-axes.svg",
+          "caption": "The full top-to-bottom vertical span is 2V0, not V0.",
+          "alt": "Peak vs peak-to-peak vs period",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Oscilloscope habit",
+          "text": "Count grid divisions for both voltage and time before converting into volts and hertz."
+        }
+      ]
+    },
+    {
+      "id": "section-02-rms-is-a-heating-equivalent-value",
+      "title": "2. RMS is a heating-equivalent value",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The root-mean-square value is the dc voltage or current that would deliver the same average power to a fixed resistor. For a sinusoidal waveform, \\(V_{\\rm rms}=V_0/\\sqrt2\\) and \\(I_{\\rm rms}=I_0/\\sqrt2\\). For resistive loads, average power can be written \\(P=V_{\\rm rms}I_{\\rm rms}\\), or \\(I_{\\rm rms}^2R\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "V_{\\rm rms}=\\frac{V_0}{\\sqrt2},\\qquad I_{\\rm rms}=\\frac{I_0}{\\sqrt2}",
+          "label": "Only for sinusoids"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-65-ac-rms-power.svg",
+          "caption": "The rms level is about 0.707 times the sinusoidal peak.",
+          "alt": "Why rms is smaller than the peak",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "UK mains values",
+          "problem": "For a nominal 230 V rms sinusoidal mains supply, calculate peak voltage and peak-to-peak voltage.",
+          "steps": [
+            {
+              "title": "Find peak",
+              "detail": "\\(V_0=\\sqrt2\\times230\\approx325\\,\\mathrm V\\)."
+            },
+            {
+              "title": "Double for peak-to-peak",
+              "detail": "\\(V_{\\rm pp}=2\\times325\\approx650\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(V_0\\approx325\\,\\mathrm V;\\ V_{\\rm pp}\\approx650\\,\\mathrm V\\)",
+          "meaning": "A 230 V mains rating is rms, not peak; never connect a basic lab oscilloscope directly to mains."
+        }
+      ]
+    },
+    {
+      "id": "section-03-use-an-oscilloscope-properly",
+      "title": "3. Use an oscilloscope properly",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An oscilloscope plots voltage vertically against time horizontally. Vertical sensitivity (volts/division) converts deflection to voltage; timebase (seconds/division) converts horizontal separation into period. DC coupling displays the dc offset plus ac variation, while AC coupling suppresses a steady dc offset. Use rated probes and safe low-voltage sources."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-66-ac-oscilloscope.svg",
+          "caption": "Amplitude = vertical divisions × volts/division; period = horizontal divisions × time/division.",
+          "alt": "Read the trace using divisions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Read frequency from a trace",
+          "problem": "One complete cycle spans four horizontal divisions at 5.0 ms/division. Find the frequency.",
+          "steps": [
+            {
+              "title": "Period",
+              "detail": "\\(T=4\\times5.0\\,\\mathrm{ms}=0.020\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Frequency",
+              "detail": "\\(f=1/0.020=50\\,\\mathrm{Hz}\\)."
+            }
+          ],
+          "answer": "\\(50\\,\\mathrm{Hz}\\)",
+          "meaning": "Use a full cycle, not the time from peak to trough."
+        }
+      ]
+    }
+  ]
+}

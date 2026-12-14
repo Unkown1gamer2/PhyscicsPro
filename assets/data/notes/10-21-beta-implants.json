@@ -1,0 +1,104 @@
+{
+  "id": "10-21-beta-implants",
+  "title": "10.21 · Internal Radiotherapy with Beta-emitting Implants",
+  "subtitle": "Brachytherapy, local beta range and external-beam comparison.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.5",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-put-the-source-close-to-the-tumour",
+      "title": "1. Put the source close to the tumour",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brachytherapy is treatment in which a sealed radioactive source is placed within or next to the region to be treated. A beta-emitting implant can deposit a substantial proportion of its energy over a relatively short range in tissue, making local treatment possible. The penetration depth depends on beta energy and tissue; beta particles are not stopped at one exact sharp distance."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-61-implant-localisation.svg",
+          "caption": "An implanted source irradiates tissue close to its position more strongly.",
+          "alt": "Short-range beta radiation localises deposited energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Brachytherapy",
+          "text": "Internal radiotherapy using a radioactive source located inside or close to the target tissue."
+        }
+      ]
+    },
+    {
+      "id": "section-02-why-placement-shielding-and-activity-matter",
+      "title": "2. Why placement, shielding and activity matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The implant must be positioned to cover the intended region while avoiding excessive dose to healthy tissue. Radioactive activity decreases with physical half-life, and the geometry of the implant controls how far radiation has to travel. The use of shielding, placement procedures and timing is an important part of radiation safety for both patients and clinicians."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-62-implant-range.svg",
+          "caption": "Geometry and beta range determine which adjacent tissues receive most energy.",
+          "alt": "Dose changes rapidly with distance from a small source",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam wording",
+          "text": "Do not write that every beta particle has the same fixed range. Beta decay emits a distribution of particle energies."
+        }
+      ]
+    },
+    {
+      "id": "section-03-external-versus-internal-therapy",
+      "title": "3. External versus internal therapy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "External high-energy X-ray treatment can be aimed and shaped from outside the body, with dose distributed along the beam paths. An internal beta implant places the radiation source near the tumour and generally gives strong local irradiation with limited penetration compared with high-energy X-rays. Both require planning and can injure healthy tissue, but the spatial pattern of energy deposition differs."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-63-implant-comparison.svg",
+          "caption": "External X-rays traverse tissue; internal beta sources deposit energy locally.",
+          "alt": "Outside-in versus source-at-target",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Activity after half-lives",
+          "problem": "An implanted source has initial activity 80 MBq and physical half-life 4.0 days. Ignoring removal, what remains after 12 days?",
+          "steps": [
+            {
+              "title": "Number of half-lives",
+              "detail": "\\(n=12/4.0=3\\)."
+            },
+            {
+              "title": "Remaining activity",
+              "detail": "\\(A=80/2^3=10\\,\\mathrm{MBq}\\)."
+            }
+          ],
+          "answer": "A=10\\,\\mathrm{MBq}",
+          "meaning": "The physical activity does not automatically tell you the absorbed dose without further information."
+        },
+        {
+          "type": "callout",
+          "title": "Boundary",
+          "text": "The AQA statement is about internal treatment with beta-emitting implants. Clinical choice of source, activity and target is beyond the learning task."
+        }
+      ]
+    }
+  ]
+}

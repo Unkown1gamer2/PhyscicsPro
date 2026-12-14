@@ -1,0 +1,122 @@
+{
+  "id": "12-11-einstein-photoelectric",
+  "title": "12.11 · Einstein and the Photoelectric Effect",
+  "subtitle": "Threshold frequency, work function, stopping voltage and photon evidence.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.4",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-metal-cares-about-photon-frequency-not-just",
+      "title": "1. A metal cares about photon frequency, not just brightness",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light shining on a clean metal may release electrons: the photoelectric effect. Below a certain threshold frequency, no emission occurs regardless of intensity in the ordinary single-photon model. Above the threshold, emission can begin without an observable classical waiting time; increasing intensity raises the rate of emitted electrons but not their maximum kinetic energy at fixed frequency."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-31-photoelectric-threshold.svg",
+          "caption": "More dim red light below threshold still cannot release electrons via the ordinary one-photon process.",
+          "alt": "The door opens only above a frequency threshold",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Classic trap",
+          "text": "Greater intensity means more photons per second, not more energy per photon if frequency stays fixed."
+        }
+      ]
+    },
+    {
+      "id": "section-02-einstein-balances-each-photon-separately",
+      "title": "2. Einstein balances each photon separately",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Einstein interpreted light as consisting of quanta of energy \\(hf\\). One photon transfers its energy to one electron. The minimum energy needed to leave the surface is the work function \\(\\phi\\); any remainder becomes the maximum kinetic energy of the emitted electrons."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-32-photoelectric-energy-budget.svg",
+          "caption": "Photon energy is divided into work function and emitted-electron kinetic energy.",
+          "alt": "One photon pays the exit fee",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "hf=\\phi+E_{k,\\max}",
+          "label": "Einstein photoelectric equation"
+        },
+        {
+          "type": "equation",
+          "latex": "f_0=\\frac\\phi h\\qquad eV_s=E_{k,\\max}",
+          "label": "Threshold frequency and stopping-potential relation"
+        },
+        {
+          "type": "example",
+          "title": "Stopping voltage from frequency",
+          "problem": "A metal has work function \\(2.0\\,\\mathrm{eV}\\). Light of photon energy \\(3.5\\,\\mathrm{eV}\\) strikes the metal. Find maximum kinetic energy and stopping-potential magnitude.",
+          "steps": [
+            {
+              "title": "Subtract work function",
+              "detail": "\\(E_{k,\\max}=3.5-2.0=1.5\\,\\mathrm{eV}\\)."
+            },
+            {
+              "title": "Convert eV to stopping potential",
+              "detail": "An electron with 1.5 eV requires a stopping potential of magnitude 1.5 V."
+            }
+          ],
+          "answer": "\\(E_{k,\\max}=1.5\\,\\mathrm{eV},\\quad V_s=1.5\\,\\mathrm V\\)",
+          "meaning": "Electronvolt and volt have different physical meanings even when the numerical stopping-voltage relation is simple."
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-makes-the-experiment-decisive",
+      "title": "3. What makes the experiment decisive?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A graph of maximum photoelectron kinetic energy against frequency is linear, with slope \\(h\\) and frequency intercept \\(f_0\\). This allowed Planck’s constant to be estimated and strongly supported the photon description. Quantum theory therefore used wave properties to describe interference while also requiring discrete photon interactions for energy transfer."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-33-photoelectric-ek-graph.svg",
+          "caption": "Gradient of Eₖ,max against f is h; horizontal intercept is the threshold frequency.",
+          "alt": "The straight line that measures Planck’s constant",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find threshold frequency",
+          "problem": "A metal has work function \\(3.0\\times10^{-19}\\,\\mathrm J\\). Find the threshold frequency using \\(h=6.63\\times10^{-34}\\,\\mathrm{J\\,s}\\).",
+          "steps": [
+            {
+              "title": "Divide",
+              "detail": "\\(f_0=\\phi/h=3.0\\times10^{-19}/6.63\\times10^{-34}\\)."
+            }
+          ],
+          "answer": "\\(f_0\\approx4.52\\times10^{14}\\,\\mathrm{Hz}\\)",
+          "meaning": "Below this frequency, increasing brightness alone cannot cause ordinary photoemission."
+        },
+        {
+          "type": "callout",
+          "title": "Connection",
+          "text": "Interference establishes wave behaviour; the photoelectric effect demonstrates quantised photon-energy transfer. Both observations matter."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "12-13-electron-microscopes",
+  "title": "12.13 · Electron Microscopes: TEM and STM",
+  "subtitle": "How short electron wavelengths and tunnelling expose atomic scales.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.2.6",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-electrons-can-resolve-what-light-misses",
+      "title": "1. Why electrons can resolve what light misses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A conventional optical microscope is constrained by the wavelength of visible light. Fast electrons can have de Broglie wavelengths much shorter than visible wavelengths, so their wave properties can in principle resolve far smaller structures. In practice microscope resolution is also limited by lens aberrations, specimen preparation and noise."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-37-microscope-wavelength-scale.svg",
+          "caption": "Compare approximate visible-light and electron de Broglie length scales.",
+          "alt": "A ruler fine enough to see atoms",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V=\\frac{h^2}{2m_e e\\lambda^2}",
+          "label": "Voltage required for target wavelength (non-relativistic)"
+        },
+        {
+          "type": "example",
+          "title": "Atomic-scale wavelength voltage",
+          "problem": "Estimate the acceleration voltage for electrons of wavelength \\(0.10\\,\\mathrm{nm}\\). Use \\(h=6.63\\times10^{-34}\\), \\(m_e=9.11\\times10^{-31}\\) and \\(e=1.60\\times10^{-19}\\) in SI.",
+          "steps": [
+            {
+              "title": "Convert wavelength",
+              "detail": "\\(\\lambda=1.0\\times10^{-10}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(V=h^2/(2m_e e\\lambda^2)\\)."
+            }
+          ],
+          "answer": "\\(V\\approx151\\,\\mathrm V\\)",
+          "meaning": "This gives the wavelength scale only. Useful TEM operation commonly uses much higher voltage for penetration and imaging."
+        }
+      ]
+    },
+    {
+      "id": "section-02-transmission-electron-microscope-tem",
+      "title": "2. Transmission electron microscope (TEM)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electron gun forms an accelerated beam. Electromagnetic lenses focus it through a thin specimen, where the beam is scattered or absorbed differently across the sample. Further lenses form a magnified image on a detector. The specimen usually must be very thin to let enough electrons pass, and the column is held at high vacuum."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-38-tem-path.svg",
+          "caption": "A transmission instrument forms an image using the electrons that pass through a thin sample.",
+          "alt": "Electrons through the specimen",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Electron source and high vacuum.",
+            "Electromagnetic condenser/objective/projector lenses.",
+            "Thin specimen; transmitted electrons form the image on a detector."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Note",
+          "text": "Electromagnetic lenses focus electrons using fields, not ordinary glass lenses."
+        }
+      ]
+    },
+    {
+      "id": "section-03-scanning-tunnelling-microscope-stm",
+      "title": "3. Scanning tunnelling microscope (STM)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An STM brings a conducting tip to within roughly a nanometre of a conducting sample. With a small bias voltage, electrons can quantum-tunnel across the gap. The tunnelling current is extremely sensitive to tip–sample separation, so piezoelectric scanning and feedback create a map of the local surface electronic structure. It does not use a freely travelling electron beam to illuminate the specimen like a TEM."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-39-stm-tunnelling.svg",
+          "caption": "Tunnelling current rises sharply when the gap decreases; feedback traces the surface.",
+          "alt": "The sharp tip never needs to touch",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "TEM",
+            "STM"
+          ],
+          "rows": [
+            [
+              "Probe",
+              "Transmitted electron beam",
+              "Tunnelling electrons across nanoscale gap"
+            ],
+            [
+              "Sample",
+              "Very thin specimen",
+              "Conductive/semiconductive surface"
+            ],
+            [
+              "Output",
+              "Electron-transmission image",
+              "Surface/electronic-structure map"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Choose a microscope",
+          "problem": "A researcher needs to map atomic-scale features of the surface of a conducting crystal rather than see through a thin slice. Which technique is suitable?",
+          "steps": [
+            {
+              "title": "Match the measurement",
+              "detail": "The target is a conducting surface and local surface structure."
+            },
+            {
+              "title": "Choose",
+              "detail": "STM measures a position-dependent tunnelling current using a scanning tip."
+            }
+          ],
+          "answer": "Scanning tunnelling microscope (STM).",
+          "meaning": "TEM and STM use electron quantum behaviour but different measurement principles."
+        },
+        {
+          "type": "callout",
+          "title": "Careful wording",
+          "text": "STM contrast depends on the local electronic density of states as well as geometric height, so its image is not always a literal topographic photograph."
+        }
+      ]
+    }
+  ]
+}

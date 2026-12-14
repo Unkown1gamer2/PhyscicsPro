@@ -1,0 +1,120 @@
+{
+  "id": "09-15-doppler-effect-and-binaries",
+  "title": "09.15 · Doppler Shift and Spectroscopic Binaries",
+  "subtitle": "Calculate stellar radial velocities and interpret periodic spectral shifts.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.3.1",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-moving-source-changed-wavelength",
+      "title": "1. Moving source, changed wavelength",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light from a source moving away along the line of sight arrives at a longer wavelength and lower frequency than it would at rest: a redshift. If the source approaches, its wavelength shortens: a blueshift. For small line-of-sight speeds compared with light speed, the fractional wavelength change is approximately the radial speed divided by c. A redshift does not automatically imply that the source is locally moving through static space: at very large cosmological distances, the expansion of space must be treated separately."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-43-doppler-shift-lines.svg",
+          "caption": "Receding light sources move line wavelengths to the red; approaching sources shift them to the blue.",
+          "alt": "Shift the whole spectral barcode",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{\\Delta\\lambda}{\\lambda_0}\\simeq\\frac{v_{\\mathrm r}}{c}\\quad(|v_{\\mathrm r}|\\ll c)",
+          "label": "Low-speed optical Doppler shift"
+        },
+        {
+          "type": "callout",
+          "title": "Sign convention",
+          "text": "Define \\(v_r>0\\) as receding, so \\(\\Delta\\lambda>0\\). Use the rest wavelength as the denominator."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-moving-binary-makes-a-periodic-doppler-sign",
+      "title": "2. A moving binary makes a periodic Doppler signal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Binary stars orbit their common centre of mass. When viewed nearly edge-on, one star alternately moves towards and away from Earth along the line of sight. Its spectral lines swing between blue- and redshift on successive halves of the orbit. The maximum observed radial speed depends on orbital speed and inclination: a face-on circular orbit gives almost no radial-velocity modulation."
+        },
+        {
+          "type": "paragraph",
+          "text": "In a spectroscopic binary, measured velocity is only the component along the line of sight. The observed curve can be sinusoidal for a circular orbit, with a period equal to the orbital period. A near face-on orbit gives a very small Doppler signal even if the orbital speed is large. This is why radial velocities alone often constrain a projected quantity rather than the true inclination. A second star might also reveal its own lines moving in antiphase."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-44-doppler-binary-orbit.svg",
+          "caption": "An edge-on binary periodically reverses its line-of-sight velocity component.",
+          "alt": "Blue on approach; red on recession",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "At one quadrature the observed star has its greatest approach speed; half an orbit later it recedes fastest.",
+            "Over a cycle the radial-velocity curve alternates between positive and negative values.",
+            "A spectrum can reveal orbital motion even if the two stars cannot be visually separated."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-compute-the-motion-from-a-measured-line",
+      "title": "3. Compute the motion from a measured line",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A spectral absorption feature with a well-known laboratory wavelength can be used as a speed sensor. Measure the wavelength change relative to that laboratory value, calculate its fractional change, then multiply by c. The linear approximation is appropriate only when the inferred speed is much smaller than c; do not apply it blindly to the largest quasar redshifts."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-45-doppler-sinecurve.svg",
+          "caption": "A repeating red–blue Doppler pattern reveals orbital period and projected velocity amplitude.",
+          "alt": "Radial speed measured against time",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Radial velocity from a line shift",
+          "problem": "A hydrogen line normally at 656.3 nm is measured at 656.5 nm. Calculate approximate radial velocity.",
+          "steps": [
+            {
+              "title": "Change",
+              "detail": "\\(\\Delta\\lambda=0.2\\,\\mathrm{nm}\\)."
+            },
+            {
+              "title": "Fraction",
+              "detail": "\\(\\Delta\\lambda/\\lambda_0=0.2/656.3\\)."
+            },
+            {
+              "title": "Speed",
+              "detail": "\\(v_r\\approx3.00\\times10^8(0.2/656.3)\\)."
+            }
+          ],
+          "answer": "\\(v_r\\approx9.1\\times10^4\\,\\mathrm{m\\,s^{-1}}\\text{, receding}\\)",
+          "meaning": "Small changes in wavelength may correspond to enormous velocities on everyday scales."
+        },
+        {
+          "type": "callout",
+          "title": "Graph precision",
+          "text": "For a spectroscopic binary, the observed radial-velocity amplitude is a line-of-sight component, not necessarily the full orbital speed."
+        }
+      ]
+    }
+  ]
+}

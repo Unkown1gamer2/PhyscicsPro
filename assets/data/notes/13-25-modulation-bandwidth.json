@@ -1,0 +1,130 @@
+{
+  "id": "13-25-modulation-bandwidth",
+  "title": "13.25 · AM/FM Bandwidth and Channel Capacity",
+  "subtitle": "Calculate channel width and compare spectral efficiency.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.6.4",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-am-bandwidth-account-for-both-sidebands",
+      "title": "1. AM bandwidth: account for both sidebands",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sinusoidal message of frequency \\(f_M\\) creates an upper and a lower sideband either side of the AM carrier, at \\(f_c+f_M\\) and \\(f_c-f_M\\). When the modulating signal contains frequencies up to \\(f_M\\), the occupied bandwidth is approximately twice the maximum message frequency. Bandwidth is a frequency interval, not a voltage height."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-74-am-sidebands.svg",
+          "caption": "An AM signal occupies a band extending above and below the carrier.",
+          "alt": "The message produces frequency components on both sides of the carrier",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "B_{AM}=2f_M",
+          "label": "AM bandwidth for maximum modulation frequency"
+        },
+        {
+          "type": "example",
+          "title": "AM channel width",
+          "problem": "What bandwidth is required for an AM signal carrying audio up to 4.5 kHz?",
+          "steps": [
+            {
+              "title": "Double maximum message frequency",
+              "detail": "\\(B=2\\times4.5=9.0\\,\\mathrm{kHz}\\)."
+            }
+          ],
+          "answer": "9.0\\,\\mathrm{kHz}",
+          "meaning": "There are sidebands on both sides of the carrier."
+        }
+      ]
+    },
+    {
+      "id": "section-02-fm-bandwidth-includes-deviation-and-message-rate",
+      "title": "2. FM bandwidth includes deviation and message rate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The peak frequency deviation \\(\\Delta f\\) measures the greatest instantaneous change in carrier frequency. AQA uses the approximation \\(B_{FM}=2(\\Delta f+f_M)\\), with \\(f_M\\) the maximum modulation frequency. The deviation adds to the channel width beyond the spread caused by the information frequency itself."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-75-fm-bandwidth.svg",
+          "caption": "The occupied FM band grows when frequency deviation grows.",
+          "alt": "Peak frequency shift and message frequency both matter",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "B_{FM}=2(\\Delta f+f_M)",
+          "label": "AQA approximate FM bandwidth"
+        },
+        {
+          "type": "example",
+          "title": "FM channel width",
+          "problem": "Calculate bandwidth for peak deviation \\(\\Delta f=75\\,\\mathrm{kHz}\\) and maximum audio frequency \\(f_M=15\\,\\mathrm{kHz}\\).",
+          "steps": [
+            {
+              "title": "Add inside brackets",
+              "detail": "\\(75+15=90\\,\\mathrm{kHz}\\)."
+            },
+            {
+              "title": "Double",
+              "detail": "\\(B=2\\times90=180\\,\\mathrm{kHz}\\)."
+            }
+          ],
+          "answer": "180\\,\\mathrm{kHz}",
+          "meaning": "Do not forget the outer factor of two."
+        }
+      ]
+    },
+    {
+      "id": "section-03-channel-capacity-and-design-trade-offs",
+      "title": "3. Channel capacity and design trade-offs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Available spectrum is finite. A narrower signal can allow more channels within a fixed allocation, but modulation method, noise resistance, guard bands and desired quality influence what is practical. The simple channel-count estimate divides available bandwidth by width per channel; an actual system requires channel separation and regulatory allocations, so this is an upper-bound estimate when guard bands are ignored."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-76-channel-packing.svg",
+          "caption": "Large bandwidth signals occupy fewer slots in a limited spectrum range.",
+          "alt": "Channel width is a scarce shared resource",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "How many AM channels fit?",
+          "problem": "Ignoring guard bands, estimate how many 10 kHz channels fit inside a 250 kHz band.",
+          "steps": [
+            {
+              "title": "Divide total width by each channel",
+              "detail": "\\(250/10=25\\)."
+            }
+          ],
+          "answer": "25\\text{ channels (idealised)}",
+          "meaning": "Real allocations usually reserve space for interference protection."
+        },
+        {
+          "type": "callout",
+          "title": "Paper 3 tip",
+          "text": "Know the meaning and units of \\(f_M\\) and \\(\\Delta f\\), and choose the correct AM or FM formula from the data booklet."
+        }
+      ]
+    }
+  ]
+}

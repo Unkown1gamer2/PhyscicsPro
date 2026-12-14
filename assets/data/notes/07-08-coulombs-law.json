@@ -1,0 +1,116 @@
+{
+  "id": "07-08-coulombs-law",
+  "title": "07.8 · Coulomb’s Law",
+  "subtitle": "Explain electrical attraction, repulsion and point-charge calculations.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.3.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-electric-force-can-attract-or-repel",
+      "title": "1. Electric force can attract or repel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Coulomb’s law gives the magnitude of the electrostatic force between two point charges in vacuum. Like charges repel; unlike charges attract. Both charges experience equal and opposite forces, even if their masses differ. In air at everyday conditions, the vacuum formula is normally a sufficiently close approximation for A-level calculations."
+        },
+        {
+          "type": "equation",
+          "latex": "F=\\frac{1}{4\\pi\\varepsilon_0}\\frac{|Q_1Q_2|}{r^2}",
+          "label": "\\(\\varepsilon_0=8.85\\times10^{-12}\\,\\mathrm{F\\,m^{-1}}\\)"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-22-coulomb-force-pairs.svg",
+          "caption": "Force direction changes with charge signs, but the magnitude uses absolute values.",
+          "alt": "Like repels; unlike attracts",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Sign rule",
+          "text": "Compute the magnitude with positive values, then state whether the force is attractive or repulsive."
+        }
+      ]
+    },
+    {
+      "id": "section-02-radial-laws-identical-shape-different-conse",
+      "title": "2. Radial laws: identical shape, different consequences",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Newton’s law and Coulomb’s law both involve inverse-square separation, but electrostatic interaction is vastly stronger than gravity for individual elementary particles. This is why electrical forces govern atomic structure while gravity dominates the motion of planets, whose bulk charges are approximately neutral."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-23-coulomb-v-gravity.svg",
+          "caption": "The curves share their dependence on r, not their force scale or possible directions.",
+          "alt": "Two inverse-square curves",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Repulsion of two charges",
+          "problem": "Two charges +3.0 μC and +2.0 μC are separated by 0.20 m. Find the force, using \\(1/(4\\pi\\varepsilon_0)=8.99\\times10^9\\,\\mathrm{N\\,m^2\\,C^{-2}}\\).",
+          "steps": [
+            {
+              "title": "Convert microcoulombs",
+              "detail": "\\(Q_1=3.0\\times10^{-6}\\,\\mathrm C,\\ Q_2=2.0\\times10^{-6}\\,\\mathrm C\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(F=(8.99\\times10^9)(6.0\\times10^{-12})/(0.20)^2\\approx1.35\\,\\mathrm N\\)."
+            }
+          ],
+          "answer": "\\(1.35\\,\\mathrm N\\), repulsive",
+          "meaning": "Two positive charges push each other away."
+        }
+      ]
+    },
+    {
+      "id": "section-03-when-can-a-charged-sphere-count-as-a-point",
+      "title": "3. When can a charged sphere count as a point?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Outside a spherically symmetric charge distribution, the electric field acts as though the total charge were concentrated at the centre. Distance is measured from the sphere’s centre. The inverse-square formula does not directly describe every situation inside a solid charged body or near an irregular conductor."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-24-coulomb-sphere.svg",
+          "caption": "Outside a spherical charge distribution, use r measured from the sphere’s centre.",
+          "alt": "Measure from the centre of a sphere",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Change distance and charge",
+          "problem": "A point-charge pair experiences force F. One charge doubles and separation triples. Find the new force.",
+          "steps": [
+            {
+              "title": "Charge factor",
+              "detail": "\\(Q_1Q_2\\) increases by a factor 2."
+            },
+            {
+              "title": "Distance factor",
+              "detail": "\\(r^2\\) increases by a factor 9."
+            }
+          ],
+          "answer": "\\(F_{\\rm new}=\\frac29F\\)",
+          "meaning": "State the direction separately from the force magnitude."
+        }
+      ]
+    }
+  ]
+}

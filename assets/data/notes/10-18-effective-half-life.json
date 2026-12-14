@@ -1,0 +1,109 @@
+{
+  "id": "10-18-effective-half-life",
+  "title": "10.18 · Physical, Biological and Effective Half-life",
+  "subtitle": "Three half-lives and the reciprocal combination law.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.6.2",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-physical-half-life-measures-nuclear-decay",
+      "title": "1. Physical half-life measures nuclear decay",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Physical half-life T_P is the time required for the number of undecayed radioactive nuclei, or activity in the absence of other losses, to halve. It is determined by the radionuclide, not by how quickly the body removes the compound. Activity follows exponential decay, so two physical half-lives leave one-quarter of the initial activity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-52-half-life-physical.svg",
+          "caption": "Radioactive decay follows the physical half-life regardless of biological removal.",
+          "alt": "A nucleus does not care whether it is inside a patient",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "A=A_0\\left(\\frac12\\right)^{t/T_P}",
+          "label": "Physical decay law for activity"
+        }
+      ]
+    },
+    {
+      "id": "section-02-biological-half-life-measures-clearance",
+      "title": "2. Biological half-life measures clearance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Biological half-life T_B describes the time required for biological processes to remove half of the substance from the body, ignoring radioactive decay. Clearance may occur through excretion, metabolism or other transport. A labelled compound can therefore become less abundant even if its constituent nuclei have not yet decayed. Both processes normally reduce the remaining activity associated with a region."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-53-half-life-biological.svg",
+          "caption": "Physical decay and biological clearance act concurrently.",
+          "alt": "Removal by the body is a second independent clock",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Effective half-life",
+          "text": "The half-life describing the combined fall in activity due to both radioactive decay and biological clearance."
+        }
+      ]
+    },
+    {
+      "id": "section-03-combine-the-two-removal-rates",
+      "title": "3. Combine the two removal rates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For independent exponential loss processes, the total fractional loss rate is the sum of the individual rates. This produces the reciprocal-half-life formula. Because both processes remove activity, the effective half-life must be shorter than either physical or biological half-life, unless one process has essentially no effect."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-54-half-life-effective.svg",
+          "caption": "The effective activity curve decays faster than either mechanism alone.",
+          "alt": "Two losses make the curve fall faster",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{1}{T_E}=\\frac{1}{T_P}+\\frac{1}{T_B}",
+          "label": "Effective half-life relation"
+        },
+        {
+          "type": "example",
+          "title": "Combined half-life",
+          "problem": "A tracer has physical half-life 6.0 h and biological half-life 24 h. Calculate effective half-life.",
+          "steps": [
+            {
+              "title": "Add reciprocals",
+              "detail": "\\(1/T_E=1/6+1/24=5/24\\;\\mathrm{h^{-1}}\\)."
+            },
+            {
+              "title": "Invert",
+              "detail": "\\(T_E=24/5=4.8\\,\\mathrm h\\)."
+            }
+          ],
+          "answer": "T_E=4.8\\,\\mathrm h",
+          "meaning": "The combined loss time is less than 6 h or 24 h."
+        },
+        {
+          "type": "callout",
+          "title": "Trap",
+          "text": "Do not add the two half-lives directly; their reciprocals add. Use the same units."
+        }
+      ]
+    }
+  ]
+}

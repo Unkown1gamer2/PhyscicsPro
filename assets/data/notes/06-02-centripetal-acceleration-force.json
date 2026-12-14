@@ -1,0 +1,134 @@
+{
+  "id": "06-02-centripetal-acceleration-force",
+  "title": "06.2 · Centripetal Acceleration and Resultant Force",
+  "subtitle": "A constant speed can still demand a large inward force.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-changing-direction-means-accelerating",
+      "title": "1. Changing direction means accelerating",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In uniform circular motion, the speed is constant but the velocity changes continually because its direction changes. Acceleration is the rate of change of velocity, so the object must accelerate. The acceleration points towards the centre of the orbit at every instant and is called centripetal acceleration."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-04.svg",
+          "caption": "The arrows for v and a make 90° at every point on a circular path.",
+          "alt": "Tangential velocity, inward acceleration",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "a=\\frac{v^2}{r}=\\omega^2r",
+          "label": "Centripetal acceleration magnitude"
+        },
+        {
+          "type": "callout",
+          "title": "Do not say",
+          "text": "“There is no acceleration because the speed is constant” is false. Speed is a scalar; velocity is a vector."
+        }
+      ]
+    },
+    {
+      "id": "section-02-the-force-is-a-result-not-an-extra-force",
+      "title": "2. The force is a result, not an extra force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A centripetal force is simply the resultant force towards the centre that produces circular motion. It can be tension, friction, gravity or a component of a contact force; it is not a new fundamental force to add on top of the real forces."
+        },
+        {
+          "type": "equation",
+          "latex": "F_\\mathrm c=ma=\\frac{mv^2}{r}=m\\omega^2r",
+          "label": "Required inward resultant force"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-05.svg",
+          "caption": "Tension, friction and gravity can each provide the net inward force.",
+          "alt": "Different real forces play the same role",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A stone on a string: string tension supplies the inward force.",
+            "A car on a flat bend: static friction supplies the horizontal inward force.",
+            "A satellite in a circular orbit: gravity supplies the inward force."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Free-body diagram rule",
+          "text": "Draw actual forces such as tension, weight and normal contact only. Then label their inward resultant as the centripetal force."
+        }
+      ]
+    },
+    {
+      "id": "section-03-square-law-reasoning-and-calculations",
+      "title": "3. Square-law reasoning and calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At fixed mass and radius, doubling speed multiplies the centripetal force by four. At fixed angular speed, acceleration grows with radius; at fixed linear speed, acceleration decreases with increasing radius. Check which quantity the question holds constant."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-06.svg",
+          "caption": "A plot of F against v² is linear when mass and radius are constant.",
+          "alt": "Why doubling v quadruples F",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Car on a bend",
+          "problem": "A 900 kg car travels at 14 m s⁻¹ around a flat bend of radius 70 m. Find the required sideways force.",
+          "steps": [
+            {
+              "title": "Use the inward-force expression",
+              "detail": "\\(F=mv^2/r\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(F=900\\times14^2/70=2520\\,\\mathrm N\\)."
+            }
+          ],
+          "answer": "\\(2.52\\times10^3\\,\\mathrm N\\) towards the centre",
+          "meaning": "Static friction must supply this net horizontal force."
+        },
+        {
+          "type": "example",
+          "title": "Orbiting object",
+          "problem": "A 0.25 kg object completes a circle of radius 0.80 m in 1.6 s. Find the centripetal force.",
+          "steps": [
+            {
+              "title": "Angular speed",
+              "detail": "\\(\\omega=2\\pi/1.6=3.93\\,\\mathrm{rad\\,s^{-1}}\\)."
+            },
+            {
+              "title": "Force",
+              "detail": "\\(F=m\\omega^2r=0.25\\times(3.93)^2\\times0.80\\)."
+            }
+          ],
+          "answer": "\\(3.08\\,\\mathrm N\\)",
+          "meaning": "The motion can be analysed directly from period rather than measuring speed."
+        }
+      ]
+    }
+  ]
+}

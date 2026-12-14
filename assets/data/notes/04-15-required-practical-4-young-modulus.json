@@ -1,0 +1,153 @@
+{
+  "id": "04-15-required-practical-4-young-modulus",
+  "title": "04.15 · Required Practical 4 — Measuring Young Modulus",
+  "subtitle": "Measure wire dimensions and extension; calculate E using an elastic-region gradient.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.2.2 · Required practical 4",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-required-practical-4-choose-a-simple-metho",
+      "title": "1. Required Practical 4: choose a simple method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AQA requires a method for determining the Young modulus of a wire. A common arrangement is a long thin wire suspended from a rigid support, with a reference marker and travelling microscope or vernier measurement of extension. A Searle apparatus uses an adjacent reference wire to reduce errors from movement of the support. Either valid simple method can be described provided the measured force, original length, diameter and extension are defined."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-52.svg",
+          "caption": "A wire stretches under measured loads; original gauge length, diameter and extension are measured separately.",
+          "alt": "Long wire with clamp loads microscope and diameter micrometer",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\frac{FL_0}{A\\Delta L},\\qquad A=\\frac{\\pi d^2}{4}",
+          "label": "Quantities needed in a direct determination"
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Clamp securely, shield the load drop zone, keep feet clear and do not load the wire beyond a safe elastic range. Broken wire and falling masses can injure people."
+        }
+      ]
+    },
+    {
+      "id": "section-02-collect-force-extension-evidence",
+      "title": "2. Collect force–extension evidence",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Measure the original wire gauge length L₀ from fixed reference points; make it long enough that extension is accurately measurable.",
+            "Use a micrometer to measure wire diameter at several positions and orientations; obtain a mean and estimate uncertainty.",
+            "Apply a small preload to remove slack and choose a consistent zero extension reference.",
+            "Add masses in measured increments, record total tensile force F = Mg and extension ΔL after the wire settles.",
+            "Repeat readings and unload in stages to check whether the wire returns to its initial length and remains in the elastic region.",
+            "Plot F against ΔL for the initial linear region; use the best-fit gradient and geometry to find E."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-53.svg",
+          "caption": "In the elastic region, the slope of F against extension is AE/L₀.",
+          "alt": "Force extension graph with gradient labelled AE over L",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "For a wire experiment use \\(E=(L_0/A)\\times\\mathrm{gradient}\\) when plotting F vertically against extension horizontally. If plotting extension vertically against force, invert the gradient relationship. Clearly state the chosen graph axes."
+        },
+        {
+          "type": "equation",
+          "latex": "E=\\frac{L_0}{A}\\left(\\frac{\\Delta F}{\\Delta(\\Delta L)}\\right)",
+          "label": "F–extension graph gradient method"
+        }
+      ]
+    },
+    {
+      "id": "section-03-practical-calculation",
+      "title": "3. Practical calculation",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Young modulus from a line gradient",
+          "problem": "A wire is 2.00 m long and has diameter 0.50 mm. The best-fit force–extension gradient is \\(1.95\\times10^4\\,\\mathrm{N\\,m^{-1}}\\). Determine Young modulus.",
+          "steps": [
+            {
+              "title": "1. Convert diameter",
+              "detail": "\\(d=5.0\\times10^{-4}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Cross-sectional area",
+              "detail": "\\(A=\\pi d^2/4=1.9635\\times10^{-7}\\,\\mathrm{m^2}\\)."
+            },
+            {
+              "title": "3. Use gradient form",
+              "detail": "\\(E=(L_0/A)k=(2.00/1.9635\\times10^{-7})(1.95\\times10^4)\\)."
+            }
+          ],
+          "answer": "\\(E=1.99\\times10^{11}\\,\\mathrm{Pa}\\)",
+          "meaning": "Check that the result falls in a plausible range for a metal such as steel; the exercise does not identify the metal."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-54.svg",
+          "caption": "Diameter uncertainty is amplified because the calculated area is proportional to d².",
+          "alt": "Micrometer reads thin wire diameter, uncertainty propagation visual",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "If all values are independent, a rough fractional uncertainty estimate for \\(E=FL_0/(A\\Delta L)\\) adds the fractional contributions from F, L₀ and ΔL and approximately twice the fractional diameter uncertainty. Correlated or systematic errors need separate treatment."
+        }
+      ]
+    },
+    {
+      "id": "section-04-investigate-systematic-and-random-errors",
+      "title": "4. Investigate systematic and random errors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Micrometer zero error can bias every diameter reading; check and correct the zero before measuring.",
+            "Wire diameter may vary; measure along its length and in perpendicular directions to detect noncircularity.",
+            "Clamp movement or wire slip produces apparent extension unrelated to the specimen; use a stable support and independent reference if possible.",
+            "Parallax or coarse ruler resolution makes sub-millimetre extensions unreliable; choose suitable magnification.",
+            "Heating changes wire length and can influence E; keep temperature reasonably stable.",
+            "Avoid plastic deformation: it invalidates a linear elastic Young modulus analysis."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-55.svg",
+          "caption": "Error map: diameter, clamp movement and extension reading each bias different parts of the result.",
+          "alt": "Setup diagram highlighting three measurement uncertainty regions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam reliability",
+          "text": "Do not claim repeats remove a constant micrometer zero error. Repeats reduce random scatter; calibration and apparatus redesign address systematic errors."
+        },
+        {
+          "type": "paragraph",
+          "text": "Write a complete report with force, extension and diameter measurements, a labelled best-fit graph, slope with units N m⁻¹, propagated uncertainties, safe working method and a justified conclusion."
+        }
+      ]
+    }
+  ]
+}

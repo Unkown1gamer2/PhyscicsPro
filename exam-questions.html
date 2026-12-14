@@ -17,13 +17,13 @@
             theme: {
                 extend: {
                     colors: {
-                        background: 'hsl(var(--background))',
-                        foreground: 'hsl(var(--foreground))',
-                        accent: 'hsl(var(--accent))',
-                        'accent-foreground': 'hsl(var(--accent-foreground))',
-                        muted: 'hsl(var(--muted))',
-                        'muted-foreground': 'hsl(var(--muted-foreground))',
-                        border: 'hsl(var(--border))',
+                        background: 'var(--background)',
+                        foreground: 'var(--foreground)',
+                        accent: 'var(--accent)',
+                        'accent-foreground': 'var(--accent-foreground)',
+                        muted: 'var(--muted)',
+                        'muted-foreground': 'var(--muted-foreground)',
+                        border: 'var(--border)',
                     }
                 }
             }
@@ -58,6 +58,22 @@
                         </div>
                     </div>
                 </div>
+
+                <a href="external-exam-pack.html" class="group mb-6 flex items-center justify-between gap-4 rounded-2xl border border-accent/30 bg-accent/5 px-5 py-4 transition-all duration-200 hover:border-accent hover:bg-accent/10">
+                    <div class="text-left">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h2 class="text-lg font-bold text-accent">External Exam QP Pack AQA</h2>
+                            <span class="relative rounded-full bg-green-100 px-2.5 py-1 text-xs font-bold text-green-700 dark:bg-green-900/30 dark:text-green-300">
+                                Recommended
+                                <span class="pointer-events-none absolute bottom-full left-1/2 mb-2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-gray-900 px-2 py-1 text-[10px] font-semibold text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">Recommended after revising <span class="underline" title="Physics and Maths Tutor">PMT</span></span>
+                            </span>
+                        </div>
+                        <p class="mt-1 text-sm text-muted-foreground">Open additional external question packs and mark schemes. These are great alternatives to Physics and Maths Tutor question-by-topic packs.</p>
+                    </div>
+                    <svg class="h-5 w-5 shrink-0 text-accent transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
 
                 <div id="topics-container" class="space-y-8"></div>
             </div>

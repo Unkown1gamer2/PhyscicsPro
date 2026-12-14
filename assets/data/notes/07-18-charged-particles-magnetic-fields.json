@@ -1,0 +1,114 @@
+{
+  "id": "07-18-charged-particles-magnetic-fields",
+  "title": "07.18 · Moving Charges, Circular Tracks and the Cyclotron",
+  "subtitle": "Use Bqv to explain circular tracks without changing speed.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.2",
+  "readingMinutes": 29,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-moving-charge-experiences-a-magnetic-force",
+      "title": "1. Moving charge experiences a magnetic force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A charge moving through a magnetic field experiences a force perpendicular to both its instantaneous velocity and the field. For velocity perpendicular to B, the force magnitude is \\(F=B|q|v\\). In general \\(F=B|q|v\\sin\\theta\\). Reverse the sign of charge and the force direction reverses. With v parallel to B, the magnetic force is zero."
+        },
+        {
+          "type": "equation",
+          "latex": "F=B|q|v\\sin\\theta",
+          "label": "θ between velocity and B"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-52-moving-charge-magnetic.svg",
+          "caption": "Magnetic force is always perpendicular to velocity in the simple static-field model.",
+          "alt": "The sideways force bends, but does no work",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Direction",
+          "text": "For positive charges use the conventional right-hand cross-product direction \\(\\vec v\\times\\vec B\\); reverse it for negative charges."
+        }
+      ]
+    },
+    {
+      "id": "section-02-circular-tracks-reveal-charge-to-mass-ratio",
+      "title": "2. Circular tracks reveal charge-to-mass ratio",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the velocity is perpendicular to a uniform B field, the magnetic force continually changes its direction without changing its speed. This is uniform circular motion. Equate \\(B|q|v=mv^2/r\\) to find \\(r=mv/(B|q|)\\). Larger momentum gives a larger radius, while a stronger field gives a smaller radius."
+        },
+        {
+          "type": "equation",
+          "latex": "r=\\frac{mv}{B|q|},\\qquad T=\\frac{2\\pi m}{B|q|}",
+          "label": "Non-relativistic perpendicular circular motion"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-53-magnetic-circular-track.svg",
+          "caption": "Speed can remain constant although velocity direction changes.",
+          "alt": "F points inward at every point on the circle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Radius of a proton path",
+          "problem": "A proton moves perpendicular to a 0.20 T field at 3.0 × 10⁶ m s⁻¹. Estimate its path radius using \\(m_p=1.67\\times10^{-27}\\,\\mathrm{kg}\\), \\(e=1.60\\times10^{-19}\\,\\mathrm C\\).",
+          "steps": [
+            {
+              "title": "Balance forces",
+              "detail": "\\(r=mv/(eB)\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(r=(1.67\\times10^{-27}\\times3.0\\times10^6)/(1.60\\times10^{-19}\\times0.20)\\)."
+            }
+          ],
+          "answer": "\\(r\\approx0.157\\,\\mathrm m\\)",
+          "meaning": "This is valid while the proton speed is non-relativistic."
+        }
+      ]
+    },
+    {
+      "id": "section-03-a-cyclotron-accelerates-across-the-gap",
+      "title": "3. A cyclotron accelerates across the gap",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cyclotron contains two D-shaped electrodes in a perpendicular magnetic field. Inside a dee, the magnetic field curves a charged particle into a semicircle; across the gap an alternating potential difference accelerates it. As the particle gains speed, the orbital radius increases while the non-relativistic cyclotron frequency \\(f=|q|B/(2\\pi m)\\) stays constant. At high relativistic speeds this simple model ceases to hold."
+        },
+        {
+          "type": "equation",
+          "latex": "f=\\frac{|q|B}{2\\pi m}",
+          "label": "Cyclotron frequency in the non-relativistic model"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-54-magnetic-cyclotron.svg",
+          "caption": "Acceleration happens at the electrode gap, not from the static magnetic field.",
+          "alt": "The path spirals outward in larger semicircles",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Concept check",
+          "text": "A magnetic field alone changes direction, not kinetic energy. It is the alternating electric field across the gap that speeds particles up."
+        }
+      ]
+    }
+  ]
+}

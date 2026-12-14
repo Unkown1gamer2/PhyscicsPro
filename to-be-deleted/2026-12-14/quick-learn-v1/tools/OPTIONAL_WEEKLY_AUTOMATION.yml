@@ -1,0 +1,30 @@
+# OPTIONAL: Copy this file to .github/workflows/quick-learn-refresh.yml
+# ONLY if you want weekly discovery PRs. This does NOT auto-publish videos.
+name: Quick Learn — weekly Shorts discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 7 * * 1'
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install importer
+        run: python -m pip install -r tools/requirements.txt
+      - name: Discover new Shorts candidates (no API key needed)
+        run: python tools/import_shorts.py --max-videos 35 --fast
+      - name: Open review pull request (requires repository Actions permissions)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'Quick Learn: update Shorts review queue'
+          title: 'Quick Learn: new Shorts to review'
+          body: 'New video candidates only. Review topic, portrait aspect, playback and questions before publishing. No videos are auto-published.'
+          branch: automation/quick-learn-candidates
+          add-paths: assets/data/quick-learn/review_queue.json

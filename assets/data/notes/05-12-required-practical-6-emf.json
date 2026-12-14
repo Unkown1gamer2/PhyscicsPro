@@ -1,0 +1,125 @@
+{
+  "id": "05-12-required-practical-6-emf",
+  "title": "05.12 · Required Practical 6 — EMF and Internal Resistance",
+  "subtitle": "Build the circuit, collect terminal pd data and find two properties from one line.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.6 · Required practical 6",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-required-practical-6-measure-a-battery-under-c",
+      "title": "1. Required Practical 6: measure a battery under changing load",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The experiment investigates the emf and internal resistance of a cell or battery by changing the current it supplies and measuring the terminal pd. Use a variable resistor or a suitable resistance box in the external circuit, an ammeter in series and a voltmeter across the cell terminals. Do not put an ammeter directly across the cell."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-41.svg",
+          "caption": "Required Practical 6 circuit: variable load and ammeter in series, voltmeter across the cell.",
+          "alt": "Cell internal resistance practical diagram with variable resistor and meter connections",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V=\\mathcal E-Ir",
+          "label": "Linear model of V against I"
+        },
+        {
+          "type": "callout",
+          "title": "Safety",
+          "text": "Start at high load resistance. Avoid high currents or short circuits, switch off between readings, and watch for battery warming."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-method-that-generates-a-useful-straight-line",
+      "title": "2. A method that generates a useful straight line",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Connect the cell, variable load and ammeter in series; connect a high-resistance voltmeter across the cell terminals.",
+            "Set a large load resistance initially and measure I and the terminal pd V.",
+            "Decrease load resistance carefully in steps; at each step record simultaneous V and I readings.",
+            "Take at least five well-spaced pairs, avoid excessive current and switch off between readings to prevent heating.",
+            "Plot V (V) vertically against I (A) horizontally and fit the best straight line.",
+            "The V-intercept gives emf and the magnitude of the negative gradient gives r. Report units and uncertainties."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-42.svg",
+          "caption": "The best-fit V–I line can reveal both source properties from one experiment.",
+          "alt": "Example emf practical graph points best-fit downward slope and intercept",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Calculate from two graph points",
+          "problem": "A best-fit line passes through (I = 0.20 A, V = 1.46 V) and (I = 0.80 A, V = 1.22 V). Find r and emf.",
+          "steps": [
+            {
+              "title": "1. Find gradient",
+              "detail": "\\((1.22-1.46)/(0.80-0.20)=-0.40\\,\\mathrm{V\\,A^{-1}}\\)."
+            },
+            {
+              "title": "2. Interpret internal resistance",
+              "detail": "\\(r=0.40\\,\\Omega\\)."
+            },
+            {
+              "title": "3. Find intercept",
+              "detail": "\\(\\mathcal E=V+Ir=1.46+0.20\\times0.40=1.54\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(r=0.40\\,\\Omega;\\quad\\mathcal E=1.54\\,\\mathrm V\\)",
+          "meaning": "Choose widely separated points on a best-fit line rather than two noisy raw points."
+        }
+      ]
+    },
+    {
+      "id": "section-03-evaluate-the-result-and-guard-against-hidden-c",
+      "title": "3. Evaluate the result and guard against hidden changes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Heating and changing chemistry in a cell can change the emf or internal resistance during the experiment, spoiling the constant-r model. Reduce currents, wait for stable readings without leaving the circuit closed for long, and repeat readings after rest to check drift. A voltmeter should draw negligible current; any nonideal loading can bias the results."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-43.svg",
+          "caption": "A bad fit bends when the cell warms; an ideal model produces a nearly straight trend.",
+          "alt": "Straight best fit versus curved drift comparison for terminal pd-current graph",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Use a wide, safe range of current to improve the gradient measurement.",
+            "Do not take a measured short-circuit data point.",
+            "A wrong ammeter placement can damage the cell or meter.",
+            "Independent variables are set by changing external resistance, not directly by setting current inside the cell.",
+            "Uncertainties in V and I propagate to the best-fit gradient and intercept."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Final check",
+          "text": "A negative gradient is correct if V is vertical and I horizontal. Report internal resistance as positive \\(r=|\\mathrm{gradient}|\\)."
+        }
+      ]
+    }
+  ]
+}

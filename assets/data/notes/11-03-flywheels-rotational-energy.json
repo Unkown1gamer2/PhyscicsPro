@@ -1,0 +1,125 @@
+{
+  "id": "11-03-flywheels-rotational-energy",
+  "title": "11.3 · Rotational Kinetic Energy and Flywheels",
+  "subtitle": "Energy storage, speed smoothing and the quadratic speed effect.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.1.2",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-where-the-energy-goes-when-you-spin-a-wheel",
+      "title": "1. Where the energy goes when you spin a wheel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A spinning wheel stores kinetic energy, even when its axle stays in one place. The quantity playing the role of mass in rotational energy is the moment of inertia \\(I\\); angular speed \\(\\omega\\), in radians per second, replaces linear speed. The stored energy therefore increases with \\(I\\) and with the square of angular speed. A well-designed flywheel can accept energy during one part of a machine cycle and release it during another."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-07-flywheel-energy-store.svg",
+          "caption": "A flywheel stores rotational kinetic energy by spinning its mass.",
+          "alt": "Energy lives in motion around the axle",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "E_{\\mathrm{rot}}=\\tfrac12 I\\omega^2",
+          "label": "Rotational kinetic energy"
+        },
+        {
+          "type": "definition",
+          "term": "Flywheel",
+          "text": "A rotating body used to buffer energy, smooth torque/speed fluctuations or temporarily store recoverable mechanical energy."
+        }
+      ]
+    },
+    {
+      "id": "section-02-a-doubling-experiment",
+      "title": "2. A doubling experiment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a flywheel doubles its angular speed while \\(I\\) is unchanged, it stores four times as much rotational kinetic energy. Doubling \\(I\\) at the same angular speed only doubles energy. In practice, engineering limits on bearing loads, material stresses and friction constrain both strategies."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-08-flywheel-quadratic.svg",
+          "caption": "A square-law energy graph makes the \\(\\omega^2\\) dependence visible.",
+          "alt": "Angular speed doubles → energy quadruples",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Flywheel energy",
+          "problem": "A flywheel has \\(I=2.4\\,\\mathrm{kg\\,m^2}\\) and spins at \\(15\\,\\mathrm{rad\\,s^{-1}}\\). Calculate its rotational energy.",
+          "steps": [
+            {
+              "title": "Use formula",
+              "detail": "\\(E=\\tfrac12 I\\omega^2\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(E=0.5(2.4)(15)^2=270\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "270\\,\\mathrm J",
+          "meaning": "If its speed later doubles, its stored energy becomes 1080 J."
+        },
+        {
+          "type": "example",
+          "title": "Energy discharged",
+          "problem": "A 1.5 \\(\\mathrm{kg\\,m^2}\\) flywheel slows from 20 to 10 rad/s. What energy is released before losses?",
+          "steps": [
+            {
+              "title": "Initial",
+              "detail": "\\(E_1=0.5(1.5)(20)^2=300\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Final",
+              "detail": "\\(E_2=0.5(1.5)(10)^2=75\\,\\mathrm J\\)."
+            },
+            {
+              "title": "Difference",
+              "detail": "\\(E_1-E_2=225\\,\\mathrm J\\)."
+            }
+          ],
+          "answer": "225\\,\\mathrm J",
+          "meaning": "Only the loss of rotational energy is available for external work and dissipation."
+        }
+      ]
+    },
+    {
+      "id": "section-03-smoothing-torque-instead-of-making-energy",
+      "title": "3. Smoothing torque instead of making energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An engine delivers irregular bursts of torque. During a power stroke the flywheel accelerates and absorbs energy; between strokes, the flywheel slows slightly and feeds energy back into the mechanism. The flywheel does not create energy or eliminate friction. It reduces the variation of speed by exchanging rotational energy with the rest of the machine."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-09-flywheel-torque-pulses.svg",
+          "caption": "Alternating energy input and output smooth angular speed fluctuations.",
+          "alt": "A flywheel makes peaks and valleys less severe",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Engineering connection",
+          "text": "Flywheels are useful in manufacturing equipment and energy-storage systems. High stored energy also means the rotor must be contained safely."
+        }
+      ]
+    }
+  ]
+}

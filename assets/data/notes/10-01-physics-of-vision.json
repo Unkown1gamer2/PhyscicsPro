@@ -1,0 +1,112 @@
+{
+  "id": "10-01-physics-of-vision",
+  "title": "10.1 · Physics of Vision",
+  "subtitle": "Ray formation, receptor sensitivity and spatial resolution.",
+  "topic": "Medical Physics",
+  "year": "option",
+  "spec": "3.10.1.1",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro lesson; machine-validated, not yet subject-editor signed off or tested inside the live site.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Medical Physics 3.10",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/medical-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-eye-is-a-camera-that-focuses-itself",
+      "title": "1. The eye is a camera that focuses itself",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Incoming light passes through the cornea and the aqueous humour, then the pupil and crystalline lens, before travelling through the vitreous humour to the retina. The cornea provides much of the eye’s converging power; changing the curvature of the lens fine-tunes the focus. For a distant object, the eye forms a real, inverted, diminished image on the retina. The brain interprets this information as an upright scene."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-01-eye-ray-path.svg",
+          "caption": "The main refraction occurs at the cornea, with the lens adjusting the final focus.",
+          "alt": "Light is refracted onto the retina",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Accommodation",
+          "text": "The process by which the ciliary muscles alter the lens curvature and therefore its power to focus objects at different distances."
+        },
+        {
+          "type": "callout",
+          "title": "Memory picture",
+          "text": "Treat the retina as a fixed projection screen and the crystalline lens as an adjustable focusing element. A sharp image must land on the screen, not in front of it."
+        }
+      ]
+    },
+    {
+      "id": "section-02-rods-cones-and-colour-sensitivity",
+      "title": "2. Rods, cones and colour sensitivity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Photoreceptors convert light signals into electrical responses. Rods are highly sensitive in dim light but do not distinguish colour; cones provide colour vision and high visual acuity in bright conditions. The fovea is rich in cones and gives the highest spatial resolution. The optic disc has no photoreceptors, producing a blind spot. The eye does not respond equally to every wavelength: photopic vision peaks near green-yellow light, around 555 nm."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-02-eye-rods-cones.svg",
+          "caption": "The foveal cone concentration explains sharp daylight vision; rods dominate low-light sensitivity.",
+          "alt": "A different sensor for day and night",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Photopic vision: cone-dominated, good colour discrimination and acuity.",
+            "Scotopic vision: rod-dominated, greater sensitivity but lower acuity and little colour detail.",
+            "The retinal response is not a flat detector sensitivity across the visible spectrum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-resolution-depends-on-the-detector-not-just-t",
+      "title": "3. Resolution depends on the detector, not just the lens",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spatial resolution means the ability to distinguish two adjacent points as separate. If two image points stimulate indistinguishable receptor groups, the brain cannot reliably separate them. Cones are densely packed around the fovea; rods converge through neural pathways more strongly, improving faint-light detection at the expense of precise location. Optical diffraction and the pupil diameter also set limits to sharpness."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/10-03-eye-fovea-resolution.svg",
+          "caption": "Closely spaced receptors help resolve neighbouring details.",
+          "alt": "Two points, one response or two?",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Estimate a retinal image size",
+          "problem": "A distant object subtends an angle of 0.012 rad at an eye of effective image distance 17 mm. Estimate the image height on the retina.",
+          "steps": [
+            {
+              "title": "Small-angle relation",
+              "detail": "\\(h\\simeq f\\theta\\) for a distant object."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(h\\simeq0.017\\times0.012=2.04\\times10^{-4}\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "h\\simeq0.20\\,\\mathrm{mm}",
+          "meaning": "The small-angle relation is a useful geometrical model; the living eye is more complicated than a single thin lens."
+        },
+        {
+          "type": "callout",
+          "title": "Exam precision",
+          "text": "Do not call the retinal image virtual or upright: it is a real inverted image. Spatial acuity must be explained using the distribution and behaviour of rods and cones."
+        }
+      ]
+    }
+  ]
+}

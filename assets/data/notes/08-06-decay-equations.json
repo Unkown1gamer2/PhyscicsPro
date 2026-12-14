@@ -1,0 +1,126 @@
+{
+  "id": "08-06-decay-equations",
+  "title": "08.6 · The Decay Equation and Activity",
+  "subtitle": "Differential model, exponential decay and natural-log rearrangements.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.3",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-derive-the-exponential-law",
+      "title": "1. Derive the exponential law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If each surviving nucleus has a constant decay probability per unit time, the expected loss in a short interval is proportional to the number still present. This leads to \\(\\mathrm dN/\\mathrm dt=-\\lambda N\\). Solving this differential equation gives exponential survival: a fixed fraction survives each equal time interval rather than a fixed *number*."
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{\\mathrm dN}{\\mathrm dt}=-\\lambda N\\quad\\Longrightarrow\\quad N=N_0e^{-\\lambda t}",
+          "label": "λ constant during the measurement"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-16-decay-exponential.svg",
+          "caption": "The remaining number falls fastest at the start and then decreases more slowly.",
+          "alt": "The curve never falls linearly",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "What does the minus sign mean?",
+          "text": "N decreases as time passes. Activity A is positive even though dN/dt is negative: \\(A=-\\mathrm dN/\\mathrm dt\\)."
+        }
+      ]
+    },
+    {
+      "id": "section-02-activity-follows-the-same-exponential-shap",
+      "title": "2. Activity follows the same exponential shape",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Activity is proportional to the number of undecayed nuclei. Therefore if the nuclide has unchanged decay constant, both N and A are multiplied by \\(e^{-\\lambda t}\\) after time t. When a detector has fixed geometry and calibrated efficiency, its background-corrected count rate follows the same decay shape."
+        },
+        {
+          "type": "equation",
+          "latex": "A=\\lambda N,\\qquad A=A_0e^{-\\lambda t}",
+          "label": "Activity A in Bq and N the number still undecayed"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-17-decay-activity.svg",
+          "caption": "Their vertical units differ but their e-folding time is the same.",
+          "alt": "N and A have matching fractional decreases",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Calculate the activity from nuclei",
+          "problem": "A source contains \\(3.0\\times10^{12}\\) unstable nuclei with decay constant \\(2.0\\times10^{-6}\\,\\mathrm{s^{-1}}\\). Find its activity.",
+          "steps": [
+            {
+              "title": "Formula",
+              "detail": "\\(A=\\lambda N\\)."
+            },
+            {
+              "title": "Calculate",
+              "detail": "\\(A=(2.0\\times10^{-6})(3.0\\times10^{12})\\)."
+            }
+          ],
+          "answer": "\\(6.0\\times10^6\\,\\mathrm{Bq}\\)",
+          "meaning": "Millions of decays per second do not mean millions of counts per second at a particular detector."
+        }
+      ]
+    },
+    {
+      "id": "section-03-solve-for-time-initial-number-or-decay-con",
+      "title": "3. Solve for time, initial number or decay constant",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When time is unknown, take natural logarithms. The ratio N/N₀ is dimensionless. A logarithm must not be applied to a dimensional quantity alone; using a *ratio* avoids that problem. The same rearrangement applies to activity ratios."
+        },
+        {
+          "type": "equation",
+          "latex": "t=\\frac{1}{\\lambda}\\ln\\!\\left(\\frac{N_0}{N}\\right)",
+          "label": "Also valid with A₀/A under fixed λ"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-18-decay-log.svg",
+          "caption": "Plot ln N or ln(background-corrected activity) against t: gradient is −λ.",
+          "alt": "The natural log unlocks the time variable",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find elapsed time",
+          "problem": "An isotope has \\(\\lambda=0.030\\,\\mathrm{h^{-1}}\\). How long until 25% of the original nuclei remain?",
+          "steps": [
+            {
+              "title": "Remaining fraction",
+              "detail": "\\(N/N_0=0.25\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(t=\\ln(4)/0.030\\)."
+            }
+          ],
+          "answer": "\\(t\\approx46.2\\,\\mathrm h\\)",
+          "meaning": "Time units match the units used for λ."
+        }
+      ]
+    }
+  ]
+}

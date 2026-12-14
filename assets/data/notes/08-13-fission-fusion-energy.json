@@ -1,0 +1,120 @@
+{
+  "id": "08-13-fission-fusion-energy",
+  "title": "08.13 · Fission, Fusion and the Binding-Energy Curve",
+  "subtitle": "Explain why nuclear reactions release energy and calculate Q-values.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.6",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-binding-energy-mountain-predicts-both-",
+      "title": "1. The binding-energy mountain predicts both processes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The graph of average binding energy per nucleon rises steeply for very light nuclei, peaks broadly around the iron–nickel region and slowly decreases for very heavy nuclei. Moving toward the peak means products are, on average, more tightly bound. Both fission of heavy nuclei and fusion of light nuclei can therefore release energy, although overcoming the repulsive barrier makes fusion difficult to initiate."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-37-binding-energy-curve.svg",
+          "caption": "Light nuclei fuse rightward; heavy nuclei split leftward, both tending to higher binding energy per nucleon.",
+          "alt": "Two routes toward the stable summit",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "One statement to remember",
+          "text": "Energy is released when the final products have greater *total binding energy* than the reactants; use correct nucleon accounting."
+        }
+      ]
+    },
+    {
+      "id": "section-02-compute-energy-from-initial-and-final-mass",
+      "title": "2. Compute energy from initial and final masses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a reaction with masses m_initial and m_final, the energy released (assuming no external energy input) is \\(Q=(m_{\\mathrm{initial}}-m_{\\mathrm{final}})c^2\\). The initial and final masses must include all material particles in the reaction. If using atomic masses, ensure the numbers of electrons balance or explicitly include the correction. Neutrino energies and kinetic energies matter for the distribution, but the total Q comes from mass–energy conservation."
+        },
+        {
+          "type": "equation",
+          "latex": "Q=(\\sum m_{\\mathrm{initial}}-\\sum m_{\\mathrm{final}})c^2",
+          "label": "Q positive for an energy-releasing reaction"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-38-fission-fusion-energy.svg",
+          "caption": "The lower final rest mass appears as kinetic energy and radiation.",
+          "alt": "Mass before vs mass after determines Q",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Reaction Q-value",
+          "problem": "The total initial nuclear rest mass exceeds the total final nuclear rest mass by 0.190 u. Calculate the energy released.",
+          "steps": [
+            {
+              "title": "Convert",
+              "detail": "\\(Q=0.190\\times931.5\\,\\mathrm{MeV}\\)."
+            },
+            {
+              "title": "Evaluate",
+              "detail": "\\(Q=176.985\\,\\mathrm{MeV}\\)."
+            }
+          ],
+          "answer": "\\(177\\,\\mathrm{MeV}\\)",
+          "meaning": "The released energy is not calculated by multiplying the initial mass by c². Use the mass *difference*."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-fusion-requires-extreme-conditions",
+      "title": "3. Why fusion requires extreme conditions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light positively charged nuclei repel each other electrostatically. High temperatures produce high particle kinetic energies and increase the likelihood of close collisions, with quantum tunnelling also important to real fusion rates. Once nuclei reach the range of the strong nuclear force they can combine into a more tightly bound product."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-39-fusion-barrier.svg",
+          "caption": "Fusion must overcome or tunnel through an electrostatic barrier before short-range nuclear attraction takes over.",
+          "alt": "A Coulomb hill guards the fusion valley",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare nucleon binding",
+          "problem": "Two separate light nuclei each have average binding energy 2.0 MeV per nucleon and together contain eight nucleons. Their fusion product averages 6.0 MeV per nucleon. Estimate the increase in total binding energy.",
+          "steps": [
+            {
+              "title": "Initial total",
+              "detail": "\\(E_i=8\\times2.0=16\\,\\mathrm{MeV}\\)."
+            },
+            {
+              "title": "Final total",
+              "detail": "\\(E_f=8\\times6.0=48\\,\\mathrm{MeV}\\)."
+            },
+            {
+              "title": "Difference",
+              "detail": "\\(48-16=32\\,\\mathrm{MeV}\\)."
+            }
+          ],
+          "answer": "32 MeV released",
+          "meaning": "This is a simplified illustrative comparison, not a specific nuclide reaction."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "id": "02-05-hadrons-leptons-strangeness",
+  "title": "02.5 · Classifying Hadrons, Leptons and Strange Particles",
+  "subtitle": "Build a reliable particle family tree and use quantum numbers to predict allowed reactions.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.5",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-sort-particles-by-what-they-experience",
+      "title": "1. Sort particles by what they experience",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hadrons participate in the strong interaction; leptons do not. Hadrons are composite particles made from quarks. The hadron family divides into baryons, made of three quarks, and mesons, made from a quark–antiquark pair. Leptons, such as electrons and neutrinos, are treated as fundamental."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-16-particle-family-tree.svg",
+          "caption": "The first branch is hadron versus lepton; the hadron branch then splits into baryons and mesons.",
+          "alt": "Particle classification tree connecting hadrons baryons mesons and leptons",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Family",
+            "Examples",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "Baryon",
+              "proton, neutron",
+              "3 quarks"
+            ],
+            [
+              "Antibaryon",
+              "antiproton, antineutron",
+              "3 antiquarks"
+            ],
+            [
+              "Meson",
+              "pion, kaon",
+              "quark + antiquark"
+            ],
+            [
+              "Lepton",
+              "electron, muon, electron/muon neutrino",
+              "fundamental (not hadrons)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "The photon is neither family",
+          "text": "A photon is an electromagnetic boson; do not classify it as a lepton or hadron."
+        }
+      ]
+    },
+    {
+      "id": "2-baryon-number-is-a-conservation-label",
+      "title": "2. Baryon number is a conservation label",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Baryons have baryon number \\(B=+1\\); antibaryons \\(B=-1\\). Mesons, leptons and photons have \\(B=0\\). The total baryon number is conserved in the particle interactions considered here. This is distinct from electric charge: a neutron has \\(B=1\\) despite zero charge."
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum B_{\\rm before}=\\sum B_{\\rm after}",
+          "label": "Baryon-number conservation"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-17-baryon-ledger.svg",
+          "caption": "Protons and neutrons both count +1; antiprotons count −1; mesons and leptons count 0.",
+          "alt": "Balance scale of baryon number between initial and final particles",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The proton is the only stable baryon in the AQA classification, so other unstable baryons ultimately decay into it or into antibaryons as appropriate. A free neutron decays, even though neutrons in stable nuclei need not."
+        },
+        {
+          "type": "example",
+          "title": "Worked example — a proposed reaction",
+          "problem": "Would \\(p\\to\\pi^++\\pi^0\\) satisfy baryon-number conservation?",
+          "steps": [
+            {
+              "title": "1. Count before",
+              "detail": "A proton has \\(B=1\\)."
+            },
+            {
+              "title": "2. Count after",
+              "detail": "Both pions are mesons, so \\(B=0+0=0\\)."
+            },
+            {
+              "title": "3. Compare",
+              "detail": "\\(1\\neq0\\)."
+            }
+          ],
+          "answer": "No. It violates baryon-number conservation.",
+          "meaning": "A reaction can balance electric charge but still be forbidden by a different conservation law."
+        }
+      ]
+    },
+    {
+      "id": "3-leptons-come-in-two-relevant-families",
+      "title": "3. Leptons come in two relevant families",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AQA focuses on electron and muon leptons: \\(e^-\\), \\(\\mu^-\\), electron neutrino \\(\\nu_e\\), muon neutrino \\(\\nu_\\mu\\), and their antiparticles. Electron lepton number and muon lepton number are tracked separately."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Particle",
+            "\\(L_e\\)",
+            "\\(L_\\mu\\)"
+          ],
+          "rows": [
+            [
+              "Electron \\(e^-\\)",
+              "+1",
+              "0"
+            ],
+            [
+              "Electron neutrino \\(\\nu_e\\)",
+              "+1",
+              "0"
+            ],
+            [
+              "Positron \\(e^+\\)",
+              "−1",
+              "0"
+            ],
+            [
+              "Electron antineutrino \\(\\bar\\nu_e\\)",
+              "−1",
+              "0"
+            ],
+            [
+              "Muon \\(\\mu^-\\)",
+              "0",
+              "+1"
+            ],
+            [
+              "Muon neutrino \\(\\nu_\\mu\\)",
+              "0",
+              "+1"
+            ],
+            [
+              "Antimuon \\(\\mu^+\\)",
+              "0",
+              "−1"
+            ],
+            [
+              "Muon antineutrino \\(\\bar\\nu_\\mu\\)",
+              "0",
+              "−1"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-18-lepton-family.svg",
+          "caption": "Electron-family and muon-family numbers are counted in separate columns.",
+          "alt": "Two-column electron and muon lepton family comparison",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "A negative muon is like a heavier cousin of the electron; it is unstable. One of its possible decays is \\(\\mu^-\\to e^-+\\bar\\nu_e+\\nu_\\mu\\). Check both lepton families independently."
+        },
+        {
+          "type": "equation",
+          "latex": "\\mu^-\\rightarrow e^-+\\bar\\nu_e+\\nu_\\mu",
+          "label": "A negative muon decay"
+        },
+        {
+          "type": "callout",
+          "title": "Lepton family bookkeeping",
+          "text": "Before the muon decay, \\(L_\\mu=1, L_e=0\\). Afterward, \\(L_\\mu=1\\) from \\(\\nu_\\mu\\), while \\(L_e=1-1=0\\)."
+        }
+      ]
+    },
+    {
+      "id": "4-pions-and-kaons-are-mesons",
+      "title": "4. Pions and kaons are mesons",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pions are relatively light mesons important in the residual strong interaction between nucleons. In the nuclear-force exchange model, pion exchange helps account for the attraction at nuclear distances."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaons contain a strange quark or a strange antiquark and are examples of strange particles. They can be produced through the strong interaction but typically decay via the weak interaction into less strange particles, often pions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-19-pion-kaon-contrast.svg",
+          "caption": "Both are mesons, but a kaon contains strange flavour and a pion does not.",
+          "alt": "Pion and kaon quark pair icon comparison",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Careful wording",
+          "text": "The strong interaction acts on hadrons, but strong production and weak decay need not happen at the same rate. The weak decay explains why strange particles can live relatively long by particle-physics standards."
+        }
+      ]
+    },
+    {
+      "id": "5-strangeness-is-conserved-in-the-strong-interaction",
+      "title": "5. Strangeness is conserved in the strong interaction",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Strangeness \\(S\\)",
+          "text": "A flavour quantum number: a strange quark has \\(S=-1\\); a strange antiquark has \\(S=+1\\)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Total strangeness is conserved during strong interactions. A common production reaction can therefore create a strange and antistrange contribution together, giving net \\(S=0\\) if it started at zero. In the weak interaction strangeness may change by 0, +1 or −1."
+        },
+        {
+          "type": "equation",
+          "latex": "\\sum S_{\\rm initial}=\\sum S_{\\rm final}\\quad\\text{(strong interactions)}",
+          "label": "Strangeness conserved in a strong process"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-20-strangeness-pair.svg",
+          "caption": "A strange particle and its opposite-strangeness partner can emerge together while total S stays zero.",
+          "alt": "Pair production balance with S plus one and minus one",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — strong kaon pair production",
+          "problem": "A strong collision creates \\(K^+\\) and \\(K^-\\). Find the net strangeness of the pair.",
+          "steps": [
+            {
+              "title": "1. Recall assignments",
+              "detail": "\\(K^+=u\\bar s\\) has \\(S=+1\\)."
+            },
+            {
+              "title": "2. Antipartner",
+              "detail": "\\(K^-=s\\bar u\\) has \\(S=-1\\)."
+            },
+            {
+              "title": "3. Add",
+              "detail": "\\(+1+(-1)=0\\)."
+            }
+          ],
+          "answer": "Net strangeness \\(S=0\\).",
+          "meaning": "Creating strange quarks in pairs protects strangeness conservation in a strong interaction."
+        }
+      ]
+    },
+    {
+      "id": "6-cosmic-rays-and-what-we-observe",
+      "title": "6. Cosmic rays and what we observe",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "High-energy cosmic-ray particles can collide with atoms in the atmosphere and create showers containing secondary particles, including muons and mesons. Cloud chambers may reveal charged-particle tracks; particle detectors and computer simulations help scientists reconstruct collision events."
+        },
+        {
+          "type": "paragraph",
+          "text": "Modern particle physics is collaborative: large experiments require engineers, physicists, software teams and repeated statistical analysis. A result becomes established only when it survives checks, peer review and independent scrutiny."
+        },
+        {
+          "type": "callout",
+          "title": "Safety and realism",
+          "text": "A simple cloud chamber may display tracks from background radiation, but it does not by itself reliably identify every species without additional measurement."
+        }
+      ]
+    },
+    {
+      "id": "7-classification-retrieval",
+      "title": "7. Classification retrieval",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Hadrons feel the strong interaction; leptons do not.",
+            "Baryons have three quarks; antibaryons three antiquarks; mesons one quark and one antiquark.",
+            "Baryon number is not the same as electrical charge.",
+            "Track electron and muon lepton numbers separately.",
+            "Strangeness is conserved in strong interactions and can change by one in weak interactions."
+          ]
+        }
+      ]
+    }
+  ]
+}

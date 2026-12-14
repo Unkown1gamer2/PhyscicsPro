@@ -1,0 +1,150 @@
+{
+  "id": "04-06-projectile-motion",
+  "title": "04.6 · Projectile Motion",
+  "subtitle": "Split the flight into two dimensions and make the parabola predictable.",
+  "topic": "Mechanics and Materials",
+  "year": "1",
+  "spec": "3.4.1.4",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; automated validation complete; editorial and browser review recommended before student publication",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Mechanics and materials",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-one-flight-two-independent-motions",
+      "title": "1. One flight, two independent motions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A projectile moves with horizontal and vertical components. Neglecting air resistance in a uniform gravitational field, horizontal acceleration is zero and vertical acceleration is g downwards. The same flight time t applies to both dimensions. Resolve the launch velocity first, and use separate one-dimensional SUVAT calculations."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-19.svg",
+          "caption": "Projectile motion is constant horizontal velocity combined with vertically accelerating motion.",
+          "alt": "Parabolic path, equal time marks, horizontal equal spacing and vertical changing separation",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "u_x=u\\cos\\theta,\\quad u_y=u\\sin\\theta",
+          "label": "Launch velocity components"
+        },
+        {
+          "type": "equation",
+          "latex": "x=(u\\cos\\theta)t,\\quad y=(u\\sin\\theta)t-\\frac12gt^2",
+          "label": "Ideal projectile with upwards positive"
+        },
+        {
+          "type": "callout",
+          "title": "The invisible independence",
+          "text": "Horizontal motion cannot change vertical gravitational acceleration. The two directions share time, not acceleration."
+        }
+      ]
+    },
+    {
+      "id": "section-02-horizontal-launch-from-a-platform",
+      "title": "2. Horizontal launch from a platform",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the launch is horizontal, initial vertical velocity is zero. Use the fall height to find time, then multiply by the constant horizontal speed to obtain range. The impact speed must combine both components using Pythagoras."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-20.svg",
+          "caption": "A horizontal launch has uᵧ = 0; the downward speed increases during flight.",
+          "alt": "Object falling from a table with horizontal and vertical vectors",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Ball leaving a shelf",
+          "problem": "A ball rolls horizontally from a 1.25 m high shelf at 3.00 m s⁻¹. Find how far from the shelf it lands. Ignore drag.",
+          "steps": [
+            {
+              "title": "1. Find fall time",
+              "detail": "\\(1.25=\\tfrac12(9.81)t^2\\Rightarrow t=0.505\\,\\mathrm s\\)."
+            },
+            {
+              "title": "2. Find horizontal distance",
+              "detail": "\\(x=u_xt=3.00\\times0.505\\)."
+            }
+          ],
+          "answer": "\\(x=1.51\\,\\mathrm m\\)",
+          "meaning": "The horizontal speed remains constant only if horizontal resistance is neglected."
+        }
+      ]
+    },
+    {
+      "id": "section-03-an-angled-launch-and-the-symmetry-shortcut",
+      "title": "3. An angled launch and the symmetry shortcut",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a projectile that lands at the same vertical level at which it was launched, and with no drag, upward time equals downward time. The vertical velocity changes sign at the highest point while horizontal velocity remains unchanged. Range and time-of-flight formulae obtained from this symmetry only apply for equal launch and landing heights."
+        },
+        {
+          "type": "equation",
+          "latex": "t_{\\mathrm{flight}}=\\frac{2u\\sin\\theta}{g}",
+          "label": "Equal launch and landing heights only"
+        },
+        {
+          "type": "equation",
+          "latex": "R=\\frac{u^2\\sin 2\\theta}{g}",
+          "label": "Ideal range on level ground"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/04-21.svg",
+          "caption": "At maximum height vᵧ = 0 but horizontal velocity is still nonzero.",
+          "alt": "Projectile apex velocity and gravity acceleration arrows",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Angled launch",
+          "problem": "A ball is kicked at 20.0 m s⁻¹, 30° above horizontal, and lands at its launch height. Find flight time and range (ignore drag).",
+          "steps": [
+            {
+              "title": "1. Resolve",
+              "detail": "\\(u_x=20\\cos30^\\circ=17.3\\,\\mathrm{m\\,s^{-1}}\\), \\(u_y=20\\sin30^\\circ=10.0\\,\\mathrm{m\\,s^{-1}}\\)."
+            },
+            {
+              "title": "2. Find total flight time",
+              "detail": "\\(t=2u_y/g=20.0/9.81=2.04\\,\\mathrm s\\)."
+            },
+            {
+              "title": "3. Find range",
+              "detail": "\\(R=u_xt=17.3\\times2.04=35.3\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(2.04\\,\\mathrm s\\) and \\(35.3\\,\\mathrm m\\)",
+          "meaning": "If the projectile lands higher or lower than launch, use the vertical displacement equation instead of the symmetry shortcut."
+        }
+      ]
+    },
+    {
+      "id": "section-04-when-the-air-matters",
+      "title": "4. When the air matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real projectiles usually experience drag, which opposes motion and changes with speed. With drag, horizontal speed generally decreases, the trajectory is no longer a perfect parabola and equal-height flight is not perfectly symmetric. Projectile equations above describe the ideal no-drag model; a qualitative discussion of air resistance is also required."
+        },
+        {
+          "type": "callout",
+          "title": "Exam wording",
+          "text": "A smooth parabolic path assumes negligible drag and uniform g. State both assumptions when describing your model."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "12-16-time-dilation-muons",
+  "title": "12.16 · Time Dilation and Atmospheric Muons",
+  "subtitle": "Why moving clocks tick slowly and cosmic-ray muons survive.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.3.3",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-the-light-clock-that-runs-differently",
+      "title": "1. The light clock that runs differently",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine a clock that ticks when a light pulse bounces between two mirrors. In the clock’s own frame, the light goes straight up and down. To an observer watching the clock move horizontally, the pulse follows a longer diagonal path between ticks. Because both observers measure light speed c, the moving clock’s tick interval must be longer. This is time dilation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-46-time-light-clock.svg",
+          "caption": "The diagonal light path explains why a moving clock is observed to tick more slowly.",
+          "alt": "The same pulse takes a longer path in a moving clock",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Proper time",
+          "text": "The time interval between two events measured in the frame where the two events happen at the same position."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta t=\\gamma\\Delta t_0\\qquad \\gamma=\\frac1{\\sqrt{1-v^2/c^2}}",
+          "label": "Time dilation"
+        }
+      ]
+    },
+    {
+      "id": "section-02-how-to-pick-the-right-time",
+      "title": "2. How to pick the right time",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The proper time \\(\\Delta t_0\\) is measured by a clock present at both events in its own rest frame. Any inertial observer seeing that clock moving measures a longer interval \\(\\Delta t=\\gamma\\Delta t_0\\). The factor \\(\\gamma\\) is never less than one. Do not simply choose the smaller number because the question mentions the word proper: check where the two events occur."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-47-time-gamma-graph.svg",
+          "caption": "Lorentz factor γ is near 1 at low speeds, and increases rapidly as v approaches c.",
+          "alt": "Time dilation rises sharply near c",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Time at 0.80c",
+          "problem": "A spacecraft clock measures 3.0 μs between two ticks and moves at 0.80c relative to Earth. How much time passes between these ticks in the Earth frame?",
+          "steps": [
+            {
+              "title": "Lorentz factor",
+              "detail": "\\(\\gamma=1/\\sqrt{1-0.80^2}=1/0.60=1.667\\)."
+            },
+            {
+              "title": "Multiply proper time",
+              "detail": "\\(\\Delta t=\\gamma\\Delta t_0=1.667(3.0\\,\\mathrm{\\mu s})\\)."
+            }
+          ],
+          "answer": "\\(\\Delta t=5.0\\,\\mathrm{\\mu s}\\)",
+          "meaning": "The spacecraft clock measures the proper interval; the Earth observer sees it dilated."
+        }
+      ]
+    },
+    {
+      "id": "section-03-cosmic-ray-muons-are-the-evidence",
+      "title": "3. Cosmic-ray muons are the evidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Muons created high in Earth’s atmosphere have a mean proper lifetime of about \\(2.2\\,\\mathrm{\\mu s}\\). At speeds near light speed, a classical calculation would predict that relatively few survive to reach ground level. In Earth’s frame, time dilation extends their mean lifetime, allowing many more to survive the journey."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-48-muon-survival.svg",
+          "caption": "Time dilation stretches the mean lifetime of fast muons in Earth’s frame.",
+          "alt": "Why short-lived muons reach the ground",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Atmospheric travel of a fast muon",
+          "problem": "A muon moves at \\(0.98c\\). Estimate how far it travels during one mean lifetime as measured in Earth’s frame. Proper mean lifetime is 2.2 μs.",
+          "steps": [
+            {
+              "title": "Find Lorentz factor",
+              "detail": "\\(\\gamma=1/\\sqrt{1-0.98^2}=5.03\\)."
+            },
+            {
+              "title": "Earth-frame mean lifetime",
+              "detail": "\\(\\Delta t=5.03(2.2\\times10^{-6})=1.11\\times10^{-5}\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Travel distance",
+              "detail": "\\(d=v\\Delta t=0.98(3.00\\times10^8)(1.11\\times10^{-5})\\)."
+            }
+          ],
+          "answer": "\\(d\\approx3.25\\,\\mathrm{km}\\)",
+          "meaning": "This is an expected distance during one mean lifetime, not a fixed distance each muon must travel."
+        },
+        {
+          "type": "callout",
+          "title": "Frame consistency",
+          "text": "Calculate distance using speed and time measured in the same frame; do not multiply an Earth-frame speed by a proper-frame time."
+        }
+      ]
+    }
+  ]
+}

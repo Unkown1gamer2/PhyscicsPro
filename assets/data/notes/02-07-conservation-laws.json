@@ -1,0 +1,263 @@
+{
+  "id": "02-07-conservation-laws",
+  "title": "02.7 · Conservation Laws and Particle Reactions",
+  "subtitle": "Use conservation tables to decide whether a particle reaction is possible.",
+  "topic": "Particles and Radiation",
+  "year": "1",
+  "spec": "3.2.1.7",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro textbook content; checked against AQA 7408 section 3.2. Subject-editor review advised before public release",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — 3.2",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/particles-and-radiation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-particle-reactions-must-balance-more-than-charge",
+      "title": "1. Particle reactions must balance more than charge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A reaction can satisfy electric charge conservation and still be impossible because baryon number, lepton family number, energy or momentum are not conserved. The best strategy is to treat every reaction like a multi-column accounting problem, with a separate ledger for each conserved quantity."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-25-four-ledgers.svg",
+          "caption": "A single reaction must balance charge, baryon number and each lepton family number. Strangeness has interaction-dependent rules.",
+          "alt": "Four conservation ledger columns with left and right entries",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quantity",
+            "Conserved when?",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Electric charge",
+              "All interactions",
+              "Electron −1, proton +1"
+            ],
+            [
+              "Baryon number",
+              "All interactions in syllabus",
+              "Proton +1, antiproton −1"
+            ],
+            [
+              "Electron and muon lepton numbers",
+              "Separately in syllabus processes",
+              "\\(e^-\\): \\(L_e=+1\\)"
+            ],
+            [
+              "Strangeness",
+              "Strong: conserved; weak: ΔS = 0, ±1",
+              "Strange quark S = −1"
+            ],
+            [
+              "Energy and momentum",
+              "All physical interactions",
+              "Include rest and kinetic energy"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Big principle",
+          "text": "Balancing charge is necessary but not sufficient. AQA often presents a reaction that balances one quantity while violating another."
+        }
+      ]
+    },
+    {
+      "id": "2-check-a-beta-minus-decay-from-first-principles",
+      "title": "2. Check a beta-minus decay from first principles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Take \\(n\\to p+e^-+\\bar\\nu_e\\). Charge: 0 becomes \\(+1-1+0=0\\). Baryon number: +1 becomes \\(+1+0+0=+1\\). Electron lepton number: 0 becomes \\(0+1-1=0\\)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-26-beta-conservation.svg",
+          "caption": "The electron and electron antineutrino cancel their lepton-number contributions.",
+          "alt": "Beta-minus reaction with charge B and electron lepton number checkmarks",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "n\\rightarrow p+e^-+\\bar\\nu_e",
+          "label": "Beta-minus decay conserves all the listed quantities"
+        },
+        {
+          "type": "example",
+          "title": "Worked example — missing particle",
+          "problem": "Complete \\(n\\to p+e^-+?\\) using electron lepton number.",
+          "steps": [
+            {
+              "title": "1. Before",
+              "detail": "A neutron has \\(L_e=0\\)."
+            },
+            {
+              "title": "2. After known particles",
+              "detail": "Proton 0; electron +1."
+            },
+            {
+              "title": "3. Restore zero",
+              "detail": "Missing particle must have \\(L_e=-1\\) and charge 0."
+            }
+          ],
+          "answer": "Electron antineutrino \\(\\bar\\nu_e\\).",
+          "meaning": "The antineutrino is fixed by quantum numbers, not guessed from charge alone."
+        }
+      ]
+    },
+    {
+      "id": "3-check-beta-plus-and-electron-capture",
+      "title": "3. Check beta-plus and electron capture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beta-plus inside a suitable nucleus: \\(p\\to n+e^++\\nu_e\\). Charge \\(+1=0+1+0\\). Electron lepton number \\(0=0-1+1\\). Electron capture: \\(p+e^-\\to n+\\nu_e\\). Charge \\(+1-1=0\\) and electron lepton number \\(+1=+1\\)."
+        },
+        {
+          "type": "equation",
+          "latex": "p\\rightarrow n+e^++\\nu_e\\quad\\text{(within a suitable nucleus)}",
+          "label": "Beta-plus particle bookkeeping"
+        },
+        {
+          "type": "equation",
+          "latex": "p+e^-\\rightarrow n+\\nu_e",
+          "label": "Electron capture particle bookkeeping"
+        },
+        {
+          "type": "callout",
+          "title": "Energy still matters",
+          "text": "Quantum-number conservation alone does not guarantee a reaction can occur. A free proton cannot undergo ordinary beta-plus decay without an additional energy source."
+        }
+      ]
+    },
+    {
+      "id": "4-separate-electron-and-muon-lepton-numbers",
+      "title": "4. Separate electron and muon lepton numbers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For muon decay \\(\\mu^-\\to e^-+\\bar\\nu_e+\\nu_\\mu\\), the electron lepton numbers on the right add to \\(+1-1=0\\), matching zero on the left. The muon neutrino carries \\(+1\\) muon lepton number, matching the original muon."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-27-muon-ledger.svg",
+          "caption": "Count the two lepton families independently to understand why muon decay needs two different neutrinos.",
+          "alt": "Muon decay with two separate lepton-number columns",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — is a decay allowed?",
+          "problem": "A student proposes \\(\\mu^-\\to e^-+\\nu_e+\\bar\\nu_\\mu\\). Does it conserve lepton family numbers?",
+          "steps": [
+            {
+              "title": "1. Before",
+              "detail": "\\(L_e=0, L_\\mu=+1\\)."
+            },
+            {
+              "title": "2. After electron family",
+              "detail": "Electron +1, electron neutrino +1 gives \\(L_e=+2\\)."
+            },
+            {
+              "title": "3. After muon family",
+              "detail": "Muon antineutrino gives \\(L_\\mu=-1\\)."
+            }
+          ],
+          "answer": "No: both separate lepton numbers are violated.",
+          "meaning": "Correct neutrino versus antineutrino labels are not optional decoration."
+        }
+      ]
+    },
+    {
+      "id": "5-strong-strangeness-versus-weak-strangeness",
+      "title": "5. Strong strangeness versus weak strangeness",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Strong reactions preserve total strangeness; strange particles are typically made with compensating strangeness contributions. Weak decays can change total strangeness by 0, +1 or −1. For example, \\(K^+\\to\\pi^++\\pi^0\\) changes \\(S\\) from +1 to zero; this can be a weak decay, not a strong one."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/02-28-strangeness-gates.svg",
+          "caption": "A strong-interaction gate demands ΔS = 0; a weak-interaction gate permits ΔS of 0 or ±1.",
+          "alt": "Two doorway infographic showing strong and weak strangeness conditions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Worked example — classify a kaon decay",
+          "problem": "A \\(K^+\\) with \\(S=+1\\) decays to two pions with total \\(S=0\\). Can this be a strong-interaction decay?",
+          "steps": [
+            {
+              "title": "1. Read initial strangeness",
+              "detail": "\\(S_i=+1\\)."
+            },
+            {
+              "title": "2. Read final strangeness",
+              "detail": "\\(S_f=0\\)."
+            },
+            {
+              "title": "3. Compute change",
+              "detail": "\\(\\Delta S=S_f-S_i=-1\\)."
+            }
+          ],
+          "answer": "Not a strong decay; ΔS = −1 is compatible with a weak decay.",
+          "meaning": "Strangeness distinguishes two interactions even when charge balances."
+        }
+      ]
+    },
+    {
+      "id": "6-energy-and-momentum-are-always-included",
+      "title": "6. Energy and momentum are always included",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conservation of energy includes rest energy as well as kinetic energy and photon energy. Momentum is a vector; the total before and after must match in both magnitude and direction. A photon can create a pair near a nucleus because the recoil nucleus helps conserve momentum."
+        },
+        {
+          "type": "paragraph",
+          "text": "In reactions where the question gives masses or energies, compare total initial energy with the rest energy required by final products before deciding whether a process is energetically possible."
+        },
+        {
+          "type": "callout",
+          "title": "Red flag",
+          "text": "A proposed reaction may have perfect charge, baryon and lepton-number bookkeeping yet lack sufficient incoming energy."
+        }
+      ]
+    },
+    {
+      "id": "7-solve-every-reaction-with-one-routine",
+      "title": "7. Solve every reaction with one routine",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "List every incoming and outgoing particle.",
+            "Write electric charge for every particle, then sum.",
+            "Write baryon number, electron lepton number and muon lepton number.",
+            "If strange particles appear, decide whether the interaction is strong or weak before testing S.",
+            "Finally assess energy and momentum if the information is provided."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Retrieval",
+          "text": "Why is \\(p\\to e^+\\) not permitted? It violates baryon number (1 → 0) even before considering other quantities."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "07-01-field-fundamentals",
+  "title": "07.1 · Fields — The Unifying Picture",
+  "subtitle": "Learn to read fields as invisible force maps.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.1",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-field-makes-an-invisible-force-visible",
+      "title": "1. A field makes an invisible force visible",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A field is a region where an object experiences a non-contact force. A mass can experience a gravitational force, a stationary test charge can experience an electric force and a moving charge can experience a magnetic force. A field is not a material substance: it describes the forces that would act at different positions."
+        },
+        {
+          "type": "definition",
+          "term": "Force field",
+          "text": "A vector field describing the force experienced by an appropriate test object at each point in space."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-01-field-comparison.svg",
+          "caption": "Gravity acts on mass; electric force acts on charge; magnetic force depends on moving charge or current.",
+          "alt": "The same map idea, three different forces",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "The unifying idea",
+          "text": "Imagine placing a tiny probe at every point. The direction and size of the probe force reveal the invisible field."
+        }
+      ]
+    },
+    {
+      "id": "section-02-reading-vector-arrows-and-field-lines",
+      "title": "2. Reading vector arrows and field lines",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Field lines show direction, not the path that a particle must follow. The tangent to a field line gives the local field direction, and closer spacing conventionally indicates a stronger field when the diagram is drawn consistently. A gravitational arrow points in the direction a small mass would accelerate; an electric arrow points in the direction a positive test charge would be forced."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-02-field-directions.svg",
+          "caption": "Gravitational vectors point toward the attracting mass; electric vectors point away from positive charge.",
+          "alt": "Read a vector field as an arrow map",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A line does not show what happens to a fast particle that already has velocity.",
+            "In ideal electrostatic diagrams, field lines do not cross: the field has one direction at each point.",
+            "Equipotential surfaces intersect field lines at right angles."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam language",
+          "text": "State the test object: force per unit mass for gravity; force per unit positive charge for the electric field."
+        }
+      ]
+    },
+    {
+      "id": "section-03-compare-gravity-and-electrostatics",
+      "title": "3. Compare gravity and electrostatics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both the gravitational force between point masses and the electric force between point charges obey an inverse-square dependence on separation. Gravity between ordinary masses is always attractive; electric forces can attract or repel. Both fields have potential energy, potential and equipotential surfaces. Magnetic forces on moving charges differ because their direction depends on velocity as well as field."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-03-field-inverse-square.svg",
+          "caption": "Double the separation: for either point-source force, the magnitude becomes one quarter.",
+          "alt": "The inverse-square family resemblance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Gravity",
+            "Electrostatic force"
+          ],
+          "rows": [
+            [
+              "Source",
+              "Mass",
+              "Electric charge"
+            ],
+            [
+              "Can repel?",
+              "No, not for ordinary positive masses",
+              "Yes, like charges repel"
+            ],
+            [
+              "Radial magnitude",
+              "Proportional to 1/r²",
+              "Proportional to 1/r²"
+            ],
+            [
+              "Test object",
+              "Small mass",
+              "Small positive charge"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Predict a change",
+          "problem": "Two point objects are separated by r. Their separation becomes 3r with the sources unchanged. What happens to the magnitude of the force?",
+          "steps": [
+            {
+              "title": "Inverse-square law",
+              "detail": "\\(F\\propto1/r^2\\)."
+            },
+            {
+              "title": "Use a ratio",
+              "detail": "\\(F_{\\rm new}/F_{\\rm old}=(r/3r)^2=1/9\\)."
+            }
+          ],
+          "answer": "\\(F_{\\rm new}=F_{\\rm old}/9\\)",
+          "meaning": "The same geometrical change applies to ideal Newtonian gravity and Coulomb force."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "11-10-isothermal-adiabatic-processes",
+  "title": "11.10 · Isothermal and Adiabatic Changes",
+  "subtitle": "Compare two gas paths through both physics and p–V curves.",
+  "topic": "Engineering Physics",
+  "year": "option",
+  "spec": "3.11.2.2",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro lesson; automated integrity checks completed, but no independent physics-editor sign-off or live-site render test.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — Engineering Physics 3.11",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/engineering-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-two-paths-on-the-same-p-v-axes",
+      "title": "1. Two paths on the same p–V axes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ideal gas changing state can expand while remaining at one temperature, or expand without receiving heat. Isothermal expansion maintains \\(T\\) using heat supplied from the surroundings; the ideal-gas internal energy stays unchanged, so the supplied energy becomes work. Adiabatic expansion has \\(Q=0\\): it does work by losing internal energy and its temperature falls. For the same starting state, the adiabatic curve falls more steeply than the isothermal curve."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-28-thermo-curves-comparison.svg",
+          "caption": "On a p–V graph, the adiabatic path drops more steeply than the isothermal path from the same state.",
+          "alt": "The adiabatic expansion cools more rapidly",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "pV=nRT\\qquad pV=\\text{constant (isothermal ideal gas)}",
+          "label": "Ideal-gas law and isothermal path"
+        },
+        {
+          "type": "equation",
+          "latex": "pV^{\\gamma}=\\text{constant (adiabatic ideal gas)}",
+          "label": "Reversible adiabatic ideal-gas relation"
+        },
+        {
+          "type": "definition",
+          "term": "Adiabatic index",
+          "text": "\\(\\gamma\\) is the ratio \\(C_p/C_v\\) for the ideal gas model. AQA gives the adiabatic relation; apply it to the model described."
+        }
+      ]
+    },
+    {
+      "id": "section-02-an-expansion-example-with-no-heat-transfer",
+      "title": "2. An expansion example with no heat transfer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine a piston-cylinder assembly wrapped in thermal insulation. The gas expands, lifting a weight. Since energy does not flow in through heating, the work must come from the gas’s internal-energy store. For an ideal gas that means a lower temperature. On compression the reverse happens: work done on the gas increases internal energy and usually its temperature. An actual engine compression is only approximately adiabatic, because heat can still escape through the walls."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-29-thermo-insulated-piston.svg",
+          "caption": "During adiabatic expansion, work comes from a fall in internal energy.",
+          "alt": "Insulation changes the energy route",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Adiabatic volume change",
+          "problem": "An ideal gas expands adiabatically from volume 0.010 m³ to 0.020 m³. Initial pressure is 200 kPa and \\(\\gamma=1.40\\). Estimate final pressure.",
+          "steps": [
+            {
+              "title": "Use adiabatic relation",
+              "detail": "\\(p_1V_1^{\\gamma}=p_2V_2^{\\gamma}\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(p_2=p_1(V_1/V_2)^{\\gamma}\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(p_2=200(0.5)^{1.4}\\approx75.8\\,\\mathrm{kPa}\\)."
+            }
+          ],
+          "answer": "p_2\\approx75.8\\,\\mathrm{kPa}",
+          "meaning": "This is below the 100 kPa isothermal result for the same initial pressure and volume ratio."
+        },
+        {
+          "type": "example",
+          "title": "Isothermal pressure",
+          "problem": "At constant temperature, a gas occupies 2.0 L at 150 kPa. Find its pressure when the volume increases to 3.0 L.",
+          "steps": [
+            {
+              "title": "Conserve pV",
+              "detail": "\\(p_1V_1=p_2V_2\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(p_2=150(2.0/3.0)=100\\,\\mathrm{kPa}\\)."
+            }
+          ],
+          "answer": "p_2=100\\,\\mathrm{kPa}",
+          "meaning": "Units of volume cancel in a ratio when they are consistent."
+        }
+      ]
+    },
+    {
+      "id": "section-03-do-not-muddle-temperature-with-heat",
+      "title": "3. Do not muddle temperature with heat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An isothermal process has constant temperature, but that does not imply zero heating transfer. Likewise, an adiabatic process has no heating transfer, but its temperature often changes. Thermal insulation and constant temperature are two different physical constraints. A slow expansion in good contact with a large thermal reservoir can approximate an isothermal process; a rapid, well-insulated expansion can approximate an adiabatic process."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/11-30-thermo-route-memory.svg",
+          "caption": "Isothermal: heat replaces work; adiabatic: internal energy pays for work.",
+          "alt": "Two different ways to manage energy",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam language",
+          "text": "For an ideal gas, \\(\\Delta U=0\\) in an isothermal process. For an adiabatic process, \\(Q=0\\). Do not interchange these statements."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Isothermal ideal gas: \\(pV\\) constant when the amount of gas does not change.",
+            "Adiabatic ideal gas model: \\(pV^{\\gamma}\\) constant under appropriate reversible/quasi-static assumptions.",
+            "Same initial state and expansion: the adiabatic pressure typically falls faster."
+          ]
+        }
+      ]
+    }
+  ]
+}

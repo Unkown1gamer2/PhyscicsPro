@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>External Exam QP Pack AQA</title>
+    <meta name="description" content="External A-Level Physics question packs and mark schemes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        background: 'var(--background)',
+                        foreground: 'var(--foreground)',
+                        accent: 'var(--accent)',
+                        'accent-foreground': 'var(--accent-foreground)',
+                        muted: 'var(--muted)',
+                        'muted-foreground': 'var(--muted-foreground)',
+                        border: 'var(--border)',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="min-h-screen bg-background">
+        <div id="navigation"></div>
+
+        <section class="pt-24 pb-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-12">
+                    <div class="hero-3d rounded-3xl h-80 w-full"></div>
+                </div>
+
+                <div class="mb-8">
+                    <div class="flex items-center justify-between gap-4">
+                        <div class="flex-1">
+                            <h1 class="text-4xl sm:text-5xl font-black">External Exam QP Pack AQA</h1>
+                            <p class="text-lg sm:text-xl text-muted-foreground mt-2">
+                                Extra A-Level Physics practice packs covering broad Year 1 and Year 2 content
+                            </p>
+                        </div>
+                        <a href="exam-questions.html" class="hidden sm:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-semibold hover:border-accent hover:text-accent transition-colors">
+                            <span>←</span> AQA Question Packs
+                        </a>
+                    </div>
+                </div>
+
+                <div id="external-topics-container" class="space-y-8"></div>
+            </div>
+        </section>
+
+        <div id="footer"></div>
+    </div>
+
+    <script type="module" src="assets/js/script.js"></script>
+    <script type="module" src="assets/js/external-exam-pack.js"></script>
+</body>
+</html>

@@ -59,6 +59,15 @@ app.get('/progress', (req, res) => {
   res.sendFile(path.join(__dirname, '../progress.html'));
 });
 
+app.get('/external-exam-pack', (req, res) => {
+  res.sendFile(path.join(__dirname, '../external-exam-pack.html'));
+});
+
+// Explicit route for Stationary Waves lesson page
+app.get('/notes-lesson', (req, res) => {
+  res.sendFile(path.join(__dirname, '../notes-lesson.html'));
+});
+
 // Handle all other routes by serving index.html (for client-side routing fallback)
 app.get('*', (req, res) => {
   console.log(`Catch-all route hit for: ${req.path}`); // Log requests hitting this route

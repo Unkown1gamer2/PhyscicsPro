@@ -1,0 +1,135 @@
+{
+  "id": "12-04-millikan-forces",
+  "title": "12.4 · Millikan: Forces, Terminal Speed and Radius",
+  "subtitle": "Measure an invisible drop by balancing drag, weight and electric force.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.1.4",
+  "readingMinutes": 30,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-an-oil-drop-you-can-almost-make-hover",
+      "title": "1. An oil drop you can almost make hover",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Millikan sprayed tiny oil droplets between horizontal conducting plates and observed them through a microscope. A charged droplet experiences its weight (downwards), an electrical force whose direction depends on charge and field, a small upthrust and a viscous drag force when moving. When the droplet is held stationary, drag is zero, so the electric force balances the droplet’s effective weight."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-10-millikan-balance.svg",
+          "caption": "For a stationary drop, electric force balances gravity minus upthrust.",
+          "alt": "A droplet held motionless between capacitor plates",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "|Q|\\frac Vd=\\frac43\\pi r^3(\\rho_{\\rm oil}-\\rho_{\\rm air})g",
+          "label": "Stationary droplet with buoyancy allowed"
+        },
+        {
+          "type": "callout",
+          "title": "Force-direction check",
+          "text": "Draw the electric-field direction and droplet charge before deciding whether the electric force points up or down."
+        }
+      ]
+    },
+    {
+      "id": "section-02-find-an-invisible-radius-from-falling-speed",
+      "title": "2. Find an invisible radius from falling speed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With the field switched off, a small falling droplet rapidly approaches a constant terminal velocity. Its downward effective weight is balanced by upward viscous drag. Under the conditions where Stokes’ law applies, \\(F_d=6\\pi\\eta rv\\). Measuring the terminal speed gives the droplet’s radius; its effective weight can then be calculated."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-11-millikan-terminal.svg",
+          "caption": "Downward effective weight and upward drag balance at terminal fall.",
+          "alt": "Terminal speed makes a force equation solvable",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "6\\pi\\eta rv_{\\rm down}=\\frac43\\pi r^3(\\rho_{\\rm oil}-\\rho_{\\rm air})g",
+          "label": "Terminal fall with field switched off"
+        },
+        {
+          "type": "equation",
+          "latex": "r=\\sqrt{\\frac{9\\eta v_{\\rm down}}{2(\\rho_{\\rm oil}-\\rho_{\\rm air})g}}",
+          "label": "Radius from Stokes’ law"
+        },
+        {
+          "type": "example",
+          "title": "Radius from terminal falling speed",
+          "problem": "An oil droplet falls at a terminal speed of \\(8.0\\times10^{-5}\\,\\mathrm{m\\,s^{-1}}\\). Air viscosity is \\(1.8\\times10^{-5}\\,\\mathrm{Pa\\,s}\\), density difference is \\(900\\,\\mathrm{kg\\,m^{-3}}\\), and \\(g=9.81\\,\\mathrm{m\\,s^{-2}}\\). Estimate its radius.",
+          "steps": [
+            {
+              "title": "Use radius formula",
+              "detail": "\\(r=\\sqrt{9\\eta v/[2\\Delta\\rho g]}\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(r=\\sqrt{9(1.8\\times10^{-5})(8.0\\times10^{-5})/[2(900)(9.81)]}\\)."
+            }
+          ],
+          "answer": "\\(r\\approx8.57\\times10^{-7}\\,\\mathrm m\\)",
+          "meaning": "A sub-micrometre droplet is too small for ordinary direct ruler measurements."
+        }
+      ]
+    },
+    {
+      "id": "section-03-estimate-q-from-plate-voltage",
+      "title": "3. Estimate Q from plate voltage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the same droplet is subsequently stationary in an upward electric force, set \\(|Q|E\\) equal to its effective weight and use \\(E=V/d\\). Do not confuse this idealised stationary measurement with the separate rising-terminal-speed method. Real experiments also require careful calibration and corrections for very small droplets."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-12-millikan-procedure.svg",
+          "caption": "First obtain radius from falling speed; then obtain charge from force balance.",
+          "alt": "The two-stage measurement plan",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Charge of a stationary droplet",
+          "problem": "A droplet has \\(r=1.00\\,\\mathrm{\\mu m}\\), effective density difference \\(900\\,\\mathrm{kg\\,m^{-3}}\\), plate separation 5.0 mm and voltage 231 V. Estimate its charge magnitude.",
+          "steps": [
+            {
+              "title": "Effective weight",
+              "detail": "\\(F=(4/3)\\pi(1.0\\times10^{-6})^3(900)(9.81)=3.70\\times10^{-14}\\,\\mathrm N\\)."
+            },
+            {
+              "title": "Field strength",
+              "detail": "\\(E=V/d=231/0.0050=4.62\\times10^4\\,\\mathrm{V\\,m^{-1}}\\)."
+            },
+            {
+              "title": "Charge",
+              "detail": "\\(|Q|=F/E=8.01\\times10^{-19}\\,\\mathrm C\\)."
+            }
+          ],
+          "answer": "\\(|Q|\\approx8.0\\times10^{-19}\\,\\mathrm C\\)",
+          "meaning": "This is close to five elementary charges, as charge quantisation predicts."
+        },
+        {
+          "type": "callout",
+          "title": "Assumption",
+          "text": "The Stokes model applies to small spheres in laminar, low-Reynolds-number motion; for very tiny droplets, slip corrections can be important."
+        }
+      ]
+    }
+  ]
+}

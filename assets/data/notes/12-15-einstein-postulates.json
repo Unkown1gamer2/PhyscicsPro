@@ -1,0 +1,107 @@
+{
+  "id": "12-15-einstein-postulates",
+  "title": "12.15 · Einstein’s Two Postulates",
+  "subtitle": "How identical laws and invariant light speed change space and time.",
+  "topic": "Turning Points in Physics",
+  "year": "option",
+  "spec": "3.12.3.2",
+  "readingMinutes": 25,
+  "reviewStatus": "Original Physics Pro content; automated structural review completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Turning Points in Physics 3.12",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/turning-points-in-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-inertial-frames-the-experiment-runs-the-same",
+      "title": "1. Inertial frames: the experiment runs the same",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An inertial frame is a reference frame moving at constant velocity with no acceleration, in which Newton’s first law holds for freely moving objects. Einstein’s first postulate states that the laws of physics have the same form in every inertial frame. No internal experiment can identify a unique absolute state of uniform motion."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-43-relativity-train.svg",
+          "caption": "Uniform relative motion changes observed coordinates but not the fundamental laws.",
+          "alt": "A train and platform are equally valid inertial frames",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Inertial frame",
+          "text": "A frame in which a free particle travels at constant velocity unless a net force acts."
+        }
+      ]
+    },
+    {
+      "id": "section-02-light-refuses-to-behave-like-a-thrown-ball",
+      "title": "2. Light refuses to behave like a thrown ball",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Einstein’s second postulate states that the speed of light in vacuum is the same \\(c\\) for all inertial observers, regardless of the motion of source or observer. Ordinary Galilean addition of speeds therefore cannot be applied to a light pulse. Preserving the speed of light requires space and time intervals to transform between frames."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-44-relativity-light-pulses.svg",
+          "caption": "A light signal in vacuum has invariant speed in both inertial frames.",
+          "alt": "Two observers agree on c, not on all distances",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "First postulate: physical laws have the same form in every inertial frame.",
+            "Second postulate: light in a vacuum is measured to travel at c in every inertial frame.",
+            "The postulates lead to time dilation and length contraction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-what-relativity-does-not-claim",
+      "title": "3. What relativity does not claim",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The theory does not say all observers agree on the time or length between arbitrary events. They agree on the laws of physics and the speed of light. Measurements of duration and length depend on whether events occur at the same position or are measured simultaneously in a particular frame."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/12-45-relativity-two-postulates.svg",
+          "caption": "Constant physical laws plus invariant light speed reshape space–time measurements.",
+          "alt": "The two postulates are a package",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Predict a light-speed measurement",
+          "problem": "A spacecraft travels at \\(0.60c\\) relative to Earth and sends a light pulse forward in vacuum. What speed does an Earth observer measure for the pulse?",
+          "steps": [
+            {
+              "title": "Apply second postulate",
+              "detail": "In vacuum, every inertial observer measures c for the light pulse."
+            },
+            {
+              "title": "Do not use classical addition",
+              "detail": "The answer is not \\(1.60c\\)."
+            }
+          ],
+          "answer": "\\(c\\approx3.00\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)",
+          "meaning": "Invariant light speed is a postulate, not a coincidence produced by ordinary speed addition."
+        },
+        {
+          "type": "callout",
+          "title": "Exam distinction",
+          "text": "Special relativity applies to inertial frames. Accelerating frames require additional treatment and are not the focus of this AQA subsection."
+        }
+      ]
+    }
+  ]
+}

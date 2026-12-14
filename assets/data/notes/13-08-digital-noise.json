@@ -1,0 +1,124 @@
+{
+  "id": "13-08-digital-noise",
+  "title": "13.8 · Noise, Digital Recovery and Signal Quality",
+  "subtitle": "When binary thresholds help and when information is lost.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.2.1",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-noise-does-not-affect-analogue-and-digital-links",
+      "title": "1. Noise does not affect analogue and digital links equally",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Noise is unwanted variation added to a signal during transmission or measurement. On a continuous analogue signal, small noise can directly change the recovered amplitude. For binary transmission, a receiver can interpret noisy voltages as high or low provided they remain within the correct decision regions. The two-level signal can therefore be regenerated over successive stages."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-23-noise-threshold.svg",
+          "caption": "If each pulse remains on the right side of the decision threshold, the bit can be recovered.",
+          "alt": "A threshold recovers binary symbols from a noisy voltage",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Regeneration",
+          "text": "Restoring a received noisy digital waveform to clean standard logic levels and timing."
+        },
+        {
+          "type": "callout",
+          "title": "Limit",
+          "text": "A sufficiently large noise spike or timing error can still change a 0 into a 1; digital is not immune to noise."
+        }
+      ]
+    },
+    {
+      "id": "section-02-where-more-data-improves-fidelity",
+      "title": "2. Where more data improves fidelity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "High sampling rate preserves changes on short timescales; high bit depth distinguishes small changes in amplitude. These improvements address different forms of information loss. A higher sampling rate cannot by itself repair coarse quantisation. More bits cannot reconstruct frequency components that were aliased because the signal was under-sampled."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-24-quality-matrix.svg",
+          "caption": "Sampling affects time detail; bit depth affects amplitude detail.",
+          "alt": "Two independent choices: samples per second and bits per sample",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Change",
+            "Improvement",
+            "Trade-off"
+          ],
+          "rows": [
+            [
+              "Increase sampling frequency",
+              "Higher-frequency variation can be represented",
+              "More data per second"
+            ],
+            [
+              "Increase bits per sample",
+              "Finer amplitude resolution",
+              "More data per sample"
+            ],
+            [
+              "Add filtering before sampling",
+              "Reduces high-frequency aliasing",
+              "May remove unwanted high-frequency content"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-03-digital-advantages-and-honest-disadvantages",
+      "title": "3. Digital advantages and honest disadvantages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Digital information is easy to copy, store, process, compress and regenerate; it can also support error-detection techniques. Disadvantages include finite sample resolution, finite sample rate, conversion delay, power use and possible data loss when transmission errors exceed correction capacity. The first stage—sensing an analogue physical quantity—is still limited by sensor noise and calibration."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-25-quality-tradeoff.svg",
+          "caption": "Compare the same sound at different sampling rates and bit depths.",
+          "alt": "Better precision costs bandwidth and storage",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Data size of a short recording",
+          "problem": "A mono recording lasts 20 s at 8.0 kHz and 8 bits per sample. Estimate the uncompressed data size in bytes.",
+          "steps": [
+            {
+              "title": "Count bits",
+              "detail": "\\(8000\\times8\\times20=1.28\\times10^6\\,\\mathrm{bits}\\)."
+            },
+            {
+              "title": "Convert to bytes",
+              "detail": "\\(1.28\\times10^6/8=160\\,000\\,\\mathrm{bytes}\\)."
+            }
+          ],
+          "answer": "160\\,000\\text{ bytes }\\approx160\\,\\mathrm{kB}",
+          "meaning": "State whether kB means 1000 or 1024 bytes when precision matters."
+        }
+      ]
+    }
+  ]
+}

@@ -75,20 +75,14 @@ export class IosSelector {
             const scrollDelta = deltaY / this.itemHeight;
             this.scroll -= scrollDelta;
             
-            // Keep within bounds
-            if (this.scroll < 0) this.scroll = 0;
-            if (this.scroll >= this.source.length) this.scroll = this.source.length - 1;
-            
             this._update();
             lastY = currentY;
         };
 
         const onEnd = () => {
             this.moving = false;
-            // Snap to nearest value
+            // Keep scrolling continuously like an iPhone wheel instead of clamping at the ends.
             this.scroll = Math.round(this.scroll);
-            if (this.scroll < 0) this.scroll = 0;
-            if (this.scroll >= this.source.length) this.scroll = this.source.length - 1;
             this._update();
         };
 
@@ -113,6 +107,7 @@ export class IosSelector {
     }
 
     getValue() {
-        return this.source[Math.round(this.scroll)];
+        const wrappedIndex = ((Math.round(this.scroll) % this.source.length) + this.source.length) % this.source.length;
+        return this.source[wrappedIndex];
     }
 }

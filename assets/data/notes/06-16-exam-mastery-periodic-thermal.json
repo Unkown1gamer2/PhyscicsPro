@@ -1,0 +1,160 @@
+{
+  "id": "06-16-exam-mastery-periodic-thermal",
+  "title": "06.16 · Further Mechanics and Thermal Physics — Exam Mastery",
+  "subtitle": "Put equations, graphs and practical data together without mixing models.",
+  "topic": "Further Mechanics and Thermal Physics",
+  "year": "2",
+  "spec": "3.6.1.1–3.6.2.3",
+  "readingMinutes": 24,
+  "reviewStatus": "Original Physics Pro teaching material. Structural checks passed; subject-editor and integrated browser review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — 3.6",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/further-mechanics-and-thermal-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-choose-the-model-before-substituting-number",
+      "title": "1. Choose the model before substituting numbers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This topic crosses the boundary between mechanical motion and thermal energy. Periodic-motion problems usually begin with a free-body diagram or a displacement–time graph. Thermal problems usually begin with an energy budget or a statement of controlled gas variables. Picking the correct model is more valuable than memorising an isolated result."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-46.svg",
+          "caption": "What changes? Which quantity stays fixed? Is the process idealised?",
+          "alt": "A three-question exam decision tree",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question clue",
+            "Use",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "Constant speed in a circle",
+              "a = v²/r and F = mv²/r",
+              "Force points inward"
+            ],
+            [
+              "Acceleration proportional to −x",
+              "SHM, a = −ω²x",
+              "x measured from equilibrium"
+            ],
+            [
+              "Pendulum data at small angle",
+              "T² ∝ l",
+              "Pivot to bob centre"
+            ],
+            [
+              "Heating and temperature rises",
+              "Q = mcΔθ",
+              "Check for phase changes"
+            ],
+            [
+              "Phase change at fixed temperature",
+              "Q = ml",
+              "Latent heat not c"
+            ],
+            [
+              "Fixed gas amount",
+              "pV = nRT",
+              "Kelvin and absolute pressure"
+            ],
+            [
+              "Gas molecular motion",
+              "pV = ⅓ Nm c_rms²",
+              "Do not confuse c_rms with mean speed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-02-integrate-two-calculations-carefully",
+      "title": "2. Integrate two calculations carefully",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Compare a spring and a pendulum",
+          "problem": "A 0.50 kg mass on a spring of stiffness 20 N m⁻¹ and a pendulum of length 0.98 m oscillate. Compare their periods using g = 9.81 m s⁻².",
+          "steps": [
+            {
+              "title": "Spring",
+              "detail": "\\(T_s=2\\pi\\sqrt{0.50/20}=0.993\\,\\mathrm s\\)."
+            },
+            {
+              "title": "Pendulum",
+              "detail": "\\(T_p=2\\pi\\sqrt{0.98/9.81}=1.986\\,\\mathrm s\\)."
+            }
+          ],
+          "answer": "Spring \\(\\approx0.99\\,\\mathrm s\\); pendulum \\(\\approx1.99\\,\\mathrm s\\)",
+          "meaning": "The pendulum’s period is about twice that of the spring for these data."
+        },
+        {
+          "type": "example",
+          "title": "Heating a gas at constant volume",
+          "problem": "A monatomic ideal gas contains 0.40 mol and warms from 290 K to 340 K at constant volume. Determine the increase in internal energy using R = 8.31 J mol⁻¹ K⁻¹.",
+          "steps": [
+            {
+              "title": "Monatomic gas model",
+              "detail": "\\(\\Delta U=\\tfrac32nR\\Delta T\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(\\Delta U=1.5\\times0.40\\times8.31\\times50\\)."
+            }
+          ],
+          "answer": "\\(249\\,\\mathrm J\\)",
+          "meaning": "There is no volume-change work in the ideal constant-volume model."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-47.svg",
+          "caption": "Small labels: one SHM graph, one heating curve and one p–V graph.",
+          "alt": "Connect graphical clues to the right equation",
+          "width": 1000,
+          "height": 550
+        }
+      ]
+    },
+    {
+      "id": "section-03-rapid-error-audit-before-handing-in",
+      "title": "3. Rapid error audit before handing in",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Check radians, not degrees, when using ω directly in SHM formulae.",
+            "State clearly whether acceleration is towards the centre of a circle or towards an SHM equilibrium.",
+            "Time many oscillations in experiments; for graphs read the axes before interpreting a gradient.",
+            "Distinguish temperature changes in K from absolute temperature in K.",
+            "Check fixed temperature for Boyle’s law and fixed pressure for Charles’s law.",
+            "Use absolute pressure; gauge pressure is not the same thing.",
+            "Be precise about where c_rms comes from: it is the square root of mean square speed."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/06-48.svg",
+          "caption": "Units, sign/direction and whether the model assumptions hold.",
+          "alt": "Three checkpoints before your final answer",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Chapter complete",
+          "text": "This closes AQA 3.6.1 (Periodic Motion), 3.6.2 (Thermal Physics) and Required Practicals 7 and 8."
+        }
+      ]
+    }
+  ]
+}

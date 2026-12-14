@@ -1,0 +1,117 @@
+{
+  "id": "07-17-required-practical-10",
+  "title": "07.17 · Required Practical 10 — Magnetic Force and Balance",
+  "subtitle": "Measure BIl using the reaction force on magnets.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.5.1 · Required practical 10",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-build-a-top-pan-balance-force-experiment",
+      "title": "1. Build a top-pan balance force experiment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Required Practical 10 measures the force on a current-carrying wire in a magnetic field. Rest a pair of magnet pole pieces on a top-pan balance and support a straight section of wire independently in the gap, so that the wire does not touch the magnets. When current flows, the magnetic force on the wire produces an equal and opposite force on the magnet assembly; the balance reading changes."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-49-rp10-apparatus.svg",
+          "caption": "The balance supports the magnet assembly; the current-carrying wire passes through its field.",
+          "alt": "The wire does not sit on the balance",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Measure the effective length l of wire in the approximately uniform pole gap.",
+            "Set a moderate current, then record the balance reading with current off and on.",
+            "Reverse current and confirm the sign of the mass change reverses, reducing background errors.",
+            "Vary current with field and immersed wire length fixed; plot force against current."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Electrical safety",
+          "text": "Use a current-limited low-voltage supply and switch off between readings to avoid wire heating."
+        }
+      ]
+    },
+    {
+      "id": "section-02-convert-mass-changes-into-force",
+      "title": "2. Convert mass changes into force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The balance reading changes by a mass equivalent \\(\\Delta m\\). The reaction force magnitude is \\(F=|\\Delta m|g\\), using \\(g\\approx9.81\\,\\mathrm{N\\,kg^{-1}}\\). A plot of force magnitude against current should be linear with gradient \\(Bl\\) when the field and active wire length are constant. A similar variation of wire length tests the \\(F\\propto l\\) prediction."
+        },
+        {
+          "type": "equation",
+          "latex": "F=|\\Delta m|g=BIl",
+          "label": "Perpendicular wire and field; magnitude"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-50-rp10-force-graph.svg",
+          "caption": "The gradient of force vs current is B × active wire length.",
+          "alt": "Convert grams into newtons before plotting",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find B from the balance",
+          "problem": "For a 0.080 m wire segment carrying 2.0 A, the magnitude of the balance mass change is 6.5 g. Calculate B.",
+          "steps": [
+            {
+              "title": "Convert mass",
+              "detail": "\\(|\\Delta m|=6.5\\times10^{-3}\\,\\mathrm{kg}\\)."
+            },
+            {
+              "title": "Reaction force",
+              "detail": "\\(F=0.0065\\times9.81=0.0638\\,\\mathrm N\\)."
+            },
+            {
+              "title": "Rearrange",
+              "detail": "\\(B=F/(Il)=0.0638/(2.0\\times0.080)\\)."
+            }
+          ],
+          "answer": "\\(B\\approx0.40\\,\\mathrm T\\)",
+          "meaning": "The balance measures the magnetic reaction on the pole pieces."
+        }
+      ]
+    },
+    {
+      "id": "section-03-quality-of-evidence",
+      "title": "3. Quality of evidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Keep the conductor straight and perpendicular to the magnetic field. The effective length is the portion in the field; fringing can make it ambiguous. Ensure the balance is zeroed and stable, the wire remains clear of the magnet, and current does not significantly heat or move the wire. Plot several current values and repeat to identify anomalous readings."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-51-rp10-errors.svg",
+          "caption": "Wire touching magnet, wrong active length and balance drift all spoil results.",
+          "alt": "Three ways to get a false balance force",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam response pattern",
+          "text": "State what is varied, held constant, measured, graphed and how the force is calculated from a change in balance reading."
+        }
+      ]
+    }
+  ]
+}

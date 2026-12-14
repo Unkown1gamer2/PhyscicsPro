@@ -1,0 +1,116 @@
+{
+  "id": "05-10-potential-divider-sensors",
+  "title": "05.10 · Thermistor and LDR Potential-Divider Designs",
+  "subtitle": "Predict which way the output changes and choose a sensor layout for a purpose.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.5",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-put-the-sensor-on-the-bottom-if-you-want-its-t",
+      "title": "1. Put the sensor on the bottom if you want its trend at Vout",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a divider with a fixed resistor at the top and an NTC thermistor at the bottom, increasing temperature decreases \\(R_{\\rm bottom}\\), so output across the thermistor decreases. If the thermistor is at the top, increasing temperature decreases \\(R_{\\rm top}\\), so output across the bottom fixed resistor increases."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-34.svg",
+          "caption": "Swap an NTC between top and bottom: warmer conditions make Vout rise in one arrangement and fall in the other.",
+          "alt": "Sensor placement truth table for NTC divided outputs",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "V_{\\rm out}=V_{\\rm in}\\frac{R_b}{R_t+R_b}",
+          "label": "Track how Rb and Rt change"
+        },
+        {
+          "type": "callout",
+          "title": "The test",
+          "text": "Ask: “Does the sensor resistance rise or fall?” Then ask: “Is that sensor in the numerator?” You can predict the voltage direction without memorising a circuit."
+        }
+      ]
+    },
+    {
+      "id": "section-02-design-darkness-detectors-and-overheating-alar",
+      "title": "2. Design darkness detectors and overheating alarms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An LDR usually increases resistance in darkness. Put the LDR at the bottom if you need output pd to increase as it becomes darker. Put it at the top if you need the opposite. An NTC thermistor becomes less resistive as it heats, so a divider with the thermistor on top gives a higher output when hot (measuring across the bottom fixed resistor)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-35.svg",
+          "caption": "Darkness alarm: bottom LDR means Vout increases as it gets darker.",
+          "alt": "Two sensor circuit examples dark alarm and hot alarm",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Darkness sensor output",
+          "problem": "A 5.0 V divider has a fixed top resistor of 2.0 kΩ and a bottom LDR. In daylight the LDR is 1.0 kΩ; in darkness it is 10 kΩ. Calculate both Vout values.",
+          "steps": [
+            {
+              "title": "1. Daylight",
+              "detail": "\\(V_{\\rm day}=5\\times1/(2+1)=1.67\\,\\mathrm V\\)."
+            },
+            {
+              "title": "2. Darkness",
+              "detail": "\\(V_{\\rm dark}=5\\times10/(2+10)=4.17\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(V_{\\rm day}=1.67\\,\\mathrm V;\\ V_{\\rm dark}=4.17\\,\\mathrm V\\)",
+          "meaning": "This circuit provides a high voltage in darkness because the LDR is the bottom element."
+        }
+      ]
+    },
+    {
+      "id": "section-03-designing-a-threshold-is-a-mathematical-decisi",
+      "title": "3. Designing a threshold is a mathematical decision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real alarms often need comparators or switching electronics to respond when the sensor output crosses a set threshold. For AQA 3.5, focus on how the component choice and layout set the output pd; the full internal comparator circuit is not required here. Variable resistors can adjust sensitivity by changing the divider ratio."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-36.svg",
+          "caption": "A divider can give an adjustable trigger threshold as the sensor environment changes.",
+          "alt": "Vout versus temperature with horizontal threshold and variable resistor",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find the required sensor resistance",
+          "problem": "A 9.0 V divider has a 4.0 kΩ fixed top resistor. What bottom sensor resistance gives Vout = 3.0 V?",
+          "steps": [
+            {
+              "title": "1. Set ratio",
+              "detail": "\\(3.0/9.0=R_b/(4.0+R_b)\\), using kΩ."
+            },
+            {
+              "title": "2. Rearrange",
+              "detail": "\\(4.0+R_b=3R_b\\Rightarrow R_b=2.0\\,\\mathrm{k}\\Omega\\)."
+            }
+          ],
+          "answer": "\\(R_b=2.0\\,\\mathrm{k}\\Omega\\)",
+          "meaning": "Use a symbol and algebra when the output is specified instead of guessing a resistance."
+        }
+      ]
+    }
+  ]
+}

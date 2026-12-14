@@ -1,0 +1,125 @@
+{
+  "id": "09-14-type-ia-candles-dark-energy",
+  "title": "09.14 · Type Ia Supernovae, Distances and Dark Energy",
+  "subtitle": "Use calibrated light curves to investigate cosmic acceleration.",
+  "topic": "Astrophysics",
+  "year": "option",
+  "spec": "3.9.2.6",
+  "readingMinutes": 28,
+  "reviewStatus": "Original Physics Pro content; structurally validated. Subject-editor and in-browser review recommended before publication.",
+  "sources": [
+    {
+      "name": "AQA 7408 Physics — 3.9 Astrophysics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/astrophysics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-a-thermonuclear-event-with-a-predictable-peak",
+      "title": "1. A thermonuclear event with a predictable peak",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Type Ia supernova is believed to result from a carbon–oxygen white dwarf in a binary system undergoing a thermonuclear runaway. Its light curve brightens rapidly and then declines over weeks to months. After empirical calibration, the peak absolute magnitude can be estimated consistently enough for Type Ia supernovae to serve as standardisable candles."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-40-type-ia-lightcurve.svg",
+          "caption": "Light curve shows peak brightness and the later gradual fading used in classification and calibration.",
+          "alt": "The rise and decline tell a story",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Standard candle",
+          "text": "An astronomical source whose intrinsic luminosity or absolute magnitude can be estimated, enabling distance to be found from observed brightness."
+        },
+        {
+          "type": "callout",
+          "title": "Precision",
+          "text": "Type Ia supernovae are standardisable, not perfectly identical. Observed light curves are corrected using their shape and colour."
+        }
+      ]
+    },
+    {
+      "id": "section-02-convert-a-calibrated-peak-into-a-distance",
+      "title": "2. Convert a calibrated peak into a distance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once a calibrated peak absolute magnitude M is known, measuring the peak apparent magnitude m and applying the distance modulus produces an estimated distance. This extends the distance ladder to galaxies far beyond reliable direct stellar parallax. Dust extinction and cosmological effects must be considered in professional analysis; the school formula gives a useful simplified model."
+        },
+        {
+          "type": "paragraph",
+          "text": "The peak brightness of a Type Ia supernova is not a raw universal constant. Astronomers empirically correct for how quickly it fades and for colour, then compare the inferred distance to redshift. The acceleration result is built from a set of observations and cosmological modelling rather than a single distant event. A simple plot may show the trend, but professional distance estimates also account for time dilation, host-galaxy effects and dust extinction."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-41-standard-candle-distance.svg",
+          "caption": "Compare a source at 10 pc with a very distant source and track how flux decreases.",
+          "alt": "Known peak power becomes a distance ruler",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "d=10\\,\\mathrm{pc}\\times10^{(m-M)/5}",
+          "label": "Distance inferred from distance modulus"
+        },
+        {
+          "type": "example",
+          "title": "Calibrated supernova distance",
+          "problem": "A simplified Type Ia event has peak absolute magnitude −19 and observed peak apparent magnitude 16. Ignore extinction. Find its distance in parsecs.",
+          "steps": [
+            {
+              "title": "Difference",
+              "detail": "\\(m-M=16-(-19)=35\\)."
+            },
+            {
+              "title": "Log step",
+              "detail": "\\(35/5=7\\)."
+            },
+            {
+              "title": "Distance",
+              "detail": "\\(d=10\\,\\mathrm{pc}\\times10^7=10^8\\,\\mathrm{pc}\\)."
+            }
+          ],
+          "answer": "\\(1.0\\times10^8\\,\\mathrm{pc}=100\\,\\mathrm{Mpc}\\)",
+          "meaning": "This is a simplified low-redshift treatment: real cosmological distance methods require further corrections."
+        }
+      ]
+    },
+    {
+      "id": "section-03-why-distant-supernovae-surprised-cosmologists",
+      "title": "3. Why distant supernovae surprised cosmologists",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Distance–redshift measurements of remote Type Ia supernovae revealed that, within the prevailing cosmological model, the expansion of the Universe has been accelerating rather than merely slowing under gravity. Dark energy is the name given to the component or effect introduced to explain this acceleration. Its physical nature is still uncertain; the school treatment should distinguish observations from the model used to interpret them."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/09-42-cosmic-acceleration.svg",
+          "caption": "A schematic distance–redshift plot compares slowing and accelerating expansion models.",
+          "alt": "Distance and redshift test expansion history",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Supernova brightness provides a distance estimate.",
+            "Spectral redshift provides information about cosmic expansion.",
+            "Combining the two traces expansion history, not just expansion speed today."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Scientific interpretation",
+          "text": "Observations are evidence for accelerating expansion within a model. Do not claim the plot alone directly identifies what dark energy physically is."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "13-12-non-inverting-amplifier",
+  "title": "13.12 · Non-Inverting Amplifiers",
+  "subtitle": "Positive closed-loop gain and the feedback divider.",
+  "topic": "Electronics",
+  "year": "option",
+  "spec": "3.13.4.2",
+  "readingMinutes": 22,
+  "reviewStatus": "Original Physics Pro content; structural validation completed. Independent subject-editor and live-browser checks recommended.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electronics 3.13",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electronics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-keep-the-signal-positive-with-non-inverting-inpu",
+      "title": "1. Keep the signal positive with non-inverting input",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a non-inverting amplifier, apply the input to the + terminal. Connect the − input to the midpoint of a resistor divider running from output to ground. Negative feedback makes \\(V_-\\approx V_+=V_{in}\\) in the linear region. The result is a positive gain of at least 1."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-35-noninverting-circuit.svg",
+          "caption": "A feedback divider defines how much of the output reaches the inverting input.",
+          "alt": "The input does not flow through a resistor into the amplifier",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "\\frac{V_{out}}{V_{in}}=1+\\frac{R_f}{R_1}",
+          "label": "Non-inverting voltage gain"
+        },
+        {
+          "type": "callout",
+          "title": "AQA requirement",
+          "text": "Use the formula; a formal derivation is not required."
+        }
+      ]
+    },
+    {
+      "id": "section-02-worked-calculation-and-interpretation",
+      "title": "2. Worked calculation and interpretation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The amplifier output has the same polarity as the input for a positive-gain closed-loop stage. The ideal input draws no current and so the signal source is not significantly loaded. In a real device, finite input resistance and bias currents can cause small errors."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-36-noninverting-gain.svg",
+          "caption": "The output grows until the sampled feedback voltage matches the input.",
+          "alt": "Feedback returns a fraction of the output to the − input",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Find output voltage",
+          "problem": "For \\(R_f=90\\,\\mathrm{k\\Omega}\\), \\(R_1=10\\,\\mathrm{k\\Omega}\\) and \\(V_{in}=0.30\\,\\mathrm V\\), find the output.",
+          "steps": [
+            {
+              "title": "Gain",
+              "detail": "\\(G=1+90/10=10\\)."
+            },
+            {
+              "title": "Output",
+              "detail": "\\(V_{out}=10\\times0.30=3.0\\,\\mathrm V\\)."
+            }
+          ],
+          "answer": "\\(V_{out}=+3.0\\,\\mathrm V\\)",
+          "meaning": "Unlike an inverting amplifier there is no minus sign in the gain."
+        }
+      ]
+    },
+    {
+      "id": "section-03-contrast-the-two-basic-amplifier-types",
+      "title": "3. Contrast the two basic amplifier types",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inverting stages use a virtual earth and send their input through a resistor; non-inverting stages take the source directly at the + input and sample output through a divider. The gain formulas are related but must not be mixed up. Both depend on negative feedback and an output inside the supply limits."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/13-37-amplifier-compare.svg",
+          "caption": "Inverting input via resistor gives negative gain; non-inverting input gives positive gain.",
+          "alt": "Remember the sign from the input terminal",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Property",
+            "Inverting",
+            "Non-inverting"
+          ],
+          "rows": [
+            [
+              "Signal terminal",
+              "− through Rin",
+              "+ directly"
+            ],
+            [
+              "Gain",
+              "−Rf/Rin",
+              "1 + Rf/R1"
+            ],
+            [
+              "Polarity",
+              "Reversed",
+              "Preserved"
+            ],
+            [
+              "Ideal magnitude",
+              "Can be below 1",
+              "At least 1"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

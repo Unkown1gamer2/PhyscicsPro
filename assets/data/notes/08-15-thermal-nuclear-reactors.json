@@ -1,0 +1,112 @@
+{
+  "id": "08-15-thermal-nuclear-reactors",
+  "title": "08.15 · Thermal Nuclear Reactors",
+  "subtitle": "Moderator, control rods, coolant and the route to electrical power.",
+  "topic": "Nuclear Physics",
+  "year": "2",
+  "spec": "3.8.1.7",
+  "readingMinutes": 27,
+  "reviewStatus": "Original Physics Pro notes; validated structurally. Science editorial and live-site visual review recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 — Nuclear physics specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/nuclear-physics-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-slow-neutrons-are-so-useful",
+      "title": "1. Why slow neutrons are so useful",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a thermal reactor, a moderator slows fast neutrons mainly through elastic collisions. For uranium-235, slow neutrons have a high probability of causing fission compared with many higher-energy neutrons. A good moderator has light nuclei, giving useful energy transfer per collision, and a low probability of capturing neutrons. Ordinary water, heavy water or graphite are examples of moderators used in reactor designs."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-43-reactor-moderation.svg",
+          "caption": "Repeated collisions with low-mass nuclei reduce neutron speed.",
+          "alt": "A fast neutron loses energy through elastic collisions",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Thermal neutron",
+          "text": "A neutron in approximate thermal equilibrium with the surrounding moderator, having relatively low kinetic energy."
+        },
+        {
+          "type": "callout",
+          "title": "Billiard-ball analogy",
+          "text": "A moving ball gives away more energy in a collision with a similarly sized ball than with an enormously heavier object. A neutron behaves similarly in moderation."
+        }
+      ]
+    },
+    {
+      "id": "section-02-control-rods-control-neutron-population",
+      "title": "2. Control rods control neutron population",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Control rods contain materials with strong neutron absorption, such as boron or cadmium. Inserting them deeper absorbs more neutrons before they can trigger fission, reducing the multiplication factor. Withdrawing rods reduces absorption. During rapid emergency shutdown the rods are inserted, but radioactive decay heat still requires cooling."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-44-reactor-control-rods.svg",
+          "caption": "The control rods absorb neutrons; they are not the main coolant.",
+          "alt": "Rod insertion changes the surviving neutron count",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Moderator: slows fast neutrons by mostly elastic collisions.",
+            "Control rods: absorb neutrons to regulate the chain reaction.",
+            "Coolant: carries thermal energy away from the reactor core."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "A moderator does not primarily absorb neutrons to control fission; it should *avoid* absorbing many of them."
+        }
+      ]
+    },
+    {
+      "id": "section-03-follow-the-energy-through-the-power-statio",
+      "title": "3. Follow the energy through the power station",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fission-fragment energy becomes heat in the fuel. A coolant transports that heat to a system that produces steam or otherwise drives a heat engine. A turbine rotates a generator, producing electrical power. Some designs separate radioactive primary coolant from a secondary steam loop, but detailed reactor-specific engineering is not required by AQA."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/08-45-reactor-heat-loop.svg",
+          "caption": "Fuel → coolant/heat exchanger → steam → turbine → generator.",
+          "alt": "From nucleus to turbine to electricity",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Thermal efficiency",
+          "problem": "A reactor supplies 2.0 GW thermal power and its station exports 700 MW electrical power. Calculate overall efficiency.",
+          "steps": [
+            {
+              "title": "Write ratio",
+              "detail": "\\(\\eta=P_{\\rm out}/P_{\\rm in}\\)."
+            },
+            {
+              "title": "Substitute",
+              "detail": "\\(\\eta=700/2000=0.350\\)."
+            }
+          ],
+          "answer": "35.0%",
+          "meaning": "The rest is mostly rejected as waste heat; it does not mean energy has been destroyed."
+        }
+      ]
+    }
+  ]
+}

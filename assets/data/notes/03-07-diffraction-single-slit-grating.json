@@ -1,0 +1,224 @@
+{
+  "id": "03-07-diffraction-single-slit-grating",
+  "title": "03.7 · Diffraction — Single Slits and Gratings",
+  "subtitle": "Gap-spreading intuition, central maxima, grating geometry and spectral applications.",
+  "topic": "Waves",
+  "year": "1",
+  "spec": "3.3.2.2",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro teaching content; automated validation complete; subject-editor and browser review recommended before publishing",
+  "sources": [
+    {
+      "name": "AQA Physics 7408 — Waves specification",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/waves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-a-wave-spreads-through-a-gap",
+      "title": "1. Why a wave spreads through a gap",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Diffraction",
+          "text": "Spreading of a wave as it passes an opening or around an obstacle, particularly noticeable when the opening is comparable to the wavelength."
+        },
+        {
+          "type": "paragraph",
+          "text": "A plane water wave arriving at a gap can emerge as a broad semicircular wavefront when the gap is narrow relative to its wavelength. Through a much wider gap it keeps a more forward-directed wavefront except near the edges. Diffraction occurs for sound, water waves and electromagnetic radiation."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-32-water-gap.svg",
+          "caption": "A narrow gap relative to wavelength gives more obvious spreading than a wide gap.",
+          "alt": "Two ripple tank wavefront sequences through narrow and wide gaps",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not write that diffraction only happens when gap width equals wavelength: it occurs for other widths too, but its visible extent changes. Frequency and wavelength remain the same when the wave continues through the same medium past a slit."
+        }
+      ]
+    },
+    {
+      "id": "section-02-single-slit-diffraction-of-monochromatic-l",
+      "title": "2. Single-slit diffraction of monochromatic light",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shine a monochromatic laser through one narrow slit onto a distant screen. A broad central bright maximum forms, with less intense subsidiary maxima to either side separated by dark regions. The central maximum is typically wider than an individual side maximum. The precise intensity-versus-angle graph is not required by AQA, but the pattern’s appearance and changing width are."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-33-single-slit-screen.svg",
+          "caption": "Central bright maximum is broader and more intense; side maxima become progressively fainter.",
+          "alt": "Single-slit diffraction fringe pattern with broad central maximum and weaker outer fringes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "Reducing slit width increases angular spread. Increasing wavelength at fixed slit width also increases angular spread. This is why a very narrow opening can produce a wide central beam on the screen."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-34-diffraction-width.svg",
+          "caption": "Smaller slit width means a broader spread; larger wavelength also broadens the pattern.",
+          "alt": "Before and after patterns showing slit width and wavelength changes",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam language",
+          "text": "A smaller slit produces *greater diffraction* and a wider central maximum. It does not make light speed faster."
+        }
+      ]
+    },
+    {
+      "id": "section-03-white-light-single-slit-patterns",
+      "title": "3. White-light single-slit patterns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With white light, the central maximum contains contributions from the visible wavelengths and appears broadly white. Because diffraction angle depends on wavelength, colours separate at the edges and side maxima. Red light, having longer visible wavelength than blue, is diffracted through a larger angle in the same slit arrangement."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-35-white-slit.svg",
+          "caption": "Different wavelengths spread through different angles; coloured fringes flank a central white region.",
+          "alt": "Schematic white-light slit diffraction pattern with colour-separated edges",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "paragraph",
+          "text": "The colour pattern is an interference result from contributions across one aperture, not evidence that red and blue travel at different speeds in vacuum. Distinguish diffraction from refraction, which changes the propagation direction at a boundary between media."
+        }
+      ]
+    },
+    {
+      "id": "section-04-how-a-diffraction-grating-works",
+      "title": "4. How a diffraction grating works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A plane transmission diffraction grating is a regular array of narrow parallel slits. At normal incidence many coherent wave contributions interfere, concentrating light into well-separated principal maxima called orders. The central order is n = 0; orders of opposite signs appear symmetrically at ±θ."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-36-grating-orders.svg",
+          "caption": "The screen shows central 0th, first and second principal maxima as geometry permits.",
+          "alt": "Grating and labelled symmetric diffraction orders",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "equation",
+          "latex": "d\\sin\\theta=n\\lambda",
+          "label": "Grating at normal incidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "To derive it, take two neighbouring slits with centre-to-centre spacing d. At observation angle θ to the normal, their ray path difference is d sinθ. Constructive interference requires this to be an integer multiple nλ. More slits produce narrower and sharper principal maxima than two identical slits."
+        },
+        {
+          "type": "callout",
+          "title": "Not a memorised black box",
+          "text": "Always know what d represents: distance *between adjacent grating lines*, not the total grating width or the width of one slit."
+        }
+      ]
+    },
+    {
+      "id": "section-05-work-with-line-density-and-order-number",
+      "title": "5. Work with line density and order number",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Find a diffraction angle",
+          "problem": "Monochromatic light of wavelength 650 nm reaches a grating with 500 lines mm⁻¹ at normal incidence. Calculate the first-order angle.",
+          "steps": [
+            {
+              "title": "1. Grating spacing",
+              "detail": "\\(d=1/(500\\times10^3)=2.0\\times10^{-6}\\,\\mathrm m\\)."
+            },
+            {
+              "title": "2. Apply formula",
+              "detail": "\\(\\sin\\theta=\\lambda/d=650\\times10^{-9}/2.0\\times10^{-6}=0.325\\)."
+            },
+            {
+              "title": "3. Inverse sine",
+              "detail": "\\(\\theta=\\sin^{-1}(0.325)=19.0^\\circ\\)."
+            }
+          ],
+          "answer": "\\(\\theta\\approx19.0^\\circ\\).",
+          "meaning": "Use a scientific calculator in the intended angle mode."
+        },
+        {
+          "type": "example",
+          "title": "Maximum possible order",
+          "problem": "A grating has d = 2.0 μm and incident wavelength 500 nm. Find the highest possible principal order at normal incidence.",
+          "steps": [
+            {
+              "title": "1. Maximum sine",
+              "detail": "\\(\\sin\\theta\\le1\\), hence \\(n\\lambda\\le d\\)."
+            },
+            {
+              "title": "2. Form ratio",
+              "detail": "\\(n\\le d/\\lambda=2.0\\times10^{-6}/500\\times10^{-9}=4.0\\)."
+            },
+            {
+              "title": "3. Choose integer",
+              "detail": "The largest possible integer is n = 4 (its diffracted ray would be at 90° in the ideal limit)."
+            }
+          ],
+          "answer": "Maximum mathematical order = 4.",
+          "meaning": "Whether a grazing-angle order is observable with real equipment is a separate practical question."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/03-37-grating-density.svg",
+          "caption": "More lines per millimetre gives smaller d and larger diffraction angles for the same wavelength and order.",
+          "alt": "Two grating line densities and corresponding first-order spots",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Order feasibility",
+          "text": "If your calculation gives sinθ > 1 for an order, that order does not exist for that wavelength and grating."
+        }
+      ]
+    },
+    {
+      "id": "section-06-applications-and-examination-decisions",
+      "title": "6. Applications and examination decisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diffraction gratings separate wavelengths at different angles, so they are used in spectrometers, astronomical instruments and optical equipment to analyse spectra. In a grating the higher wavelength usually appears at larger |θ| for the same order n and grating spacing d."
+        },
+        {
+          "type": "paragraph",
+          "text": "A diffraction pattern can overlap in different orders: a wavelength in second order may appear at the same angle as a longer wavelength in first order. Filters or instrument design help deal with these overlaps in spectroscopy."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Single slit: broad central maximum with weaker side maxima.",
+            "Narrower single slit: wider angular spreading.",
+            "Grating: sharp principal orders given by d sinθ = nλ.",
+            "More lines per mm: smaller d; first-order maxima farther from the centre.",
+            "AQA does not require an intensity-versus-angular-separation graph or use of a spectrometer."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Retrieval challenge",
+          "text": "What happens to a laser single-slit pattern when the slit width halves? The central maximum broadens. What happens to first-order grating angle when wavelength increases? It increases, provided the order remains physically possible."
+        }
+      ]
+    }
+  ]
+}

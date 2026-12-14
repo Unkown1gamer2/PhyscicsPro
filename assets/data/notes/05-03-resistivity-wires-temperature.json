@@ -1,0 +1,131 @@
+{
+  "id": "05-03-resistivity-wires-temperature",
+  "title": "05.3 · Resistivity, Wire Geometry and Temperature",
+  "subtitle": "Turn a wire’s dimensions into resistance and extract a material property from a graph.",
+  "topic": "Electricity",
+  "year": "1",
+  "spec": "3.5.1.3",
+  "readingMinutes": 23,
+  "reviewStatus": "Original Physics Pro content. Programmatic validation complete; teacher/subject-editor and live-browser review recommended before public student release.",
+  "sources": [
+    {
+      "name": "AQA A-level Physics 7408 — Electricity (3.5)",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-why-length-and-thickness-change-resistance",
+      "title": "1. Why length and thickness change resistance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Charge carriers meet resistance as they move through a material. A longer uniform wire offers a longer path for energy transfer, while a larger cross-sectional area provides more conducting space. For a uniform wire at constant temperature, \\(R\\) is proportional to length and inversely proportional to area."
+        },
+        {
+          "type": "definition",
+          "term": "Resistivity",
+          "text": "A material property measuring how strongly it opposes current flow, independent of a sample’s shape under the stated physical conditions."
+        },
+        {
+          "type": "equation",
+          "latex": "R=\\rho\\frac{L}{A}\\qquad\\rho=\\frac{RA}{L}",
+          "label": "Resistivity has SI unit Ω m"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-10.svg",
+          "caption": "Double the length → double R; double diameter → four times area → one quarter of R.",
+          "alt": "Long thick wire geometry resistance visual",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Dimensions matter",
+          "text": "For a cylindrical wire \\(A=\\pi d^2/4\\). Diameter measurements must be converted from mm to m before squaring."
+        }
+      ]
+    },
+    {
+      "id": "section-02-graph-r-against-l-the-material-reveals-itself",
+      "title": "2. Graph R against L: the material reveals itself",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For constant cross-sectional area \\(A\\), a graph of measured resistance \\(R\\) (vertical) against wire length \\(L\\) (horizontal) should be a straight line. The theoretical gradient is \\(\\rho/A\\). An offset above zero may arise from connecting leads, contact resistance, meter offset or geometry; estimate the material resistivity from the best-fit gradient, not by forcing the line through the origin."
+        },
+        {
+          "type": "equation",
+          "latex": "\\text{gradient}_{R\\text{ vs }L}=\\frac\\rho A\\quad\\Rightarrow\\quad\\rho=A\\times\\text{gradient}",
+          "label": "Experimental method for determining resistivity"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-11.svg",
+          "caption": "The slope belongs to the wire; the intercept can reveal extra series resistance.",
+          "alt": "Resistance versus wire length line with intercept and slope",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "From graph gradient to resistivity",
+          "problem": "A wire of diameter 0.40 mm gives a resistance–length gradient of 8.0 Ω m⁻¹. Determine its resistivity.",
+          "steps": [
+            {
+              "title": "1. Compute area",
+              "detail": "\\(A=\\pi(0.40\\times10^{-3})^2/4=1.26\\times10^{-7}\\,\\mathrm{m^2}\\)."
+            },
+            {
+              "title": "2. Multiply by gradient",
+              "detail": "\\(\\rho=A(8.0)=1.01\\times10^{-6}\\,\\Omega\\,\\mathrm m\\)."
+            }
+          ],
+          "answer": "\\(\\rho\\approx1.0\\times10^{-6}\\,\\Omega\\,\\mathrm m\\)",
+          "meaning": "The m⁻¹ in the gradient cancels one of the m² in A."
+        }
+      ]
+    },
+    {
+      "id": "section-03-temperature-and-microscopic-picture",
+      "title": "3. Temperature and microscopic picture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In ordinary metals, increasing temperature usually increases resistivity: lattice ions vibrate more strongly and scatter conduction electrons more often. A wire can therefore show a different \\(R\\) at the same length and area if it heats up during measurement. This is why small measurement currents and brief switching are useful in resistivity experiments."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/05-12.svg",
+          "caption": "Higher lattice vibration means more electron scattering in a metal.",
+          "alt": "Cold metal and hot metal lattice sketch with electron paths",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Compare diameters",
+          "problem": "Two wires have the same material and length, but the second has twice the diameter. What is the resistance ratio?",
+          "steps": [
+            {
+              "title": "1. Use area proportionality",
+              "detail": "\\(A\\propto d^2\\), so \\(A_2=4A_1\\)."
+            },
+            {
+              "title": "2. Use inverse area relationship",
+              "detail": "\\(R\\propto1/A\\)."
+            }
+          ],
+          "answer": "\\(R_2=R_1/4\\)",
+          "meaning": "Twice the diameter does not mean half the resistance."
+        },
+        {
+          "type": "callout",
+          "title": "Scope",
+          "text": "Resistivity can depend on temperature. The simple \\(R=\\rho L/A\\) model assumes a uniform wire with specified conditions."
+        }
+      ]
+    }
+  ]
+}

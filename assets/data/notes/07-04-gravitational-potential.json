@@ -1,0 +1,109 @@
+{
+  "id": "07-04-gravitational-potential",
+  "title": "07.4 · Gravitational Potential and Energy",
+  "subtitle": "Why gravitational potential is negative and how work changes it.",
+  "topic": "Fields and Their Consequences",
+  "year": "2",
+  "spec": "3.7.2.3",
+  "readingMinutes": 26,
+  "reviewStatus": "Original Physics Pro educational material. Machine checks passed; teacher content review and integrated browser testing are recommended before public release.",
+  "sources": [
+    {
+      "name": "AQA 7408 specification — Fields and their consequences",
+      "url": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-01-gravitational-potential-is-energy-per-mass",
+      "title": "1. Gravitational potential is energy per mass",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gravitational potential \\(V\\) at a point is the gravitational potential energy per unit mass there, taking the potential at infinite separation from an isolated mass to be zero. Gravity attracts, so moving a mass from infinity toward an isolated body reduces its potential energy and makes its gravitational potential negative."
+        },
+        {
+          "type": "equation",
+          "latex": "V=-\\frac{GM}{r}\\qquad E_p=mV",
+          "label": "Zero potential at infinity"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-10-gravity-potential-well.svg",
+          "caption": "V approaches zero from below as separation tends towards infinity.",
+          "alt": "A gravitational potential well is negative",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "definition",
+          "term": "Gravitational potential",
+          "text": "Work done per unit mass by an external agent in bringing a small mass from infinity to a point, without changing its kinetic energy; negative for an isolated attractive point mass."
+        }
+      ]
+    },
+    {
+      "id": "section-02-potential-difference-and-work",
+      "title": "2. Potential difference and work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Work done by an external agent in moving a mass slowly between two positions equals its change in potential energy \\(\\Delta E_p=m(V_B-V_A)\\). The gravitational force does the opposite amount of work. For a mass lifted farther from an isolated planet, \\(V\\) becomes less negative; the external work is positive."
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta E_p=m\\Delta V=m(V_B-V_A)",
+          "label": "External work for a slow move"
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-11-gravity-energy-stairs.svg",
+          "caption": "The higher point has greater (less negative) gravitational potential energy.",
+          "alt": "Climbing out of a potential well",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "example",
+          "title": "Potential energy change",
+          "problem": "Move a 3.0 kg test mass between two points of gravitational potential −5.0 and −2.0 MJ kg⁻¹. Find external work done if the move is slow.",
+          "steps": [
+            {
+              "title": "Potential difference",
+              "detail": "\\(\\Delta V=(-2.0)-(-5.0)=+3.0\\,\\mathrm{MJ\\,kg^{-1}}\\)."
+            },
+            {
+              "title": "Multiply by mass",
+              "detail": "\\(\\Delta E_p=3.0\\times3.0=9.0\\,\\mathrm{MJ}\\)."
+            }
+          ],
+          "answer": "\\(+9.0\\,\\mathrm{MJ}\\)",
+          "meaning": "The potential increases even though the numbers are negative."
+        }
+      ]
+    },
+    {
+      "id": "section-03-the-curve-and-its-sign",
+      "title": "3. The curve and its sign",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The radial gravitational potential for a point mass varies as \\(-1/r\\); its slope gives the inward field. If outward radial direction is positive, the signed radial field is \\(g_r=-dV/dr\\), so \\(g_r\\) is negative. Many AQA questions instead use the positive magnitude \\(g=GM/r^2\\). Be explicit about signs and directions."
+        },
+        {
+          "type": "figure",
+          "src": "assets/images/notes/07-12-gravity-potential-curve.svg",
+          "caption": "The curve rises towards zero as r grows, but does not become positive for an isolated mass.",
+          "alt": "Why V never crosses above zero",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "type": "callout",
+          "title": "Exam trap",
+          "text": "Do not swap the forms: gravitational field-strength magnitude varies as 1/r²; gravitational potential varies as −1/r."
+        }
+      ]
+    }
+  ]
+}
